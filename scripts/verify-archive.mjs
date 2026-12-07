@@ -82,6 +82,14 @@ for(const {id,document,chapters,bodyHtml} of sources){
 
 const index=load(await readFile('dist/index.html','utf8'));
 assert.equal(index('.genre-tile').length,6);
+const examId='tokyo-2026-addison-pleasures-of-imagination';
+const examUrl='/read/'+examId+'/';
+assert.equal(index('#entrance-exam .document-entry h3 a[href="'+examUrl+'"]').length,1,'Exam source must be discoverable from home');
+assert.equal(index('#video-shelf a[href="'+examUrl+'"]').length,0,'Non-video lesson must not be presented as video');
+const exam=load(await readFile('dist/read/'+examId+'/index.html','utf8'));
+assert.equal(exam('.utterance').length,4);
+assert.equal(exam('.speaker-line').text().includes('00:00:00'),false,'No fictional timestamps on printed source');
+assert.equal(exam('#original-player').length,0,'Printed source must not have a video player');
 assert.equal(index('a[href^="/marginalia"],.aw-marginalia-section').length,0,'Removed editorial journal must not return');
 assert.ok(!(await readdir('dist')).includes('marginalia'),'Rejected editorial journal must not be published');
 const sample=load(await readFile('dist/read/slavoj-zizek-signs-from-the-future/index.html','utf8'));

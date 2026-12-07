@@ -30,7 +30,7 @@ for(const {id,document,chapters} of sources){
  for(const chapter of chapters){
   const start=chapter.timeRange.match(/\b\d{1,3}:\d{2}:\d{2}\b/)?.[0]||'';
   for(const topic of chapter.topics)register(topicMap,topic,id);
-  if(!start)err(id,'missing chapter timestamp '+chapter.id);
+  if(!start&&provenance?.transcript!=='not-applicable')err(id,'missing chapter timestamp '+chapter.id);
   for(const entry of chapter.utterances){
    if(allAnchors.has(entry.id))err(id,'duplicate fixed utterance id '+entry.id);
    allAnchors.add(entry.id);

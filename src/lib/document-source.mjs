@@ -15,12 +15,13 @@ const timePattern=/^\d{1,3}:\d{2}:\d{2}$/;
 const genreSet=new Set(['philosophy','literature','film-culture','society','technology','internet']);
 
 function renderDocument(document,chapters){
+ const isExam=document.format==='大学入試原典';
  const facts=document.facts.map(f=>'<div class="meta-item"><dt>'+escape(f.label)+'</dt><dd>'+(f.url?'<a href="'+escape(f.url)+'" target="_blank" rel="noopener noreferrer">'+escape(f.value)+'</a>':escape(f.value))+'</dd></div>').join('\n');
  const toc=chapters.map((c,i)=>'<li><a href="#'+escape(c.id)+'"><span class="toc-time">'+escape(c.timeRange.match(/\d{1,3}:\d{2}:\d{2}/)?.[0]||'')+'</span>'+(i+1)+'. '+escape(c.title.replace(/^\d+[.．]\s*/,''))+'</a></li>').join('\n');
  const body=chapters.map(c=>'<section class="sec" id="'+escape(c.id)+'">'+
  '<div class="sec-header"><p class="sec-time">'+escape(c.timeRange)+'</p><h2>'+escape(c.title)+'</h2><p class="sec-sub">'+escape(c.summary)+'</p></div>'+
  c.utterances.map(u=>'<div class="utterance" id="'+escape(u.id)+'">'+
- '<p class="speaker-line"><span class="'+escape(u.speaker.className)+'">'+escape(u.speaker.name)+'</span> · '+escape(u.time)+'</p>'+
+ '<p class="speaker-line"><span class="'+escape(u.speaker.className)+'">'+escape(u.speaker.name)+'</span>'+(isExam?'':' · '+escape(u.time))+'</p>'+
  '<p class="en">'+(document.provenance.coverage==='full'?escape(u.english):u.english)+'</p><p class="ja">'+(document.provenance.coverage==='full'?escape(u.japanese):u.japanese)+'</p>'+
  (u.annotations.length?'<p class="note">'+u.annotations.map(a=>'<span class="note-entry" data-note-id="'+escape(a.id)+'" data-note-kind="'+escape(a.kind)+'"'+(a.anchor?' data-note-anchor="'+escape(a.anchor)+'"':'')+'>'+(a.phrase?'<strong>'+escape(a.phrase)+'</strong>：':'')+escape(a.explanation)+'</span>').join('')+'</p>':'')+'</div>').join('\n')+
  '</section>').join('\n');

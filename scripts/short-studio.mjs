@@ -49,6 +49,13 @@ function check(b,dir,media=false,publish=false){
  requireThat(['synthetic','original'].includes(b.speaker.audioKind),'explicit audio kind required');
  requireThat(b.speaker.audioKind!=='original'||b.source.originalAudioChecked===true,'original voice requires verified recording');
  const {doc,chapters}=document(b.source.slug);
+ const exam=b.editorial?.exam;
+ if(exam){
+  requireThat(exam.version===1&&nonempty(exam.university)&&Number.isInteger(exam.year)&&exam.year>=1900&&nonempty(exam.questionId)&&['composition','translation','reading','grammar','vocabulary','summary'].includes(exam.questionType),'invalid exam metadata');
+  requireThat(exam.relation==='original-practice'&&nonempty(exam.question)&&['en','ja'].includes(exam.answerLanguage),'exam question must be explicitly an original practice exercise');
+  requireThat(Array.isArray(exam.criteria)&&exam.criteria.length>=2&&exam.criteria.length<=3&&exam.criteria.every(x=>nonempty(x.label)&&nonempty(x.text)),'2–3 specific editorial criteria required');
+  requireThat(doc.format==='大学入試原典'&&doc.series==='難関大学入試英文','exam must reference an entrance exam source');
+ }
  const lookup=new Map(chapters.flatMap(ch=>ch.utterances.map(u=>[ch.id+'/'+u.id,u])));
  const ids=new Set();
  const file=(f,label)=>{requireThat(nonempty(f)&&!path.isAbsolute(f)&&!f.split(/[\\/]/).includes('..'),label+' invalid path');if(media)requireThat(fs.existsSync(path.join(dir,f))&&fs.statSync(path.join(dir,f)).isFile(),label+' missing '+f)};
@@ -56,7 +63,10 @@ function check(b,dir,media=false,publish=false){
   requireThat(safeId(s.id)&&!ids.has(s.id),'duplicate/invalid segment id '+s.id);ids.add(s.id);
   const q=s.role==='QUOTE';
   requireThat(catalog.patterns[s.visual?.pattern]?.roles.includes(s.role),s.id+' unsupported visual role/pattern');
-  const expected=q?b.speaker.voiceId:b.editor.voiceId;
+  const model=s.role==='MODEL';
+  requireThat(!model||!!exam,'MODEL is only available in the exam profile');
+  const bilingual=q||(model&&exam.answerLanguage==='en');
+  const expected=bilingual?b.speaker.voiceId:b.editor.voiceId;
   requireThat(s.voiceId===expected,s.id+' voice mismatch');
   requireThat(Array.isArray(s.cues)&&s.cues.length>0,s.id+' empty cues');
   if(q){
@@ -66,11 +76,18 @@ function check(b,dir,media=false,publish=false){
    requireThat(u.speaker?.name===b.speaker.sourceName,s.id+' source speaker mismatch');
    requireThat(nonempty(s.ja)&&plain(s.cues.map(c=>c.en).join(' '))===plain(s.en),s.id+' EN cue omission');
    requireThat(ja(s.cues.map(c=>c.ja).join(''))===ja(s.ja),s.id+' JA cue omission');
+  }else if(model){
+   requireThat(!s.sourceRef&&nonempty(s.evidence)&&nonempty(s.ja)&&ja(s.cues.map(c=>c.ja).join(''))===ja(s.ja),'model answer must be independently authored and identified');
+   requireThat(bilingual?(nonempty(s.en)&&plain(s.cues.map(c=>c.en).join(' '))===plain(s.en)):(!s.en&&s.cues.every(c=>!c.en)),'model answer cue omission or incorrect language');
   }else{
    requireThat(nonempty(s.evidence)&&nonempty(s.ja)&&ja(s.cues.map(c=>c.ja).join(''))===ja(s.ja),s.id+' missing note/evidence or JA mismatch');
    requireThat(!s.en&&s.cues.every(c=>!c.en),s.id+' editor must not impersonate source');
   }
   const v=s.visual;
+  if(v.pattern.startsWith('exam-'))requireThat(!!exam,s.id+' exam visual outside exam profile');
+  if(v.pattern==='exam-question')requireThat(v.question===exam.question&&s.holdMs>=2500&&s.cues.every(c=>!c.en)&&!s.sourceRef,s.id+' question must be fixed and provide thinking time');
+  if(v.pattern==='exam-rubric')requireThat(JSON.stringify(v.items)===JSON.stringify(exam.criteria)&&s.cues.length===exam.criteria.length,s.id+' rubric must cover every criterion');
+  if(model)requireThat(v.pattern==='exam-answer',s.id+' model answer requires explicit answer label');
   requireThat(s.holdMs==null||(Number.isInteger(s.holdMs)&&s.holdMs>=0&&s.holdMs<=3000),s.id+' invalid comprehension hold');
   if(v.revealAtCue!=null){
    requireThat(['contrast','timeline','branch','sequence'].includes(v.pattern)&&Array.isArray(v.revealAtCue)&&v.revealAtCue.length===v.items?.length&&v.revealAtCue[0]===0&&v.revealAtCue.every((n,i)=>Number.isInteger(n)&&n>=0&&n<s.cues.length&&(i===0||n>=v.revealAtCue[i-1])),s.id+' invalid cue reveal schedule');
@@ -98,18 +115,25 @@ function check(b,dir,media=false,publish=false){
    for(const cut of s.timing.cuts){requireThat(Number.isFinite(cut)&&cut>prev&&cut<s.timing.end,s.id+' invalid cue cut');prev=cut}
   }
   for(const c of s.cues){
-   requireThat(nonempty(c.ja)&&(!q||nonempty(c.en)),s.id+' empty caption');
+   requireThat(nonempty(c.ja)&&(!bilingual||nonempty(c.en)),s.id+' empty caption');
    requireThat(!!c.hiEN===!!c.hiJA&&(!c.hiEN||(c.en.includes(c.hiEN)&&c.ja.includes(c.hiJA))),s.id+' highlight pair invalid');
    if(mode==='cue-audio')file(c.audio,s.id+' cue audio');
   }
  }
- requireThat(Array.isArray(b.hooks)&&b.hooks.length>=2&&b.hooks.length<=3,'2–3 distinct hooks required');
+ requireThat(Array.isArray(b.hooks)&&(exam?b.hooks.length===1:b.hooks.length>=2&&b.hooks.length<=3),exam?'one fixed question required':'2–3 distinct hooks required');
  const mechanisms=new Set();
- for(const h of b.hooks){requireThat(h.role==='QUOTE'&&catalog.hooks[h.mechanism]&&!mechanisms.has(h.mechanism)&&nonempty(h.promise), 'distinct quote hook mechanism and promise required');mechanisms.add(h.mechanism);segment(h)}
+ for(const h of b.hooks){requireThat((exam?h.role==='CONTEXT'&&h.visual?.pattern==='exam-question'&&h.mechanism==='challenge':h.role==='QUOTE')&&catalog.hooks[h.mechanism]&&!mechanisms.has(h.mechanism)&&nonempty(h.promise), 'distinct quote hook mechanism and promise required');mechanisms.add(h.mechanism);segment(h)}
  requireThat(b.hooks.some(h=>h.id===b.selectedHook),'select a hook');
  const roles=b.body?.map(s=>s.role)||[];
+ if(exam){
+  requireThat(roles.join(',')==='CONTEXT,MODEL,ANNOTATION,QUOTE,ANNOTATION','exam order: question → hint → model → rubric → original → transfer');
+  requireThat(b.body[2].visual?.pattern==='exam-rubric'&&b.body[3].visual?.pattern==='exam-original'&&b.body[4].visual?.pattern==='closing','exam rubric, original and transfer required');
+  requireThat(b.source.articleReview,'exam source must be pinned');
+  for(const s of b.body)segment(s);
+ }else{
  requireThat(roles.length>=4&&roles[0]==='CONTEXT'&&roles[1]==='QUOTE'&&['QUOTE','ANNOTATION'].includes(roles.at(-1))&&roles.filter(r=>r==='CONTEXT').length===1&&roles.includes('ANNOTATION'),'body must introduce source, alternate and end in quote or closing annotation');
  for(let i=0;i<roles.length;i++){if(roles[i]==='ANNOTATION')requireThat(roles[i-1]==='QUOTE'&&(i===roles.length-1||roles[i+1]==='QUOTE'),'note must follow a quote and either precede a quote or close the body');segment(b.body[i])}
+ }
  requireThat(catalog.audio.motifs[b.music?.motif],'choose original motif');
  requireThat(nonempty(b.editorial?.payoff)&&nonempty(b.editorial?.target)&&nonempty(b.editorial?.articleUrl),'editorial payoff/target/article link required');
  // The site owns the transcript and its provenance. Pin the exact reviewed article files;

@@ -88,13 +88,38 @@
         "ANNOTATION"
       ],
       "description": "題材固有の短い編者の結語。最後の余韻で字幕を消す。"
+    },
+    "exam-question": {
+      "roles": [
+        "CONTEXT"
+      ],
+      "description": "入試情報と未解答の設問を提示。朗読後に思考時間を確保。"
+    },
+    "exam-answer": {
+      "roles": [
+        "MODEL"
+      ],
+      "description": "編者の解答例。原典引用と混同しない英日対応字幕。"
+    },
+    "exam-original": {
+      "roles": [
+        "QUOTE"
+      ],
+      "description": "紙媒体原典の英文を主役にした読解カード。肖像不要。"
+    },
+    "exam-rubric": {
+      "roles": [
+        "ANNOTATION"
+      ],
+      "description": "解答条件を段階的に開示。大学公式採点基準とは区別。"
     }
   },
   "hooks": {
     "paradox": "常識と逆の具体的主張",
     "question": "原典自身が投げかける意外な問い",
     "consequence": "具体的な帰結から始める",
-    "definition": "言葉の定義を覆す発言"
+    "definition": "言葉の定義を覆す発言",
+    "challenge": "問題を提示して視聴者自身に解かせる"
   },
   "audio": {
     "motifs": {
@@ -164,5 +189,13 @@
       "resolution"
     ],
     "policy": "original procedural synthesis; no third-party samples; no voice masking"
+  },
+  "examReading": {
+    "default": "entrance-exam-reading/v2",
+    "contract": "templates/annotated-short/entrance-exam-reading-v2.json",
+    "reference": "productions/aw-exam-001-addison/reading-v2-timing.json",
+    "timerRenderer": "tools/annotated-short/think-timer.py",
+    "legacy": "exam version 1 is historical, not the default for new exam productions",
+    "rendererStatus": "decision timer implemented and tested; continuous document base renderer still requires integration"
   }
 }

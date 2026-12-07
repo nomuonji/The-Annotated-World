@@ -56,3 +56,27 @@ test('closing editorial annotation is accepted, consecutive annotations are not'
  fs.writeFileSync(p,JSON.stringify(b));assert.notEqual(run('export',p).status,0);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
+
+test('exam profile requires question first, independent model, exact source and explicit rubric',()=>{
+ const sample=path.join(root,'productions/aw-exam-001-addison/brief.json');
+ const original=JSON.parse(fs.readFileSync(sample));
+ const result=run('export',sample);
+ assert.equal(result.status,0,result.stderr);
+ assert.ok(result.stdout.includes('独自練習問題')&&result.stdout.includes('大学公式解答ではない')&&result.stdout.includes(original.body[1].en));
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'exam-profile-'));
+ try {
+  const p=path.join(dir,'brief.json');
+  for(const mutate of [
+   b=>{b.hooks[0].holdMs=0},
+   b=>{[b.body[0],b.body[1]]=[b.body[1],b.body[0]]},
+   b=>{b.editorial.exam.relation='official'},
+   b=>{b.body[1].sourceRef=b.body[3].sourceRef},
+   b=>{b.body[2].visual.items.pop()},
+   b=>{b.body[3].en='Invented source text';b.body[3].cues[0].en=b.body[3].en},
+   b=>{delete b.source.articleReview}
+  ]) {
+   const bad=structuredClone(original);mutate(bad);fs.writeFileSync(p,JSON.stringify(bad));
+   assert.notEqual(run('export',p).status,0);
+  }
+ }finally{fs.rmSync(dir,{recursive:true,force:true})}
+});

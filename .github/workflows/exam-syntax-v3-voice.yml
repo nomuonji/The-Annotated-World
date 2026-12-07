@@ -1,0 +1,30 @@
+name: Exam syntax v3 licensed narration
+on:
+  pull_request:
+    paths:
+      - 'productions/aw-exam-001-addison/syntax-v3-voice.json'
+      - '.github/workflows/exam-syntax-v3-voice.yml'
+permissions:
+  contents: read
+jobs:
+  synthesize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y espeak-ng libsndfile1
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install 'kokoro==0.9.4' 'misaki[ja]==0.9.4' soundfile
+          python -m unidic download
+      - name: Generate new narration, never substitute prior speech
+        run: python tools/annotated-short/synthesize-kokoro.py --brief productions/aw-exam-001-addison/syntax-v3-voice.json --out /tmp/aw-syntax-v3
+      - uses: actions/upload-artifact@v4
+        with:
+          name: aw-syntax-v3-voice
+          path: /tmp/aw-syntax-v3/
+          retention-days: 14
+          if-no-files-found: error

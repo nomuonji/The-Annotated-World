@@ -1,0 +1,329 @@
+{
+  "format": "annotated-short-studio/v2",
+  "title": "東大英語 2026｜「何度も見ていると飽きる」を英語に",
+  "speaker": {
+    "name": "Joseph Addison",
+    "sourceName": "Joseph Addison",
+    "voiceId": "en-US-AndrewNeural",
+    "audioKind": "synthetic",
+    "disclosure": "1712年の原著を合成朗読（本人の肉声ではない）",
+    "portraitRightsReviewed": false
+  },
+  "editor": {
+    "voiceId": "ja-JP-NanamiNeural"
+  },
+  "source": {
+    "slug": "tokyo-2026-addison-pleasures-of-imagination",
+    "url": "https://www.gutenberg.org/files/11010/11010-h/11010-h.htm",
+    "eventContext": "The Spectator No. 412, 1712年6月23日／東京大学2026年度前期英語2(B)の原典",
+    "originalAudioChecked": false,
+    "rightsReviewed": true,
+    "articleReview": {
+      "basis": "site-content",
+      "documentBlob": "f39d44575e1dcc6798e481814a7bedfba431a112",
+      "chapterBlobs": {
+        "ch1": "5bbd8bf4215215ca8dcb4294bcfe081111332a18"
+      },
+      "transcriptProvenance": "not-applicable",
+      "rightsProvenance": "public-domain",
+      "note": "原著4区分をProject Gutenbergと別版・出題分析で照合。大学の改変版は使わない。00:00:00は紙資料の互換値で実録時刻ではない。"
+    }
+  },
+  "editorial": {
+    "target": "難関大学受験生・高度な英語運用力を身につけたい学習者",
+    "payoff": "反復・飽き・因果・手段を自然な現代英語で表現し、出題原典の構文へ接続する。",
+    "articleUrl": "https://the-annotated-world.pages.dev/read/tokyo-2026-addison-pleasures-of-imagination/#ch1",
+    "scriptReview": {
+      "selection": "2026東大2(B)出題原典の議論から、独自の英作文問題を出題し現代英語で解答した後、原著の実際の英文と比較する。",
+      "rejectedAngles": [
+        {
+          "angle": "従来の思想解説",
+          "reason": "問題を解く前に答えが表示され、想起機会がない。"
+        }
+      ],
+      "contextRisk": "本問は入試原文の転載ではない。解答例・判定基準は編者作成。原著の一部分の引用を実際の問題の公式解答と混同しない。",
+      "hooks": [
+        {
+          "id": "challenge",
+          "promiseCheck": "自力で英作文してから例と比較できる。",
+          "tradeoff": "一時停止を前提に短い思考時間を入れる。"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "rubric",
+          "addedKnowledge": "意味・文法・表現の自己採点条件",
+          "basis": "独自問題と解答例",
+          "limitations": "大学公式採点基準ではない。別解を許容。"
+        },
+        {
+          "id": "transfer",
+          "addedKnowledge": "複合関係詞と現代的な言い換え",
+          "basis": "教材 ch1-line-2",
+          "limitations": "原著の復元を正解条件としない。"
+        }
+      ],
+      "unresolved": [
+        "独立した人間の校閲、実音声、完成動画の視聴審査は未実施。"
+      ]
+    },
+    "exam": {
+      "version": 1,
+      "university": "東京大学",
+      "year": 2026,
+      "questionId": "2(B)",
+      "questionType": "composition",
+      "relation": "original-practice",
+      "question": "同じ物事を何度も見ていると飽きる。だから新しいものは、奇妙な見た目だけでも私たちを楽しませる。これを英語に。",
+      "answerLanguage": "en",
+      "criteria": [
+        {
+          "label": "01 / 飽きる",
+          "text": "get tired of + 動名詞"
+        },
+        {
+          "label": "02 / 何度も",
+          "text": "over and over again"
+        },
+        {
+          "label": "03 / 因果・手段",
+          "text": "That is why / simply by + 動名詞"
+        }
+      ]
+    }
+  },
+  "music": {
+    "motif": "editorial",
+    "rightsReviewed": true
+  },
+  "publication": {
+    "approved": false
+  },
+  "selectedHook": "challenge",
+  "hooks": [
+    {
+      "id": "challenge",
+      "role": "CONTEXT",
+      "voiceId": "ja-JP-NanamiNeural",
+      "ja": "同じ物事を何度も見ていると飽きる。だから新しいものは、奇妙な見た目だけでも私たちを楽しませる。これを英語に。",
+      "evidence": "教材 ch1-line-2 に基づく編者の独自練習・解説",
+      "visual": {
+        "pattern": "exam-question",
+        "question": "同じ物事を何度も見ていると飽きる。だから新しいものは、奇妙な見た目だけでも私たちを楽しませる。これを英語に。"
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "ja": "同じ物事を何度も見ていると飽きる。だから新しいものは、奇妙な見た目だけでも私たちを楽しませる。これを英語に。",
+          "audio": "audio/challenge-0.wav"
+        }
+      ],
+      "mechanism": "challenge",
+      "promise": "反復・飽き・奇妙さを英語で表現する",
+      "holdMs": 3000
+    }
+  ],
+  "body": [
+    {
+      "id": "plan",
+      "role": "CONTEXT",
+      "voiceId": "ja-JP-NanamiNeural",
+      "ja": "まず、繰り返し見ることと飽きること。次に、なぜ新しいものが楽しいのか。",
+      "evidence": "教材 ch1-line-2 に基づく編者の独自練習・解説",
+      "visual": {
+        "pattern": "sequence",
+        "items": [
+          {
+            "label": "01",
+            "text": "繰り返し目にする"
+          },
+          {
+            "label": "02",
+            "text": "飽きる"
+          },
+          {
+            "label": "03",
+            "text": "奇妙さを楽しむ"
+          }
+        ],
+        "revealAtCue": [
+          0,
+          0,
+          1
+        ]
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "ja": "まず、繰り返し見ることと飽きること。",
+          "audio": "audio/plan-0.wav"
+        },
+        {
+          "ja": "次に、なぜ新しいものが楽しいのか。",
+          "audio": "audio/plan-1.wav"
+        }
+      ]
+    },
+    {
+      "id": "model",
+      "role": "MODEL",
+      "voiceId": "en-US-AndrewNeural",
+      "en": "We get tired of seeing the same things over and over again. That is why something new can entertain us simply by looking strange.",
+      "ja": "同じ物事を見ることに飽きる。何度も繰り返し。だから新しいものは私たちを楽しませる。奇妙な見た目だけでも。",
+      "visual": {
+        "pattern": "exam-answer"
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "en": "We get tired of seeing the same things",
+          "ja": "同じ物事を見ることに飽きる。",
+          "hiEN": "get tired of seeing",
+          "hiJA": "見ることに飽きる",
+          "audio": "audio/model-0.wav"
+        },
+        {
+          "en": "over and over again.",
+          "ja": "何度も繰り返し。",
+          "hiEN": "over and over again",
+          "hiJA": "何度も繰り返し",
+          "audio": "audio/model-1.wav"
+        },
+        {
+          "en": "That is why something new can entertain us",
+          "ja": "だから新しいものは私たちを楽しませる。",
+          "hiEN": "That is why",
+          "hiJA": "だから",
+          "audio": "audio/model-2.wav"
+        },
+        {
+          "en": "simply by looking strange.",
+          "ja": "奇妙な見た目だけでも。",
+          "hiEN": "simply by looking strange",
+          "hiJA": "奇妙な見た目だけでも",
+          "audio": "audio/model-3.wav"
+        }
+      ],
+      "evidence": "編者の独自作成による現代英語の解答例。大学公式解答でも原著引用でもない。"
+    },
+    {
+      "id": "rubric",
+      "role": "ANNOTATION",
+      "voiceId": "ja-JP-NanamiNeural",
+      "ja": "飽きるは、ゲット・タイアード・オブ。後ろは動名詞。何度も、を落とさないこと。因果関係と、奇妙に見えるだけで、という手段も表します。",
+      "evidence": "教材 ch1-line-2 に基づく編者の独自練習・解説",
+      "visual": {
+        "pattern": "exam-rubric",
+        "items": [
+          {
+            "label": "01 / 飽きる",
+            "text": "get tired of + 動名詞"
+          },
+          {
+            "label": "02 / 何度も",
+            "text": "over and over again"
+          },
+          {
+            "label": "03 / 因果・手段",
+            "text": "That is why / simply by + 動名詞"
+          }
+        ]
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "ja": "飽きるは、ゲット・タイアード・オブ。後ろは動名詞。",
+          "audio": "audio/rubric-0.wav"
+        },
+        {
+          "ja": "何度も、を落とさないこと。",
+          "audio": "audio/rubric-1.wav"
+        },
+        {
+          "ja": "因果関係と、奇妙に見えるだけで、という手段も表します。",
+          "audio": "audio/rubric-2.wav"
+        }
+      ]
+    },
+    {
+      "id": "original",
+      "role": "QUOTE",
+      "voiceId": "en-US-AndrewNeural",
+      "en": "that whatever is new or uncommon contributes a little to vary human Life, and to divert our Minds, for a while, with the Strangeness of its Appearance:",
+      "ja": "新しいものや珍しいものなら何であれ、人間の生活に多少の変化を与え、しばらく私たちの心を楽しませる。その見た目の奇妙さによって。",
+      "visual": {
+        "pattern": "exam-original"
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "en": "that whatever is new or uncommon",
+          "ja": "新しいものや珍しいものなら何であれ、",
+          "hiEN": "whatever",
+          "hiJA": "何であれ",
+          "audio": "audio/original-0.wav"
+        },
+        {
+          "en": "contributes a little to vary human Life,",
+          "ja": "人間の生活に多少の変化を与え、",
+          "audio": "audio/original-1.wav"
+        },
+        {
+          "en": "and to divert our Minds, for a while,",
+          "ja": "しばらく私たちの心を楽しませる。",
+          "hiEN": "divert our Minds",
+          "hiJA": "心を楽しませる",
+          "audio": "audio/original-2.wav"
+        },
+        {
+          "en": "with the Strangeness of its Appearance:",
+          "ja": "その見た目の奇妙さによって。",
+          "hiEN": "Strangeness",
+          "hiJA": "奇妙さ",
+          "audio": "audio/original-3.wav"
+        }
+      ],
+      "sourceRef": {
+        "chapterId": "ch1",
+        "utteranceId": "ch1-line-2",
+        "time": "00:00:00"
+      }
+    },
+    {
+      "id": "transfer",
+      "role": "ANNOTATION",
+      "voiceId": "ja-JP-NanamiNeural",
+      "ja": "原著は、珍しいものなら何であれ、と関係詞を使っています。原著の古い語法を暗記するより、同じ意味を自分の英語で再現できることが大切です。",
+      "evidence": "教材 ch1-line-2 に基づく編者の独自練習・解説",
+      "visual": {
+        "pattern": "closing",
+        "headline": "意味を保ち、自分の英語で書く。"
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "ja": "原著は、珍しいものなら何であれ、と関係詞を使っています。",
+          "audio": "audio/transfer-0.wav"
+        },
+        {
+          "ja": "原著の古い語法を暗記するより、同じ意味を自分の英語で再現できることが大切です。",
+          "audio": "audio/transfer-1.wav"
+        }
+      ],
+      "holdMs": 1000,
+      "effect": "resolution"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "clipId": "aw-002-tokyo-2026-addison",
+  "episode": 2,
+  "title": "【東大英語2026】この英文、読める？｜出題原典で構文攻略",
+  "stage": "reviewed",
+  "updatedAt": "2026-12-08",
+  "ownerAuthorization": {
+    "publicReleaseAuthorized": true,
+    "scope": "aw-002-tokyo-2026-addison: owner explicitly authorized V13 publication and subsequent 6-second non-learning trim to 179s.",
+    "recordedAt": "2026-12-08",
+    "recordedFrom": "owner explicit chat instruction"
+  },
+  "script": {
+    "path": "brief.json",
+    "renderMatchesBrief": true,
+    "note": "Exact rendered reading-v2 episode independently staged and checked against frozen source."
+  },
+  "render": {
+    "sha256": "acdfa9de8d176d574f205272c768f6fc4fc92683b0eff8d3aaae8158dbec9aae",
+    "durationSec": 179,
+    "width": 720,
+    "height": 1280,
+    "bytes": 7493213,
+    "storage": "GitHub Actions artifact 16098078691",
+    "renderMatchesBrief": true,
+    "artifactUrl": "https://github.com/nomuonji/The-Annotated-World/actions/runs/47904896024/artifacts/16098078691",
+    "sourceRevision": "7e4094974de9076c4a868898c309da15958acdbc",
+    "mediaReview": {
+      "approved": true,
+      "mediaSha256": "acdfa9de8d176d574f205272c768f6fc4fc92683b0eff8d3aaae8158dbec9aae",
+      "reviewer": "Owner V13 editorial approval and authorized non-content trim; GPT-6.2 source, frame and independent ASR review",
+      "evidence": "https://github.com/nomuonji/The-Annotated-World/actions/runs/47904896024 / https://github.com/nomuonji/The-Annotated-World/actions/runs/47904896024/artifacts/16098078691. Exact MP4 hash, 179s, 4296 decoded frames. English cue similarities 1.000, 0.970, 1.000, 1.000; JA 0.659, 0.809, 0.579, 0.227. Mixed-language words are transcribed phonetically; surrounding Japanese and displayed grammatical answers correspond to script. Owner explicitly accepted V13 and authorized six-second non-learning trim. No claim of perfect TTS pronunciation or human-ear listening by the agent.",
+      "limitations": [
+        "Japanese/English code-switch ASR and possible pronunciation quality issues; no independent human listening test claimed.",
+        "No learning-outcome or dopamine claim.",
+        "Original-practice exercise based on public-domain source, not official university question."
+      ]
+    }
+  },
+  "gates": {
+    "sourceText": "confirmed",
+    "sourceRights": "confirmed",
+    "ttsTerms": "confirmed",
+    "editorial": "confirmed",
+    "media": "confirmed"
+  },
+  "delivery": {
+    "repository": "nomuonji/error-english",
+    "privacy": "not_uploaded",
+    "videoId": null
+  },
+  "blockers": [],
+  "nextAction": "Merge reviewed production to main; invoke existing /aw-release command once and verify public readback; do not regenerate MP4."
+}

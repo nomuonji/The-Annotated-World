@@ -1,0 +1,88 @@
+{
+  "title": "東大英語 2026 第2問(B) — なぜ奇妙なものに惹かれるのか",
+  "heroMeta": "2026年2月26日 東京大学前期英語・第2問(B)の原典を読む（1712年）",
+  "description": "見慣れた世界に飽きると、なぜ奇妙なものさえ魅力的に見えるのか。ジョゼフ・アディソンの美学を、東大で題材となった段落の原文・対訳・構文から読み解く。入試問題そのものの転載ではない。",
+  "facts": [
+    {
+      "label": "著者",
+      "value": "Joseph Addison (1672–1719)"
+    },
+    {
+      "label": "出題",
+      "value": "東京大学 2026年度 前期 英語 第2問(B)"
+    },
+    {
+      "label": "原典",
+      "value": "The Spectator, No. 412 (23 June 1712)",
+      "url": "https://www.gutenberg.org/files/11010/11010-h/11010-h.htm"
+    }
+  ],
+  "toc": {
+    "title": "原典の精読",
+    "description": "入試で改変された箇所に対応する原著の4文。日本語訳は本サイト独自。綴り・大文字は1891年版の電子化本文に従う。"
+  },
+  "sources": {
+    "title": "出典・資料",
+    "items": [
+      {
+        "before": "原文：",
+        "label": "Project Gutenberg, The Spectator, vol. 2, No. 412",
+        "url": "https://www.gutenberg.org/files/11010/11010-h/11010-h.htm",
+        "after": "（1712年の原著。掲載は該当段落の冒頭4文のみ。原著の著作権は満了。電子版の独自序文等は不使用。）"
+      },
+      {
+        "before": "出題照合：",
+        "label": "Z会 2026年度 東大英語 分析",
+        "url": "https://www.zkai.co.jp/todai-exam/bunseki/eigo/",
+        "after": "（出題形式・アディソンのエッセイを確認。）"
+      },
+      {
+        "before": "出題箇所照合：",
+        "label": "敬天塾 2026年東大英語 第2問B",
+        "url": "https://exam-strategy.jp/archives/414189",
+        "after": "（入試で改変された箇所との対応を確認。問題文・解答例・解説は転載しない。）"
+      },
+      {
+        "before": "別版照合：",
+        "label": "Jack Lynch, Spectator 412",
+        "url": "https://jacklynch.net/Texts/spectator412.html",
+        "after": "（初版に基づく別の転記で確認。）"
+      }
+    ]
+  },
+  "chapterOrder": [
+    "ch1"
+  ],
+  "genre": "philosophy",
+  "format": "大学入試原典",
+  "difficulty": "C1",
+  "englishFeatures": [
+    "関係詞",
+    "並列構造",
+    "so ... that",
+    "強調構文",
+    "古い語法"
+  ],
+  "series": "難関大学入試英文",
+  "people": [
+    {
+      "id": "joseph-addison",
+      "name": "Joseph Addison",
+      "ja": "ジョゼフ・アディソン"
+    }
+  ],
+  "topics": [
+    {
+      "id": "novelty-and-aesthetic-pleasure",
+      "name": "新奇性と美的快楽"
+    }
+  ],
+  "provenance": {
+    "coverage": "excerpt",
+    "transcript": "not-applicable",
+    "translation": "unverified",
+    "rights": "public-domain",
+    "basis": "2026-12-08にProject GutenbergのNo. 412原文と別版、およびZ会・敬天塾の出題分析を照合。1712年のアディソン原著から4文を採用。大学の改変問題・第三者解答は転載しない。日本語訳は独自作成で第三者校閲未実施。時刻は非音声資料の内部互換用ゼロ値。",
+    "sourceUrl": "https://www.gutenberg.org/files/11010/11010-h/11010-h.htm"
+  }
+}

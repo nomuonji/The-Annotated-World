@@ -274,7 +274,7 @@ try{
   assert.equal(await page.locator('.in-situ-annotation').first().isVisible(),false);
   await auditAnnotationAppearance(page,{enabled:false,theme:'dark'});
   await page.goto(base+'/library/');
-  assert.equal(await page.locator('[data-document]').count(),2,'Rebuilt RapidAPI article must be listed alongside the original lesson');
+  for(const slug of ['slavoj-zizek-signs-from-the-future','slavoj-zizek-how-to-become-free','tokyo-2026-addison-pleasures-of-imagination'])assert.equal(await page.locator('[data-document] h3 a[href="/read/'+slug+'/"]').count(),1,'Required lesson must be listed exactly once: '+slug);
   await page.goto(base+path);
   assert.equal(await page.locator('#reader-annotations').getAttribute('aria-pressed'),'false','Annotation OFF did not persist across navigation');
   assert.equal(await page.locator('.in-situ-annotation').first().isVisible(),false);

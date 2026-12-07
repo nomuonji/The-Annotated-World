@@ -40,7 +40,7 @@ def main():
         b["speaker"]["audioKind"]="synthetic";b["publication"]["approved"]=False
         b["deliveryReview"]={"approved":False,"reviewer":None,"evidence":None}
         for s in b["hooks"]+b["body"]:
-            q=s["role"]=="QUOTE";role="QUOTE" if q else "EDITOR"
+            q=s["role"]=="QUOTE" or (s["role"]=="MODEL" and b.get("editorial",{}).get("exam",{}).get("answerLanguage")=="en");role="QUOTE" if q else "EDITOR"
             s["voiceId"]=b["speaker"]["voiceId"] if q else b["editor"]["voiceId"]
             s.pop("audio",None);s["timing"]={"mode":"cue-audio"}
             for i,c in enumerate(s["cues"]):
