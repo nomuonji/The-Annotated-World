@@ -111,6 +111,8 @@ def soundtrack(voice,cues,segments,motif):
     x=v+(music+sfx)[:,None];gain_final=min(1,10**(-1.2/20)/max(1e-8,np.max(np.abs(x))))
     def pcm(a):return AudioSegment((np.clip(a,-1,1)*32767).astype('<i2').tobytes(),frame_rate=SR,sample_width=2,channels=2)
     return pcm(x*gain_final),pcm(np.repeat(music[:,None],2,axis=1)*gain_final),pcm(np.repeat(sfx[:,None],2,axis=1)*gain_final),gain_final
+def english_role(s,b):
+    return s['role']=='QUOTE' or (s['role']=='MODEL' and b.get('editorial',{}).get('exam',{}).get('answerLanguage')=='en')
 class Visual:
     def __init__(self,root,segment,b):
         self.s=segment;self.v=segment['visual'];self.b=b;self.frames=[];self.photo=None;self.raw=None
@@ -135,7 +137,34 @@ class Visual:
         image=ImageOps.fit(self.photo,(pw,ph),centering=tuple(self.v.get('focus',[.56,.38])))
         return image.crop(((pw-w)//2,(ph-h)//2,(pw-w)//2+w,(ph-h)//2+h))
     def caption(self,c):
-        q=self.s['role']=='QUOTE';im=Image.new('RGBA',(W,H),(0,0,0,0) if q else PAPER);d=ImageDraw.Draw(im)
+        q=english_role(self.s,self.b);im=Image.new('RGBA',(W,H),(0,0,0,0) if q else PAPER);d=ImageDraw.Draw(im)
+        if self.v['pattern'] in ('exam-question','exam-answer','exam-original','exam-rubric'):
+            exam=self.b['editorial']['exam']; dark=self.v['pattern']!='exam-rubric'
+            bg=BG if dark else PAPER; ink=PAPER if dark else INK; accent=GOLD if dark else TEAL
+            im=Image.new('RGBA',(W,H),bg);d=ImageDraw.Draw(im)
+            block(d,f"{exam['year']} / {exam['university']} / {exam['questionId']}",48,38,570,'jb',25,18,accent,jp=True,maxrows=2)
+            rule(d,132,accent)
+            if self.v['pattern']=='exam-question':
+                text(d,48,166,'出題原典に基づく独自問題','jb',25,accent)
+                block(d,exam['question'],48,290,570,'jb',48,34,ink,jp=True,maxrows=7,lead=1.45)
+            elif self.v['pattern'] in ('exam-answer','exam-original'):
+                label='解答例 / 編者作成' if self.v['pattern']=='exam-answer' else '原著の英文 / '+self.b['speaker']['name']
+                block(d,label,48,165,570,'jb',28,20,accent,jp=True,maxrows=2)
+                if q:
+                    y=block(d,c['en'],48,310,570,'b',54,30,ink,c.get('hiEN',''),accent,maxrows=4,lead=1.3)
+                    rule(d,max(650,y+30),accent)
+                    block(d,c['ja'],48,max(690,y+65),570,'j',37,27,ink,c.get('hiJA',''),accent,jp=True,maxrows=4,lead=1.4)
+                else: block(d,c['ja'],48,310,570,'jb',46,30,ink,jp=True,maxrows=7,lead=1.4)
+            else:
+                text(d,48,165,'解答のチェックポイント','jb',32,INK)
+                text(d,48,220,'編者の学習用基準・公式採点基準ではない','j',20,TEAL)
+                for i,item in enumerate(self.v['items']):
+                    if i>c['cueIndex']:continue
+                    y=285+i*146;d.rounded_rectangle((48,y,618,y+125),radius=8,outline=TEAL,width=2)
+                    block(d,item['label'],64,y+10,540,'jb',28,22,TEAL,jp=True,maxrows=1)
+                    block(d,item['text'],64,y+50,540,'j',30,22,INK,jp=True,maxrows=2)
+                block(d,c['ja'],48,800,570,'jb',34,25,INK,jp=True,maxrows=4,lead=1.4)
+            return im
         if q:
             d.rectangle((0,0,W,132),fill=BG);d.rectangle((0,642,W,H),fill=BG);d.rectangle((0,609,W,642),fill=(18,28,34,225))
             text(d,48,29,'THE ANNOTATED WORLD','b',18,GOLD)
@@ -153,6 +182,15 @@ class Visual:
         return im
     def frame(self,c,fg,progress,sec):
         q=self.s['role']=='QUOTE';v=self.v;pattern=v['pattern']
+        if pattern.startswith('exam-'):
+            base=fg.convert('RGB');d=ImageDraw.Draw(base)
+            if pattern=='exam-question':
+                remaining=max(0,c['end']-sec)
+                if sec>=c['speechEnd']:
+                    text(d,48,900,'考える時間','jb',29,GOLD)
+                    text(d,48,953,str(max(1,math.ceil(remaining)))+' 秒','jb',42,PAPER)
+                else:text(d,48,900,'一時停止して解いてみる','jb',29,GOLD)
+            return base
         if q:
             base=Image.new('RGB',(W,H),BG);base.paste(self.picture(progress,(720,510)),(0,132));base.paste(fg,(0,0),fg)
             if self.portrait:
