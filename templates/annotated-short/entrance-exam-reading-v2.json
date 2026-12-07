@@ -1,0 +1,90 @@
+{
+  "id": "entrance-exam-reading/v2",
+  "status": "canonical",
+  "approval": {
+    "date": "2026-12-08",
+    "baseline": "aw-exam-v10",
+    "feedback": "いいと思う。合格。あとはシンキングタイムが視覚的にわかるようにして、これを入試英語のフォーマットとして確定して",
+    "scope": "V10 approved; timer requested as sole addition"
+  },
+  "canvas": {
+    "width": 720,
+    "height": 1280,
+    "fps": 24
+  },
+  "structure": {
+    "type": "continuous-document",
+    "phases": [
+      "read",
+      "decision",
+      "reveal"
+    ],
+    "repeat": "source-dependent",
+    "integration": true,
+    "transfer": true,
+    "forbid": [
+      "card slides",
+      "whole-screen answer cuts",
+      "moving individual glyphs during reading",
+      "changing approved problem to simplify production"
+    ]
+  },
+  "typography": {
+    "align": "left",
+    "baseline": "shared",
+    "englishFont": "Liberation Sans",
+    "englishPx": 38,
+    "glossFont": "Noto Sans CJK JP",
+    "glossPx": 23,
+    "glossPlacement": "below anchored phrase",
+    "sourceLineBreaks": "immutable within an episode",
+    "reserveTimerArea": {
+      "x": 49,
+      "y": 1025,
+      "width": 610,
+      "height": 70
+    }
+  },
+  "timing": {
+    "reading": "estimate new English, glosses and prompt separately; allow genuine comprehension; do not use a fixed duration or fixed WPM as sole gate",
+    "decision": "explicit separate interval per question",
+    "reveal": "only after decision interval; no answer leakage",
+    "timer": {
+      "label": "思考タイム",
+      "style": "remaining-time bar and whole seconds",
+      "visible": "decision-only",
+      "color": "#FFCA6B",
+      "audio": "none",
+      "depletion": "linear",
+      "hideAt": "revealStart",
+      "renderer": "tools/annotated-short/think-timer.py",
+      "input": "episode timing manifest"
+    }
+  },
+  "regression": {
+    "preserve": [
+      "source text",
+      "question scope",
+      "answer rationale",
+      "gloss accuracy",
+      "transfer question",
+      "audio and reading timing for approved revision"
+    ],
+    "required": [
+      "source comparison",
+      "baseline and line spacing",
+      "gloss overlap",
+      "timer boundary frames",
+      "no timer outside decision",
+      "no collisions in reserved area",
+      "full decode",
+      "human editorial review"
+    ],
+    "publication": "separate explicit approval"
+  },
+  "reference": {
+    "episode": "aw-exam-001-addison",
+    "timing": "productions/aw-exam-001-addison/reading-v2-timing.json",
+    "legacy": "annotated-short-studio/v2 exam version 1 is archived, not the default for new entrance-exam videos"
+  }
+}
