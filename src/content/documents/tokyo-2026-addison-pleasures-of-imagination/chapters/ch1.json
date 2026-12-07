@@ -1,0 +1,155 @@
+{
+  "id": "ch1",
+  "title": "1. 新奇性がもたらす快楽",
+  "timeRange": "原典 第412号・該当段落冒頭",
+  "summary": "驚きと好奇心 → 日常への飽き → 気分転換 → 怪物にも魅力が生まれる。東大の英作文では第2文に相当する内容を英語で表現することが求められた。原文の復元だけが唯一の解答ではない。",
+  "genres": [
+    "philosophy"
+  ],
+  "topics": [
+    {
+      "id": "novelty-and-aesthetic-pleasure",
+      "name": "新奇性と美的快楽"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch1-line-1",
+      "speaker": {
+        "name": "Joseph Addison",
+        "className": "speaker-author"
+      },
+      "time": "00:00:00",
+      "english": "Every thing that is new or uncommon raises a Pleasure in the Imagination, because it fills the Soul with an agreeable Surprize, gratifies its Curiosity, and gives it an Idea of which it was not before possest.",
+      "japanese": "新しいものや珍しいものは何であれ、想像力に快楽をもたらす。それは、心を心地よい驚きで満たし、その好奇心を満足させ、以前には持っていなかった観念を心に与えるからである。",
+      "annotations": [
+        {
+          "id": "ch1-line-1-note-1",
+          "phrase": "raises a Pleasure in the Imagination",
+          "kind": "language",
+          "explanation": "raise は「生じさせる」。imagination は目にしたものを心に表象する働きで、架空のものを思い描く能力だけではない。"
+        },
+        {
+          "id": "ch1-line-1-note-2",
+          "phrase": "fills the Soul with an agreeable Surprize, gratifies its Curiosity, and gives it an Idea",
+          "kind": "language",
+          "explanation": "because 節の主語 it に三つの動詞 fills / gratifies / gives が並列。its と二つ目の it は Soul を受ける。Surprize は surprise の旧綴り。"
+        },
+        {
+          "id": "ch1-line-1-note-3",
+          "phrase": "of which it was not before possest",
+          "kind": "language",
+          "explanation": "be possessed of A は「Aを持っている」。of which の先行詞は an Idea。possest は possessed の旧綴り。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-2",
+      "speaker": {
+        "name": "Joseph Addison",
+        "className": "speaker-author"
+      },
+      "time": "00:00:00",
+      "english": "We are indeed so often conversant with one Set of Objects, and tired out with so many repeated Shows of the same Things, that whatever is new or uncommon contributes a little to vary human Life, and to divert our Minds, for a while, with the Strangeness of its Appearance:",
+      "japanese": "実際、私たちは同じ一群の対象にあまりにしばしば接し、同じ物事が何度も目に入ることにすっかり疲れ果てているので、新しいものや珍しいものなら何であれ、その見た目の奇妙さによって、人間の生活に多少の変化を与え、しばらくの間、私たちの心を楽しませる。",
+      "annotations": [
+        {
+          "id": "ch1-line-2-note-1",
+          "phrase": "so often conversant with one Set of Objects",
+          "kind": "language",
+          "explanation": "be conversant with はここでは「ふだん接している」。so ... that の so は often を強め、後ろの that 節で結果を示す。"
+        },
+        {
+          "id": "ch1-line-2-note-2",
+          "phrase": "tired out with so many repeated Shows of the same Things",
+          "kind": "language",
+          "explanation": "are の補語が conversant と tired out。二つ目の so も結果節につながる。Shows はここでは同じものが繰り返し目に現れること。"
+        },
+        {
+          "id": "ch1-line-2-note-3",
+          "phrase": "whatever is new or uncommon",
+          "kind": "language",
+          "explanation": "複合関係代名詞 whatever が that 節の主語となる名詞節を作る。"
+        },
+        {
+          "id": "ch1-line-2-note-4",
+          "phrase": "contributes a little to vary human Life, and to divert our Minds",
+          "kind": "language",
+          "explanation": "to vary と to divert が並列。divert は注意をそらして気を紛らわせる意味。現代英語では helps to vary ... and entertain ... と言い換えられる。"
+        },
+        {
+          "id": "ch1-line-2-note-5",
+          "phrase": "with the Strangeness of its Appearance",
+          "kind": "context",
+          "explanation": "奇妙さそのものが楽しさの契機になる。対象が美しいことではなく、慣れた対象との違いがここでの論点。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-3",
+      "speaker": {
+        "name": "Joseph Addison",
+        "className": "speaker-author"
+      },
+      "time": "00:00:00",
+      "english": "It serves us for a kind of Refreshment, and takes off from that Satiety we are apt to complain of in our usual and ordinary Entertainments.",
+      "japanese": "それは私たちにとって一種の気分転換となり、いつものありふれた娯楽について私たちが不満をこぼしがちな、あの飽き飽きした感覚を和らげてくれる。",
+      "annotations": [
+        {
+          "id": "ch1-line-3-note-1",
+          "phrase": "serves us for a kind of Refreshment",
+          "kind": "language",
+          "explanation": "serve A for B は「AにとってBの役割を果たす」。Refreshment は飲食物ではなく気分の回復。"
+        },
+        {
+          "id": "ch1-line-3-note-2",
+          "phrase": "takes off from that Satiety",
+          "kind": "language",
+          "explanation": "take off from は程度を減じる。satiety は十分すぎるほど満たされた結果の飽満感。単なる boredom と違い、過剰な反復が含意される。"
+        },
+        {
+          "id": "ch1-line-3-note-3",
+          "phrase": "we are apt to complain of",
+          "kind": "language",
+          "explanation": "Satiety を修飾する関係節。目的格関係代名詞は省略され、of の目的語が先行詞。be apt to は「〜しがちだ」。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-4",
+      "speaker": {
+        "name": "Joseph Addison",
+        "className": "speaker-author"
+      },
+      "time": "00:00:00",
+      "english": "It is this that bestows Charms on a Monster, and makes even the Imperfections of Nature please us.",
+      "japanese": "怪物に魅力を与え、自然の不完全なものさえ私たちを喜ばせるのは、まさにこのことである。",
+      "annotations": [
+        {
+          "id": "ch1-line-4-note-1",
+          "phrase": "It is this that",
+          "kind": "language",
+          "explanation": "強調構文。this は新奇なものが飽満感を和らげ、心を楽しませるという直前の論理を指す。"
+        },
+        {
+          "id": "ch1-line-4-note-2",
+          "phrase": "bestows Charms on a Monster",
+          "kind": "language",
+          "explanation": "bestow A on B は「BにAを授ける」。Monster は奇異な存在。"
+        },
+        {
+          "id": "ch1-line-4-note-3",
+          "phrase": "makes even the Imperfections of Nature please us",
+          "kind": "language",
+          "explanation": "make + 目的語 + 原形不定詞。please の主語は the Imperfections of Nature。even が美とは逆に見えるものまで含むことを強調。"
+        },
+        {
+          "id": "ch1-line-4-note-4",
+          "phrase": "the Imperfections of Nature",
+          "kind": "context",
+          "explanation": "この一文が段落の逆説的な結論。美的快楽の源泉を美しさだけで説明できないことを示す。現代の神経科学による実証ではなく、18世紀の美学上の議論。"
+        }
+      ]
+    }
+  ]
+}
