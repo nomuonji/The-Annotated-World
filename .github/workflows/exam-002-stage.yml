@@ -1,6 +1,7 @@
 name: Stage exact approved exam episode 002
 on:
-  pull_request:
+  push:
+    branches: [feat/entrance-exam-english]
     paths:
       - '.github/workflows/exam-002-stage.yml'
       - 'productions/aw-002-tokyo-2026-addison/stage.py'
