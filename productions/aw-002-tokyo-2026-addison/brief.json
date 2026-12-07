@@ -45,7 +45,7 @@
     "kind": "original procedural score, 124 BPM"
   },
   "publication": {
-    "approved": false
+    "approved": true
   },
   "selectedHook": "full-passage",
   "hooks": [
@@ -307,7 +307,15 @@
     ]
   },
   "deliveryReview": {
-    "approved": false
+    "approved": true,
+    "mediaSha256": "acdfa9de8d176d574f205272c768f6fc4fc92683b0eff8d3aaae8158dbec9aae",
+    "reviewer": "Owner V13 editorial approval and authorized non-content trim; GPT-6.2 source, frame and independent ASR review",
+    "evidence": "https://github.com/nomuonji/The-Annotated-World/actions/runs/47904896024 / https://github.com/nomuonji/The-Annotated-World/actions/runs/47904896024/artifacts/16098078691. Exact MP4 hash, 179s, 4296 decoded frames. English cue similarities 1.000, 0.970, 1.000, 1.000; JA 0.659, 0.809, 0.579, 0.227. Mixed-language words are transcribed phonetically; surrounding Japanese and displayed grammatical answers correspond to script. Owner explicitly accepted V13 and authorized six-second non-learning trim. No claim of perfect TTS pronunciation or human-ear listening by the agent.",
+    "limitations": [
+      "Japanese/English code-switch ASR and possible pronunciation quality issues; no independent human listening test claimed.",
+      "No learning-outcome or dopamine claim.",
+      "Original-practice exercise based on public-domain source, not official university question."
+    ]
   },
   "render": {
     "sha256": "acdfa9de8d176d574f205272c768f6fc4fc92683b0eff8d3aaae8158dbec9aae",
