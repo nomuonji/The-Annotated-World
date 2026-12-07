@@ -78,7 +78,10 @@
       "no timer outside decision",
       "no collisions in reserved area",
       "full decode",
-      "human editorial review"
+      "human editorial review",
+      "every selected source word and anchored gloss visible in first rendered frame",
+      "opening hook distinguishes source-derived practice from official exam",
+      "each reveal synchronized to a distinct progress marker"
     ],
     "publication": "separate explicit approval"
   },
@@ -86,5 +89,17 @@
     "episode": "aw-exam-001-addison",
     "timing": "productions/aw-exam-001-addison/reading-v2-timing.json",
     "legacy": "annotated-short-studio/v2 exam version 1 is archived, not the default for new entrance-exam videos"
+  },
+  "opening": {
+    "required": true,
+    "hook": "大学・年度を特定し、これ読める？と直接挑戦させる。出題原典の場合は原典と明記。",
+    "fullPassage": "Show the complete selected exercise passage from the first frame, including contextual vocabulary glosses; no truncated clauses or incremental first exposure. Choose a coherent source excerpt before production, never shorten an approved exercise.",
+    "reading": "Give a separate uninterrupted first-read interval, calculated from new English and gloss burden. No question-answer hints, forced reading motion or decision countdown during first read.",
+    "transition": "After first reading, focus on the relevant phrase by camera movement in the same document."
+  },
+  "reward": {
+    "purpose": "Cognitive reward from revealing how a difficult sentence works; not a measured dopamine claim",
+    "events": "One distinct visual lock-in per solved question, synchronized with existing resolution sound; show cumulative progress; no flashing or clutter, no reveal before decision ends",
+    "preserve": "All approved question scope, source, contextual glosses, readable baseline, decision timer and transfer"
   }
 }
