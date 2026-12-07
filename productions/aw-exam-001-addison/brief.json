@@ -1,15 +1,13 @@
 {
   "format": "annotated-short-studio/v2",
-  "title": "2026東大英語｜なぜ怪物に魅力を感じるのか",
+  "title": "東大英語 2026｜「何度も見ていると飽きる」を英語に",
   "speaker": {
     "name": "Joseph Addison",
     "sourceName": "Joseph Addison",
     "voiceId": "en-US-AndrewNeural",
     "audioKind": "synthetic",
     "disclosure": "1712年の原著を合成朗読（本人の肉声ではない）",
-    "portrait": "assets/addison.jpg",
-    "portraitCredit": "Godfrey Kneller, Joseph Addison, Princeton University Art Museum y1965-235; Wikimedia Commons PD-Art",
-    "portraitRightsReviewed": true
+    "portraitRightsReviewed": false
   },
   "editor": {
     "voiceId": "ja-JP-NanamiNeural"
@@ -32,56 +30,65 @@
     }
   },
   "editorial": {
-    "target": "難関大学志望者・難解な英文で教養を深めたい日本語話者",
-    "payoff": "so...that と satiety の意味が、怪物にも魅力が宿る理由につながる。",
+    "target": "難関大学受験生・高度な英語運用力を身につけたい学習者",
+    "payoff": "反復・飽き・因果・手段を自然な現代英語で表現し、出題原典の構文へ接続する。",
     "articleUrl": "https://the-annotated-world.pages.dev/read/tokyo-2026-addison-pleasures-of-imagination/#ch1",
     "scriptReview": {
-      "selection": "結末の怪物という逆説を先に置き、出題対象の英訳文とsatietyから回収。",
+      "selection": "2026東大2(B)出題原典の議論から、独自の英作文問題を出題し現代英語で解答した後、原著の実際の英文と比較する。",
       "rejectedAngles": [
         {
-          "angle": "英作文の模範解答だけ",
-          "reason": "原著の結論と思想的価値を失う。原文は唯一の解答ではない。 "
-        },
-        {
-          "angle": "好奇心の脳科学",
-          "reason": "原典は18世紀美学で、現代の実験的証明はこの資料から言えない。"
+          "angle": "従来の思想解説",
+          "reason": "問題を解く前に答えが表示され、想起機会がない。"
         }
       ],
-      "contextRisk": "新奇性が常に喜びを生むという現代科学の断定にしない。原著と試験改変を区別。",
+      "contextRisk": "本問は入試原文の転載ではない。解答例・判定基準は編者作成。原著の一部分の引用を実際の問題の公式解答と混同しない。",
       "hooks": [
         {
-          "id": "monster",
-          "promiseCheck": "第4区分の結論を先に見せ、第2〜3区分で理由を回収。",
-          "tradeoff": "thisの参照対象は本編で回収する。冒頭は文の一部であることを明示。"
-        },
-        {
-          "id": "novelty",
-          "promiseCheck": "第1区分の主張から第2〜4区分に展開。",
-          "tradeoff": "怪物フックより抽象的だが出典の論旨が明確。"
+          "id": "challenge",
+          "promiseCheck": "自力で英作文してから例と比較できる。",
+          "tradeoff": "一時停止を前提に短い思考時間を入れる。"
         }
       ],
       "annotations": [
         {
-          "id": "syntax",
-          "addedKnowledge": "原因と結果の構文骨格",
-          "basis": "ch1-line-2",
-          "limitations": "古い語法をそのまま現代の答案に推奨しない。"
+          "id": "rubric",
+          "addedKnowledge": "意味・文法・表現の自己採点条件",
+          "basis": "独自問題と解答例",
+          "limitations": "大学公式採点基準ではない。別解を許容。"
         },
         {
-          "id": "satiety",
-          "addedKnowledge": "欠乏ではなく飽満感という語義",
-          "basis": "ch1-line-3",
-          "limitations": "心理学上の実証ではない。"
-        },
-        {
-          "id": "close",
-          "addedKnowledge": "美しさと新奇性の区別を結語で回収",
-          "basis": "ch1-line-1〜4",
-          "limitations": "編者の解釈であり原文の引用ではない。"
+          "id": "transfer",
+          "addedKnowledge": "複合関係詞と現代的な言い換え",
+          "basis": "教材 ch1-line-2",
+          "limitations": "原著の復元を正解条件としない。"
         }
       ],
       "unresolved": [
-        "肖像はPD-Art出典を確認したが実ファイル取得・目視はレンダー工程で確認する。原文は1712年原著で入試改変文ではない。第三者校閲・TTS条件・実音声・映像審査は未実施。"
+        "独立した人間の校閲、実音声、完成動画の視聴審査は未実施。"
+      ]
+    },
+    "exam": {
+      "version": 1,
+      "university": "東京大学",
+      "year": 2026,
+      "questionId": "2(B)",
+      "questionType": "composition",
+      "relation": "original-practice",
+      "question": "同じ物事を何度も見ていると飽きる。だから新しいものは、奇妙な見た目だけでも私たちを楽しませる。これを英語に。",
+      "answerLanguage": "en",
+      "criteria": [
+        {
+          "label": "01 / 飽きる",
+          "text": "get tired of + 動名詞"
+        },
+        {
+          "label": "02 / 何度も",
+          "text": "over and over again"
+        },
+        {
+          "label": "03 / 因果・手段",
+          "text": "That is why / simply by + 動名詞"
+        }
       ]
     }
   },
@@ -92,111 +99,57 @@
   "publication": {
     "approved": false
   },
-  "selectedHook": "monster",
+  "selectedHook": "challenge",
   "hooks": [
     {
-      "id": "monster",
-      "role": "QUOTE",
-      "voiceId": "en-US-AndrewNeural",
-      "sourceRef": {
-        "chapterId": "ch1",
-        "utteranceId": "ch1-line-4",
-        "time": "00:00:00"
-      },
-      "en": "It is this that bestows Charms on a Monster,",
-      "ja": "怪物に魅力を与えるのは、まさにこのこと。",
+      "id": "challenge",
+      "role": "CONTEXT",
+      "voiceId": "ja-JP-NanamiNeural",
+      "ja": "同じ物事を何度も見ていると飽きる。だから新しいものは、奇妙な見た目だけでも私たちを楽しませる。これを英語に。",
+      "evidence": "教材 ch1-line-2 に基づく編者の独自練習・解説",
       "visual": {
-        "pattern": "portrait",
-        "asset": "assets/addison.jpg",
-        "credit": "Godfrey Kneller, Joseph Addison, Princeton University Art Museum y1965-235; Wikimedia Commons PD-Art",
-        "dateLabel": "2026 東大英語 2(B) / 1712年の原著",
-        "rightsReviewed": true,
-        "focus": [
-          0.52,
-          0.24
-        ]
+        "pattern": "exam-question",
+        "question": "同じ物事を何度も見ていると飽きる。だから新しいものは、奇妙な見た目だけでも私たちを楽しませる。これを英語に。"
       },
       "timing": {
         "mode": "cue-audio"
       },
       "cues": [
         {
-          "en": "It is this that bestows Charms on a Monster,",
-          "ja": "怪物に魅力を与えるのは、まさにこのこと。",
-          "hiEN": "Charms on a Monster",
-          "hiJA": "怪物に魅力",
-          "audio": "audio/monster-0.wav"
+          "ja": "同じ物事を何度も見ていると飽きる。だから新しいものは、奇妙な見た目だけでも私たちを楽しませる。これを英語に。",
+          "audio": "audio/challenge-0.wav"
         }
       ],
-      "mechanism": "paradox",
-      "promise": "美しいわけでもない怪物に、なぜ魅力が生じるのか"
-    },
-    {
-      "id": "novelty",
-      "role": "QUOTE",
-      "voiceId": "en-US-AndrewNeural",
-      "sourceRef": {
-        "chapterId": "ch1",
-        "utteranceId": "ch1-line-1",
-        "time": "00:00:00"
-      },
-      "en": "Every thing that is new or uncommon raises a Pleasure in the Imagination,",
-      "ja": "新しいものや珍しいものは何であれ、想像力に快楽をもたらす。",
-      "visual": {
-        "pattern": "portrait",
-        "asset": "assets/addison.jpg",
-        "credit": "Godfrey Kneller, Joseph Addison, Princeton University Art Museum y1965-235; Wikimedia Commons PD-Art",
-        "dateLabel": "2026 東大英語 2(B) / 1712年の原著",
-        "rightsReviewed": true,
-        "focus": [
-          0.52,
-          0.24
-        ]
-      },
-      "timing": {
-        "mode": "cue-audio"
-      },
-      "cues": [
-        {
-          "en": "Every thing that is new or uncommon",
-          "ja": "新しいものや珍しいものは何であれ、",
-          "hiEN": "new or uncommon",
-          "hiJA": "新しいものや珍しいもの",
-          "audio": "audio/novelty-0.wav"
-        },
-        {
-          "en": "raises a Pleasure in the Imagination,",
-          "ja": "想像力に快楽をもたらす。",
-          "hiEN": "Pleasure",
-          "hiJA": "快楽",
-          "audio": "audio/novelty-1.wav"
-        }
-      ],
-      "mechanism": "definition",
-      "promise": "快楽の源泉を美しさでなく新奇性から説明する"
+      "mechanism": "challenge",
+      "promise": "反復・飽き・奇妙さを英語で表現する",
+      "holdMs": 3000
     }
   ],
   "body": [
     {
-      "id": "context",
+      "id": "plan",
       "role": "CONTEXT",
       "voiceId": "ja-JP-NanamiNeural",
-      "ja": "2026年の東大英語に出題された、1712年のアディソンの美学。入試で英訳を求められた箇所を、原文で読みます。",
-      "evidence": "教材の出典欄・Z会2026東大英語分析",
+      "ja": "まず、繰り返し見ることと飽きること。次に、なぜ新しいものが楽しいのか。",
+      "evidence": "教材 ch1-line-2 に基づく編者の独自練習・解説",
       "visual": {
-        "pattern": "timeline",
+        "pattern": "sequence",
         "items": [
           {
-            "label": "1712",
-            "text": "The Spectator 412"
+            "label": "01",
+            "text": "繰り返し目にする"
           },
           {
-            "label": "2026",
-            "text": "東京大学 英語 2(B)"
+            "label": "02",
+            "text": "飽きる"
+          },
+          {
+            "label": "03",
+            "text": "奇妙さを楽しむ"
           }
         ],
-        "detail": "原著を合成朗読",
         "revealAtCue": [
+          0,
           0,
           1
         ]
@@ -206,35 +159,80 @@
       },
       "cues": [
         {
-          "ja": "2026年の東大英語に出題された、1712年のアディソンの美学。",
-          "audio": "audio/context-0.wav"
+          "ja": "まず、繰り返し見ることと飽きること。",
+          "audio": "audio/plan-0.wav"
         },
         {
-          "ja": "入試で英訳を求められた箇所を、原文で読みます。",
-          "audio": "audio/context-1.wav"
+          "ja": "次に、なぜ新しいものが楽しいのか。",
+          "audio": "audio/plan-1.wav"
         }
       ]
     },
     {
-      "id": "saturation",
-      "role": "QUOTE",
+      "id": "model",
+      "role": "MODEL",
       "voiceId": "en-US-AndrewNeural",
-      "sourceRef": {
-        "chapterId": "ch1",
-        "utteranceId": "ch1-line-2",
-        "time": "00:00:00"
-      },
-      "en": "We are indeed so often conversant with one Set of Objects, and tired out with so many repeated Shows of the same Things, that whatever is new or uncommon contributes a little to vary human Life, and to divert our Minds, for a while, with the Strangeness of its Appearance:",
-      "ja": "実際、私たちはあまりに頻繁に接し、同じ一群の対象に、何度も目にすることに疲れ果てているので、同じ物事を、新しいものや珍しいものなら何であれ、生活に多少の変化を与え、しばらく私たちの心を楽しませる。その見た目の奇妙さによって。",
+      "en": "We get tired of seeing the same things over and over again. That is why something new can entertain us simply by looking strange.",
+      "ja": "同じ物事を見ることに飽きる。何度も繰り返し。だから新しいものは私たちを楽しませる。奇妙な見た目だけでも。",
       "visual": {
-        "pattern": "portrait",
-        "asset": "assets/addison.jpg",
-        "credit": "Godfrey Kneller, Joseph Addison, Princeton University Art Museum y1965-235; Wikimedia Commons PD-Art",
-        "dateLabel": "2026 東大英語 2(B) / 1712年の原著",
-        "rightsReviewed": true,
-        "focus": [
-          0.52,
-          0.24
+        "pattern": "exam-answer"
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "en": "We get tired of seeing the same things",
+          "ja": "同じ物事を見ることに飽きる。",
+          "hiEN": "get tired of seeing",
+          "hiJA": "見ることに飽きる",
+          "audio": "audio/model-0.wav"
+        },
+        {
+          "en": "over and over again.",
+          "ja": "何度も繰り返し。",
+          "hiEN": "over and over again",
+          "hiJA": "何度も繰り返し",
+          "audio": "audio/model-1.wav"
+        },
+        {
+          "en": "That is why something new can entertain us",
+          "ja": "だから新しいものは私たちを楽しませる。",
+          "hiEN": "That is why",
+          "hiJA": "だから",
+          "audio": "audio/model-2.wav"
+        },
+        {
+          "en": "simply by looking strange.",
+          "ja": "奇妙な見た目だけでも。",
+          "hiEN": "simply by looking strange",
+          "hiJA": "奇妙な見た目だけでも",
+          "audio": "audio/model-3.wav"
+        }
+      ],
+      "evidence": "編者の独自作成による現代英語の解答例。大学公式解答でも原著引用でもない。"
+    },
+    {
+      "id": "rubric",
+      "role": "ANNOTATION",
+      "voiceId": "ja-JP-NanamiNeural",
+      "ja": "飽きるは、ゲット・タイアード・オブ。後ろは動名詞。何度も、を落とさないこと。因果関係と、奇妙に見えるだけで、という手段も表します。",
+      "evidence": "教材 ch1-line-2 に基づく編者の独自練習・解説",
+      "visual": {
+        "pattern": "exam-rubric",
+        "items": [
+          {
+            "label": "01 / 飽きる",
+            "text": "get tired of + 動名詞"
+          },
+          {
+            "label": "02 / 何度も",
+            "text": "over and over again"
+          },
+          {
+            "label": "03 / 因果・手段",
+            "text": "That is why / simply by + 動名詞"
+          }
         ]
       },
       "timing": {
@@ -242,255 +240,89 @@
       },
       "cues": [
         {
-          "en": "We are indeed so often conversant",
-          "ja": "実際、私たちはあまりに頻繁に接し、",
-          "hiEN": "conversant",
-          "hiJA": "接し",
-          "audio": "audio/saturation-0.wav"
+          "ja": "飽きるは、ゲット・タイアード・オブ。後ろは動名詞。",
+          "audio": "audio/rubric-0.wav"
         },
         {
-          "en": "with one Set of Objects,",
-          "ja": "同じ一群の対象に、",
-          "audio": "audio/saturation-1.wav"
+          "ja": "何度も、を落とさないこと。",
+          "audio": "audio/rubric-1.wav"
         },
         {
-          "en": "and tired out with so many repeated Shows",
-          "ja": "何度も目にすることに疲れ果てているので、",
-          "hiEN": "tired out",
-          "hiJA": "疲れ果てている",
-          "audio": "audio/saturation-2.wav"
-        },
-        {
-          "en": "of the same Things,",
-          "ja": "同じ物事を、",
-          "audio": "audio/saturation-3.wav"
-        },
+          "ja": "因果関係と、奇妙に見えるだけで、という手段も表します。",
+          "audio": "audio/rubric-2.wav"
+        }
+      ]
+    },
+    {
+      "id": "original",
+      "role": "QUOTE",
+      "voiceId": "en-US-AndrewNeural",
+      "en": "that whatever is new or uncommon contributes a little to vary human Life, and to divert our Minds, for a while, with the Strangeness of its Appearance:",
+      "ja": "新しいものや珍しいものなら何であれ、人間の生活に多少の変化を与え、しばらく私たちの心を楽しませる。その見た目の奇妙さによって。",
+      "visual": {
+        "pattern": "exam-original"
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
         {
           "en": "that whatever is new or uncommon",
           "ja": "新しいものや珍しいものなら何であれ、",
-          "hiEN": "new or uncommon",
-          "hiJA": "新しいものや珍しいもの",
-          "audio": "audio/saturation-4.wav"
+          "hiEN": "whatever",
+          "hiJA": "何であれ",
+          "audio": "audio/original-0.wav"
         },
         {
           "en": "contributes a little to vary human Life,",
-          "ja": "生活に多少の変化を与え、",
-          "audio": "audio/saturation-5.wav"
+          "ja": "人間の生活に多少の変化を与え、",
+          "audio": "audio/original-1.wav"
         },
         {
           "en": "and to divert our Minds, for a while,",
           "ja": "しばらく私たちの心を楽しませる。",
           "hiEN": "divert our Minds",
           "hiJA": "心を楽しませる",
-          "audio": "audio/saturation-6.wav"
+          "audio": "audio/original-2.wav"
         },
         {
           "en": "with the Strangeness of its Appearance:",
           "ja": "その見た目の奇妙さによって。",
           "hiEN": "Strangeness",
           "hiJA": "奇妙さ",
-          "audio": "audio/saturation-7.wav"
-        }
-      ]
-    },
-    {
-      "id": "syntax",
-      "role": "ANNOTATION",
-      "voiceId": "ja-JP-NanamiNeural",
-      "ja": "長い文ですが、骨格は「とても〜なので」の構文。同じものに飽きるという原因から、新奇なものを楽しむという結果が導かれます。",
-      "evidence": "教材 ch1-line-2 の構文",
-      "visual": {
-        "pattern": "sequence",
-        "items": [
-          {
-            "label": "SO",
-            "text": "繰り返し接する"
-          },
-          {
-            "label": "SO",
-            "text": "飽きる"
-          },
-          {
-            "label": "THAT",
-            "text": "奇妙さが快楽に"
-          }
-        ],
-        "revealAtCue": [
-          0,
-          0,
-          1
-        ]
-      },
-      "timing": {
-        "mode": "cue-audio"
-      },
-      "cues": [
-        {
-          "ja": "長い文ですが、骨格は「とても〜なので」の構文。",
-          "audio": "audio/syntax-0.wav"
-        },
-        {
-          "ja": "同じものに飽きるという原因から、新奇なものを楽しむという結果が導かれます。",
-          "audio": "audio/syntax-1.wav"
-        }
-      ]
-    },
-    {
-      "id": "refreshment",
-      "role": "QUOTE",
-      "voiceId": "en-US-AndrewNeural",
-      "sourceRef": {
-        "chapterId": "ch1",
-        "utteranceId": "ch1-line-3",
-        "time": "00:00:00"
-      },
-      "en": "It serves us for a kind of Refreshment, and takes off from that Satiety we are apt to complain of in our usual and ordinary Entertainments.",
-      "ja": "それは一種の気分転換となり、あの飽満感を和らげる。私たちが不満をこぼしがちな、いつものありふれた娯楽への飽満感を。",
-      "visual": {
-        "pattern": "portrait",
-        "asset": "assets/addison.jpg",
-        "credit": "Godfrey Kneller, Joseph Addison, Princeton University Art Museum y1965-235; Wikimedia Commons PD-Art",
-        "dateLabel": "2026 東大英語 2(B) / 1712年の原著",
-        "rightsReviewed": true,
-        "focus": [
-          0.52,
-          0.24
-        ]
-      },
-      "timing": {
-        "mode": "cue-audio"
-      },
-      "cues": [
-        {
-          "en": "It serves us for a kind of Refreshment,",
-          "ja": "それは一種の気分転換となり、",
-          "hiEN": "Refreshment",
-          "hiJA": "気分転換",
-          "audio": "audio/refreshment-0.wav"
-        },
-        {
-          "en": "and takes off from that Satiety",
-          "ja": "あの飽満感を和らげる。",
-          "hiEN": "Satiety",
-          "hiJA": "飽満感",
-          "audio": "audio/refreshment-1.wav"
-        },
-        {
-          "en": "we are apt to complain of",
-          "ja": "私たちが不満をこぼしがちな、",
-          "audio": "audio/refreshment-2.wav"
-        },
-        {
-          "en": "in our usual and ordinary Entertainments.",
-          "ja": "いつものありふれた娯楽への飽満感を。",
-          "audio": "audio/refreshment-3.wav"
-        }
-      ]
-    },
-    {
-      "id": "satiety",
-      "role": "ANNOTATION",
-      "voiceId": "ja-JP-NanamiNeural",
-      "ja": "Satiety は、満たされすぎて飽きること。足りないからではなく、十分すぎるから、新しいものを欲するのです。",
-      "evidence": "教材 ch1-line-3・原文に基づく編者の解釈",
-      "visual": {
-        "pattern": "language",
-        "term": "Satiety",
-        "termRef": {
-          "chapterId": "ch1",
-          "utteranceId": "ch1-line-3"
-        },
-        "meaning": "飽満感",
-        "detail": "満たされすぎて飽きる",
-        "value": "欠乏ではなく過剰な反復から新奇性を求める"
-      },
-      "timing": {
-        "mode": "cue-audio"
-      },
-      "cues": [
-        {
-          "ja": "Satiety は、満たされすぎて飽きること。",
-          "audio": "audio/satiety-0.wav"
-        },
-        {
-          "ja": "足りないからではなく、十分すぎるから、新しいものを欲するのです。",
-          "audio": "audio/satiety-1.wav"
-        }
-      ]
-    },
-    {
-      "id": "resolution",
-      "role": "QUOTE",
-      "voiceId": "en-US-AndrewNeural",
-      "sourceRef": {
-        "chapterId": "ch1",
-        "utteranceId": "ch1-line-4",
-        "time": "00:00:00"
-      },
-      "en": "It is this that bestows Charms on a Monster, and makes even the Imperfections of Nature please us.",
-      "ja": "怪物に魅力を与え、自然の不完全なものさえ、私たちを喜ばせるのは、まさにこのことだ。",
-      "visual": {
-        "pattern": "portrait",
-        "asset": "assets/addison.jpg",
-        "credit": "Godfrey Kneller, Joseph Addison, Princeton University Art Museum y1965-235; Wikimedia Commons PD-Art",
-        "dateLabel": "2026 東大英語 2(B) / 1712年の原著",
-        "rightsReviewed": true,
-        "focus": [
-          0.52,
-          0.24
-        ]
-      },
-      "timing": {
-        "mode": "cue-audio"
-      },
-      "cues": [
-        {
-          "en": "It is this that bestows Charms on a Monster,",
-          "ja": "怪物に魅力を与え、",
-          "hiEN": "Charms on a Monster",
-          "hiJA": "怪物に魅力",
-          "audio": "audio/resolution-0.wav"
-        },
-        {
-          "en": "and makes even the Imperfections of Nature",
-          "ja": "自然の不完全なものさえ、",
-          "hiEN": "Imperfections of Nature",
-          "hiJA": "自然の不完全なもの",
-          "audio": "audio/resolution-1.wav"
-        },
-        {
-          "en": "please us.",
-          "ja": "私たちを喜ばせるのは、まさにこのことだ。",
-          "hiEN": "please us",
-          "hiJA": "私たちを喜ばせる",
-          "audio": "audio/resolution-2.wav"
-        }
-      ]
-    },
-    {
-      "id": "close",
-      "role": "ANNOTATION",
-      "voiceId": "ja-JP-NanamiNeural",
-      "ja": "美しくないものにも魅力は宿る。アディソンにとって、それは見慣れた世界から心を解放するものでもありました。",
-      "evidence": "教材 ch1-line-1〜4・編者による結語",
-      "visual": {
-        "pattern": "closing",
-        "headline": "奇妙さも、快楽になる。"
-      },
-      "timing": {
-        "mode": "cue-audio"
-      },
-      "cues": [
-        {
-          "ja": "美しくないものにも魅力は宿る。",
-          "audio": "audio/close-0.wav"
-        },
-        {
-          "ja": "アディソンにとって、それは見慣れた世界から心を解放するものでもありました。",
-          "audio": "audio/close-1.wav"
+          "audio": "audio/original-3.wav"
         }
       ],
-      "holdMs": 1300,
+      "sourceRef": {
+        "chapterId": "ch1",
+        "utteranceId": "ch1-line-2",
+        "time": "00:00:00"
+      }
+    },
+    {
+      "id": "transfer",
+      "role": "ANNOTATION",
+      "voiceId": "ja-JP-NanamiNeural",
+      "ja": "原著は、珍しいものなら何であれ、と関係詞を使っています。原著の古い語法を暗記するより、同じ意味を自分の英語で再現できることが大切です。",
+      "evidence": "教材 ch1-line-2 に基づく編者の独自練習・解説",
+      "visual": {
+        "pattern": "closing",
+        "headline": "意味を保ち、自分の英語で書く。"
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "ja": "原著は、珍しいものなら何であれ、と関係詞を使っています。",
+          "audio": "audio/transfer-0.wav"
+        },
+        {
+          "ja": "原著の古い語法を暗記するより、同じ意味を自分の英語で再現できることが大切です。",
+          "audio": "audio/transfer-1.wav"
+        }
+      ],
+      "holdMs": 1000,
       "effect": "resolution"
     }
   ]
