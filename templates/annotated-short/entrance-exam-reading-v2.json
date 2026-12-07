@@ -85,7 +85,8 @@
       "guided lexical glosses remain readable",
       "music dynamics and resolve alignment reviewed; human listening before approval",
       "actual encoded timer at question start frame, monotonically decreasing across reading and decision, absent at reveal frame",
-      "full passage translation before guided questions; source and translation matched by semantic unit"
+      "full passage translation before guided questions; source and translation matched by semantic unit",
+      "planned runtime <=179s; actual encoded video and audio duration <=180s"
     ],
     "publication": "separate explicit approval"
   },
@@ -117,5 +118,15 @@
       "direction": "original energetic rhythmic score; decisive first-beat hook, lower-intensity reading bed, rising anticipation and synchronized resolution stingers; duck under voice, avoid masking comprehension",
       "review": "Human listening required; BPM, loudness and procedural synthesis do not establish dopamine response."
     }
+  },
+  "distribution": {
+    "target": "YouTube Shorts",
+    "durationPlanning": {
+      "maxSeconds": 180,
+      "targetSeconds": 179,
+      "policy": "Budget all reading, thinking, translation comparison and explanation first; choose coherent excerpt and scope before production. Do not compress approved reading/decision time to fit."
+    },
+    "finalGate": "ffprobe actual format and each stream duration <=180 seconds, prefer <=179 seconds for margin; reject overlimit before user review and release.",
+    "overLimit": "Trim nonessential transition/hold time only within owner authorization. If insufficient, redesign scope before review rather than remove approved learning content."
   }
 }
