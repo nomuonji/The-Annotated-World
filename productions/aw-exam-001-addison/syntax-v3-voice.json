@@ -1,0 +1,91 @@
+{
+  "speaker": {},
+  "editor": {},
+  "publication": {
+    "approved": false
+  },
+  "hooks": [],
+  "body": [
+    {
+      "id": "question",
+      "role": "ANNOTATION",
+      "cues": [
+        {
+          "ja": "that の働きは何か。結果を表す節の主語と動詞も探してください。"
+        }
+      ]
+    },
+    {
+      "id": "outer",
+      "role": "ANNOTATION",
+      "cues": [
+        {
+          "ja": "最初の so と that が呼応します。同じものに接しすぎて飽きる、という原因から、後半の結果が導かれます。"
+        }
+      ]
+    },
+    {
+      "id": "subject",
+      "role": "ANNOTATION",
+      "cues": [
+        {
+          "ja": "whatever から uncommon までが主語です。新しいものや珍しいものなら何でも、という意味です。"
+        }
+      ]
+    },
+    {
+      "id": "verb",
+      "role": "ANNOTATION",
+      "cues": [
+        {
+          "ja": "主語の中の is ではなく、contributes が結果節の動詞です。"
+        }
+      ]
+    },
+    {
+      "id": "parallel",
+      "role": "ANNOTATION",
+      "cues": [
+        {
+          "ja": "to vary と to divert が並列です。生活に変化を与え、心を楽しませる。この二つが contributes につながります。"
+        }
+      ]
+    },
+    {
+      "id": "transfer",
+      "role": "ANNOTATION",
+      "cues": [
+        {
+          "ja": "次の文も、節の中の動詞と、文の骨格の動詞を区別してみましょう。"
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "role": "ANNOTATION",
+      "cues": [
+        {
+          "ja": "主語は whatever 以下のかたまり。動詞は has です。"
+        }
+      ]
+    },
+    {
+      "id": "quote1",
+      "role": "QUOTE",
+      "cues": [
+        {
+          "en": "We are indeed so often conversant with one Set of Objects, and tired out with so many repeated Shows of the same Things,"
+        }
+      ]
+    },
+    {
+      "id": "quote2",
+      "role": "QUOTE",
+      "cues": [
+        {
+          "en": "that whatever is new or uncommon contributes a little to vary human Life, and to divert our Minds, for a while, with the Strangeness of its Appearance:"
+        }
+      ]
+    }
+  ]
+}
