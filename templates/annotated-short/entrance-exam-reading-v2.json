@@ -50,9 +50,9 @@
     "decision": "explicit separate interval per question",
     "reveal": "only after decision interval; no answer leakage",
     "timer": {
-      "label": "思考タイム",
+      "label": "読解・思考タイム → 思考タイム",
       "style": "remaining-time bar and whole seconds",
-      "visible": "initial full-passage challenge and each decision interval only; hide at reveal",
+      "visible": "From first frame of initial challenge and from each fully displayed question (reading start), continuously through decision until reveal; no reset when decision begins.",
       "color": "#FFCA6B",
       "audio": "none",
       "depletion": "linear",
@@ -75,7 +75,6 @@
       "baseline and line spacing",
       "gloss overlap",
       "timer boundary frames",
-      "no timer outside decision",
       "no collisions in reserved area",
       "full decode",
       "human editorial review",
@@ -84,7 +83,9 @@
       "every source word visible in first frame, no glosses or answer clues until challenge ends",
       "first-read countdown remains visible throughout challenge and disappears at guided reading",
       "guided lexical glosses remain readable",
-      "music dynamics and resolve alignment reviewed; human listening before approval"
+      "music dynamics and resolve alignment reviewed; human listening before approval",
+      "actual encoded timer at question start frame, monotonically decreasing across reading and decision, absent at reveal frame",
+      "full passage translation before guided questions; source and translation matched by semantic unit"
     ],
     "publication": "separate explicit approval"
   },
@@ -99,8 +100,14 @@
     "fullPassage": "Show the complete exercise passage from frame zero, in stable readable prose without vocabulary glosses or structural answer clues.",
     "reading": "Allow first-read challenge time based on difficulty and passage length; show a visually explicit remaining-time bar and seconds during this initial challenge. No moving text or additional unrelated information.",
     "glossReveal": "No translations during first-read challenge; present contextual lexical glosses when guided reading begins, then keep them stable beneath the phrase.",
-    "transition": "Focus on the relevant phrase after the challenge; avoid briefly flashing an unread full page of glosses.",
-    "design": "High contrast, large editorial headline, differentiated source label and passage; the entire passage must remain visible."
+    "transition": "After complete bilingual answer check, focus on relevant phrase for guided questions.",
+    "design": "High contrast, large editorial headline, differentiated source label and passage; the entire passage must remain visible.",
+    "answerCheck": {
+      "required": true,
+      "order": "Immediately after first-read challenge, before any guided question.",
+      "content": "Complete accurate Japanese translation visible with every English semantic unit. Keep all pairs readable, move the highlight between corresponding units without moving text, then hold the full answer.",
+      "timing": "Budget separate time to compare each pair; no answer visible before the challenge expires."
+    }
   },
   "reward": {
     "purpose": "Cognitive reward from revealing how a difficult sentence works; not a measured dopamine claim",
