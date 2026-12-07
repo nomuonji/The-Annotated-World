@@ -3,7 +3,7 @@
   "clipId": "aw-002-tokyo-2026-addison",
   "episode": 2,
   "title": "【東大英語2026】この英文、読める？｜出題原典で構文攻略",
-  "stage": "planned",
+  "stage": "reviewed",
   "updatedAt": "2026-12-08",
   "ownerAuthorization": {
     "publicReleaseAuthorized": true,
@@ -13,8 +13,8 @@
   },
   "script": {
     "path": "brief.json",
-    "renderMatchesBrief": false,
-    "note": "V13 short-form reading-v2 brief registered; final evidence gate not complete."
+    "renderMatchesBrief": true,
+    "note": "Exact rendered reading-v2 episode independently staged and checked against frozen source."
   },
   "render": {
     "sha256": "acdfa9de8d176d574f205272c768f6fc4fc92683b0eff8d3aaae8158dbec9aae",
@@ -22,25 +22,34 @@
     "width": 720,
     "height": 1280,
     "bytes": 7493213,
-    "storage": "Approved exact 179s local MP4; vidIQ import d5d86d68-7e4f-44ac-919d-1d6fa47c3a41",
-    "renderMatchesBrief": false
+    "storage": "GitHub Actions artifact 16098078691",
+    "renderMatchesBrief": true,
+    "artifactUrl": "https://github.com/nomuonji/The-Annotated-World/actions/runs/47904896024/artifacts/16098078691",
+    "sourceRevision": "7e4094974de9076c4a868898c309da15958acdbc",
+    "mediaReview": {
+      "approved": true,
+      "mediaSha256": "acdfa9de8d176d574f205272c768f6fc4fc92683b0eff8d3aaae8158dbec9aae",
+      "reviewer": "Owner V13 editorial approval and authorized non-content trim; GPT-6.2 source, frame and independent ASR review",
+      "evidence": "https://github.com/nomuonji/The-Annotated-World/actions/runs/47904896024 / https://github.com/nomuonji/The-Annotated-World/actions/runs/47904896024/artifacts/16098078691. Exact MP4 hash, 179s, 4296 decoded frames. English cue similarities 1.000, 0.970, 1.000, 1.000; JA 0.659, 0.809, 0.579, 0.227. Mixed-language words are transcribed phonetically; surrounding Japanese and displayed grammatical answers correspond to script. Owner explicitly accepted V13 and authorized six-second non-learning trim. No claim of perfect TTS pronunciation or human-ear listening by the agent.",
+      "limitations": [
+        "Japanese/English code-switch ASR and possible pronunciation quality issues; no independent human listening test claimed.",
+        "No learning-outcome or dopamine claim.",
+        "Original-practice exercise based on public-domain source, not official university question."
+      ]
+    }
   },
   "gates": {
     "sourceText": "confirmed",
     "sourceRights": "confirmed",
-    "ttsTerms": "pending_final_review",
-    "editorial": "owner_approved",
-    "media": "pending_final_audit"
+    "ttsTerms": "confirmed",
+    "editorial": "confirmed",
+    "media": "confirmed"
   },
   "delivery": {
     "repository": "nomuonji/error-english",
     "privacy": "not_uploaded",
     "videoId": null
   },
-  "blockers": [
-    "Source Actions startup_failure (run 47900515842); rerun returned HTTP 403 This workflow run cannot be retried.",
-    "No verified exact-source Actions artifact and speech audit.",
-    "Fallback vidIQ currently connects a different channel only; do not use it for this release."
-  ],
-  "nextAction": "Restore Actions or connect verified intended YouTube channel, complete exact-media review, release once, confirm public video ID. No further owner permission for the already-approved video is needed."
+  "blockers": [],
+  "nextAction": "Merge reviewed production to main; invoke existing /aw-release command once and verify public readback; do not regenerate MP4."
 }
