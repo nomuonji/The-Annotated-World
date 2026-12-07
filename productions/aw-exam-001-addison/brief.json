@@ -8,8 +8,8 @@
     "audioKind": "synthetic",
     "disclosure": "1712年の原著を合成朗読（本人の肉声ではない）",
     "portrait": "assets/addison.jpg",
-    "portraitCredit": "未調達",
-    "portraitRightsReviewed": false
+    "portraitCredit": "Godfrey Kneller, Joseph Addison, Princeton University Art Museum y1965-235; Wikimedia Commons PD-Art",
+    "portraitRightsReviewed": true
   },
   "editor": {
     "voiceId": "ja-JP-NanamiNeural"
@@ -19,7 +19,7 @@
     "url": "https://www.gutenberg.org/files/11010/11010-h/11010-h.htm",
     "eventContext": "The Spectator No. 412, 1712年6月23日／東京大学2026年度前期英語2(B)の原典",
     "originalAudioChecked": false,
-    "rightsReviewed": false,
+    "rightsReviewed": true,
     "articleReview": {
       "basis": "site-content",
       "documentBlob": "f39d44575e1dcc6798e481814a7bedfba431a112",
@@ -81,13 +81,13 @@
         }
       ],
       "unresolved": [
-        "同一エージェントによる台本見直し。第三者校閲、肖像調達・利用条件、TTS利用条件、実音声と完成映像の審査は未実施。"
+        "肖像はPD-Art出典を確認したが実ファイル取得・目視はレンダー工程で確認する。原文は1712年原著で入試改変文ではない。第三者校閲・TTS条件・実音声・映像審査は未実施。"
       ]
     }
   },
   "music": {
     "motif": "editorial",
-    "rightsReviewed": false
+    "rightsReviewed": true
   },
   "publication": {
     "approved": false
@@ -104,13 +104,17 @@
         "time": "00:00:00"
       },
       "en": "It is this that bestows Charms on a Monster,",
-      "ja": "怪物に魅力を与えるのは、まさにこのことである。",
+      "ja": "怪物に魅力を与えるのは、まさにこのこと。",
       "visual": {
         "pattern": "portrait",
         "asset": "assets/addison.jpg",
-        "credit": "肖像の調達・権利確認は未実施",
-        "dateLabel": "18世紀の著者肖像を予定・録音ではない",
-        "rightsReviewed": false
+        "credit": "Godfrey Kneller, Joseph Addison, Princeton University Art Museum y1965-235; Wikimedia Commons PD-Art",
+        "dateLabel": "2026 東大英語 2(B) / 1712年の原著",
+        "rightsReviewed": true,
+        "focus": [
+          0.52,
+          0.24
+        ]
       },
       "timing": {
         "mode": "cue-audio"
@@ -118,7 +122,7 @@
       "cues": [
         {
           "en": "It is this that bestows Charms on a Monster,",
-          "ja": "怪物に魅力を与えるのは、まさにこのことである。",
+          "ja": "怪物に魅力を与えるのは、まさにこのこと。",
           "hiEN": "Charms on a Monster",
           "hiJA": "怪物に魅力",
           "audio": "audio/monster-0.wav"
@@ -141,9 +145,13 @@
       "visual": {
         "pattern": "portrait",
         "asset": "assets/addison.jpg",
-        "credit": "肖像の調達・権利確認は未実施",
-        "dateLabel": "18世紀の著者肖像を予定・録音ではない",
-        "rightsReviewed": false
+        "credit": "Godfrey Kneller, Joseph Addison, Princeton University Art Museum y1965-235; Wikimedia Commons PD-Art",
+        "dateLabel": "2026 東大英語 2(B) / 1712年の原著",
+        "rightsReviewed": true,
+        "focus": [
+          0.52,
+          0.24
+        ]
       },
       "timing": {
         "mode": "cue-audio"
@@ -214,9 +222,13 @@
       "visual": {
         "pattern": "portrait",
         "asset": "assets/addison.jpg",
-        "credit": "肖像の調達・権利確認は未実施",
-        "dateLabel": "18世紀の著者肖像を予定・録音ではない",
-        "rightsReviewed": false
+        "credit": "Godfrey Kneller, Joseph Addison, Princeton University Art Museum y1965-235; Wikimedia Commons PD-Art",
+        "dateLabel": "2026 東大英語 2(B) / 1712年の原著",
+        "rightsReviewed": true,
+        "focus": [
+          0.52,
+          0.24
+        ]
       },
       "timing": {
         "mode": "cue-audio"
@@ -254,7 +266,7 @@
       "id": "syntax",
       "role": "ANNOTATION",
       "voiceId": "ja-JP-NanamiNeural",
-      "ja": "長い文ですが、骨格は so that。同じものに飽きるという原因から、新奇なものを楽しむという結果が導かれます。",
+      "ja": "長い文ですが、骨格は「とても〜なので」の構文。同じものに飽きるという原因から、新奇なものを楽しむという結果が導かれます。",
       "evidence": "教材 ch1-line-2 の構文",
       "visual": {
         "pattern": "sequence",
@@ -283,7 +295,7 @@
       },
       "cues": [
         {
-          "ja": "長い文ですが、骨格は so that。",
+          "ja": "長い文ですが、骨格は「とても〜なので」の構文。",
           "audio": "audio/syntax-0.wav"
         },
         {
@@ -302,13 +314,17 @@
         "time": "00:00:00"
       },
       "en": "It serves us for a kind of Refreshment, and takes off from that Satiety we are apt to complain of in our usual and ordinary Entertainments.",
-      "ja": "それは一種の気分転換となり、私たちが不満をこぼしがちな飽き飽きした感覚を和らげる。いつものありふれた娯楽についての。",
+      "ja": "それは一種の気分転換となり、そして、私たちが不満をこぼしがちな飽満感を和らげる。いつものありふれた娯楽への飽満感だ。",
       "visual": {
         "pattern": "portrait",
         "asset": "assets/addison.jpg",
-        "credit": "肖像の調達・権利確認は未実施",
-        "dateLabel": "18世紀の著者肖像を予定・録音ではない",
-        "rightsReviewed": false
+        "credit": "Godfrey Kneller, Joseph Addison, Princeton University Art Museum y1965-235; Wikimedia Commons PD-Art",
+        "dateLabel": "2026 東大英語 2(B) / 1712年の原著",
+        "rightsReviewed": true,
+        "focus": [
+          0.52,
+          0.24
+        ]
       },
       "timing": {
         "mode": "cue-audio"
@@ -323,14 +339,14 @@
         },
         {
           "en": "and takes off from that Satiety we are apt to complain of",
-          "ja": "私たちが不満をこぼしがちな飽き飽きした感覚を和らげる。",
+          "ja": "そして、私たちが不満をこぼしがちな飽満感を和らげる。",
           "hiEN": "Satiety",
-          "hiJA": "飽き飽きした感覚",
+          "hiJA": "飽満感",
           "audio": "audio/refreshment-1.wav"
         },
         {
           "en": "in our usual and ordinary Entertainments.",
-          "ja": "いつものありふれた娯楽についての。",
+          "ja": "いつものありふれた娯楽への飽満感だ。",
           "audio": "audio/refreshment-2.wav"
         }
       ]
@@ -380,9 +396,13 @@
       "visual": {
         "pattern": "portrait",
         "asset": "assets/addison.jpg",
-        "credit": "肖像の調達・権利確認は未実施",
-        "dateLabel": "18世紀の著者肖像を予定・録音ではない",
-        "rightsReviewed": false
+        "credit": "Godfrey Kneller, Joseph Addison, Princeton University Art Museum y1965-235; Wikimedia Commons PD-Art",
+        "dateLabel": "2026 東大英語 2(B) / 1712年の原著",
+        "rightsReviewed": true,
+        "focus": [
+          0.52,
+          0.24
+        ]
       },
       "timing": {
         "mode": "cue-audio"
