@@ -52,7 +52,7 @@
     "timer": {
       "label": "思考タイム",
       "style": "remaining-time bar and whole seconds",
-      "visible": "decision-only",
+      "visible": "initial full-passage challenge and each decision interval only; hide at reveal",
       "color": "#FFCA6B",
       "audio": "none",
       "depletion": "linear",
@@ -79,9 +79,12 @@
       "no collisions in reserved area",
       "full decode",
       "human editorial review",
-      "every selected source word and anchored gloss visible in first rendered frame",
       "opening hook distinguishes source-derived practice from official exam",
-      "each reveal synchronized to a distinct progress marker"
+      "each reveal synchronized to a distinct progress marker",
+      "every source word visible in first frame, no glosses or answer clues until challenge ends",
+      "first-read countdown remains visible throughout challenge and disappears at guided reading",
+      "guided lexical glosses remain readable",
+      "music dynamics and resolve alignment reviewed; human listening before approval"
     ],
     "publication": "separate explicit approval"
   },
@@ -92,14 +95,20 @@
   },
   "opening": {
     "required": true,
-    "hook": "大学・年度を特定し、これ読める？と直接挑戦させる。出題原典の場合は原典と明記。",
-    "fullPassage": "Show the complete selected exercise passage from the first frame, including contextual vocabulary glosses; no truncated clauses or incremental first exposure. Choose a coherent source excerpt before production, never shorten an approved exercise.",
-    "reading": "Give a separate uninterrupted first-read interval, calculated from new English and gloss burden. No question-answer hints, forced reading motion or decision countdown during first read.",
-    "transition": "After first reading, focus on the relevant phrase by camera movement in the same document."
+    "hook": "大学・年度・出題関係を明示した強い視覚的挑戦状『この英文、読める？』。公式問題と独自問題を区別する。",
+    "fullPassage": "Show the complete exercise passage from frame zero, in stable readable prose without vocabulary glosses or structural answer clues.",
+    "reading": "Allow first-read challenge time based on difficulty and passage length; show a visually explicit remaining-time bar and seconds during this initial challenge. No moving text or additional unrelated information.",
+    "glossReveal": "No translations during first-read challenge; present contextual lexical glosses when guided reading begins, then keep them stable beneath the phrase.",
+    "transition": "Focus on the relevant phrase after the challenge; avoid briefly flashing an unread full page of glosses.",
+    "design": "High contrast, large editorial headline, differentiated source label and passage; the entire passage must remain visible."
   },
   "reward": {
     "purpose": "Cognitive reward from revealing how a difficult sentence works; not a measured dopamine claim",
     "events": "One distinct visual lock-in per solved question, synchronized with existing resolution sound; show cumulative progress; no flashing or clutter, no reveal before decision ends",
-    "preserve": "All approved question scope, source, contextual glosses, readable baseline, decision timer and transfer"
+    "preserve": "All approved question scope, source, contextual glosses, readable baseline, decision timer and transfer",
+    "music": {
+      "direction": "original energetic rhythmic score; decisive first-beat hook, lower-intensity reading bed, rising anticipation and synchronized resolution stingers; duck under voice, avoid masking comprehension",
+      "review": "Human listening required; BPM, loudness and procedural synthesis do not establish dopamine response."
+    }
   }
 }
