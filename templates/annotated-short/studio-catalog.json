@@ -189,5 +189,13 @@
       "resolution"
     ],
     "policy": "original procedural synthesis; no third-party samples; no voice masking"
+  },
+  "examReading": {
+    "default": "entrance-exam-reading/v2",
+    "contract": "templates/annotated-short/entrance-exam-reading-v2.json",
+    "reference": "productions/aw-exam-001-addison/reading-v2-timing.json",
+    "timerRenderer": "tools/annotated-short/think-timer.py",
+    "legacy": "exam version 1 is historical, not the default for new exam productions",
+    "rendererStatus": "decision timer implemented and tested; continuous document base renderer still requires integration"
   }
 }
