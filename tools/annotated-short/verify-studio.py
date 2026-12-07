@@ -70,3 +70,22 @@ with tempfile.TemporaryDirectory() as tmp:
         assert (out/'annotated-short.mp4').stat().st_size>1000 and (out/'contact-sheet.jpg').stat().st_size>1000
         assert (out/'first-frame-phone.png').exists()
     print('Studio integration: source, invalid cases, two real media renders, timeline and mix PASS')
+
+# Exam visual integration: real source and model-answer roles; tones are test fixtures only.
+with tempfile.TemporaryDirectory() as tmp:
+    root=Path(tmp)
+    b=json.loads((ROOT/'productions/aw-exam-001-addison/brief.json').read_text())
+    p=root/'brief.json';p.write_text(json.dumps(b))
+    for seg in b['hooks']+b['body']:
+        for c in seg['cues']:
+            f=root/c['audio'];f.parent.mkdir(parents=True,exist_ok=True)
+            Sine(440).to_audio_segment(duration=350).apply_gain(-14).export(f,format='wav')
+    call(sys.executable,str(ROOT/'tools/annotated-short/studio.py'),str(p))
+    out=root/'output'/b['selectedHook']
+    cues=json.loads((out/'timeline.json').read_text())
+    assert cues[0]['segmentId']=='challenge' and cues[0]['end']-cues[0]['speechEnd']>=3
+    assert next(i for i,c in enumerate(cues) if c['role']=='MODEL')>0
+    assert next(i for i,c in enumerate(cues) if c['role']=='QUOTE')>next(i for i,c in enumerate(cues) if c['role']=='MODEL')
+    assert (out/'annotated-short.mp4').stat().st_size>1000
+    assert (out/'contact-sheet.jpg').stat().st_size>1000
+    print('Exam profile: fixed question, thinking interval, model before original, actual visual render PASS')
