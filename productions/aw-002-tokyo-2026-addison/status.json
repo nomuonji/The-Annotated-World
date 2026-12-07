@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "clipId": "aw-002-tokyo-2026-addison",
+  "episode": 2,
+  "title": "【東大英語2026】この英文、読める？｜出題原典で構文攻略",
+  "stage": "planned",
+  "updatedAt": "2026-12-08",
+  "ownerAuthorization": {
+    "publicReleaseAuthorized": true,
+    "scope": "aw-002-tokyo-2026-addison: owner explicitly authorized V13 publication and subsequent 6-second non-learning trim to 179s.",
+    "recordedAt": "2026-12-08",
+    "recordedFrom": "owner explicit chat instruction"
+  },
+  "script": {
+    "path": "brief.json",
+    "renderMatchesBrief": false,
+    "note": "V13 short-form reading-v2 brief registered; final evidence gate not complete."
+  },
+  "render": {
+    "sha256": "acdfa9de8d176d574f205272c768f6fc4fc92683b0eff8d3aaae8158dbec9aae",
+    "durationSec": 179,
+    "width": 720,
+    "height": 1280,
+    "bytes": 7493213,
+    "storage": "Approved exact 179s local MP4; vidIQ import d5d86d68-7e4f-44ac-919d-1d6fa47c3a41",
+    "renderMatchesBrief": false
+  },
+  "gates": {
+    "sourceText": "confirmed",
+    "sourceRights": "confirmed",
+    "ttsTerms": "pending_final_review",
+    "editorial": "owner_approved",
+    "media": "pending_final_audit"
+  },
+  "delivery": {
+    "repository": "nomuonji/error-english",
+    "privacy": "not_uploaded",
+    "videoId": null
+  },
+  "blockers": [
+    "Source Actions startup_failure (run 47900515842); rerun returned HTTP 403 This workflow run cannot be retried.",
+    "No verified exact-source Actions artifact and speech audit.",
+    "Fallback vidIQ currently connects a different channel only; do not use it for this release."
+  ],
+  "nextAction": "Restore Actions or connect verified intended YouTube channel, complete exact-media review, release once, confirm public video ID. No further owner permission for the already-approved video is needed."
+}
