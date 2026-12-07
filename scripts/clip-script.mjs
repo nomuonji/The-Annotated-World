@@ -67,7 +67,7 @@ function review(b){
 }
 function estimate(s){
  // Deliberately only rough planning: no actual timing is inferred.
- return s.role==='QUOTE'?plain(s.en).split(/\s+/).length/2.35:plain(s.ja).length/5;
+ return s.en?plain(s.en).split(/\s+/).length/2.35:plain(s.ja).length/5;
 }
 function visual(v){
  return [v.pattern,v.headline,v.term,v.meaning,v.value,v.revealAtCue?.join(','),v.kicker,v.items?.map(x=>x.label+': '+x.text).join(' → '),v.detail,v.asset,v.dateLabel,v.credit].filter(Boolean).join(' / ');
@@ -83,10 +83,11 @@ function exportScript(file){
   '- 原典録音照合: '+(b.source.originalAudioChecked?'briefで確認済と申告（証跡は別途）':b.speaker.audioKind==='synthetic'?'未照合。教材を合成朗読するため再取得不要':'未確認・実録利用不可'),
   '- 原典権利審査: '+(b.source.rightsReviewed?'briefで審査済と申告':'未確認'),
   '- 公開承認: '+(b.publication.approved?'briefで承認済と申告（公開操作なし）':'未承認'),
-  '- BGM: '+b.music.motif,'','## フック比較（本編共通）',''];
+  '- BGM: '+b.music.motif,'',b.editorial.exam?'## 出題（独自練習問題）':'## フック比較（本編共通）',''];
  const scenes=(s)=>{
   const rows=['### '+s.id+' / '+s.role,''];
   if(s.role==='QUOTE')rows.push('- 教材参照: '+s.sourceRef.chapterId+'/'+s.sourceRef.utteranceId+' @ '+s.sourceRef.time+'（発話開始の記録、切出し境界ではない）','- 英語音声: '+s.en,'- 和訳: '+s.ja);
+  else if(s.role==='MODEL')rows.push('- 編者作成の解答例（原典・大学公式解答ではない）: '+(s.en||s.ja),'- 対訳: '+s.ja,'- 根拠: '+s.evidence);
   else rows.push('- 日本語編者音声: '+s.ja,'- 根拠: '+s.evidence);
   rows.push('- 映像: '+visual(s.visual),'- 音響: '+(s.effect||'none'),'- 理解の間: '+(s.holdMs||0)+'ms（追加）','- 概算発話尺: 約'+Math.round(estimate(s))+'秒（実測ではない）','- 字幕の意味句:');
   for(const c of s.cues)rows.push('  - '+(c.en?c.en+' / ':'')+c.ja+(c.hiEN?' ｜強調: '+c.hiEN+' ⇔ '+c.hiJA:''));
