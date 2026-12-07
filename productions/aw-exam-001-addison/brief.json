@@ -1,0 +1,434 @@
+{
+  "format": "annotated-short-studio/v2",
+  "title": "2026東大英語｜なぜ怪物に魅力を感じるのか",
+  "speaker": {
+    "name": "Joseph Addison",
+    "sourceName": "Joseph Addison",
+    "voiceId": "en-US-AndrewNeural",
+    "audioKind": "synthetic",
+    "disclosure": "1712年の原著を合成朗読（本人の肉声ではない）",
+    "portrait": "assets/addison.jpg",
+    "portraitCredit": "未調達",
+    "portraitRightsReviewed": false
+  },
+  "editor": {
+    "voiceId": "ja-JP-NanamiNeural"
+  },
+  "source": {
+    "slug": "tokyo-2026-addison-pleasures-of-imagination",
+    "url": "https://www.gutenberg.org/files/11010/11010-h/11010-h.htm",
+    "eventContext": "The Spectator No. 412, 1712年6月23日／東京大学2026年度前期英語2(B)の原典",
+    "originalAudioChecked": false,
+    "rightsReviewed": false,
+    "articleReview": {
+      "basis": "site-content",
+      "documentBlob": "f39d44575e1dcc6798e481814a7bedfba431a112",
+      "chapterBlobs": {
+        "ch1": "5bbd8bf4215215ca8dcb4294bcfe081111332a18"
+      },
+      "transcriptProvenance": "not-applicable",
+      "rightsProvenance": "public-domain",
+      "note": "原著4区分をProject Gutenbergと別版・出題分析で照合。大学の改変版は使わない。00:00:00は紙資料の互換値で実録時刻ではない。"
+    }
+  },
+  "editorial": {
+    "target": "難関大学志望者・難解な英文で教養を深めたい日本語話者",
+    "payoff": "so...that と satiety の意味が、怪物にも魅力が宿る理由につながる。",
+    "articleUrl": "https://the-annotated-world.pages.dev/read/tokyo-2026-addison-pleasures-of-imagination/#ch1",
+    "scriptReview": {
+      "selection": "結末の怪物という逆説を先に置き、出題対象の英訳文とsatietyから回収。",
+      "rejectedAngles": [
+        {
+          "angle": "英作文の模範解答だけ",
+          "reason": "原著の結論と思想的価値を失う。原文は唯一の解答ではない。 "
+        },
+        {
+          "angle": "好奇心の脳科学",
+          "reason": "原典は18世紀美学で、現代の実験的証明はこの資料から言えない。"
+        }
+      ],
+      "contextRisk": "新奇性が常に喜びを生むという現代科学の断定にしない。原著と試験改変を区別。",
+      "hooks": [
+        {
+          "id": "monster",
+          "promiseCheck": "第4区分の結論を先に見せ、第2〜3区分で理由を回収。",
+          "tradeoff": "thisの参照対象は本編で回収する。冒頭は文の一部であることを明示。"
+        },
+        {
+          "id": "novelty",
+          "promiseCheck": "第1区分の主張から第2〜4区分に展開。",
+          "tradeoff": "怪物フックより抽象的だが出典の論旨が明確。"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "syntax",
+          "addedKnowledge": "原因と結果の構文骨格",
+          "basis": "ch1-line-2",
+          "limitations": "古い語法をそのまま現代の答案に推奨しない。"
+        },
+        {
+          "id": "satiety",
+          "addedKnowledge": "欠乏ではなく飽満感という語義",
+          "basis": "ch1-line-3",
+          "limitations": "心理学上の実証ではない。"
+        },
+        {
+          "id": "close",
+          "addedKnowledge": "美しさと新奇性の区別を結語で回収",
+          "basis": "ch1-line-1〜4",
+          "limitations": "編者の解釈であり原文の引用ではない。"
+        }
+      ],
+      "unresolved": [
+        "同一エージェントによる台本見直し。第三者校閲、肖像調達・利用条件、TTS利用条件、実音声と完成映像の審査は未実施。"
+      ]
+    }
+  },
+  "music": {
+    "motif": "editorial",
+    "rightsReviewed": false
+  },
+  "publication": {
+    "approved": false
+  },
+  "selectedHook": "monster",
+  "hooks": [
+    {
+      "id": "monster",
+      "role": "QUOTE",
+      "voiceId": "en-US-AndrewNeural",
+      "sourceRef": {
+        "chapterId": "ch1",
+        "utteranceId": "ch1-line-4",
+        "time": "00:00:00"
+      },
+      "en": "It is this that bestows Charms on a Monster,",
+      "ja": "怪物に魅力を与えるのは、まさにこのことである。",
+      "visual": {
+        "pattern": "portrait",
+        "asset": "assets/addison.jpg",
+        "credit": "肖像の調達・権利確認は未実施",
+        "dateLabel": "18世紀の著者肖像を予定・録音ではない",
+        "rightsReviewed": false
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "en": "It is this that bestows Charms on a Monster,",
+          "ja": "怪物に魅力を与えるのは、まさにこのことである。",
+          "hiEN": "Charms on a Monster",
+          "hiJA": "怪物に魅力",
+          "audio": "audio/monster-0.wav"
+        }
+      ],
+      "mechanism": "paradox",
+      "promise": "美しいわけでもない怪物に、なぜ魅力が生じるのか"
+    },
+    {
+      "id": "novelty",
+      "role": "QUOTE",
+      "voiceId": "en-US-AndrewNeural",
+      "sourceRef": {
+        "chapterId": "ch1",
+        "utteranceId": "ch1-line-1",
+        "time": "00:00:00"
+      },
+      "en": "Every thing that is new or uncommon raises a Pleasure in the Imagination,",
+      "ja": "新しいものや珍しいものは、想像力に快楽をもたらす。",
+      "visual": {
+        "pattern": "portrait",
+        "asset": "assets/addison.jpg",
+        "credit": "肖像の調達・権利確認は未実施",
+        "dateLabel": "18世紀の著者肖像を予定・録音ではない",
+        "rightsReviewed": false
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "en": "Every thing that is new or uncommon raises a Pleasure in the Imagination,",
+          "ja": "新しいものや珍しいものは、想像力に快楽をもたらす。",
+          "hiEN": "new or uncommon",
+          "hiJA": "新しいものや珍しいもの",
+          "audio": "audio/novelty-0.wav"
+        }
+      ],
+      "mechanism": "definition",
+      "promise": "快楽の源泉を美しさでなく新奇性から説明する"
+    }
+  ],
+  "body": [
+    {
+      "id": "context",
+      "role": "CONTEXT",
+      "voiceId": "ja-JP-NanamiNeural",
+      "ja": "2026年の東大英語に出題された、1712年のアディソンの美学。入試で英訳を求められた箇所を、原文で読みます。",
+      "evidence": "教材の出典欄・Z会2026東大英語分析",
+      "visual": {
+        "pattern": "timeline",
+        "items": [
+          {
+            "label": "1712",
+            "text": "The Spectator 412"
+          },
+          {
+            "label": "2026",
+            "text": "東京大学 英語 2(B)"
+          }
+        ],
+        "detail": "原著を合成朗読",
+        "revealAtCue": [
+          0,
+          1
+        ]
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "ja": "2026年の東大英語に出題された、1712年のアディソンの美学。",
+          "audio": "audio/context-0.wav"
+        },
+        {
+          "ja": "入試で英訳を求められた箇所を、原文で読みます。",
+          "audio": "audio/context-1.wav"
+        }
+      ]
+    },
+    {
+      "id": "saturation",
+      "role": "QUOTE",
+      "voiceId": "en-US-AndrewNeural",
+      "sourceRef": {
+        "chapterId": "ch1",
+        "utteranceId": "ch1-line-2",
+        "time": "00:00:00"
+      },
+      "en": "We are indeed so often conversant with one Set of Objects, and tired out with so many repeated Shows of the same Things, that whatever is new or uncommon contributes a little to vary human Life, and to divert our Minds, for a while, with the Strangeness of its Appearance:",
+      "ja": "実際、私たちは同じ対象にあまりにしばしば接し、同じ物事が何度も現れることにすっかり疲れ果てているので、新しいものや珍しいものなら何でも、生活に多少の変化を与え、その見た目の奇妙さで、しばらく心を楽しませる。",
+      "visual": {
+        "pattern": "portrait",
+        "asset": "assets/addison.jpg",
+        "credit": "肖像の調達・権利確認は未実施",
+        "dateLabel": "18世紀の著者肖像を予定・録音ではない",
+        "rightsReviewed": false
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "en": "We are indeed so often conversant with one Set of Objects,",
+          "ja": "実際、私たちは同じ対象にあまりにしばしば接し、",
+          "hiEN": "conversant with",
+          "hiJA": "接し",
+          "audio": "audio/saturation-0.wav"
+        },
+        {
+          "en": "and tired out with so many repeated Shows of the same Things,",
+          "ja": "同じ物事が何度も現れることにすっかり疲れ果てているので、",
+          "hiEN": "tired out",
+          "hiJA": "すっかり疲れ果てている",
+          "audio": "audio/saturation-1.wav"
+        },
+        {
+          "en": "that whatever is new or uncommon contributes a little to vary human Life,",
+          "ja": "新しいものや珍しいものなら何でも、生活に多少の変化を与え、",
+          "audio": "audio/saturation-2.wav"
+        },
+        {
+          "en": "and to divert our Minds, for a while, with the Strangeness of its Appearance:",
+          "ja": "その見た目の奇妙さで、しばらく心を楽しませる。",
+          "hiEN": "Strangeness",
+          "hiJA": "奇妙さ",
+          "audio": "audio/saturation-3.wav"
+        }
+      ]
+    },
+    {
+      "id": "syntax",
+      "role": "ANNOTATION",
+      "voiceId": "ja-JP-NanamiNeural",
+      "ja": "長い文ですが、骨格は so that。同じものに飽きるという原因から、新奇なものを楽しむという結果が導かれます。",
+      "evidence": "教材 ch1-line-2 の構文",
+      "visual": {
+        "pattern": "sequence",
+        "items": [
+          {
+            "label": "SO",
+            "text": "繰り返し接する"
+          },
+          {
+            "label": "SO",
+            "text": "飽きる"
+          },
+          {
+            "label": "THAT",
+            "text": "奇妙さが快楽に"
+          }
+        ],
+        "revealAtCue": [
+          0,
+          0,
+          1
+        ]
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "ja": "長い文ですが、骨格は so that。",
+          "audio": "audio/syntax-0.wav"
+        },
+        {
+          "ja": "同じものに飽きるという原因から、新奇なものを楽しむという結果が導かれます。",
+          "audio": "audio/syntax-1.wav"
+        }
+      ]
+    },
+    {
+      "id": "refreshment",
+      "role": "QUOTE",
+      "voiceId": "en-US-AndrewNeural",
+      "sourceRef": {
+        "chapterId": "ch1",
+        "utteranceId": "ch1-line-3",
+        "time": "00:00:00"
+      },
+      "en": "It serves us for a kind of Refreshment, and takes off from that Satiety we are apt to complain of in our usual and ordinary Entertainments.",
+      "ja": "それは一種の気分転換となり、私たちが不満をこぼしがちな飽き飽きした感覚を和らげる。いつものありふれた娯楽についての。",
+      "visual": {
+        "pattern": "portrait",
+        "asset": "assets/addison.jpg",
+        "credit": "肖像の調達・権利確認は未実施",
+        "dateLabel": "18世紀の著者肖像を予定・録音ではない",
+        "rightsReviewed": false
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "en": "It serves us for a kind of Refreshment,",
+          "ja": "それは一種の気分転換となり、",
+          "hiEN": "Refreshment",
+          "hiJA": "気分転換",
+          "audio": "audio/refreshment-0.wav"
+        },
+        {
+          "en": "and takes off from that Satiety we are apt to complain of",
+          "ja": "私たちが不満をこぼしがちな飽き飽きした感覚を和らげる。",
+          "hiEN": "Satiety",
+          "hiJA": "飽き飽きした感覚",
+          "audio": "audio/refreshment-1.wav"
+        },
+        {
+          "en": "in our usual and ordinary Entertainments.",
+          "ja": "いつものありふれた娯楽についての。",
+          "audio": "audio/refreshment-2.wav"
+        }
+      ]
+    },
+    {
+      "id": "satiety",
+      "role": "ANNOTATION",
+      "voiceId": "ja-JP-NanamiNeural",
+      "ja": "Satiety は、満たされすぎて飽きること。足りないからではなく、十分すぎるから、新しいものを欲するのです。",
+      "evidence": "教材 ch1-line-3・原文に基づく編者の解釈",
+      "visual": {
+        "pattern": "language",
+        "term": "Satiety",
+        "termRef": {
+          "chapterId": "ch1",
+          "utteranceId": "ch1-line-3"
+        },
+        "meaning": "飽満感",
+        "detail": "満たされすぎて飽きる",
+        "value": "欠乏ではなく過剰な反復から新奇性を求める"
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "ja": "Satiety は、満たされすぎて飽きること。",
+          "audio": "audio/satiety-0.wav"
+        },
+        {
+          "ja": "足りないからではなく、十分すぎるから、新しいものを欲するのです。",
+          "audio": "audio/satiety-1.wav"
+        }
+      ]
+    },
+    {
+      "id": "resolution",
+      "role": "QUOTE",
+      "voiceId": "en-US-AndrewNeural",
+      "sourceRef": {
+        "chapterId": "ch1",
+        "utteranceId": "ch1-line-4",
+        "time": "00:00:00"
+      },
+      "en": "It is this that bestows Charms on a Monster, and makes even the Imperfections of Nature please us.",
+      "ja": "怪物に魅力を与え、自然の不完全なものさえ私たちを喜ばせるのは、まさにこのことだ。",
+      "visual": {
+        "pattern": "portrait",
+        "asset": "assets/addison.jpg",
+        "credit": "肖像の調達・権利確認は未実施",
+        "dateLabel": "18世紀の著者肖像を予定・録音ではない",
+        "rightsReviewed": false
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "en": "It is this that bestows Charms on a Monster,",
+          "ja": "怪物に魅力を与え、",
+          "hiEN": "Charms on a Monster",
+          "hiJA": "怪物に魅力",
+          "audio": "audio/resolution-0.wav"
+        },
+        {
+          "en": "and makes even the Imperfections of Nature please us.",
+          "ja": "自然の不完全なものさえ私たちを喜ばせるのは、まさにこのことだ。",
+          "hiEN": "Imperfections of Nature",
+          "hiJA": "自然の不完全なもの",
+          "audio": "audio/resolution-1.wav"
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "role": "ANNOTATION",
+      "voiceId": "ja-JP-NanamiNeural",
+      "ja": "美しくないものにも魅力は宿る。アディソンにとって、それは見慣れた世界から心を解放するものでもありました。",
+      "evidence": "教材 ch1-line-1〜4・編者による結語",
+      "visual": {
+        "pattern": "closing",
+        "headline": "奇妙さも、快楽になる。"
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "ja": "美しくないものにも魅力は宿る。",
+          "audio": "audio/close-0.wav"
+        },
+        {
+          "ja": "アディソンにとって、それは見慣れた世界から心を解放するものでもありました。",
+          "audio": "audio/close-1.wav"
+        }
+      ],
+      "holdMs": 1300,
+      "effect": "resolution"
+    }
+  ]
+}
