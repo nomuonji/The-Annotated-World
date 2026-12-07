@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "clipId": "aw-exam-001-addison",
+  "stage": "owner_approved_release_blocked",
+  "updatedAt": "2026-12-08",
+  "ownerAuthorization": {
+    "publicReleaseAuthorized": true,
+    "scope": "V13 aw-exam-001-addison exact 185-second video, owner: とりあえずこれでいいや。投稿して",
+    "recordedAt": "2026-12-08"
+  },
+  "render": {
+    "sha256": "17e174b75c980177a90c5d7e5f8b71e828ffc5cd51225dfdbf868b0c58dbe3b8",
+    "durationSec": 185,
+    "width": 720,
+    "height": 1280,
+    "bytes": 7896084,
+    "storage": "chat artifact; vidIQ staging fac229e1-2b75-4a23-b275-e438c8ad763e",
+    "renderMatchesBrief": false
+  },
+  "blockers": [
+    "185s exceeds Shorts and delivery gate limit 180s",
+    "legacy production ID incompatible with release command",
+    "V13 matching brief and exact Actions artifact not yet registered",
+    "final speech/media QA pending"
+  ],
+  "delivery": {
+    "repository": "nomuonji/error-english",
+    "privacy": "not_uploaded",
+    "videoId": null
+  },
+  "nextAction": "Resolve length versus standard video; retain owner authorization, register compatible production ID and exact media, complete final review and verify public receipt."
+}
