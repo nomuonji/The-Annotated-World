@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {spawnSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const must=(v,m)=>{if(!v)throw Error(m)};
@@ -72,8 +73,46 @@ function estimate(s){
 function visual(v){
  return [v.pattern,v.headline,v.term,v.meaning,v.value,v.revealAtCue?.join(','),v.kicker,v.items?.map(x=>x.label+': '+x.text).join(' → '),v.detail,v.asset,v.dateLabel,v.credit].filter(Boolean).join(' / ');
 }
+
+function exportExamReading(file,b){
+ const {meta,chapters}=doc(b.source.slug), x=b.exercise, rv=b.source.articleReview, src=chapters.flatMap(ch=>ch.utterances.map(u=>({ch,u}))).find(({u})=>plain(u.english)===plain(x.source));
+ must(meta.format==='大学入試原典'&&meta.series==='難関大学入試英文'&&src,'exam exercise must match full pinned source utterance');
+ const sourceRoot=path.join(ROOT,'src/content/documents',b.source.slug);
+ const blob=p=>{const bytes=fs.readFileSync(p);return createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex')};
+ must(rv?.basis==='site-content'&&rv.documentBlob===blob(path.join(sourceRoot,'document.json'))&&rv.chapterBlobs?.[src.ch.id]===blob(path.join(sourceRoot,'chapters',src.ch.id+'.json')),'stale exam source review');
+ must(meta.provenance.sourceUrl===b.source.url&&meta.provenance.rights===rv.rightsProvenance,'source provenance mismatch');
+ must(b.editorial.exam.relation==='original-practice'&&b.speaker.audioKind==='synthetic'&&b.speaker.voiceId!==b.editor.voiceId&&has(b.speaker.disclosure),'exam relation or voice disclosure invalid');
+ const hook=b.hooks.find(h=>h.id===b.selectedHook);
+ must(hook&&plain(hook.en)===plain(x.source)&&hook.interval[0]===0&&hook.interval[1]===x.answerCheck[0],'opening source or answer-check boundary mismatch');
+ must(Array.isArray(x.translationPairs)&&x.translationPairs.every(p=>p.length===2&&p.every(has))&&plain(x.translationPairs.map(p=>p[0]).join(' '))===plain(x.source),'translation does not cover source');
+ const duration=b.render.durationSec;
+ must(Number.isFinite(duration)&&duration>0&&duration<=180&&/^[a-f0-9]{64}$/.test(b.render.sha256),'invalid actual release duration or digest');
+ let last=x.answerCheck[1];
+ must(last>x.answerCheck[0]&&Array.isArray(x.questions)&&x.questions.length>0,'invalid opening answer check');
+ for(const q of x.questions){
+  const [a,c]=q.reading,[c2,d]=q.decision,[d2,e]=q.reveal;
+  must(has(q.question)&&has(q.answer)&&[a,c,c2,d,d2,e].every(Number.isFinite)&&last<=a&&a<c&&c===c2&&c<d&&d===d2&&d<e&&e<=duration,'invalid question timing');
+  last=e;
+ }
+ must(x.questions.some(q=>has(q.en)),'transfer exercise missing');
+ let end=0;
+ for(const s of b.body){
+  must(s.role==='QUOTE'||s.role==='ANNOTATION','unknown reading segment role');
+  must(s.voiceId===(s.role==='QUOTE'?b.speaker.voiceId:b.editor.voiceId),'role voice mismatch');
+  for(const c of s.cues){
+   must(Number.isFinite(c.start)&&Number.isFinite(c.end)&&c.start>=end&&c.end>c.start&&c.end<=duration,'invalid cue timing');
+   if(s.role==='QUOTE'){const u=chapters.find(ch=>ch.id===s.sourceRef.chapterId)?.utterances.find(u=>u.id===s.sourceRef.utteranceId);must(u&&u.time===s.sourceRef.time&&has(c.en)&&plain(u.english).includes(plain(c.en)),'quote not in pinned source');}
+   else must(has(c.ja),'missing editor narration');
+   end=c.end;
+  }
+ }
+ return '# '+b.title+'\n\n'+x.source+'\n\n'+x.translationPairs.map(p=>p.join(' / ')).join('\n\n')+'\n\n'+x.questions.map(q=>q.question+' → '+q.answer).join('\n')+'\n';
+}
+
 function exportScript(file){
- const full=path.resolve(file),b=read(full),r=studio('check',full),ed=review(b);
+ const full=path.resolve(file),b=read(full);
+ if(b.format==='entrance-exam-reading/v2')return exportExamReading(full,b);
+ const r=studio('check',full),ed=review(b);
  const folder=path.dirname(full);
  const source=doc(b.source.slug).meta;
  const lines=['# '+b.title,'','**台本・制作指示（非公開の編集用）** — 構造・教材原文の検査 PASS。事実・録音・権利・映像の審査は別。','',
