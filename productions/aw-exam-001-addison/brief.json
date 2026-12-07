@@ -141,7 +141,7 @@
         "time": "00:00:00"
       },
       "en": "Every thing that is new or uncommon raises a Pleasure in the Imagination,",
-      "ja": "新しいものや珍しいものは、想像力に快楽をもたらす。",
+      "ja": "新しいものや珍しいものは何であれ、想像力に快楽をもたらす。",
       "visual": {
         "pattern": "portrait",
         "asset": "assets/addison.jpg",
@@ -158,11 +158,18 @@
       },
       "cues": [
         {
-          "en": "Every thing that is new or uncommon raises a Pleasure in the Imagination,",
-          "ja": "新しいものや珍しいものは、想像力に快楽をもたらす。",
+          "en": "Every thing that is new or uncommon",
+          "ja": "新しいものや珍しいものは何であれ、",
           "hiEN": "new or uncommon",
           "hiJA": "新しいものや珍しいもの",
           "audio": "audio/novelty-0.wav"
+        },
+        {
+          "en": "raises a Pleasure in the Imagination,",
+          "ja": "想像力に快楽をもたらす。",
+          "hiEN": "Pleasure",
+          "hiJA": "快楽",
+          "audio": "audio/novelty-1.wav"
         }
       ],
       "mechanism": "definition",
@@ -218,7 +225,7 @@
         "time": "00:00:00"
       },
       "en": "We are indeed so often conversant with one Set of Objects, and tired out with so many repeated Shows of the same Things, that whatever is new or uncommon contributes a little to vary human Life, and to divert our Minds, for a while, with the Strangeness of its Appearance:",
-      "ja": "実際、私たちは同じ対象にあまりにしばしば接し、同じ物事が何度も現れることにすっかり疲れ果てているので、新しいものや珍しいものなら何でも、生活に多少の変化を与え、その見た目の奇妙さで、しばらく心を楽しませる。",
+      "ja": "実際、私たちはあまりに頻繁に接し、同じ一群の対象に、何度も目にすることに疲れ果てているので、同じ物事を、新しいものや珍しいものなら何であれ、生活に多少の変化を与え、しばらく私たちの心を楽しませる。その見た目の奇妙さによって。",
       "visual": {
         "pattern": "portrait",
         "asset": "assets/addison.jpg",
@@ -235,30 +242,54 @@
       },
       "cues": [
         {
-          "en": "We are indeed so often conversant with one Set of Objects,",
-          "ja": "実際、私たちは同じ対象にあまりにしばしば接し、",
-          "hiEN": "conversant with",
+          "en": "We are indeed so often conversant",
+          "ja": "実際、私たちはあまりに頻繁に接し、",
+          "hiEN": "conversant",
           "hiJA": "接し",
           "audio": "audio/saturation-0.wav"
         },
         {
-          "en": "and tired out with so many repeated Shows of the same Things,",
-          "ja": "同じ物事が何度も現れることにすっかり疲れ果てているので、",
-          "hiEN": "tired out",
-          "hiJA": "すっかり疲れ果てている",
+          "en": "with one Set of Objects,",
+          "ja": "同じ一群の対象に、",
           "audio": "audio/saturation-1.wav"
         },
         {
-          "en": "that whatever is new or uncommon contributes a little to vary human Life,",
-          "ja": "新しいものや珍しいものなら何でも、生活に多少の変化を与え、",
+          "en": "and tired out with so many repeated Shows",
+          "ja": "何度も目にすることに疲れ果てているので、",
+          "hiEN": "tired out",
+          "hiJA": "疲れ果てている",
           "audio": "audio/saturation-2.wav"
         },
         {
-          "en": "and to divert our Minds, for a while, with the Strangeness of its Appearance:",
-          "ja": "その見た目の奇妙さで、しばらく心を楽しませる。",
+          "en": "of the same Things,",
+          "ja": "同じ物事を、",
+          "audio": "audio/saturation-3.wav"
+        },
+        {
+          "en": "that whatever is new or uncommon",
+          "ja": "新しいものや珍しいものなら何であれ、",
+          "hiEN": "new or uncommon",
+          "hiJA": "新しいものや珍しいもの",
+          "audio": "audio/saturation-4.wav"
+        },
+        {
+          "en": "contributes a little to vary human Life,",
+          "ja": "生活に多少の変化を与え、",
+          "audio": "audio/saturation-5.wav"
+        },
+        {
+          "en": "and to divert our Minds, for a while,",
+          "ja": "しばらく私たちの心を楽しませる。",
+          "hiEN": "divert our Minds",
+          "hiJA": "心を楽しませる",
+          "audio": "audio/saturation-6.wav"
+        },
+        {
+          "en": "with the Strangeness of its Appearance:",
+          "ja": "その見た目の奇妙さによって。",
           "hiEN": "Strangeness",
           "hiJA": "奇妙さ",
-          "audio": "audio/saturation-3.wav"
+          "audio": "audio/saturation-7.wav"
         }
       ]
     },
@@ -314,7 +345,7 @@
         "time": "00:00:00"
       },
       "en": "It serves us for a kind of Refreshment, and takes off from that Satiety we are apt to complain of in our usual and ordinary Entertainments.",
-      "ja": "それは一種の気分転換となり、そして、私たちが不満をこぼしがちな飽満感を和らげる。いつものありふれた娯楽への飽満感だ。",
+      "ja": "それは一種の気分転換となり、あの飽満感を和らげる。私たちが不満をこぼしがちな、いつものありふれた娯楽への飽満感を。",
       "visual": {
         "pattern": "portrait",
         "asset": "assets/addison.jpg",
@@ -338,16 +369,21 @@
           "audio": "audio/refreshment-0.wav"
         },
         {
-          "en": "and takes off from that Satiety we are apt to complain of",
-          "ja": "そして、私たちが不満をこぼしがちな飽満感を和らげる。",
+          "en": "and takes off from that Satiety",
+          "ja": "あの飽満感を和らげる。",
           "hiEN": "Satiety",
           "hiJA": "飽満感",
           "audio": "audio/refreshment-1.wav"
         },
         {
-          "en": "in our usual and ordinary Entertainments.",
-          "ja": "いつものありふれた娯楽への飽満感だ。",
+          "en": "we are apt to complain of",
+          "ja": "私たちが不満をこぼしがちな、",
           "audio": "audio/refreshment-2.wav"
+        },
+        {
+          "en": "in our usual and ordinary Entertainments.",
+          "ja": "いつものありふれた娯楽への飽満感を。",
+          "audio": "audio/refreshment-3.wav"
         }
       ]
     },
@@ -392,7 +428,7 @@
         "time": "00:00:00"
       },
       "en": "It is this that bestows Charms on a Monster, and makes even the Imperfections of Nature please us.",
-      "ja": "怪物に魅力を与え、自然の不完全なものさえ私たちを喜ばせるのは、まさにこのことだ。",
+      "ja": "怪物に魅力を与え、自然の不完全なものさえ、私たちを喜ばせるのは、まさにこのことだ。",
       "visual": {
         "pattern": "portrait",
         "asset": "assets/addison.jpg",
@@ -416,11 +452,18 @@
           "audio": "audio/resolution-0.wav"
         },
         {
-          "en": "and makes even the Imperfections of Nature please us.",
-          "ja": "自然の不完全なものさえ私たちを喜ばせるのは、まさにこのことだ。",
+          "en": "and makes even the Imperfections of Nature",
+          "ja": "自然の不完全なものさえ、",
           "hiEN": "Imperfections of Nature",
           "hiJA": "自然の不完全なもの",
           "audio": "audio/resolution-1.wav"
+        },
+        {
+          "en": "please us.",
+          "ja": "私たちを喜ばせるのは、まさにこのことだ。",
+          "hiEN": "please us",
+          "hiJA": "私たちを喜ばせる",
+          "audio": "audio/resolution-2.wav"
         }
       ]
     },
