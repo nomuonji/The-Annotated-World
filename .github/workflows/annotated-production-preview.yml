@@ -49,6 +49,9 @@ jobs:
           from PIL import Image
           d=pathlib.Path(os.environ['PRODUCTION_DIR'])
           m=json.loads((d/'preview.json').read_text())
+          b=json.loads((d/'brief.json').read_text())
+          if not any(s['visual']['pattern'] in ('portrait','archive') for s in b['hooks']+b['body']):
+              print('No external visual assets required'); raise SystemExit(0)
           url=m['portraitUrl']
           assert url.startswith('https://upload.wikimedia.org/wikipedia/commons/')
           p=pathlib.Path('/tmp/aw-preview')/m['portraitPath']
