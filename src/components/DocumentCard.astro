@@ -12,8 +12,8 @@ const displayTitle=displayDocumentTitle(d.data.title);
  <h3><a href={documentUrl(d)}>{displayTitle}{displayTitle!==d.data.title&&<span class="aw-title-subtitle">{d.data.title.slice(displayTitle.length)}</span>}</a></h3>
  <div class="document-author">{d.data.people.length?d.data.people.map(p=><a href={personUrl(p.id)}>{p.name}</a>):d.data.author}</div>
  <p class="document-deck">{d.data.description}</p>
- <p class="document-facts">{d.data.duration&&d.data.duration+' · '}{d.data.chapterCount}章 · {d.data.utteranceCount}発話 {d.data.difficulty&&' · 推定 '+d.data.difficulty}</p>
+ <p class="document-facts">{d.data.duration&&d.data.duration+' · '}{d.data.chapterCount}章 · {d.data.utteranceCount}{d.data.category==='大学入試原典'?'文・段落':'発話'} {d.data.difficulty&&' · 推定 '+d.data.difficulty}</p>
  <div class="tag-row">{docTopics(d).slice(0,featured?6:3).map(t=><a class="topic-tag" href={topicUrl(t.id)}>#{t.name}</a>)}</div>
- <a class="read-link" href={documentUrl(d)}><span class="aw-reading-label">対訳全文を読む<small lang="en" aria-hidden="true">Open the source</small></span><span class="aw-reading-arrow" aria-hidden="true">↗</span></a>
+ <a class="read-link" href={documentUrl(d)}><span class="aw-reading-label">{d.data.provenance?.coverage==='excerpt'?'対訳抜粋を読む':'対訳全文を読む'}<small lang="en" aria-hidden="true">Open the source</small></span><span class="aw-reading-arrow" aria-hidden="true">↗</span></a>
  </div>
 </article>
