@@ -3,8 +3,8 @@
   "clipId": "aw-002-tokyo-2026-addison",
   "episode": 2,
   "title": "【東大英語2026】この英文、読める？｜出題原典で構文攻略",
-  "stage": "reviewed",
-  "updatedAt": "2026-12-08",
+  "stage": "published",
+  "updatedAt": "2026-12-09",
   "ownerAuthorization": {
     "publicReleaseAuthorized": true,
     "scope": "aw-002-tokyo-2026-addison: owner explicitly authorized V13 publication and subsequent 6-second non-learning trim to 179s.",
@@ -47,9 +47,21 @@
   },
   "delivery": {
     "repository": "nomuonji/error-english",
-    "privacy": "not_uploaded",
-    "videoId": null
+    "workflow": "annotated-world-delivery.yml",
+    "privacy": "public",
+    "videoId": "4miLcikfNWU",
+    "channelId": "UCBy9F1fD4SQTyjTK8yfZGhA",
+    "sourceSha": "c704181018892de148fcbd8cd14c086b40ca6049",
+    "approvedMediaSha256": "acdfa9de8d176d574f205272c768f6fc4fc92683b0eff8d3aaae8158dbec9aae",
+    "publishedAt": "2026-12-07T20:03:48.963Z",
+    "receipt": "https://github.com/nomuonji/error-english/actions/runs/47906613491/artifacts/16099510599",
+    "verifiedPublicAt": "2026-12-07T20:03:48.963Z",
+    "watchUrl": "https://www.youtube.com/watch?v=4miLcikfNWU",
+    "receiptCommentUrl": "https://github.com/nomuonji/error-english/issues/31#issuecomment-7494463999",
+    "workflowRunUrl": "https://github.com/nomuonji/error-english/actions/runs/47906613491",
+    "privateUploadRunUrl": "https://github.com/nomuonji/error-english/actions/runs/47906613491",
+    "check": "YouTube privacy public verified in release-reviewed job 146932700834; publication timestamp is verification timestamp. Exact source SHA, media SHA and private checkpoint video ID match."
   },
   "blockers": [],
-  "nextAction": "Merge reviewed production to main; invoke existing /aw-release command once and verify public readback; do not regenerate MP4."
+  "nextAction": "Public release verified; do not re-upload or release again. Compare available 24h/72h/7d YouTube Analytics under videoId 4miLcikfNWU and retain exact media/source receipt."
 }
