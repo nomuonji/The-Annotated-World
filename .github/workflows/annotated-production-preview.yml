@@ -5,8 +5,10 @@ on:
       - 'productions/**/preview.json'
       - 'productions/**/brief.json'
       - '.github/workflows/annotated-production-preview.yml'
+      - 'tools/annotated-short/pinned-preview.py'
 permissions:
   contents: read
+  actions: read
 jobs:
   render:
     runs-on: ubuntu-latest
@@ -32,17 +34,49 @@ jobs:
           assert len(dirs)==1, dirs
           with open(os.environ['GITHUB_ENV'],'a') as f: f.write('PRODUCTION_DIR='+dirs[0]+'\n')
           PY
+      - name: Decide whether an exact rendered artifact is already pinned
+        run: |
+          python tools/annotated-short/test-pinned-preview.py
+          python tools/annotated-short/pinned-preview.py plan "$PRODUCTION_DIR" >>"$GITHUB_ENV"
+      - name: Download and verify pinned artifact (no regeneration)
+        if: env.PINNED_PREVIEW == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python tools/annotated-short/pinned-preview.py download "$PRODUCTION_DIR" --out /tmp/aw-pinned
+      - name: Install existing offline speech auditor
+        if: env.PINNED_PREVIEW == 'true'
+        run: |
+          python -m pip install --disable-pip-version-check faster-whisper soundfile scipy numpy
+          curl --fail --silent --show-error --location 'https://raw.githubusercontent.com/nomuonji/error-english/76ec1fd8db82343ac1aeef242feda282c0d07218/scripts/review-annotated-speech.py' --output /tmp/aw-speech-audit.py
+          test "$(git hash-object /tmp/aw-speech-audit.py)" = '9e410670ae7afd50860794f11efdd9af08e21a28'
+      - name: Audit the pinned clip with the existing speech auditor
+        if: env.PINNED_PREVIEW == 'true'
+        run: |
+          python /tmp/aw-speech-audit.py /tmp/aw-pinned/media --clip "$PINNED_CLIP" --sha256 "$PINNED_MEDIA_SHA"
+      - uses: actions/upload-artifact@v4
+        if: env.PINNED_PREVIEW == 'true'
+        with:
+          name: annotated-pinned-speech-audit
+          path: |
+            annotated-world-speech-audit.json
+            /tmp/aw-pinned/receipt.json
+          retention-days: 14
+          if-no-files-found: error
       - name: Install licensed speech and existing Studio renderer dependencies
+        if: env.PINNED_PREVIEW != 'true'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y espeak-ng libsndfile1 ffmpeg fonts-noto-cjk fonts-dejavu-core
           pip install torch --index-url https://download.pytorch.org/whl/cpu
           pip install 'kokoro==0.9.4' 'misaki[ja]==0.9.4' soundfile pillow pydub
           python -m unidic download
       - name: Pin source and synthesize English and Japanese role voices
+        if: env.PINNED_PREVIEW != 'true'
         run: |
           node scripts/short-studio.mjs check "$PRODUCTION_DIR/brief.json"
           python tools/annotated-short/synthesize-kokoro.py --brief "$PRODUCTION_DIR/brief.json" --out /tmp/aw-preview
       - name: Acquire and verify portrait
+        if: env.PINNED_PREVIEW != 'true'
         run: |
           python - <<'PY'
           import os,json,hashlib,urllib.request,pathlib
@@ -65,11 +99,13 @@ jobs:
           print('Portrait verified:',m['sourcePage'])
           PY
       - name: Render existing Studio v2 and verify MP4
+        if: env.PINNED_PREVIEW != 'true'
         run: |
           python tools/annotated-short/studio.py /tmp/aw-preview/brief.json
           find /tmp/aw-preview/output -name annotated-short.mp4 -exec ffprobe -v error -show_entries format=duration,size -of json {} \;
           find /tmp/aw-preview/output -name annotated-short.mp4 -exec sha256sum {} \;
       - uses: actions/upload-artifact@v4
+        if: env.PINNED_PREVIEW != 'true'
         with:
           name: annotated-production-preview
           path: |

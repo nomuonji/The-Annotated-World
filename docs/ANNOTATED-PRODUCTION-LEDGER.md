@@ -11,3 +11,6 @@ Edge Read Aloud素材は試作のみ。Kokoro-82M（https://huggingface.co/hexgr
 
 ## 教材先行・派生動画（2026-11-24 本人指示）
 サイトコンテンツ制作→既存教材の原文・対訳・内容/語学注釈を参照→クリップ制作→投稿が正規の順序。クリップ担当は既存教材の chapterId/utteranceId/time と原文・前後文脈を確認して使う。合成朗読では原動画/字幕の再取得・原録音の再照合を要求しない。教材の取得・出典照合は上流のサイト制作責務。教材の来歴（未確認を含む）を変更せず引き継ぐ。brief.source.articleReview に basis=site-content、documentBlob、使用章の chapterBlobs（Git blob SHA）、transcriptProvenance、rightsProvenance、note を保存する。引用照合・固定版の検査はStudioで行う。教材更新で版が変われば再読・ピン更新。originalAudioChecked は原録音を実際に使う場合だけ必須。動画自体の引用範囲・素材利用権、合成音声の利用条件、完成映像の審査、投稿承認は従来どおり別。教材に未確認の来歴があっても原典照合済みとは偽らない。既存記事を勝手に原典確認済みに更新しない。
+
+## Pinned preview QA before merge
+A `rendered` private status with `script.renderMatchesBrief`, exact `render.derivedBriefBlob`, source revision and artifact receipt must audit the pinned media, not generate a new candidate. The existing preview workflow validates the source workflow, artifact identity, ZIP/brief/MP4 hashes and runs the existing error-english offline Whisper auditor at an immutable reviewed script revision. No upload to YouTube, no approval, no change to owner-only delivery audit. For creative revisions, reset stage to `pilot_rendered` and `renderMatchesBrief:false` first. The audit reports recognition evidence only. Existing artifact expiry applies.
