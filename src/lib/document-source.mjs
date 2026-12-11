@@ -1,5 +1,6 @@
 import {readdir,readFile} from 'node:fs/promises';
 import {join} from 'node:path';
+import {createHash} from 'node:crypto';
 import {load} from 'cheerio';
 
 export const CONTENT_DIR=join(process.cwd(),'src/content/documents');
@@ -82,6 +83,17 @@ function verifyDirectYoutubeCapture(id,document){
  }
 }
 
+export function verifyWrittenText(id,document,chapters){
+ const proof=document.writtenCapture;
+ if(!proof||proof.kind!=='written-text-v1'||document.provenance.coverage!=='full'||document.provenance.transcript!=='not-applicable'||document.youtubeCapture||sourceYouTubeId(document.provenance.sourceUrl)||document.facts.some(f=>f.label==='元動画')||proof.sourceUrl!==document.provenance.sourceUrl||!text(proof.edition)||!Number.isSafeInteger(proof.segmentCount)||proof.segmentCount<1||!/^[0-9a-f]{40}$/.test(proof.normalizedGitBlob||''))
+  fail(id,'written full text requires non-video source and pinned edition evidence');
+ const passages=chapters.flatMap(c=>c.utterances);
+ if(passages.length!==proof.segmentCount||passages.some(u=>u.time!=='00:00:00'||u.sourceCues||!text(u.english)||!text(u.japanese)||/[<>]/.test(u.english)))
+  fail(id,'written passage count, source type or translations invalid');
+ const body=Buffer.from(passages.map(u=>u.english.replace(/\s+/g,' ').trim()).join(' '),'utf8');
+ const actual=createHash('sha1').update('blob '+body.length+'\0').update(body).digest('hex');
+ if(actual!==proof.normalizedGitBlob)fail(id,'NO OMISSION: written source digest mismatch');
+}
 function verifyDocument(id,document){
  if(!document||typeof document!=='object')fail(id,'document.json is not an object');
  for(const k of ['title','heroMeta','description'])if(!text(document[k]))fail(id,'missing '+k);
@@ -156,14 +168,16 @@ export async function loadStructuredDocuments(){
   if(JSON.stringify(existing)!==JSON.stringify(expected))fail(id,'chapter files and chapterOrder mismatch');
   const seen=new Set();
   const chapters=[];
+  const fullTranscript=document.provenance.coverage==='full'&&!document.writtenCapture;
   for(const anchor of document.chapterOrder){
    if(!chapterId.test(anchor))fail(id,'invalid chapter id '+anchor);
    const chapter=JSON.parse(await readFile(join(base,'chapters',anchor+'.json'),'utf8'));
    if(chapter.id!==anchor)fail(id,'chapter filename and id mismatch: '+anchor);
-   verifyChapter(id,chapter,seen,document.provenance.coverage==='full');
+   verifyChapter(id,chapter,seen,fullTranscript);
    chapters.push(chapter);
   }
-  if(document.provenance.coverage==='full'){
+  if(document.writtenCapture)verifyWrittenText(id,document,chapters);
+  if(fullTranscript){
    const cues=chapters.flatMap(c=>c.utterances.flatMap(u=>u.sourceCues));
    const expected=document.youtubeCapture?.sourceCueCount;
    if(cues.length!==expected||cues.some((cue,i)=>cue.index!==i))

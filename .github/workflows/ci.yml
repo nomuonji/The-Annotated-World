@@ -15,7 +15,7 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
-      - run: node --test scripts/verify-youtube-caption-capture.test.mjs
+      - run: node --test scripts/verify-youtube-caption-capture.test.mjs scripts/verify-written-text.test.mjs
       - run: npm run content:check
       - run: npm run check
       - name: Ensure retired image paths have no runtime references
