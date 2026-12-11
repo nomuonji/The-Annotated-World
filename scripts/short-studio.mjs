@@ -84,6 +84,7 @@ function check(b,dir,media=false,publish=false){
    requireThat(!s.en&&s.cues.every(c=>!c.en),s.id+' editor must not impersonate source');
   }
   const v=s.visual;
+  if(v.pattern==='written-quote')requireThat(doc.provenance?.transcript==='not-applicable'&&b.speaker.audioKind==='synthetic'&&nonempty(v.work)&&nonempty(v.edition),s.id+' written quote requires written source, synthetic reading and edition label');
   if(v.pattern.startsWith('exam-'))requireThat(!!exam,s.id+' exam visual outside exam profile');
   if(v.pattern==='exam-question')requireThat(v.question===exam.question&&s.holdMs>=2500&&s.cues.every(c=>!c.en)&&!s.sourceRef,s.id+' question must be fixed and provide thinking time');
   if(v.pattern==='exam-rubric')requireThat(JSON.stringify(v.items)===JSON.stringify(exam.criteria)&&s.cues.length===exam.criteria.length,s.id+' rubric must cover every criterion');
@@ -92,6 +93,7 @@ function check(b,dir,media=false,publish=false){
   if(v.revealAtCue!=null){
    requireThat(['contrast','timeline','branch','sequence'].includes(v.pattern)&&Array.isArray(v.revealAtCue)&&v.revealAtCue.length===v.items?.length&&v.revealAtCue[0]===0&&v.revealAtCue.every((n,i)=>Number.isInteger(n)&&n>=0&&n<s.cues.length&&(i===0||n>=v.revealAtCue[i-1])),s.id+' invalid cue reveal schedule');
   }
+  if(v.icons!==undefined)requireThat(v.pattern==='sequence'&&Array.isArray(v.icons)&&v.icons.length===3&&v.icons.every(x=>['prune','boundary','judgment'].includes(x)),s.id+' invalid sequence illustrations');
   if(['branch','sequence'].includes(v.pattern))requireThat(Array.isArray(v.items)&&v.items.length===3&&v.items.every(i=>nonempty(i.label)&&nonempty(i.text)),s.id+' three grounded visual items required');
   if(v.pattern==='language'){
    const u=lookup.get(v.termRef?.chapterId+'/'+v.termRef?.utteranceId);

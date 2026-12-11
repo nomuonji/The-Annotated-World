@@ -1,0 +1,385 @@
+{
+  "format": "annotated-short-studio/v2",
+  "title": "知識があるのに判断を誤るのはなぜ？｜フランシス・ベーコン",
+  "speaker": {
+    "name": "Francis Bacon",
+    "sourceName": "Francis Bacon",
+    "voiceId": "kokoro:am_michael",
+    "audioKind": "synthetic",
+    "disclosure": "原文の合成朗読・本人の肉声ではない"
+  },
+  "editor": {
+    "voiceId": "kokoro:jf_alpha"
+  },
+  "source": {
+    "slug": "bacon-of-studies",
+    "url": "https://www.gutenberg.org/files/56463/56463-h/56463-h.htm",
+    "eventContext": "1625年版 Essays, L. Of Studies。紙媒体、発話時刻なし。教材PR69の固定版、未公開。",
+    "originalAudioChecked": false,
+    "rightsReviewed": false,
+    "articleReview": {
+      "basis": "site-content",
+      "documentBlob": "bc151335960707b76e0657954fd902c43303d7a4",
+      "chapterBlobs": {
+        "ch1": "f2dd19a7ded24d9a5b5957bae0127d6f77781ee8"
+      },
+      "transcriptProvenance": "not-applicable",
+      "rightsProvenance": "public-domain",
+      "note": "教材PR69 head 7cfa00ba556d438cde497963fa4b1347bf87fc72 の全11区分を確認。使用章ch1の引用・文脈を固定。原著は著作権満了、和訳独自・第三者未校閲、合成朗読のみ。紙資料の時刻00:00:00は内部互換値。"
+    }
+  },
+  "editorial": {
+    "target": "知的原典を英語で学びたい日本語話者。学問と実践の関係を考える。",
+    "payoff": "学問は生来の資質を整えるが、一般的な学問の指針は経験により適用範囲を限定される。知識を持つことと使い方を知ることを区別する。",
+    "articleUrl": "https://the-annotated-world.pages.dev/read/bacon-of-studies/#ch1",
+    "scriptReview": {
+      "selection": "ch1-line-3と4の全文を中心に学問と経験の相互関係を扱う。対話版の要約論と重複しない。",
+      "rejectedAngles": [
+        {
+          "angle": "読書の要約は悪い",
+          "reason": "ch2の対話試作と重複し、著者の条件付き承認を落とす危険がある。"
+        },
+        {
+          "angle": "学問は実務より優れる",
+          "reason": "ch1-line-1だけでは経験による制約という留保が欠ける。"
+        }
+      ],
+      "contextRisk": "natureは自然界一般でなく生来の資質。学問を否定するのでなく、その活用には観察から得た知恵が必要だという論旨。経験だけで正しいと断言しない。",
+      "hooks": [
+        {
+          "id": "paradox",
+          "promiseCheck": "本文line3を全文提示して磨く主体の逆転を回収。",
+          "tradeoff": "指示語Theyが冒頭に残るため和訳と直後の出典で学問と明示する。"
+        },
+        {
+          "id": "definition",
+          "promiseCheck": "本文line4で学問の使い方の違いを回収。",
+          "tradeoff": "賢明・単純という評価語は歴史的な著者の表現。視聴者を侮辱するラベルにしない。"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "application",
+          "addedKnowledge": "経験が学問の一般的な指針の適用範囲を制約する関係を三段階に可視化。",
+          "basis": "ch1-line-3 pruning / bounded in by experience",
+          "limitations": "現代の認知科学的な因果実証ではない。"
+        },
+        {
+          "id": "closing",
+          "addedKnowledge": "知識の所有と使用の知恵を区別し、現実との照合という実践につなぐ。",
+          "basis": "ch1-line-3,4",
+          "limitations": "編者のまとめ。原典の逐語訳ではない。"
+        }
+      ],
+      "unresolved": [
+        "人間の編集審査・音声聴取・和訳校閲・本番媒体の権利審査未実施。",
+        "教材PR69未マージ。動画公開承認なし。"
+      ]
+    }
+  },
+  "music": {
+    "motif": "reflection",
+    "rightsReviewed": true
+  },
+  "publication": {
+    "approved": false
+  },
+  "selectedHook": "paradox",
+  "hooks": [
+    {
+      "id": "paradox",
+      "role": "QUOTE",
+      "voiceId": "kokoro:am_michael",
+      "sourceRef": {
+        "chapterId": "ch1",
+        "utteranceId": "ch1-line-3",
+        "time": "00:00:00"
+      },
+      "en": "They perfect nature, and are perfected by experience;",
+      "ja": "学問は生来の資質を磨き、学問自体は経験によって磨かれる。",
+      "visual": {
+        "pattern": "written-quote",
+        "work": "Of Studies",
+        "edition": "1625年版・原典朗読"
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "en": "They perfect nature,",
+          "ja": "学問は生来の資質を磨き、",
+          "hiEN": "perfect nature",
+          "hiJA": "資質を磨き",
+          "audio": "audio/paradox-00.wav"
+        },
+        {
+          "en": "and are perfected by experience;",
+          "ja": "学問自体は経験によって磨かれる。",
+          "hiEN": "by experience",
+          "hiJA": "経験によって",
+          "audio": "audio/paradox-01.wav"
+        }
+      ],
+      "mechanism": "paradox",
+      "promise": "学問が人を磨く一方、学問自体も経験により磨かれるという逆転"
+    },
+    {
+      "id": "definition",
+      "role": "QUOTE",
+      "voiceId": "kokoro:am_michael",
+      "sourceRef": {
+        "chapterId": "ch1",
+        "utteranceId": "ch1-line-4",
+        "time": "00:00:00"
+      },
+      "en": "Crafty men contemn studies, simple men admire them, and wise men use them;",
+      "ja": "狡猾な人は学問を軽蔑し、単純な人は学問に感嘆し、賢明な人は学問を活用する。",
+      "visual": {
+        "pattern": "written-quote",
+        "work": "Of Studies",
+        "edition": "1625年版・原典朗読"
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "en": "Crafty men contemn studies,",
+          "ja": "狡猾な人は学問を軽蔑し、",
+          "audio": "audio/definition-00.wav"
+        },
+        {
+          "en": "simple men admire them,",
+          "ja": "単純な人は学問に感嘆し、",
+          "audio": "audio/definition-01.wav"
+        },
+        {
+          "en": "and wise men use them;",
+          "ja": "賢明な人は学問を活用する。",
+          "hiEN": "use them",
+          "hiJA": "活用する",
+          "audio": "audio/definition-02.wav"
+        }
+      ],
+      "mechanism": "definition",
+      "promise": "学ぶことと学問を使う知恵の違い"
+    }
+  ],
+  "body": [
+    {
+      "id": "context",
+      "role": "CONTEXT",
+      "voiceId": "kokoro:jf_alpha",
+      "ja": "十七世紀の思想家、フランシス・ベーコン。随筆「学問について」の一節です。",
+      "evidence": "Francis Bacon, Of Studies, 1625 edition; pinned site chapter ch1.",
+      "visual": {
+        "pattern": "title",
+        "headline": "Of Studies",
+        "kicker": "FRANCIS BACON",
+        "detail": "1625年版・古典随筆"
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "ja": "十七世紀の思想家、フランシス・ベーコン。",
+          "audio": "audio/context-00.wav"
+        },
+        {
+          "ja": "随筆「学問について」の一節です。",
+          "audio": "audio/context-01.wav"
+        }
+      ]
+    },
+    {
+      "id": "reciprocal",
+      "role": "QUOTE",
+      "voiceId": "kokoro:am_michael",
+      "sourceRef": {
+        "chapterId": "ch1",
+        "utteranceId": "ch1-line-3",
+        "time": "00:00:00"
+      },
+      "en": "They perfect nature, and are perfected by experience; for natural abilities are like natural plants, that need pruning by study; and studies themselves do give forth directions too much at large, except they be bounded in by experience.",
+      "ja": "学問は資質を磨き、経験によって学問も磨かれる。生来の能力は自然の植物に似ていて、学問による剪定が必要なのだ。学問そのものの指針は大まかすぎる。経験によって範囲を限定されない限りは。",
+      "visual": {
+        "pattern": "written-quote",
+        "work": "Of Studies",
+        "edition": "1625年版・原典朗読"
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "en": "They perfect nature, and are perfected by experience;",
+          "ja": "学問は資質を磨き、経験によって学問も磨かれる。",
+          "audio": "audio/reciprocal-00.wav"
+        },
+        {
+          "en": "for natural abilities are like natural plants,",
+          "ja": "生来の能力は自然の植物に似ていて、",
+          "audio": "audio/reciprocal-01.wav"
+        },
+        {
+          "en": "that need pruning by study;",
+          "ja": "学問による剪定が必要なのだ。",
+          "hiEN": "pruning by study",
+          "hiJA": "学問による剪定",
+          "audio": "audio/reciprocal-02.wav"
+        },
+        {
+          "en": "and studies themselves do give forth directions too much at large,",
+          "ja": "学問そのものの指針は大まかすぎる。",
+          "audio": "audio/reciprocal-03.wav"
+        },
+        {
+          "en": "except they be bounded in by experience.",
+          "ja": "経験によって範囲を限定されない限りは。",
+          "hiEN": "bounded in",
+          "hiJA": "範囲を限定",
+          "audio": "audio/reciprocal-04.wav"
+        }
+      ]
+    },
+    {
+      "id": "application",
+      "role": "ANNOTATION",
+      "voiceId": "kokoro:jf_alpha",
+      "ja": "学問は資質を整えます。しかし、一般的な理論にも適用できる範囲があります。その境界を知るために経験が必要なのです。",
+      "evidence": "Francis Bacon, Of Studies, 1625 edition; pinned site chapter ch1.",
+      "visual": {
+        "pattern": "sequence",
+        "items": [
+          {
+            "label": "生来の能力",
+            "text": "学問で整える"
+          },
+          {
+            "label": "一般的な理論",
+            "text": "経験で確かめる"
+          },
+          {
+            "label": "実際の判断",
+            "text": "適用範囲を知る"
+          }
+        ],
+        "revealAtCue": [
+          0,
+          1,
+          2
+        ],
+        "icons": [
+          "prune",
+          "boundary",
+          "judgment"
+        ]
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "ja": "学問は資質を整えます。",
+          "audio": "audio/application-00.wav"
+        },
+        {
+          "ja": "しかし、一般的な理論にも適用できる範囲があります。",
+          "audio": "audio/application-01.wav"
+        },
+        {
+          "ja": "その境界を知るために経験が必要なのです。",
+          "audio": "audio/application-02.wav"
+        }
+      ],
+      "holdMs": 700
+    },
+    {
+      "id": "wisdom",
+      "role": "QUOTE",
+      "voiceId": "kokoro:am_michael",
+      "sourceRef": {
+        "chapterId": "ch1",
+        "utteranceId": "ch1-line-4",
+        "time": "00:00:00"
+      },
+      "en": "Crafty men contemn studies, simple men admire them, and wise men use them; for they teach not their own use; but that is a wisdom without them and above them, won by observation.",
+      "ja": "狡猾な人は学問を軽蔑し、単純な人は学問に感嘆し、賢明な人は学問を活用する。学問は自らの用い方を教えないからだ。それは学問の外にあり、その上に位置する知恵であり、観察によって得られるものなのだ。",
+      "visual": {
+        "pattern": "written-quote",
+        "work": "Of Studies",
+        "edition": "1625年版・原典朗読"
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "en": "Crafty men contemn studies,",
+          "ja": "狡猾な人は学問を軽蔑し、",
+          "audio": "audio/wisdom-00.wav"
+        },
+        {
+          "en": "simple men admire them,",
+          "ja": "単純な人は学問に感嘆し、",
+          "audio": "audio/wisdom-01.wav"
+        },
+        {
+          "en": "and wise men use them;",
+          "ja": "賢明な人は学問を活用する。",
+          "audio": "audio/wisdom-02.wav"
+        },
+        {
+          "en": "for they teach not their own use;",
+          "ja": "学問は自らの用い方を教えないからだ。",
+          "audio": "audio/wisdom-03.wav"
+        },
+        {
+          "en": "but that is a wisdom without them and above them,",
+          "ja": "それは学問の外にあり、その上に位置する知恵であり、",
+          "audio": "audio/wisdom-04.wav"
+        },
+        {
+          "en": "won by observation.",
+          "ja": "観察によって得られるものなのだ。",
+          "hiEN": "won by observation",
+          "hiJA": "観察によって得られる",
+          "audio": "audio/wisdom-05.wav"
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "role": "ANNOTATION",
+      "voiceId": "kokoro:jf_alpha",
+      "ja": "知識を持つことと、その使いどころを知ることは違います。学ぶだけでなく、現実に照らして学び直す。",
+      "evidence": "Francis Bacon, Of Studies, 1625 edition; pinned site chapter ch1.",
+      "visual": {
+        "pattern": "closing",
+        "headline": "学問を、経験で磨く。"
+      },
+      "timing": {
+        "mode": "cue-audio"
+      },
+      "cues": [
+        {
+          "ja": "知識を持つことと、その使いどころを知ることは違います。",
+          "audio": "audio/closing-00.wav"
+        },
+        {
+          "ja": "学ぶだけでなく、現実に照らして学び直す。",
+          "audio": "audio/closing-01.wav"
+        }
+      ],
+      "holdMs": 1800,
+      "effect": "resolution"
+    }
+  ],
+  "deliveryReview": {
+    "approved": false,
+    "reviewer": null,
+    "evidence": null
+  }
+}

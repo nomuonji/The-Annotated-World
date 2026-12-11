@@ -45,6 +45,25 @@ def block(d,s,x,y,w,face,size,minimum,col,hi='',accent=GOLD,jp=False,maxrows=2,l
                 if a<b: d.text((x+d.textlength(row[:a],font=f),y),row[a:b],font=f,fill=c)
         y+=round(sz*lead);off+=len(row)+len(sep)
     return y
+def sequence_icon(d,kind,x,y):
+    # Original simple line illustrations: growth, limits, application.
+    if kind=='prune':
+        d.line((x+42,y+84,x+42,y+15),fill=TEAL,width=4)
+        for dx,dy in [(-25,24),(25,31),(-27,49),(25,55)]:
+            d.line((x+42,y+dy+15,x+42+dx,y+dy),fill=TEAL,width=3)
+            d.ellipse((x+42+dx-8,y+dy-6,x+42+dx+8,y+dy+6),outline=TEAL,width=2)
+        d.line((x+55,y+14,x+79,y+39),fill='#A77A34',width=4)
+        d.line((x+79,y+14,x+55,y+39),fill='#A77A34',width=4)
+        d.line((x+14,y+86,x+70,y+86),fill=TEAL,width=3)
+    elif kind=='boundary':
+        d.polygon([(x+8,y+12),(x+77,y+12),(x+56,y+46),(x+56,y+79),(x+29,y+79),(x+29,y+46)],outline=TEAL,width=3)
+        for z in (23,43,63):
+            d.line((x+z,y+17,x+42,y+42),fill='#A77A34',width=2)
+        d.line((x+42,y+44,x+42,y+72),fill=TEAL,width=3)
+    elif kind=='judgment':
+        d.rounded_rectangle((x+10,y+13,x+74,y+82),radius=7,outline=TEAL,width=3)
+        for z in (26,40):d.line((x+22,y+z,x+62,y+z),fill=TEAL,width=2)
+        d.line((x+23,y+61,x+34,y+71,x+59,y+49),fill='#A77A34',width=5)
 def rule(d,y,c): d.line((48,y,620,y),fill=c,width=2)
 def audio(path):
     a=AudioSegment.from_file(path).set_frame_rate(SR).set_channels(2).set_sample_width(2)
@@ -165,6 +184,20 @@ class Visual:
                     block(d,item['text'],64,y+50,540,'j',30,22,INK,jp=True,maxrows=2)
                 block(d,c['ja'],48,800,570,'jb',34,25,INK,jp=True,maxrows=4,lead=1.4)
             return im
+        if self.v['pattern']=='written-quote':
+            im=Image.new('RGBA',(W,H),BG);d=ImageDraw.Draw(im)
+            text(d,48,29,'THE ANNOTATED WORLD','b',18,GOLD)
+            block(d,self.b['speaker']['name'].upper(),48,66,570,'b',31,23,PAPER,maxrows=1)
+            block(d,self.v['work'],48,116,570,'s',33,23,PAPER,maxrows=1)
+            block(d,self.v['edition'],48,166,570,'j',22,17,GRAY,jp=True,maxrows=1)
+            rule(d,208,GOLD)
+            text(d,48,244,'原典引用','jb',24,GOLD)
+            y=block(d,c['en'],48,326,570,'s',61,38,PAPER,c.get('hiEN',''),GOLD,maxrows=4,lead=1.3)
+            rule(d,max(690,y+32),'#536066')
+            y=block(d,c['ja'],48,max(733,y+65),570,'j',39,28,PAPER,c.get('hiJA',''),GOLD,jp=True,maxrows=4,lead=1.38)
+            if y>1040:raise ValueError('written quote outside safe area')
+            block(d,'原典の合成朗読・本人の肉声ではない',48,1055,570,'j',17,13,GRAY,jp=True,maxrows=1)
+            return im
         if q:
             d.rectangle((0,0,W,132),fill=BG);d.rectangle((0,642,W,H),fill=BG);d.rectangle((0,609,W,642),fill=(18,28,34,225))
             text(d,48,29,'THE ANNOTATED WORLD','b',18,GOLD)
@@ -191,6 +224,7 @@ class Visual:
                     text(d,48,953,str(max(1,math.ceil(remaining)))+' 秒','jb',42,PAPER)
                 else:text(d,48,900,'一時停止して解いてみる','jb',29,GOLD)
             return base
+        if pattern=='written-quote':return fg.convert('RGB')
         if q:
             base=Image.new('RGB',(W,H),BG);base.paste(self.picture(progress,(720,510)),(0,132));base.paste(fg,(0,0),fg)
             if self.portrait:
@@ -204,10 +238,10 @@ class Visual:
             if sec>=c['speechEnd']:
                 base=Image.new('RGB',(W,H),BG);d=ImageDraw.Draw(base)
                 d.line((295,390,425,390),fill=GOLD,width=3)
-                block(d,v['headline'],64,470,550,'js',64,34,PAPER,jp=True,maxrows=3,lead=1.4)
+                block(d,v['headline'],64,470,550,'js',64,34,PAPER,jp=True,maxrows=1 if len(v['headline'])<=12 else 3,lead=1.4)
                 text(d,64,990,'THE ANNOTATED WORLD','b',20,GOLD)
             else:
-                block(d,v['headline'],48,300,570,'js',65,34,INK,jp=True,maxrows=3,lead=1.4)
+                block(d,v['headline'],48,300,570,'js',65,34,INK,jp=True,maxrows=1 if len(v['headline'])<=12 else 3,lead=1.4)
         elif pattern=='language':
             block(d,v['term'],48,220,570,'b',72,35,TEAL,maxrows=2)
             rule(d,390,TEAL)
@@ -222,8 +256,12 @@ class Visual:
                 if i and pattern=='sequence':d.line((72,y-24,72,y-5),fill=TEAL,width=3)
                 if i and pattern=='branch':d.line((330,320,x+w//2,380),fill=TEAL,width=3)
                 d.rounded_rectangle((x,y,x+w,y+128),radius=10,outline=TEAL,width=2)
-                block(d,items[i]['label'],x+14,y+9,w-28,'j',22,16,TEAL,jp=True,maxrows=1)
-                block(d,items[i]['text'],x+14,y+43,w-28,'jb',37,24,INK,jp=True,maxrows=2)
+                left=14
+                if v.get('icons'):
+                    sequence_icon(d,v['icons'][i],x+16,y+18);left=118
+                    d.line((x+102,y+20,x+102,y+108),fill='#CBC9BC',width=2)
+                block(d,items[i]['label'],x+left,y+9,w-left-14,'j',22,16,TEAL,jp=True,maxrows=1)
+                block(d,items[i]['text'],x+left,y+43,w-left-14,'jb',37,24,INK,jp=True,maxrows=2)
         elif pattern in ('title','concept'):
             block(d,v.get('kicker','CONTEXT'),48,200,570,'b',40,22,TEAL,maxrows=1)
             jp=any(ord(ch)>255 for ch in v['headline'])
