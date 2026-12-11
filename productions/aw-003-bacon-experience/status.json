@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "clipId": "aw-003-bacon-experience",
+  "episode": 3,
+  "title": "知識があるのに判断を誤るのはなぜ？｜フランシス・ベーコン",
+  "stage": "script_ready",
+  "updatedAt": "2026-12-12",
+  "script": {
+    "path": "brief.json",
+    "revision": 1,
+    "kind": "production-revision",
+    "status": "source-pinned-preview-pending",
+    "renderMatchesBrief": false
+  },
+  "gates": {
+    "sourceText": "pinned_pending_editorial_review",
+    "sourceRights": "pending",
+    "ttsTerms": "pending",
+    "editorial": "pending",
+    "media": "pending",
+    "ownerIntent": "not_authorized"
+  },
+  "delivery": {
+    "repository": "nomuonji/error-english",
+    "privacy": "not_uploaded",
+    "videoId": null
+  },
+  "blockers": [
+    "Source article PR69 not merged",
+    "Independent editorial, voice and media review pending",
+    "Episode-specific publication not authorized"
+  ],
+  "nextAction": "Generate private Studio preview, inspect actual MP4/audio/subtitles and compare hooks. No upload or release."
+}

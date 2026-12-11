@@ -112,6 +112,12 @@
         "ANNOTATION"
       ],
       "description": "解答条件を段階的に開示。大学公式採点基準とは区別。"
+    },
+    "written-quote": {
+      "roles": [
+        "QUOTE"
+      ],
+      "description": "紙の原典を英日意味句の組版で提示。写真・架空時刻・入試ラベル不要。"
     }
   },
   "hooks": {

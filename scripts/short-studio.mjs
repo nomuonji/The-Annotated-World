@@ -84,6 +84,7 @@ function check(b,dir,media=false,publish=false){
    requireThat(!s.en&&s.cues.every(c=>!c.en),s.id+' editor must not impersonate source');
   }
   const v=s.visual;
+  if(v.pattern==='written-quote')requireThat(doc.provenance?.transcript==='not-applicable'&&b.speaker.audioKind==='synthetic'&&nonempty(v.work)&&nonempty(v.edition),s.id+' written quote requires written source, synthetic reading and edition label');
   if(v.pattern.startsWith('exam-'))requireThat(!!exam,s.id+' exam visual outside exam profile');
   if(v.pattern==='exam-question')requireThat(v.question===exam.question&&s.holdMs>=2500&&s.cues.every(c=>!c.en)&&!s.sourceRef,s.id+' question must be fixed and provide thinking time');
   if(v.pattern==='exam-rubric')requireThat(JSON.stringify(v.items)===JSON.stringify(exam.criteria)&&s.cues.length===exam.criteria.length,s.id+' rubric must cover every criterion');

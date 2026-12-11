@@ -165,6 +165,20 @@ class Visual:
                     block(d,item['text'],64,y+50,540,'j',30,22,INK,jp=True,maxrows=2)
                 block(d,c['ja'],48,800,570,'jb',34,25,INK,jp=True,maxrows=4,lead=1.4)
             return im
+        if self.v['pattern']=='written-quote':
+            im=Image.new('RGBA',(W,H),BG);d=ImageDraw.Draw(im)
+            text(d,48,29,'THE ANNOTATED WORLD','b',18,GOLD)
+            block(d,self.b['speaker']['name'].upper(),48,66,570,'b',31,23,PAPER,maxrows=1)
+            block(d,self.v['work'],48,116,570,'s',33,23,PAPER,maxrows=1)
+            block(d,self.v['edition'],48,166,570,'j',22,17,GRAY,jp=True,maxrows=1)
+            rule(d,208,GOLD)
+            text(d,48,244,'原典引用','jb',24,GOLD)
+            y=block(d,c['en'],48,326,570,'s',61,38,PAPER,c.get('hiEN',''),GOLD,maxrows=4,lead=1.3)
+            rule(d,max(690,y+32),'#536066')
+            y=block(d,c['ja'],48,max(733,y+65),570,'j',39,28,PAPER,c.get('hiJA',''),GOLD,jp=True,maxrows=4,lead=1.38)
+            if y>1040:raise ValueError('written quote outside safe area')
+            block(d,'原典の合成朗読・本人の肉声ではない',48,1055,570,'j',17,13,GRAY,jp=True,maxrows=1)
+            return im
         if q:
             d.rectangle((0,0,W,132),fill=BG);d.rectangle((0,642,W,H),fill=BG);d.rectangle((0,609,W,642),fill=(18,28,34,225))
             text(d,48,29,'THE ANNOTATED WORLD','b',18,GOLD)
@@ -191,6 +205,7 @@ class Visual:
                     text(d,48,953,str(max(1,math.ceil(remaining)))+' 秒','jb',42,PAPER)
                 else:text(d,48,900,'一時停止して解いてみる','jb',29,GOLD)
             return base
+        if pattern=='written-quote':return fg.convert('RGB')
         if q:
             base=Image.new('RGB',(W,H),BG);base.paste(self.picture(progress,(720,510)),(0,132));base.paste(fg,(0,0),fg)
             if self.portrait:
