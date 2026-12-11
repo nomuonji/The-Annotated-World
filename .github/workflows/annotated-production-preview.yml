@@ -4,6 +4,7 @@ on:
     paths:
       - 'productions/**/preview.json'
       - 'productions/**/brief.json'
+      - 'tools/annotated-short/dialogue-preview.py'
       - '.github/workflows/annotated-production-preview.yml'
 permissions:
   contents: read
@@ -29,8 +30,14 @@ jobs:
           import os, pathlib, subprocess
           files=subprocess.check_output(['git','diff','--name-only',os.environ['BASE'],'HEAD'],text=True).splitlines()
           dirs=sorted({str(pathlib.Path(f).parent) for f in files if f.startswith('productions/') and f.endswith(('/preview.json','/brief.json')) and pathlib.Path(f).with_name('preview.json').is_file()})
+          if not dirs and 'tools/annotated-short/dialogue-preview.py' in files:
+              # Explicit, stable regression fixture, not arbitrary newest production.
+              dirs=['productions/dialogue-pilot-addison']
           assert len(dirs)==1, dirs
-          with open(os.environ['GITHUB_ENV'],'a') as f: f.write('PRODUCTION_DIR='+dirs[0]+'\n')
+          m=__import__('json').loads((pathlib.Path(dirs[0])/'preview.json').read_text())
+          with open(os.environ['GITHUB_ENV'],'a') as f:
+              f.write('PRODUCTION_DIR='+dirs[0]+'\n')
+              f.write('PREVIEW_FORMAT='+('dialogue' if m.get('format')=='dialogue-preview-v1' else 'studio')+'\n')
           PY
       - name: Install licensed speech and existing Studio renderer dependencies
         run: |
@@ -38,11 +45,18 @@ jobs:
           pip install torch --index-url https://download.pytorch.org/whl/cpu
           pip install 'kokoro==0.9.4' 'misaki[ja]==0.9.4' soundfile pillow pydub
           python -m unidic download
+      - name: Render private two-host dialogue with existing Kokoro model
+        if: env.PREVIEW_FORMAT == 'dialogue'
+        run: |
+          python tools/annotated-short/dialogue-preview.py "$PRODUCTION_DIR/preview.json" --out /tmp/aw-preview --validate-only
+          python tools/annotated-short/dialogue-preview.py "$PRODUCTION_DIR/preview.json" --out /tmp/aw-preview
       - name: Pin source and synthesize English and Japanese role voices
+        if: env.PREVIEW_FORMAT == 'studio'
         run: |
           node scripts/short-studio.mjs check "$PRODUCTION_DIR/brief.json"
           python tools/annotated-short/synthesize-kokoro.py --brief "$PRODUCTION_DIR/brief.json" --out /tmp/aw-preview
       - name: Acquire and verify portrait
+        if: env.PREVIEW_FORMAT == 'studio'
         run: |
           python - <<'PY'
           import os,json,hashlib,urllib.request,pathlib
@@ -65,6 +79,7 @@ jobs:
           print('Portrait verified:',m['sourcePage'])
           PY
       - name: Render existing Studio v2 and verify MP4
+        if: env.PREVIEW_FORMAT == 'studio'
         run: |
           python tools/annotated-short/studio.py /tmp/aw-preview/brief.json
           find /tmp/aw-preview/output -name annotated-short.mp4 -exec ffprobe -v error -show_entries format=duration,size -of json {} \;
@@ -76,5 +91,10 @@ jobs:
             /tmp/aw-preview/output/
             /tmp/aw-preview/brief.json
             /tmp/aw-preview/voice-report.json
+            /tmp/aw-preview/dialogue.mp4
+            /tmp/aw-preview/dialogue.srt
+            /tmp/aw-preview/dialogue.wav
+            /tmp/aw-preview/contact-sheet.png
+            /tmp/aw-preview/audio/
           retention-days: 14
           if-no-files-found: error
