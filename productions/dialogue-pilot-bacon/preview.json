@@ -201,5 +201,12 @@
         "detailJa": "議論する本は論証まで読む"
       }
     }
-  ]
+  ],
+  "pinnedSpeechAudit": {
+    "sourceRevision": "e36fe80372b67e04cdaa34c5c6d86947176fa6db",
+    "runId": 48882408577,
+    "artifactId": 16572133892,
+    "zipSha256": "d1c8edd63eb6b9f917fdf6e71c03b7225b5ea4eae40f88a6acb6c7159f84ee3a",
+    "mp4Sha256": "a98c5df26c47215d1eb9c63e9c61030542320454c4b6b105d5754950f82b3a17"
+  }
 }
