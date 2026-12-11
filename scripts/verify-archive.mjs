@@ -54,7 +54,7 @@ for(const {id,document,chapters,bodyHtml} of sources){
  }
  const expected=chapters.flatMap(c=>c.utterances.map(u=>u.id));
  assert.deepEqual(page('.utterance').toArray().map(e=>page(e).attr('id')),expected,id+': fixed IDs changed');
- if(document.provenance.coverage!=='full'){
+ if(document.provenance.coverage!=='full'||document.writtenCapture){
   assert.equal(page('.utterance .in-situ-annotation').length>=expected.length,true,id+': not every annotated utterance has a note');
   assert.equal(page('.note.annotation-converted').length,expected.length,id+': visible duplicate note panel');
  }else{

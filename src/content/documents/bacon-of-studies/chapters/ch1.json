@@ -1,0 +1,149 @@
+{
+  "id": "ch1",
+  "title": "1. 学問の用途と限界",
+  "timeRange": "原典（1625年版）",
+  "summary": "学識は経験により適切に使われる。学問の目的と過剰、観察による判断を区別する。",
+  "genres": [
+    "philosophy"
+  ],
+  "topics": [
+    {
+      "id": "study-and-judgment",
+      "name": "学問と判断力"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch1-line-1",
+      "speaker": {
+        "name": "Francis Bacon",
+        "className": "speaker-author"
+      },
+      "time": "00:00:00",
+      "english": "Studies serve for delight, for ornament, and for ability. Their chief use for delight, is in privateness and retiring; for ornament, is in discourse; and for ability, is in the judgment and disposition of business; for expert men can execute, and perhaps judge of particulars one by one; but the general counsels, and the plots and marshalling of affairs, come best from those that are learned.",
+      "japanese": "学問は楽しみのため、言葉を飾るため、そして能力を養うために役立つ。楽しみとしては独りで静かに過ごすとき、飾りとしては会話において、能力としては物事の判断と処理において、主に役立つ。実務に熟達した人々は実行し、個々の案件を一つずつ判断することもできるだろう。しかし、全体的な方策を立て、事柄を計画し組織立てることは、学識ある人々が最もよくなし得る。",
+      "annotations": [
+        {
+          "id": "ch1-line-1-note-1",
+          "phrase": "for delight, for ornament, and for ability",
+          "kind": "language",
+          "explanation": "for を反復して学問の三つの用途を並べる。ornament はここでは会話を洗練させる働き。"
+        },
+        {
+          "id": "ch1-line-1-note-2",
+          "phrase": "in the judgment and disposition of business",
+          "kind": "language",
+          "explanation": "disposition は性格ではなく、事務・案件を処理し配置すること。"
+        },
+        {
+          "id": "ch1-line-1-note-3",
+          "phrase": "the plots and marshalling of affairs",
+          "kind": "language",
+          "explanation": "plots は計画、marshalling は順序立てて組織すること。"
+        },
+        {
+          "id": "ch1-line-1-note-4",
+          "phrase": "expert men",
+          "kind": "context",
+          "explanation": "個別実務に通じた人を指す。実務と学識の関係を論じる対比であり、現代の専門職を一般的に否定する記述ではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-2",
+      "speaker": {
+        "name": "Francis Bacon",
+        "className": "speaker-author"
+      },
+      "time": "00:00:00",
+      "english": "To spend too much time in studies, is sloth; to use them too much for ornament, is affectation; to make judgment wholly by their rules, is the humor of a scholar.",
+      "japanese": "学問にあまりに多くの時間を費やすのは怠惰であり、会話を飾るために使いすぎるのは気取りであり、学問の規則だけで判断するのは学者の偏った気質である。",
+      "annotations": [
+        {
+          "id": "ch1-line-2-note-1",
+          "phrase": "To spend too much time in studies",
+          "kind": "language",
+          "explanation": "to 不定詞句が主語。三つの不定詞主語を並べ、用途の過剰を批判する。"
+        },
+        {
+          "id": "ch1-line-2-note-2",
+          "phrase": "affectation",
+          "kind": "language",
+          "explanation": "自然でない気取り、見せかけ。"
+        },
+        {
+          "id": "ch1-line-2-note-3",
+          "phrase": "the humor of a scholar",
+          "kind": "language",
+          "explanation": "humor はここではユーモアではなく、習性・気質。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-3",
+      "speaker": {
+        "name": "Francis Bacon",
+        "className": "speaker-author"
+      },
+      "time": "00:00:00",
+      "english": "They perfect nature, and are perfected by experience; for natural abilities are like natural plants, that need pruning by study; and studies themselves do give forth directions too much at large, except they be bounded in by experience.",
+      "japanese": "学問は生まれつきの資質を完成へ導き、学問自体は経験によって完成へ導かれる。生まれつきの能力は、学問によって剪定を必要とする自然の植物のようなものである。そして学問そのものが示す指針は、経験によって範囲を限定されない限り、あまりにも大まかである。",
+      "annotations": [
+        {
+          "id": "ch1-line-3-note-1",
+          "phrase": "They perfect nature, and are perfected by experience",
+          "kind": "language",
+          "explanation": "They は studies。能動態 perfect と受動態 are perfected の対照が、資質→学問→経験の関係を表す。"
+        },
+        {
+          "id": "ch1-line-3-note-2",
+          "phrase": "that need pruning by study",
+          "kind": "context",
+          "explanation": "植物の剪定は、生来の能力を学問で整える比喩。"
+        },
+        {
+          "id": "ch1-line-3-note-3",
+          "phrase": "too much at large",
+          "kind": "language",
+          "explanation": "範囲が広すぎる、一般的すぎる。"
+        },
+        {
+          "id": "ch1-line-3-note-4",
+          "phrase": "except they be bounded in by experience",
+          "kind": "language",
+          "explanation": "except は unless に近く、be は古い接続法。経験が理論の適用範囲を制約する。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-4",
+      "speaker": {
+        "name": "Francis Bacon",
+        "className": "speaker-author"
+      },
+      "time": "00:00:00",
+      "english": "Crafty men contemn studies, simple men admire them, and wise men use them; for they teach not their own use; but that is a wisdom without them and above them, won by observation.",
+      "japanese": "狡猾な人は学問を軽蔑し、単純な人は学問に感嘆し、賢明な人は学問を活用する。学問は自らの用い方を教えるものではないからである。その用い方は学問の外にあり、その上に位置する、観察によって得られる知恵なのだ。",
+      "annotations": [
+        {
+          "id": "ch1-line-4-note-1",
+          "phrase": "contemn",
+          "kind": "language",
+          "explanation": "軽蔑する。condemn（非難する）とは別語。"
+        },
+        {
+          "id": "ch1-line-4-note-2",
+          "phrase": "they teach not their own use",
+          "kind": "language",
+          "explanation": "they は studies。学問を学んだこと自体と、適切に使う判断力を区別する。"
+        },
+        {
+          "id": "ch1-line-4-note-3",
+          "phrase": "won by observation",
+          "kind": "language",
+          "explanation": "wisdom を修飾する過去分詞句。観察によって獲得された、の意。"
+        }
+      ]
+    }
+  ]
+}

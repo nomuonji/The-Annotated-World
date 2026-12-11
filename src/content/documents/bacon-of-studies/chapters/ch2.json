@@ -1,0 +1,149 @@
+{
+  "id": "ch2",
+  "title": "2. 読書の方法と知的能力",
+  "timeRange": "原典（1625年版）",
+  "summary": "反論や盲信のために読まず吟味する。読書の深さを選び、対話と執筆の能力を区別する。",
+  "genres": [
+    "philosophy"
+  ],
+  "topics": [
+    {
+      "id": "study-and-judgment",
+      "name": "学問と判断力"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch2-line-1",
+      "speaker": {
+        "name": "Francis Bacon",
+        "className": "speaker-author"
+      },
+      "time": "00:00:00",
+      "english": "Read not to contradict and confute, nor to believe and take for granted, nor to find talk and discourse, but to weigh and consider.",
+      "japanese": "反対して論駁するためでも、信じて当然のこととみなすためでも、会話の話題を探すためでもなく、よく吟味して考察するために読め。",
+      "annotations": [
+        {
+          "id": "ch2-line-1-note-1",
+          "phrase": "confute",
+          "kind": "language",
+          "explanation": "論証によって相手の主張を退ける。"
+        },
+        {
+          "id": "ch2-line-1-note-2",
+          "phrase": "take for granted",
+          "kind": "language",
+          "explanation": "根拠を吟味せず当然とみなす。"
+        },
+        {
+          "id": "ch2-line-1-note-3",
+          "phrase": "but to weigh and consider",
+          "kind": "language",
+          "explanation": "not ... nor ... nor ... but ... の最終項。weigh は天秤で量るように根拠を比較検討する。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-2",
+      "speaker": {
+        "name": "Francis Bacon",
+        "className": "speaker-author"
+      },
+      "time": "00:00:00",
+      "english": "Some books are to be tasted, others to be swallowed, and some few to be chewed and digested; that is, some books are to be read only in parts; others to be read, but not curiously; and some few to be read wholly, and with diligence and attention.",
+      "japanese": "ある本は味見するだけでよく、別の本は飲み込むように読み、少数の本は噛みしめて消化するべきである。つまり、部分だけ読めばよい本もあれば、細部まで精査することなく読めばよい本もあり、最初から最後まで勤勉さと注意をもって読むべき少数の本もある。",
+      "annotations": [
+        {
+          "id": "ch2-line-2-note-1",
+          "phrase": "are to be tasted",
+          "kind": "language",
+          "explanation": "be to + 受動不定詞で読むべき方法を示す。後続の others と some few では are が省略される。"
+        },
+        {
+          "id": "ch2-line-2-note-2",
+          "phrase": "chewed and digested",
+          "kind": "context",
+          "explanation": "食物の摂取・消化を読書の深さに対応させる比喩。後半が著者自身による比喩の説明。"
+        },
+        {
+          "id": "ch2-line-2-note-3",
+          "phrase": "not curiously",
+          "kind": "language",
+          "explanation": "この時代の curiously は綿密に、細部まで注意して、の意。現代の「好奇心を持って」とは異なる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-3",
+      "speaker": {
+        "name": "Francis Bacon",
+        "className": "speaker-author"
+      },
+      "time": "00:00:00",
+      "english": "Some books also may be read by deputy, and extracts made of them by others; but that would be only in the less important arguments and the meaner sort of books; else distilled books are, like common distilled waters, flashy things.",
+      "japanese": "また、ある本は代理の人に読んでもらい、他人に抜粋を作ってもらってもよい。しかし、それが許されるのは重要性の低い題材と、価値の低い部類の本に限られる。そうでなければ、要約された本は普通の蒸留水のように、味気ないものとなる。",
+      "annotations": [
+        {
+          "id": "ch2-line-3-note-1",
+          "phrase": "read by deputy",
+          "kind": "language",
+          "explanation": "代理人によって読まれる。読書の委任という発想。"
+        },
+        {
+          "id": "ch2-line-3-note-2",
+          "phrase": "the less important arguments",
+          "kind": "language",
+          "explanation": "arguments はここでは論争ではなく、題材・主題。"
+        },
+        {
+          "id": "ch2-line-3-note-3",
+          "phrase": "distilled books",
+          "kind": "context",
+          "explanation": "内容を抽出した本を蒸留物にたとえる。現代の要約技術の効果を実証する主張ではない。"
+        },
+        {
+          "id": "ch2-line-3-note-4",
+          "phrase": "flashy things",
+          "kind": "language",
+          "explanation": "ここでの flashy は現代の「派手な」ではなく、味が薄い・味気ない。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-4",
+      "speaker": {
+        "name": "Francis Bacon",
+        "className": "speaker-author"
+      },
+      "time": "00:00:00",
+      "english": "Reading maketh a full man; conference a ready man; and writing an exact man; and, therefore, if a man write little, he had need have a great memory; if he confer little, he had need have a present wit; and if he read little, he had need have much cunning, to seem to know that he doth not.",
+      "japanese": "読書は人を知識豊かにし、対話は人を機敏にし、書くことは人を正確にする。それゆえ、あまり書かない人には優れた記憶力が必要となり、あまり対話しない人には即座に働く機知が必要となり、あまり読まない人には、知らないことを知っているように見せるためのかなりの狡知が必要となる。",
+      "annotations": [
+        {
+          "id": "ch2-line-4-note-1",
+          "phrase": "Reading maketh a full man",
+          "kind": "language",
+          "explanation": "maketh は makes の古形。make + 人 + 補語 の構造。後二項で maketh が省略。full は知識・内容が豊か。"
+        },
+        {
+          "id": "ch2-line-4-note-2",
+          "phrase": "conference a ready man",
+          "kind": "language",
+          "explanation": "conference は会議に限らず対話・意見交換。ready は即応できる。"
+        },
+        {
+          "id": "ch2-line-4-note-3",
+          "phrase": "he had need have",
+          "kind": "language",
+          "explanation": "必要がある、必要とする、の古い構文。後続 have は原形。"
+        },
+        {
+          "id": "ch2-line-4-note-4",
+          "phrase": "a present wit",
+          "kind": "language",
+          "explanation": "その場ですぐに働く機知・頭の回転。"
+        }
+      ]
+    }
+  ]
+}

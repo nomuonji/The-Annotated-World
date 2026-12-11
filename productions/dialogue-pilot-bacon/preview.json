@@ -1,0 +1,205 @@
+{
+  "format": "dialogue-preview-v1",
+  "layout": "desk-v1",
+  "publicationApproved": false,
+  "titleLine1": "Twelve books",
+  "titleLine2": "before breakfast?",
+  "source": {
+    "slug": "bacon-of-studies",
+    "chapter": "ch2",
+    "chapterBlob": "f779d23b5a2b45d9e018228708d980bd2624780b",
+    "work": "Francis Bacon, Essays, L. Of Studies (1625 edition)",
+    "url": "https://www.gutenberg.org/files/56463/56463-h/56463-h.htm",
+    "rightsProvenance": "Public-domain original text; fictional editorial dialogue; source branch pending review",
+    "author": "Francis Bacon"
+  },
+  "recall": {
+    "seconds": 5,
+    "promptEn": "When is a summary not enough?",
+    "promptJa": "要約だけでは不十分なのは、どんなとき？"
+  },
+  "turns": [
+    {
+      "speaker": "MAYA",
+      "en": "I read twelve books this morning.",
+      "ja": "今朝、12冊も本を読んだよ。",
+      "scene": "question",
+      "visual": {
+        "kind": "stack",
+        "headline": "12 BOOKS?",
+        "detailJa": "12冊を一気に読んだ？"
+      }
+    },
+    {
+      "speaker": "LEO",
+      "en": "Twelve books? You read twelve summaries.",
+      "ja": "12冊？ 要約を12個読んだんだろ。",
+      "scene": "question",
+      "visual": {
+        "kind": "stack",
+        "headline": "12 SUMMARIES",
+        "detailJa": "本そのものと要約は別"
+      }
+    },
+    {
+      "speaker": "MAYA",
+      "en": "Isn't that the point? I get the ideas without losing a day.",
+      "ja": "それがいいんじゃない？ 一日潰さずに要点を理解できる。",
+      "scene": "question",
+      "visual": {
+        "kind": "stack",
+        "headline": "SAVING TIME",
+        "detailJa": "時間を節約できる"
+      }
+    },
+    {
+      "speaker": "LEO",
+      "en": "Sometimes. Francis Bacon made that distinction in 1625.",
+      "ja": "場合による。ベーコンは1625年版の随筆でその区別を示した。",
+      "scene": "question",
+      "visual": {
+        "kind": "book",
+        "headline": "OF STUDIES · 1625",
+        "detailJa": "ベーコンの読書論"
+      }
+    },
+    {
+      "speaker": "MAYA",
+      "en": "Some books also may be read by deputy,",
+      "ja": "また、ある本は代理の人に読んでもらい、",
+      "scene": "quote",
+      "visual": {
+        "kind": "source",
+        "headline": "BY DEPUTY",
+        "detailJa": "代理人に読んでもらう"
+      },
+      "quoteId": "ch2-line-3"
+    },
+    {
+      "speaker": "MAYA",
+      "en": "and extracts made of them by others;",
+      "ja": "他人に抜粋を作ってもらってもよい。",
+      "scene": "quote",
+      "visual": {
+        "kind": "source",
+        "headline": "EXTRACTS",
+        "detailJa": "抜粋を他人に作ってもらう"
+      },
+      "quoteId": "ch2-line-3"
+    },
+    {
+      "speaker": "MAYA",
+      "en": "but that would be only in the less important arguments and the meaner sort of books;",
+      "ja": "しかし、それは重要性の低い題材と価値の低い部類の本に限られる。",
+      "scene": "quote",
+      "visual": {
+        "kind": "focus",
+        "headline": "ONLY",
+        "detailJa": "重要性の低い題材に限る"
+      },
+      "quoteId": "ch2-line-3"
+    },
+    {
+      "speaker": "MAYA",
+      "en": "else distilled books are, like common distilled waters, flashy things.",
+      "ja": "そうでなければ、要約された本は普通の蒸留水のように味気ない。",
+      "scene": "quote",
+      "visual": {
+        "kind": "source",
+        "headline": "DISTILLED BOOKS",
+        "detailJa": "抽出された本は味気ない"
+      },
+      "quoteId": "ch2-line-3"
+    },
+    {
+      "speaker": "LEO",
+      "en": "By deputy means by someone acting for you. But notice that word: only.",
+      "ja": "by deputy は代理の人に、という意味。だが only に注目して。",
+      "scene": "question",
+      "visual": {
+        "kind": "focus",
+        "headline": "BY DEPUTY / ONLY",
+        "detailJa": "代理と、その適用範囲"
+      }
+    },
+    {
+      "speaker": "MAYA",
+      "en": "So a summary isn't always bad. It depends on what I'm using it for.",
+      "ja": "要約が常に悪いわけじゃない。何に使うかで変わるんだ。",
+      "scene": "question",
+      "visual": {
+        "kind": "book",
+        "headline": "PURPOSE MATTERS",
+        "detailJa": "何のために読むか"
+      }
+    },
+    {
+      "speaker": "LEO",
+      "en": "Two arguments can reach the same conclusion for completely different reasons.",
+      "ja": "二つの議論は、まったく異なる根拠から同じ結論に達することもある。",
+      "scene": "question",
+      "visual": {
+        "kind": "argument",
+        "headline": "DIFFERENT REASONS",
+        "detailJa": "異なる根拠 → 同じ結論"
+      }
+    },
+    {
+      "speaker": "LEO",
+      "en": "If you only know the conclusion, can you judge which argument is stronger?",
+      "ja": "結論だけ知っていて、どちらの議論が強いか判断できる？",
+      "scene": "question",
+      "visual": {
+        "kind": "argument",
+        "headline": "WHICH IS STRONGER?",
+        "detailJa": "結論だけで根拠を評価できる？"
+      }
+    },
+    {
+      "speaker": "MAYA",
+      "en": "Read not to contradict and confute, nor to believe and take for granted,",
+      "ja": "反対して論駁するためでも、信じて当然とみなすためでもなく、",
+      "scene": "quote",
+      "visual": {
+        "kind": "source",
+        "headline": "NOT TO CONTRADICT",
+        "detailJa": "論駁・盲信のためではない"
+      },
+      "quoteId": "ch2-line-1"
+    },
+    {
+      "speaker": "MAYA",
+      "en": "nor to find talk and discourse, but to weigh and consider.",
+      "ja": "話題を探すためでもなく、よく吟味して考察するために読め。",
+      "scene": "quote",
+      "visual": {
+        "kind": "weigh",
+        "headline": "WEIGH AND CONSIDER",
+        "detailJa": "根拠を量り、考える"
+      },
+      "quoteId": "ch2-line-1"
+    },
+    {
+      "speaker": "LEO",
+      "en": "Weigh: don't merely collect claims. Evaluate their reasons.",
+      "ja": "weigh は吟味すること。主張を集めるだけでなく、根拠を評価する。",
+      "scene": "question",
+      "visual": {
+        "kind": "weigh",
+        "headline": "WEIGH THE REASONS",
+        "detailJa": "主張の根拠を吟味する"
+      }
+    },
+    {
+      "speaker": "MAYA",
+      "en": "Then for the book I'm going to argue about, I need the argument, not just its headline.",
+      "ja": "じゃあ議論したい本は、見出しだけでなく論証まで読まなきゃ。",
+      "scene": "question",
+      "visual": {
+        "kind": "book",
+        "headline": "READ THE ARGUMENT",
+        "detailJa": "議論する本は論証まで読む"
+      }
+    }
+  ]
+}

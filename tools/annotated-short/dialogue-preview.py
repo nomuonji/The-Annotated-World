@@ -33,7 +33,7 @@ def validate(m):
         require(t["speaker"] in VOICE and isinstance(t["en"],str) and 0<len(t["en"])<=165 and 0<len(t["ja"])<=85,"Cue exceeds layout budget")
         require(t["scene"] in ["question","familiar","novel","quote","syntax","recall"],"Unknown scene")
         v=t.get("visual",{})
-        require(v.get("kind") in ("question","contrast","sequence","source","focus","answer","recall"),"Invalid visual kind")
+        require(v.get("kind") in ("question","contrast","sequence","source","focus","answer","recall","stack","book","argument","weigh"),"Invalid visual kind")
         require(all(isinstance(v.get(k),str) and 0<len(v[k])<=58 for k in ("headline","detailJa")),"Missing visual text")
         require(v.get("kind")!="source" or t.get("quoteId"),"Source visual requires quote")
         if t.get("quoteId"): quoted.append(t)
@@ -101,6 +101,60 @@ def diagram(d,v):
         draw_text(d,(360,467),"?" if kind=="question" else "YOUR TURN",20,GOLD,True,anchor="ma")
     fit_center(d,v["headline"],506,32,GOLD,b=True)
     fit_center(d,v["detailJa"],566,24,PAPER,j=True)
+def desk_scene(d,v,tm):
+    """Original desk illustrations, schematic rather than historical artifacts."""
+    kind=v["kind"];paper="#f6e9d3";line="#977b53"
+    d.rounded_rectangle((48,245,672,604),radius=24,fill="#4a3d33")
+    d.rounded_rectangle((60,257,660,592),radius=20,fill="#705541")
+    for y in (290,380,470,560):
+        d.line((70,y,650,y+2),fill="#7e604a",width=2)
+    if kind=="stack":
+        for i in range(12):
+            x=105+(i%4)*127; y=278+(i//4)*56
+            d.rounded_rectangle((x,y,x+104,y+44),radius=5,fill=paper,outline=line,width=2)
+            draw_text(d,(x+10,y+9),f"{i+1:02d}",16,INK,True)
+            d.line((x+37,y+15,x+87,y+15),fill=line,width=3)
+            d.line((x+37,y+25,x+77,y+25),fill=line,width=2)
+    elif kind in ("book","source","focus"):
+        d.rounded_rectangle((103,276,617,463),radius=12,fill="#213e3d")
+        d.polygon([(114,284),(352,303),(352,450),(114,432)],fill=paper)
+        d.polygon([(368,303),(606,284),(606,432),(368,450)],fill=paper)
+        for j in range(7):
+            y=322+j*16
+            d.line((137,y-12,331,y),fill=line,width=2)
+            d.line((389,y,580,y-12),fill=line,width=2)
+        d.line((360,305,360,448),fill="#ae8a61",width=3)
+        if kind=="focus":
+            d.rounded_rectangle((386,348,584,370),radius=4,fill="#e0b276")
+            d.line((394,359,574,359),fill=INK,width=3)
+        if kind=="source":
+            draw_text(d,(360,280),"SOURCE TEXT",19,GOLD,True,anchor="ma")
+    elif kind=="argument":
+        for x,label in [(118,"A"),(393,"B")]:
+            d.rounded_rectangle((x,279,x+209,392),radius=8,fill=paper)
+            draw_text(d,(x+14,291),label,24,INK,True)
+            for j in range(3):d.line((x+55,306+j*20,x+184-j*9,306+j*20),fill=line,width=3)
+        for x in (222,497):
+            d.line((x,394,x,421,360,448),fill=GOLD,width=4)
+        d.rounded_rectangle((215,439,505,478),radius=6,fill="#263e3c")
+        draw_text(d,(360,448),"SAME CONCLUSION",20,PAPER,True,anchor="ma")
+    elif kind=="weigh":
+        d.line((360,300,360,455),fill=GOLD,width=8)
+        d.line((289,455,431,455),fill=GOLD,width=7)
+        d.line((170,332,550,332),fill=GOLD,width=7)
+        for x in (190,530):
+            d.line((x,332,x-61,401,x+61,401,x,332),fill=GOLD,width=3)
+            d.arc((x-62,380,x+62,425),0,180,fill=GOLD,width=5)
+        draw_text(d,(190,430),"CLAIM",20,PAPER,True,anchor="ma")
+        draw_text(d,(530,430),"REASONS",20,PAPER,True,anchor="ma")
+    else:
+        # The question is a real page being examined, not unrelated ornament.
+        d.rounded_rectangle((205,277,515,468),radius=9,fill=paper)
+        draw_text(d,(360,311),"?",86,INK,True,anchor="ma")
+        d.line((250,427,470,427),fill=line,width=3)
+    d.rounded_rectangle((75,490,645,581),radius=12,fill="#203b3a")
+    fit_center(d,v["headline"],500,30,GOLD,b=True,width=535)
+    fit_center(d,v["detailJa"],545,24,PAPER,j=True,width=535)
 def render(manifest,out):
     m=json.loads(manifest.read_text());turns=validate(m)
     from kokoro import KPipeline
@@ -131,8 +185,15 @@ def render(manifest,out):
         draw_text(d,(48,139),m["titleLine1"],37,PAPER,True);draw_text(d,(48,184),m["titleLine2"],37,PAPER,True)
         a0=int(tm*SR);sample=audio[a0:min(len(audio),a0+int(SR/FPS))]
         level=min(1.,float(np.sqrt(np.mean(sample**2)))*8) if len(sample) else 0.
-        for x,n in [(48,"MAYA"),(376,"LEO")]:host(d,x,n,n==v["speaker"] and tm<v["speechEnd"],level)
-        diagram(d,v["visual"])
+        if m.get("layout")=="desk-v1":
+            for x,n in [(48,"MAYA"),(376,"LEO")]:
+                active=n==v["speaker"] and tm<v["speechEnd"]
+                color=(GOLD if n=="MAYA" else TEAL) if active else "#63807e"
+                d.rounded_rectangle((x,230,x+296,242),radius=5,fill=color)
+            desk_scene(d,v["visual"],tm)
+        else:
+            for x,n in [(48,"MAYA"),(376,"LEO")]:host(d,x,n,n==v["speaker"] and tm<v["speechEnd"],level)
+            diagram(d,v["visual"])
         d.rounded_rectangle((48,640,672,1068),radius=22,fill=PAPER)
         draw_text(d,(72,661),m["source"]["author"].upper()+"  /  ORIGINAL TEXT" if v.get("quoteId") else v["speaker"]+"  /  EDITORIAL DIALOGUE",18,"#45696b",True)
         ef=font(34,b=True);en=lines(d,v["en"],ef,570)

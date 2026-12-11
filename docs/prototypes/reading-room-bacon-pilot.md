@@ -1,0 +1,3 @@
+# Reading Room: Bacon pilot (private)
+
+Stacked integration preview based on PR68 and the exact source changes from PR69 commit 9ed6247e89e7e501dc05f4aa5da75a288212280d. Do not merge this integration PR independently; after source and renderer review, retain only the new pilot and approved reusable renderer changes. No release/upload, no numbered episode. Source quotes ch2-line-3 and ch2-line-1, both complete and pinned to chapter blob f779d23b5a2b45d9e018228708d980bd2624780b. Modern dialogue is fictional. New desk-v1 art depicts summary cards, an open book, divergent arguments and a balance; not historical documents. Test the comprehension and interest of the actual artifact separately from technical checks.

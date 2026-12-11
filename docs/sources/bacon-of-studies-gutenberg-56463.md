@@ -1,0 +1,3 @@
+# Bacon, Of Studies — edition receipt
+
+2026-12-12 JST. Project Gutenberg #56463, L.—OF STUDIES, https://www.gutenberg.org/files/56463/56463-h/56463-h.htm (essay body, seven paragraphs, pp. 266–268). Independent visual text transcription in `bacon-of-studies-gutenberg-56463.txt`; removed page and footnote numbers, joined split “perhaps,” preserved spelling and punctuation. Original is public domain. The previous candidate had one pluralization error (differences vs difference), corrected. Exact normalized text equality and Git object 4a3aa7cbc92d15c2cbcc81a9fccce83c9363c64b. This is an integrity receipt, not third-party Japanese translation approval.
