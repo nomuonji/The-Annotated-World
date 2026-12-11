@@ -1,0 +1,85 @@
+{
+  "title": "Francis Bacon — 学ぶことと、考えること",
+  "heroMeta": "1625年版 Essays, L. Of Studies（初出1597年）",
+  "description": "知識を増やすことは判断力を養うことと同じなのか。学問と経験、読む・話す・書くという異なる能力を、ベーコンの短い随筆の全文から精読する。",
+  "facts": [
+    {
+      "label": "著者",
+      "value": "Francis Bacon (1561–1626)"
+    },
+    {
+      "label": "原典",
+      "value": "Essays, L. Of Studies",
+      "url": "https://www.gutenberg.org/files/56463/56463-h/56463-h.htm"
+    },
+    {
+      "label": "収録範囲",
+      "value": "随筆本文全体（注・編者序文を除く）"
+    }
+  ],
+  "toc": {
+    "title": "原典の精読",
+    "description": "1625年版に由来するProject Gutenberg収録本文の全7段落を11意味区分に分けた。和訳・注釈は独自作成。紙資料なので時刻は内部互換用ゼロ値。"
+  },
+  "sources": {
+    "title": "出典・資料",
+    "items": [
+      {
+        "before": "底本：",
+        "label": "Project Gutenberg, Bacon’s Essays, eBook #56463, L.—OF STUDIES.",
+        "url": "https://www.gutenberg.org/files/56463/56463-h/56463-h.htm",
+        "after": "（本文、p.266–268。本文外のページ番号・脚注番号を除去し、改頁で分かれた perhaps を連結。）"
+      },
+      {
+        "before": "別版照合：",
+        "label": "The Works of Francis Bacon, Volume 1, Of Studies",
+        "url": "https://en.wikisource.org/wiki/The_Works_of_Francis_Bacon,_Volume_1/Essays/Of_Studies",
+        "after": "（異版のため綴り・句読点に差がある。底本を優先。）"
+      }
+    ]
+  },
+  "chapterOrder": [
+    "ch1",
+    "ch2",
+    "ch3"
+  ],
+  "genre": "philosophy",
+  "format": "古典随筆",
+  "difficulty": "C1",
+  "englishFeatures": [
+    "並列と省略",
+    "古い語法",
+    "比喩",
+    "対比",
+    "不定詞"
+  ],
+  "series": "知的原典精読",
+  "people": [
+    {
+      "id": "francis-bacon",
+      "name": "Francis Bacon",
+      "ja": "フランシス・ベーコン"
+    }
+  ],
+  "topics": [
+    {
+      "id": "study-and-judgment",
+      "name": "学問と判断力"
+    }
+  ],
+  "provenance": {
+    "coverage": "full",
+    "transcript": "not-applicable",
+    "translation": "unverified",
+    "rights": "public-domain",
+    "basis": "2026-12-12 Project Gutenberg #56463, L.—OF STUDIES. の本文7段落（脚注番号・頁番号除外）を収録。別版のWikisourceで主題と対応箇所を照合。1625年原著、著作権満了。独自和訳は第三者校閲未実施。 2026-12-12 再照合：底本の本文7段落を教材と独立に転記し逐語比較、find differences を底本の find difference に訂正。",
+    "sourceUrl": "https://www.gutenberg.org/files/56463/56463-h/56463-h.htm"
+  },
+  "writtenCapture": {
+    "kind": "written-text-v1",
+    "edition": "Project Gutenberg #56463, L.—OF STUDIES.",
+    "sourceUrl": "https://www.gutenberg.org/files/56463/56463-h/56463-h.htm",
+    "segmentCount": 11,
+    "normalizedGitBlob": "4a3aa7cbc92d15c2cbcc81a9fccce83c9363c64b"
+  }
+}
