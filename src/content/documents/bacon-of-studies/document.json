@@ -28,7 +28,7 @@
         "before": "底本：",
         "label": "Project Gutenberg, Bacon’s Essays, eBook #56463, L.—OF STUDIES.",
         "url": "https://www.gutenberg.org/files/56463/56463-h/56463-h.htm",
-        "after": "（本文、p.266–269相当。本文外のページ番号と脚注番号を除く。）"
+        "after": "（本文、p.266–268。本文外のページ番号・脚注番号を除去し、改頁で分かれた perhaps を連結。）"
       },
       {
         "before": "別版照合：",
@@ -72,7 +72,7 @@
     "transcript": "not-applicable",
     "translation": "unverified",
     "rights": "public-domain",
-    "basis": "2026-12-12 Project Gutenberg #56463, L.—OF STUDIES. の本文7段落（脚注番号・頁番号除外）を収録。別版のWikisourceで主題と対応箇所を照合。1625年原著、著作権満了。独自和訳は第三者校閲未実施。",
+    "basis": "2026-12-12 Project Gutenberg #56463, L.—OF STUDIES. の本文7段落（脚注番号・頁番号除外）を収録。別版のWikisourceで主題と対応箇所を照合。1625年原著、著作権満了。独自和訳は第三者校閲未実施。 2026-12-12 再照合：底本の本文7段落を教材と独立に転記し逐語比較、find differences を底本の find difference に訂正。",
     "sourceUrl": "https://www.gutenberg.org/files/56463/56463-h/56463-h.htm"
   },
   "writtenCapture": {
@@ -80,6 +80,6 @@
     "edition": "Project Gutenberg #56463, L.—OF STUDIES.",
     "sourceUrl": "https://www.gutenberg.org/files/56463/56463-h/56463-h.htm",
     "segmentCount": 11,
-    "normalizedGitBlob": "5c82cf41a7582f534c69c0602ba7e56f64a17335"
+    "normalizedGitBlob": "4a3aa7cbc92d15c2cbcc81a9fccce83c9363c64b"
   }
 }
