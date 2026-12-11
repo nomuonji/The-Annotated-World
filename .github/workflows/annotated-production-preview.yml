@@ -49,6 +49,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           python tools/annotated-short/test-dialogue-speech-audit.py
+          sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+          ffmpeg -version | head -n 1
           python -m pip install --disable-pip-version-check faster-whisper numpy
           python tools/annotated-short/dialogue-speech-audit.py "$PRODUCTION_DIR/preview.json" --out /tmp/aw-dialogue-audit.json
       - uses: actions/upload-artifact@v4
