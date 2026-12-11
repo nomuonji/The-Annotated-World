@@ -30,6 +30,9 @@ jobs:
           import os, pathlib, subprocess
           files=subprocess.check_output(['git','diff','--name-only',os.environ['BASE'],'HEAD'],text=True).splitlines()
           dirs=sorted({str(pathlib.Path(f).parent) for f in files if f.startswith('productions/') and f.endswith(('/preview.json','/brief.json')) and pathlib.Path(f).with_name('preview.json').is_file()})
+          if not dirs and 'tools/annotated-short/dialogue-preview.py' in files:
+              # Explicit, stable regression fixture, not arbitrary newest production.
+              dirs=['productions/dialogue-pilot-addison']
           assert len(dirs)==1, dirs
           m=__import__('json').loads((pathlib.Path(dirs[0])/'preview.json').read_text())
           with open(os.environ['GITHUB_ENV'],'a') as f:
@@ -44,7 +47,9 @@ jobs:
           python -m unidic download
       - name: Render private two-host dialogue with existing Kokoro model
         if: env.PREVIEW_FORMAT == 'dialogue'
-        run: python tools/annotated-short/dialogue-preview.py "$PRODUCTION_DIR/preview.json" --out /tmp/aw-preview
+        run: |
+          python tools/annotated-short/dialogue-preview.py "$PRODUCTION_DIR/preview.json" --out /tmp/aw-preview --validate-only
+          python tools/annotated-short/dialogue-preview.py "$PRODUCTION_DIR/preview.json" --out /tmp/aw-preview
       - name: Pin source and synthesize English and Japanese role voices
         if: env.PREVIEW_FORMAT == 'studio'
         run: |
