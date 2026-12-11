@@ -57,7 +57,7 @@
       },
       "time": "00:00:00",
       "english": "Like as diseases of the body may have appropriate exercises, bowling is good for the stone and reins, shooting for the lungs and breast, gentle walking for the stomach, riding for the head, and the like; so, if a man’s wit be wandering, let him study the mathematics; for in demonstrations, if his wit be called away never so little, he must begin again;",
-      "japanese": "身体の病にはそれぞれ適切な運動があり得るように、球転がしは結石や腎臓に、射撃は肺や胸に、穏やかな散歩は胃に、乗馬は頭に良いとされる。それと同じく、人の注意が散漫なら数学を学ばせよ。証明では、注意がほんの少しでもそれると、最初からやり直さなければならないからだ。",
+      "japanese": "身体の病にはそれぞれ適切な運動があり得るように、球転がしは結石や腎臓に、弓術は肺や胸に、穏やかな散歩は胃に、乗馬は頭に良いとされる。それと同じく、人の注意が散漫なら数学を学ばせよ。証明では、注意がほんの少しでもそれると、最初からやり直さなければならないからだ。",
       "annotations": [
         {
           "id": "ch3-line-2-note-1",
@@ -69,13 +69,19 @@
           "id": "ch3-line-2-note-2",
           "phrase": "the stone and reins",
           "kind": "context",
-          "explanation": "stone は結石、reins は腎臓。著者の時代の医学的な例示であり、現代の治療助言ではない。"
+          "explanation": "stone は結石、reins は腎臓。著者の時代の医学的な例示であり、現代の治療助言ではない。 ここで挙げられる運動・病気の対応は歴史上の比喩の前提で、現代医学の効果を示すものではない。"
         },
         {
           "id": "ch3-line-2-note-3",
           "phrase": "never so little",
           "kind": "language",
           "explanation": "どんなにわずかでも。"
+        },
+        {
+          "id": "ch3-line-2-note-4",
+          "phrase": "shooting",
+          "kind": "context",
+          "explanation": "この箇所は弓術（archery）を指すと1908年West注釈版の注12にある。銃器の射撃を意味するとは限らない。https://en.wikisource.org/wiki/Page:Bacons_Essays_1908_West.djvu/176"
         }
       ]
     },
