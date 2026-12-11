@@ -3,13 +3,13 @@
   "clipId": "aw-003-bacon-experience",
   "episode": 3,
   "title": "知識があるのに判断を誤るのはなぜ？｜フランシス・ベーコン",
-  "stage": "script_ready",
+  "stage": "pilot_rendered",
   "updatedAt": "2026-12-12",
   "script": {
     "path": "brief.json",
-    "revision": 1,
+    "revision": 2,
     "kind": "production-revision",
-    "status": "source-pinned-preview-pending",
+    "status": "revision-preview-pending",
     "renderMatchesBrief": false
   },
   "gates": {
@@ -30,5 +30,15 @@
     "Independent editorial, voice and media review pending",
     "Episode-specific publication not authorized"
   ],
-  "nextAction": "Generate private Studio preview, inspect actual MP4/audio/subtitles and compare hooks. No upload or release."
+  "nextAction": "Render revised sequence illustrations and short closing layout; archive per-cue WAVs; inspect new actual artifact and keep release gates closed.",
+  "preview": {
+    "name": "annotated-short.mp4",
+    "durationSec": 71.225,
+    "sha256": "3fa19b575e9e98a159264d1e6320234b74a6aa7b856e0e48df9ed950a5a2be7d",
+    "storage": "Actions artifact #16573793252",
+    "artifactUrl": "https://github.com/nomuonji/The-Annotated-World/actions/runs/48884760056/artifacts/16573793252",
+    "sourceRevision": "2b098982e640cc115b65305236353a5c7b45fecc",
+    "derivedBriefBlob": "5604bbd41ce4dd0ee589dc2b1e64ea2e33652679",
+    "verification": "20/20 cue text and durations match, all 1709 frames decode, -17.43 LUFS/-1.21 dBTP, original quote and contact sheet visually inspected. Individual source WAVs not archived; no human listening or editorial approval."
+  }
 }

@@ -76,5 +76,6 @@ jobs:
             /tmp/aw-preview/output/
             /tmp/aw-preview/brief.json
             /tmp/aw-preview/voice-report.json
+            /tmp/aw-preview/audio/
           retention-days: 14
           if-no-files-found: error

@@ -93,6 +93,7 @@ function check(b,dir,media=false,publish=false){
   if(v.revealAtCue!=null){
    requireThat(['contrast','timeline','branch','sequence'].includes(v.pattern)&&Array.isArray(v.revealAtCue)&&v.revealAtCue.length===v.items?.length&&v.revealAtCue[0]===0&&v.revealAtCue.every((n,i)=>Number.isInteger(n)&&n>=0&&n<s.cues.length&&(i===0||n>=v.revealAtCue[i-1])),s.id+' invalid cue reveal schedule');
   }
+  if(v.icons!==undefined)requireThat(v.pattern==='sequence'&&Array.isArray(v.icons)&&v.icons.length===3&&v.icons.every(x=>['prune','boundary','judgment'].includes(x)),s.id+' invalid sequence illustrations');
   if(['branch','sequence'].includes(v.pattern))requireThat(Array.isArray(v.items)&&v.items.length===3&&v.items.every(i=>nonempty(i.label)&&nonempty(i.text)),s.id+' three grounded visual items required');
   if(v.pattern==='language'){
    const u=lookup.get(v.termRef?.chapterId+'/'+v.termRef?.utteranceId);

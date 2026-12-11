@@ -270,6 +270,11 @@
           0,
           1,
           2
+        ],
+        "icons": [
+          "prune",
+          "boundary",
+          "judgment"
         ]
       },
       "timing": {
