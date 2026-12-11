@@ -3,14 +3,14 @@
   "clipId": "aw-003-bacon-experience",
   "episode": 3,
   "title": "知識があるのに判断を誤るのはなぜ？｜フランシス・ベーコン",
-  "stage": "pilot_rendered",
+  "stage": "rendered",
   "updatedAt": "2026-12-12",
   "script": {
     "path": "brief.json",
     "revision": 2,
     "kind": "production-revision",
-    "status": "revision-preview-pending",
-    "renderMatchesBrief": false
+    "status": "rendered-source-pinned-to-kokoro-derived-brief",
+    "renderMatchesBrief": true
   },
   "gates": {
     "sourceText": "pinned_pending_editorial_review",
@@ -30,7 +30,7 @@
     "Independent editorial, voice and media review pending",
     "Episode-specific publication not authorized"
   ],
-  "nextAction": "Render revised sequence illustrations and short closing layout; archive per-cue WAVs; inspect new actual artifact and keep release gates closed.",
+  "nextAction": "Retain exact media and derived brief. Review original argument and Japanese glosses, speech and rights independently. Source PR69 remains unmerged. No publication or upload absent episode-specific authorization.",
   "preview": {
     "name": "annotated-short.mp4",
     "durationSec": 71.225,
@@ -40,5 +40,37 @@
     "sourceRevision": "2b098982e640cc115b65305236353a5c7b45fecc",
     "derivedBriefBlob": "5604bbd41ce4dd0ee589dc2b1e64ea2e33652679",
     "verification": "20/20 cue text and durations match, all 1709 frames decode, -17.43 LUFS/-1.21 dBTP, original quote and contact sheet visually inspected. Individual source WAVs not archived; no human listening or editorial approval."
+  },
+  "render": {
+    "sha256": "e201d56b0fb9e4cf7678afd4a879b3673c0d65a042597592010af5f2893efac8",
+    "storage": "GitHub Actions artifact #16573819914 (run 48888011613)",
+    "artifactUrl": "https://github.com/nomuonji/The-Annotated-World/actions/runs/48888011613/artifacts/16573819914",
+    "sourceRevision": "b985f6e8b2b300e861309ad8ad8f9fe6e31ae5d8",
+    "derivedBrief": "productions/aw-003-bacon-experience/brief.json",
+    "derivedBriefBlob": "003e18cd91c1c69f2502e94d6f93913329695141",
+    "durationSec": 71.225,
+    "width": 720,
+    "height": 1280,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "renderMatchesBrief": true,
+    "publicationApproved": false,
+    "visualReview": "All 21 contact-sheet frames inspected; three sequence icons and one-line closing verified; subjective real-time audience review pending.",
+    "listeningReview": "Individual cue WAV SHA and durations checked against report (23/23); selected 20 cue text/role/duration and non-silence verified. Human listening and independent ASR not performed.",
+    "signalAudit": {
+      "narratedCues": 20,
+      "silentCueCount": 0,
+      "integratedLufs": -17.44,
+      "truePeakDbtp": -1.17,
+      "frameCount": 1709,
+      "fullDecode": true,
+      "verifiedAudioHashes": 23,
+      "limitation": "Signal integrity is not pronunciation or audience quality."
+    },
+    "mediaReview": {
+      "approved": false,
+      "mediaSha256": "e201d56b0fb9e4cf7678afd4a879b3673c0d65a042597592010af5f2893efac8",
+      "evidence": "Technical inspection only, no final approval."
+    }
   }
 }

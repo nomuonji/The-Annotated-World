@@ -6,7 +6,7 @@
     "sourceName": "Francis Bacon",
     "voiceId": "kokoro:am_michael",
     "audioKind": "synthetic",
-    "disclosure": "原典の合成朗読・本人の肉声ではない"
+    "disclosure": "原文の合成朗読・本人の肉声ではない"
   },
   "editor": {
     "voiceId": "kokoro:jf_alpha"
@@ -376,5 +376,10 @@
       "holdMs": 1800,
       "effect": "resolution"
     }
-  ]
+  ],
+  "deliveryReview": {
+    "approved": false,
+    "reviewer": null,
+    "evidence": null
+  }
 }
