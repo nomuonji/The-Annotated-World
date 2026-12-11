@@ -53,6 +53,11 @@ for(const {id,document,chapters,bodyHtml} of sources){
   }
  }
  const expected=chapters.flatMap(c=>c.utterances.map(u=>u.id));
+ if(document.provenance.transcript==='not-applicable'){
+  assert.equal(page('.speaker-line').text().includes('00:00:00'),false,id+': written text must not show fictional timestamps');
+  assert.equal(page('#original-player,[data-utterance-play],[data-video-seek]').length,0,id+': written text must not contain video controls');
+  assert.equal(home('.document-entry h3 a[href="/read/'+id+'/"]').length,1,id+': written source missing from library');
+ }
  assert.deepEqual(page('.utterance').toArray().map(e=>page(e).attr('id')),expected,id+': fixed IDs changed');
  if(document.provenance.coverage!=='full'||document.writtenCapture){
   assert.equal(page('.utterance .in-situ-annotation').length>=expected.length,true,id+': not every annotated utterance has a note');
