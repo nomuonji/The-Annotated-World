@@ -1,0 +1,78 @@
+{
+  "format": "dialogue-preview-v1",
+  "publicationApproved": false,
+  "titleLine1": "Why do monsters",
+  "titleLine2": "fascinate us?",
+  "source": {
+    "slug": "tokyo-2026-addison-pleasures-of-imagination",
+    "chapter": "ch1",
+    "chapterBlob": "5bbd8bf4215215ca8dcb4294bcfe081111332a18",
+    "work": "Joseph Addison, The Spectator No. 412 (1712)",
+    "url": "https://www.gutenberg.org/files/11010/11010-h/11010-h.htm",
+    "rightsProvenance": "public-domain original text; fictional editorial dialogue"
+  },
+  "turns": [
+    {
+      "speaker": "MAYA",
+      "en": "Why do we enjoy looking at things we would never call beautiful?",
+      "ja": "なぜ、美しいとは言えないものにも惹かれるの？",
+      "scene": "question"
+    },
+    {
+      "speaker": "LEO",
+      "en": "Think of a strange creature in a museum. You cannot stop looking.",
+      "ja": "博物館の奇妙な生き物。つい目が離せなくなる。",
+      "scene": "novel"
+    },
+    {
+      "speaker": "MAYA",
+      "en": "So beauty is not the whole story?",
+      "ja": "美しさだけでは説明できない？",
+      "scene": "question"
+    },
+    {
+      "speaker": "LEO",
+      "en": "In 1712, Joseph Addison argued that we grow tired of familiar things.",
+      "ja": "1712年、アディソンは見慣れたものに人が飽きると論じた。",
+      "scene": "familiar"
+    },
+    {
+      "speaker": "LEO",
+      "en": "Novelty gives the imagination a welcome change.",
+      "ja": "新奇性が想像力に心地よい変化を与える。",
+      "scene": "novel"
+    },
+    {
+      "speaker": "MAYA",
+      "en": "It is this that bestows Charms on a Monster,",
+      "ja": "怪物に魅力を与え、",
+      "scene": "quote",
+      "quoteId": "ch1-line-4"
+    },
+    {
+      "speaker": "MAYA",
+      "en": "and makes even the Imperfections of Nature please us.",
+      "ja": "自然の不完全なものさえ私たちを喜ばせるのは、まさにこのことだ。",
+      "scene": "quote",
+      "quoteId": "ch1-line-4"
+    },
+    {
+      "speaker": "LEO",
+      "en": "Notice the emphasis: it is this that. What does this refer to?",
+      "ja": "強調構文 it is this that。this は何を指す？",
+      "scene": "syntax"
+    },
+    {
+      "speaker": "MAYA",
+      "en": "Not the monster itself. The relief from familiar things.",
+      "ja": "怪物そのものではなく、慣れたものへの飽きから解放されること。",
+      "scene": "syntax"
+    },
+    {
+      "speaker": "LEO",
+      "en": "Exactly. Now explain in your own words why a monster can be charming.",
+      "ja": "その通り。怪物にも魅力があるのはなぜか、自分の言葉で説明してみよう。",
+      "scene": "recall"
+    }
+  ]
+}
