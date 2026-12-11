@@ -1,5 +1,6 @@
 import {readdir,readFile} from 'node:fs/promises';
 import {join} from 'node:path';
+import {createHash} from 'node:crypto';
 import {load} from 'cheerio';
 
 export const CONTENT_DIR=join(process.cwd(),'src/content/documents');
@@ -15,13 +16,13 @@ const timePattern=/^\d{1,3}:\d{2}:\d{2}$/;
 const genreSet=new Set(['philosophy','literature','film-culture','society','technology','internet']);
 
 function renderDocument(document,chapters){
- const isExam=document.format==='大学入試原典';
+ const isWritten=document.format==='大学入試原典'||document.provenance.transcript==='not-applicable';
  const facts=document.facts.map(f=>'<div class="meta-item"><dt>'+escape(f.label)+'</dt><dd>'+(f.url?'<a href="'+escape(f.url)+'" target="_blank" rel="noopener noreferrer">'+escape(f.value)+'</a>':escape(f.value))+'</dd></div>').join('\n');
  const toc=chapters.map((c,i)=>'<li><a href="#'+escape(c.id)+'"><span class="toc-time">'+escape(c.timeRange.match(/\d{1,3}:\d{2}:\d{2}/)?.[0]||'')+'</span>'+(i+1)+'. '+escape(c.title.replace(/^\d+[.．]\s*/,''))+'</a></li>').join('\n');
  const body=chapters.map(c=>'<section class="sec" id="'+escape(c.id)+'">'+
  '<div class="sec-header"><p class="sec-time">'+escape(c.timeRange)+'</p><h2>'+escape(c.title)+'</h2><p class="sec-sub">'+escape(c.summary)+'</p></div>'+
  c.utterances.map(u=>'<div class="utterance" id="'+escape(u.id)+'">'+
- '<p class="speaker-line"><span class="'+escape(u.speaker.className)+'">'+escape(u.speaker.name)+'</span>'+(isExam?'':' · '+escape(u.time))+'</p>'+
+ '<p class="speaker-line"><span class="'+escape(u.speaker.className)+'">'+escape(u.speaker.name)+'</span>'+(isWritten?'':' · '+escape(u.time))+'</p>'+
  '<p class="en">'+(document.provenance.coverage==='full'?escape(u.english):u.english)+'</p><p class="ja">'+(document.provenance.coverage==='full'?escape(u.japanese):u.japanese)+'</p>'+
  (u.annotations.length?'<p class="note">'+u.annotations.map(a=>'<span class="note-entry" data-note-id="'+escape(a.id)+'" data-note-kind="'+escape(a.kind)+'"'+(a.anchor?' data-note-anchor="'+escape(a.anchor)+'"':'')+'>'+(a.phrase?'<strong>'+escape(a.phrase)+'</strong>：':'')+escape(a.explanation)+'</span>').join('')+'</p>':'')+'</div>').join('\n')+
  '</section>').join('\n');
@@ -82,6 +83,17 @@ function verifyDirectYoutubeCapture(id,document){
  }
 }
 
+export function verifyWrittenText(id,document,chapters){
+ const proof=document.writtenCapture;
+ if(!proof||proof.kind!=='written-text-v1'||document.provenance.coverage!=='full'||document.provenance.transcript!=='not-applicable'||document.youtubeCapture||sourceYouTubeId(document.provenance.sourceUrl)||document.facts.some(f=>f.label==='元動画')||proof.sourceUrl!==document.provenance.sourceUrl||!text(proof.edition)||!Number.isSafeInteger(proof.segmentCount)||proof.segmentCount<1||!/^[0-9a-f]{40}$/.test(proof.normalizedGitBlob||''))
+  fail(id,'written full text requires non-video source and pinned edition evidence');
+ const passages=chapters.flatMap(c=>c.utterances);
+ if(passages.length!==proof.segmentCount||passages.some(u=>u.time!=='00:00:00'||u.sourceCues||!text(u.english)||!text(u.japanese)||/[<>]/.test(u.english)))
+  fail(id,'written passage count, source type or translations invalid');
+ const body=Buffer.from(passages.map(u=>u.english.replace(/\s+/g,' ').trim()).join(' '),'utf8');
+ const actual=createHash('sha1').update('blob '+body.length+'\0').update(body).digest('hex');
+ if(actual!==proof.normalizedGitBlob)fail(id,'NO OMISSION: written source digest mismatch');
+}
 function verifyDocument(id,document){
  if(!document||typeof document!=='object')fail(id,'document.json is not an object');
  for(const k of ['title','heroMeta','description'])if(!text(document[k]))fail(id,'missing '+k);
@@ -156,14 +168,16 @@ export async function loadStructuredDocuments(){
   if(JSON.stringify(existing)!==JSON.stringify(expected))fail(id,'chapter files and chapterOrder mismatch');
   const seen=new Set();
   const chapters=[];
+  const fullTranscript=document.provenance.coverage==='full'&&!document.writtenCapture;
   for(const anchor of document.chapterOrder){
    if(!chapterId.test(anchor))fail(id,'invalid chapter id '+anchor);
    const chapter=JSON.parse(await readFile(join(base,'chapters',anchor+'.json'),'utf8'));
    if(chapter.id!==anchor)fail(id,'chapter filename and id mismatch: '+anchor);
-   verifyChapter(id,chapter,seen,document.provenance.coverage==='full');
+   verifyChapter(id,chapter,seen,fullTranscript);
    chapters.push(chapter);
   }
-  if(document.provenance.coverage==='full'){
+  if(document.writtenCapture)verifyWrittenText(id,document,chapters);
+  if(fullTranscript){
    const cues=chapters.flatMap(c=>c.utterances.flatMap(u=>u.sourceCues));
    const expected=document.youtubeCapture?.sourceCueCount;
    if(cues.length!==expected||cues.some((cue,i)=>cue.index!==i))

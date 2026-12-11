@@ -1,0 +1,125 @@
+{
+  "id": "ch3",
+  "title": "3. 学習を知性の処方とみなす",
+  "timeRange": "原典（1625年版）",
+  "summary": "学問分野と知的能力の類比。歴史的な医学例は現代の医学的根拠と区別する。",
+  "genres": [
+    "philosophy"
+  ],
+  "topics": [
+    {
+      "id": "study-and-judgment",
+      "name": "学問と判断力"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch3-line-1",
+      "speaker": {
+        "name": "Francis Bacon",
+        "className": "speaker-author"
+      },
+      "time": "00:00:00",
+      "english": "Histories make men wise; poets, witty; the mathematics, subtile; natural philosophy, deep; moral, grave; logic and rhetoric, able to contend: “Abeunt studia in mores;” nay, there is no stand or impediment in the wit, but may be wrought out by fit studies.",
+      "japanese": "歴史は人を賢明にし、詩人の作品は機知に富ませ、数学は緻密にし、自然哲学は深く考えさせ、道徳哲学は重厚にし、論理学と修辞学は論争する能力を与える。「学問は人の性格へと移りゆく」。いや、適切な学問によって取り除けない知性の停滞や障害などない。",
+      "annotations": [
+        {
+          "id": "ch3-line-1-note-1",
+          "phrase": "the mathematics, subtile",
+          "kind": "language",
+          "explanation": "make men が省略される並列。subtile は subtle の古い綴りで、ここでは微細な差を見分ける緻密さ。"
+        },
+        {
+          "id": "ch3-line-1-note-2",
+          "phrase": "natural philosophy",
+          "kind": "context",
+          "explanation": "近代以前の自然研究を指す。現代の科学と制度的に同一ではない。"
+        },
+        {
+          "id": "ch3-line-1-note-3",
+          "phrase": "Abeunt studia in mores",
+          "kind": "context",
+          "explanation": "ラテン語の句。学習が習慣・性格へ移行するという趣旨。"
+        },
+        {
+          "id": "ch3-line-1-note-4",
+          "phrase": "no stand or impediment in the wit, but may be wrought out",
+          "kind": "language",
+          "explanation": "否定語と but の組合せで、適切な学問で除去できない障害はない、という意味。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-2",
+      "speaker": {
+        "name": "Francis Bacon",
+        "className": "speaker-author"
+      },
+      "time": "00:00:00",
+      "english": "Like as diseases of the body may have appropriate exercises, bowling is good for the stone and reins, shooting for the lungs and breast, gentle walking for the stomach, riding for the head, and the like; so, if a man’s wit be wandering, let him study the mathematics; for in demonstrations, if his wit be called away never so little, he must begin again;",
+      "japanese": "身体の病にはそれぞれ適切な運動があり得るように、球転がしは結石や腎臓に、弓術は肺や胸に、穏やかな散歩は胃に、乗馬は頭に良いとされる。それと同じく、人の注意が散漫なら数学を学ばせよ。証明では、注意がほんの少しでもそれると、最初からやり直さなければならないからだ。",
+      "annotations": [
+        {
+          "id": "ch3-line-2-note-1",
+          "phrase": "Like as diseases of the body",
+          "kind": "language",
+          "explanation": "like as ... so ... は類比を作る相関構造。"
+        },
+        {
+          "id": "ch3-line-2-note-2",
+          "phrase": "the stone and reins",
+          "kind": "context",
+          "explanation": "stone は結石、reins は腎臓。著者の時代の医学的な例示であり、現代の治療助言ではない。 ここで挙げられる運動・病気の対応は歴史上の比喩の前提で、現代医学の効果を示すものではない。"
+        },
+        {
+          "id": "ch3-line-2-note-3",
+          "phrase": "never so little",
+          "kind": "language",
+          "explanation": "どんなにわずかでも。"
+        },
+        {
+          "id": "ch3-line-2-note-4",
+          "phrase": "shooting",
+          "kind": "context",
+          "explanation": "この箇所は弓術（archery）を指すと1908年West注釈版の注12にある。銃器の射撃を意味するとは限らない。https://en.wikisource.org/wiki/Page:Bacons_Essays_1908_West.djvu/176"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-3",
+      "speaker": {
+        "name": "Francis Bacon",
+        "className": "speaker-author"
+      },
+      "time": "00:00:00",
+      "english": "if his wit be not apt to distinguish or find difference, let him study the schoolmen, for they are “Cymini sectores.” If he be not apt to beat over matters, and to call up one thing to prove and illustrate another, let him study the lawyers’ cases; so every defect of the mind may have a special receipt.",
+      "japanese": "知性が区別したり相違点を見つけたりするのに向いていないなら、スコラ学者を学ばせよ。彼らは「クミンの種を切り分ける者」だからである。事柄を繰り返し検討し、ある事例を持ち出して別の事柄を証明したり説明したりするのが不得手なら、法律家の事例を学ばせよ。このように、精神のあらゆる欠点には個別の処方があり得る。",
+      "annotations": [
+        {
+          "id": "ch3-line-3-note-1",
+          "phrase": "the schoolmen",
+          "kind": "context",
+          "explanation": "中世のスコラ学者。細かな概念区別の方法を持つという例示。"
+        },
+        {
+          "id": "ch3-line-3-note-2",
+          "phrase": "Cymini sectores",
+          "kind": "context",
+          "explanation": "ラテン語でクミンの種を切り分ける者。極めて細かな区別をする人を指す比喩。"
+        },
+        {
+          "id": "ch3-line-3-note-3",
+          "phrase": "beat over matters",
+          "kind": "language",
+          "explanation": "何度も事柄を検討する、よく吟味する。"
+        },
+        {
+          "id": "ch3-line-3-note-4",
+          "phrase": "a special receipt",
+          "kind": "language",
+          "explanation": "receipt はここでは領収書ではなく処方・対処法。"
+        }
+      ]
+    }
+  ]
+}
