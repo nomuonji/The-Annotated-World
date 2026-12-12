@@ -1,0 +1,83 @@
+name: Annotated stock-edit comparison
+on:
+  pull_request:
+    paths: ['.github/workflows/annotated-stock-edit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: nomuonji/animation-factory
+          ref: ac6ae0ed7a4c6806eeea33df207a1b73dd2b476b
+          persist-credentials: false
+      - name: Recover exact review baseline
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 48888011613 --repo nomuonji/The-Annotated-World --name annotated-production-preview --dir baseline
+          echo 'e201d56b0fb9e4cf7678afd4a879b3673c0d65a042597592010af5f2893efac8  baseline/output/paradox/annotated-short.mp4' | sha256sum -c -
+          echo 'd0703d05c2dea9bd791defa26a875d6eb337d1f396bf01f1e1fdd508c538af08  baseline/output/paradox/timeline.json' | sha256sum -c -
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg python3-pil python3-numpy fonts-noto-cjk
+      - name: Design meaning-synchronized cue plan
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          timeline=json.loads(Path('baseline/output/paradox/timeline.json').read_text())
+          beats=[dict(start=x['start'],end=x['end'],question='学問と経験はどう違い、どう支え合うか',change=x.get('en') or x['ja'],picture=x['role'],sound=x['role'],payoff=x['ja']) for x in timeline]
+          beats[-1]['end']=71.208333
+          cues=[]
+          def cue(id,i,f,d,db=None):
+              x=timeline[i]; t=round(x['start']+(x['speechEnd']-x['start'])*f,3)
+              cues.append(dict(id=id,at=t,length=d,**({} if db is None else {'db':db})))
+          # Cue locations follow the actual, immutable spoken clauses, not estimated character timing.
+          cue('a0',0,0,.6,-12); cue('blue',0,0,.72); cue('a118',0,.55,.3,-14)
+          cue('a24',1,0,.46,-13); cue('white',1,.34,.64); cue('a107',1,.42,.45,-15)
+          cue('a26',2,0,.45,-14); cue('a31',3,.12,.6,-16); cue('blue',3,.15,.65)
+          cue('a2',4,0,.45,-14); cue('a130',4,.60,.5,-15)
+          cue('a118',5,.60,.3,-14); cue('blue',5,.30,.6)
+          cue('a120',6,.15,.32,-14); cue('white',6,.20,.65); cue('a107',6,.65,.45,-15)
+          cue('a24',7,0,.40,-14); cue('blue',7,.58,.7); cue('a31',7,.64,.55,-16)
+          cue('a53',8,.38,.38,-15); cue('white',8,.38,.65); cue('a118',8,.80,.25,-15)
+          cue('a26',9,0,.48,-14); cue('a120',9,.35,.28,-15)
+          cue('a22',10,0,.35,-14); cue('a118',10,.6,.3,-15)
+          cue('a96',11,.45,.64,-14); cue('white',11,.45,.6)
+          cue('a2',12,0,.42,-14); cue('black',12,.45,.45)
+          cue('a22',13,0,.35,-15); cue('a137',13,.65,.46,-17)
+          cue('a107',14,0,.52,-14); cue('white',14,.30,.65); cue('a130',14,.62,.45,-15)
+          cue('a24',15,0,.45,-15); cue('blue',15,.35,.55)
+          cue('a118',16,.18,.3,-15); cue('a59',16,.7,.6,-17)
+          cue('a96',17,.10,.64,-14); cue('white',17,.1,.65)
+          cue('a26',18,0,.4,-15); cue('a120',18,.5,.3,-15)
+          cue('blue',19,.2,.65); cue('a130',19,.70,.65,-14)
+          Path('editor/aw003-stock.json').write_text(json.dumps(dict(video='baseline/output/paradox/annotated-short.mp4',vertical=True,promise='Baconの学問と経験の相互作用を原文のまま理解する',beats=beats,cues=cues),ensure_ascii=False))
+          PY
+      - name: Verify and acquire real stock files
+        run: |
+          mkdir -p editor-output
+          for url in https://soundeffect-lab.info/agreement/ https://www.aomoya.com/terms/ https://miirriin.com/tos/; do
+            curl -fsSL --retry 2 --max-time 45 "$url" | sha256sum
+          done
+          /usr/bin/python3 editor/runner.py fetch aw003-stock.json
+      - name: Render review-only edit
+        run: |
+          /usr/bin/python3 editor/runner.py render aw003-stock.json
+          cp editor/aw003-stock.json editor-output/job.json
+          cp baseline/output/paradox/timeline.json editor-output/original-timeline.json
+          cp baseline/output/paradox/captions.srt editor-output/original-captions.srt
+          ffmpeg -v error -i editor-output/final.mp4 -f null -
+          ffmpeg -v info -i editor-output/final.mp4 -af ebur128=peak=true -vn -f null - 2>editor-output/loudness.txt
+          ffmpeg -v error -i editor-output/final.mp4 -vf 'fps=1/3,scale=180:320,tile=5x5' -frames:v 1 editor-output/contact-sheet.jpg
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aw003-stock-comparison
+          path: editor-output/
+          retention-days: 7
