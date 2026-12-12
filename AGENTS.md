@@ -102,6 +102,9 @@
 新規クリップ台本・編集・公開前審査は [理解設計レビュー](docs/ANNOTATED-COMPREHENSION-REVIEW.md) を必ず参照し、productions/<clip-id>/comprehension-review.md に場面ごとの理解・前提・誤読リスク・修正を残す。初見理解と視聴維持を別々に検証する。旧作品に遡及必須ではない。
 
 ## 動画制作Packとの接続
+
+動画の編集は視聴維持を最優先に、冒頭の問いから次の見せ場まで、映像・音とも人間の編集者向け実素材を高密度に使用する。BaconSound が本人好評の基準作。原文・想起時間・理解度を守り、実測と本人評価を区別する。制作時は [共通編集手順](https://github.com/nomuonji/animation-factory/blob/main/.claude/skills/youtube-duo-edit/references/retention.md) を読む。同ディレクトリの親から scripts/retention.py example で使用例を展開し、新作は init、出力後は review。共通レポが使えない場合も各場面の問い・変化・回収、使用素材と秒数、試写、前版との差を制作台帳に残す。
+
 解説・教育型動画は My Portal の video-production 実行入口から comprehension-design を選択参照し、既存 short-video-direction 道場に一般化可能な仮説・実物評価・反例を還元する。別道場は増設しない。個別制作の方針・権利・編集正本は本repo。新規制作は最新Studio機能と理解設計レビューを使う。本人評価・市場実績・技術検査を混同しない。
 
 ## 制作・投稿ステータス
