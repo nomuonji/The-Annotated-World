@@ -1,0 +1,183 @@
+{
+  "id": "ch1",
+  "title": "1. ニックの判断と特権",
+  "timeRange": "第1章冒頭・第1〜5段落",
+  "summary": "父の忠告が語り手の自己理解を形作る。特権を意識することと、他者を評価しないことは同じなのか。ニックの皮肉も含めて読む。",
+  "genres": [
+    "literature"
+  ],
+  "topics": [
+    {
+      "id": "gatsby-class-and-privilege",
+      "name": "階級と特権"
+    },
+    {
+      "id": "gatsby-narrative-voice",
+      "name": "語り手の視点"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch1-line-1",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 1,
+      "english": "In my younger and more vulnerable years my father gave me some advice that I’ve been turning over in my mind ever since.",
+      "japanese": "今より若く、傷つきやすかった頃、父が私にある忠告をしてくれた。以来、私はその言葉を何度も心の中で反芻してきた。",
+      "annotations": [
+        {
+          "id": "ch1-line-1-note-1",
+          "phrase": "more vulnerable",
+          "kind": "language",
+          "explanation": "ここでは年齢だけでなく、人の評価や経験に対して傷つきやすい精神状態を指す。"
+        },
+        {
+          "id": "ch1-line-1-note-2",
+          "phrase": "I’ve been turning over in my mind ever since",
+          "kind": "language",
+          "explanation": "turn over in one's mind はじっくり繰り返し考える。現在完了進行形と ever since により、過去の忠告が語り手の現在まで作用している。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-2",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 2,
+      "english": "“Whenever you feel like criticizing anyone,” he told me, “just remember that all the people in this world haven’t had the advantages that you’ve had.”",
+      "japanese": "「誰かを批判したくなったら」と父は言った。「世の中の誰もが、お前と同じ恵まれた条件を与えられてきたわけではないことを思い出しなさい。」",
+      "annotations": [
+        {
+          "id": "ch1-line-2-note-1",
+          "phrase": "feel like criticizing",
+          "kind": "language",
+          "explanation": "feel like -ing は「〜したい気になる」。"
+        },
+        {
+          "id": "ch1-line-2-note-2",
+          "phrase": "all the people in this world haven’t had the advantages that you’ve had",
+          "kind": "language",
+          "explanation": "all と否定の組合せはここでは部分否定。「誰一人恵まれなかった」ではなく「皆がお前と同じ条件だったわけではない」。"
+        },
+        {
+          "id": "ch1-line-2-note-3",
+          "phrase": "advantages",
+          "kind": "context",
+          "explanation": "単なる能力ではなく、家柄・教育・経済的支援など、本人の努力以前の有利な条件。ニック自身も恵まれた側にいるという前提が置かれる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-3",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 3,
+      "english": "He didn’t say any more, but we’ve always been unusually communicative in a reserved way, and I understood that he meant a great deal more than that. In consequence, I’m inclined to reserve all judgements, a habit that has opened up many curious natures to me and also made me the victim of not a few veteran bores.",
+      "japanese": "父はそれ以上何も言わなかった。だが私たちはいつも、控えめなやり方で妙によく意思を通じ合わせてきたので、その言葉にもっと多くの意味が込められているのが分かった。その結果、私はあらゆる判断を保留しがちになった。この習慣のおかげでさまざまな興味深い人物の内面を知れた一方、話の長い常習的な退屈屋にもずいぶん捕まってきた。",
+      "annotations": [
+        {
+          "id": "ch1-line-3-note-1",
+          "phrase": "communicative in a reserved way",
+          "kind": "language",
+          "explanation": "communicative（意思疎通がよい）と reserved（控えめな）が並ぶ逆説的表現。言葉数は少なくても理解し合う父子を描く。"
+        },
+        {
+          "id": "ch1-line-3-note-2",
+          "phrase": "I’m inclined to reserve all judgements",
+          "kind": "language",
+          "explanation": "be inclined to は「〜する傾向がある」。reserve judgement は判断を留保すること。"
+        },
+        {
+          "id": "ch1-line-3-note-3",
+          "phrase": "not a few veteran bores",
+          "kind": "language",
+          "explanation": "not a few は「少なからぬ」、veteran はここでは長年の、bore は退屈な人。"
+        },
+        {
+          "id": "ch1-line-3-note-4",
+          "phrase": "reserve all judgements",
+          "kind": "context",
+          "explanation": "ニックは自分を寛容な観察者として紹介する。しかし同じ文で他人を退屈屋と評しており、自己像と実際の評価のずれがすでに見える。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-4",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 4,
+      "english": "The abnormal mind is quick to detect and attach itself to this quality when it appears in a normal person, and so it came about that in college I was unjustly accused of being a politician, because I was privy to the secret griefs of wild, unknown men.",
+      "japanese": "普通ではない精神の持ち主は、普通の人間にこうした性質を見つけると、すぐにそれを察知して取りついてくる。そういうわけで大学時代、私は奔放で無名の男たちのひそかな苦悩を知っていたため、政治家のような人間だと不当に非難された。",
+      "annotations": [
+        {
+          "id": "ch1-line-4-note-1",
+          "phrase": "it came about that",
+          "kind": "language",
+          "explanation": "「〜ということになった」。前の性質が後の評判につながった因果を導く。"
+        },
+        {
+          "id": "ch1-line-4-note-2",
+          "phrase": "was privy to",
+          "kind": "language",
+          "explanation": "通常は他人に知られていない情報を知る立場にある。"
+        },
+        {
+          "id": "ch1-line-4-note-3",
+          "phrase": "abnormal mind",
+          "kind": "context",
+          "explanation": "語り手の分類語であり医学的診断ではない。人を裁かないと言うニックが人々を普通・普通でないと区別している点に注目。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-5",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 5,
+      "english": "Most of the confidences were unsought—frequently I have feigned sleep, preoccupation, or a hostile levity when I realized by some unmistakable sign that an intimate revelation was quivering on the horizon; for the intimate revelations of young men, or at least the terms in which they express them, are usually plagiaristic and marred by obvious suppressions. Reserving judgements is a matter of infinite hope.",
+      "japanese": "打ち明け話のほとんどは、私が求めたものではなかった。親密な告白が今にも始まりそうだと何か明白な兆しから察すると、私はしばしば眠っているふりをしたり、何かに気を取られているふりをしたり、相手を突き放すように軽口をたたいたりしたものだ。というのも、若い男たちの打ち明け話は、少なくともその言い回しはたいてい借り物めいていて、明らかな隠し事で損なわれているからだ。判断を留保するとは、限りなく希望を持つということなのだ。",
+      "annotations": [
+        {
+          "id": "ch1-line-5-note-1",
+          "phrase": "confidences",
+          "kind": "language",
+          "explanation": "ここでは自信ではなく、内密に打ち明けられた話。"
+        },
+        {
+          "id": "ch1-line-5-note-2",
+          "phrase": "feigned sleep",
+          "kind": "language",
+          "explanation": "feign は本当ではない状態を装う。"
+        },
+        {
+          "id": "ch1-line-5-note-3",
+          "phrase": "quivering on the horizon",
+          "kind": "language",
+          "explanation": "文字通り地平線で震えるのではなく、告白が始まりそうな気配を比喩的に表す。"
+        },
+        {
+          "id": "ch1-line-5-note-4",
+          "phrase": "plagiaristic and marred by obvious suppressions",
+          "kind": "language",
+          "explanation": "plagiaristic は他者の表現の借用を思わせる語。marred by は〜によって損なわれる、suppressions は隠して語らない部分。"
+        },
+        {
+          "id": "ch1-line-5-note-5",
+          "phrase": "Reserving judgements is a matter of infinite hope",
+          "kind": "context",
+          "explanation": "判断を保留するのは相手の別の可能性を期待する態度でもある。直前まで告白を嫌がっていたニックの言葉として、理想と実感の緊張を読む。"
+        }
+      ]
+    }
+  ]
+}
