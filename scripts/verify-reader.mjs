@@ -289,7 +289,7 @@ try{
   assert.ok(await bookFirst.locator('.en').isVisible());
   assert.ok(await bookFirst.locator('.in-situ-annotation').first().isVisible());
   assert.equal(await page.locator('#book-guide ol li').count(),9,'Full book outline must be distinct from the printed excerpt');
-  assert.ok(await page.evaluate(()=>document.querySelector('#ch1').compareDocumentPosition(document.querySelector('#book-guide'))&Node.DOCUMENT_POSITION_FOLLOWING),'Guide must follow reading passage');
+  assert.ok(await page.evaluate(()=>document.querySelector('#book-guide').compareDocumentPosition(document.querySelector('#ch1'))&Node.DOCUMENT_POSITION_FOLLOWING),'Summary guide must precede selected reading passages');
   await page.locator('.toc a[href="#book-guide"]').click();
   assert.ok(page.url().endsWith('#book-guide'));
   await page.locator('#reader-annotations').click();
