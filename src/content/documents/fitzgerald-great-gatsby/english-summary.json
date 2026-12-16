@@ -4,7 +4,7 @@
     {
       "chapterId": "ch1",
       "english": "In 1922, Nick Carraway moves to Long Island to work in the bond business. Across the bay live his cousin Daisy and her wealthy husband, Tom, who is having an affair. One night Nick notices his mysterious neighbor Gatsby reaching toward a distant green light. The gesture suggests a longing whose object is not yet clear.",
-      "japanese": "1922年、ニック・キャラウェイは債券業に就くためロングアイランドに移り住む。湾の向こうには従姉デイジーと、不倫をしている裕福な夫トムが住む。ある夜、ニックは謎めいた隣人ギャツビーが遠い緑の灯に手を伸ばす姿を見る。その仕草は、まだ何に向けられたか分からない憧れを感じさせる。",
+      "japanese": "1922年、ニック・キャラウェイは債券業に就くためロングアイランドに移り住む。湾の向こうには親戚のデイジーと、不倫をしている裕福な夫トムが住む。ある夜、ニックは謎めいた隣人ギャツビーが遠い緑の灯に手を伸ばす姿を見る。その仕草は、まだ何に向けられたか分からない憧れを感じさせる。",
       "annotations": [
         {
           "phrase": "bond business",
@@ -20,6 +20,11 @@
           "phrase": "a longing whose object",
           "explanation": "longing は切実な憧れ。whose は人だけでなく抽象名詞にも使い、その憧れが向かう対象を示す。",
           "kind": "language"
+        },
+        {
+          "phrase": "a distant green light",
+          "kind": "context",
+          "explanation": "デイジーの家の桟橋にある灯。第1章のニックには意味がまだ分からず、第5章で再会が実現すると象徴の意味が変化する。"
         }
       ]
     },
@@ -42,6 +47,11 @@
           "phrase": "beneath the glamour",
           "explanation": "華やかさの下に。glamour は人を魅了する見栄えや雰囲気。",
           "kind": "language"
+        },
+        {
+          "phrase": "the valley of ashes",
+          "kind": "context",
+          "explanation": "灰の谷。富裕層の住宅地と都市の間にある荒地で、繁栄を支える社会の不平等を表すと読める。"
         }
       ]
     },
@@ -62,8 +72,13 @@
         },
         {
           "phrase": "more like a performance than",
-          "explanation": "AというよりBに近いという比較構文。ここでは財産の社会的演出という解釈。",
+          "explanation": "AというよりBに近い、ではなく more like A than B は「BというよりAに近い」。ここでは富が幸福の源というより社会的演出に見える。",
           "kind": "language"
+        },
+        {
+          "phrase": "material splendor and personal isolation",
+          "kind": "context",
+          "explanation": "豪華な宴会の中心にいるはずの主人が孤独だという対照。読まれていない蔵書は教養の外見を演出する富を考える手掛かり。"
         }
       ]
     },
@@ -86,6 +101,11 @@
           "phrase": "an unfinished romance",
           "explanation": "終わっていない恋。富の目的を説明する文学的な解釈。",
           "kind": "language"
+        },
+        {
+          "phrase": "bought his mansion to be near her",
+          "kind": "context",
+          "explanation": "豪邸の立地は単なる富の誇示ではない。第1章の対岸の緑の灯とここでつながる。"
         }
       ]
     },
@@ -108,6 +128,11 @@
           "phrase": "Attaining his dream",
           "explanation": "attain＝達成する。動名詞句が文の主語になっている。",
           "kind": "language"
+        },
+        {
+          "phrase": "the real Daisy",
+          "kind": "context",
+          "explanation": "現実に生きるデイジーと、ギャツビーが五年間育てた理想像を区別して読む。"
         }
       ]
     },
@@ -130,6 +155,11 @@
           "phrase": "rather than simply",
           "explanation": "単に～するのではなく。二つの目的を区別する。",
           "kind": "language"
+        },
+        {
+          "phrase": "James Gatz",
+          "kind": "context",
+          "explanation": "ギャツビーの本名。名前を変えたことは、出自を越えて自分を作り直すというアメリカン・ドリームの主題に関わる。"
         }
       ]
     },
@@ -152,6 +182,11 @@
           "phrase": "retreat into their privileged world",
           "explanation": "特権的な世界へ退く。富によって責任を免れるという解釈。",
           "kind": "language"
+        },
+        {
+          "phrase": "the Buchanans",
+          "kind": "context",
+          "explanation": "トムとデイジー夫妻。ギャツビーと異なり、家柄と財産に守られているという階級の違いが結末につながる。"
         }
       ]
     },
@@ -174,6 +209,11 @@
           "phrase": "leaves him vulnerable",
           "explanation": "彼を傷つきやすい状態にする。leave＋目的語＋形容詞。",
           "kind": "language"
+        },
+        {
+          "phrase": "a telephone call from Daisy",
+          "kind": "context",
+          "explanation": "ギャツビーがなお待ち続ける連絡。再会後も彼の希望と現実のずれは解消していない。"
         }
       ]
     },
@@ -201,6 +241,11 @@
           "phrase": "a symbol of aspiration",
           "explanation": "aspiration＝向上への願い、志。恋愛を越えた象徴としての解釈。",
           "kind": "language"
+        },
+        {
+          "phrase": "the Midwest",
+          "kind": "context",
+          "explanation": "ニックが東部から離れて帰る中西部。物語の出発点と帰着点が呼応し、富裕な東部社会への幻滅が表れる。"
         }
       ]
     }
