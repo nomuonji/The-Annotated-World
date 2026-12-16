@@ -1,0 +1,185 @@
+{
+  "policy": "AWB-Q1",
+  "fingerprint": "c06ea801dce99a4f421c810858d28d71dd78f94057f05cd331d80e5dc112d141",
+  "dossierBlob": "a4c89c39303a139d6d66b0e9c34e35b27b8c376b",
+  "reviewedAt": "2026-12-17",
+  "reviewer": "ChatGPT (editorial self-review)",
+  "method": "self-review",
+  "blockingIssues": [],
+  "limitations": [
+    "MY-64 dossierのチェコ語原著・1923年英語上演版・研究の主要場面と主張の根拠を再利用した。今回、両版の全台詞を改めて直接照合したわけではない。岩波文庫の千野訳全文は未確認。",
+    "出生停止の原因、終幕の宗教的象徴と現代AIへの応用は、登場人物の仮説・編集上の解釈・実証的事実を区別する。",
+    "原著・英語上演版・既存邦訳の本文転載なし。独立校閲は未実施。"
+  ],
+  "axes": {
+    "understanding": {
+      "score": 27,
+      "rationale": "全幕を通して設計思想、痛覚、労働の意味、出生停止、改変と焼却の動機、経営陣の責任、支配の逆転、ダモンと終幕の二人を具体的に接続した。ブスマンの最後の交渉と初期上演史の細部を省いたため3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "the elder and younger Rossum",
+          "observation": "科学的発見と製造効率の目的を区別",
+          "sourceIds": [
+            "cz-pre",
+            "act1"
+          ]
+        },
+        {
+          "chapterId": "ch2",
+          "excerpt": "offers a different conjecture",
+          "observation": "労働と出生停止の因果を確定しない",
+          "sourceIds": [
+            "cz-one"
+          ]
+        },
+        {
+          "chapterId": "ch2",
+          "excerpt": "arises from a different concern",
+          "observation": "ヘレナの二つの選択を別の動機として説明",
+          "sourceIds": [
+            "cz-one",
+            "cz-two"
+          ]
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "the scale of production driven by demand",
+          "observation": "反乱の責任を技術者一人に帰さない",
+          "sourceIds": [
+            "cz-two"
+          ]
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "No actual birth is shown",
+          "observation": "終幕の希望と生物学的確認を区別",
+          "sourceIds": [
+            "cz-three",
+            "finale"
+          ]
+        }
+      ]
+    },
+    "english": {
+      "score": 22,
+      "rationale": "922語の英文で、関係詞、分詞、対照、抽象語の自然な結合を用いて劇の具体的場面から論点へ進む。長い抽象的な対照構文が続く箇所は改善余地があるため3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "what is worth preserving in a living being",
+          "observation": "設計思想を具体的な価値判断として表現",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "whereas Domin insists",
+          "observation": "経営目的の対照を自然に接続",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "These readings need not exclude one another",
+          "observation": "複数の政治的読解を必要性の否定で両立させる",
+          "sourceIds": []
+        }
+      ]
+    },
+    "annotations": {
+      "score": 22,
+      "rationale": "語学36件、背景15件。語義だけでなく語法・関係詞・分詞・必要性の否定といった構文、幕・版の違い、人物ごとの動機を補った。学習者による難易度と注釈密度の実測はないため3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "by which its life should be valued",
+          "observation": "前置詞と関係詞の構造を説明",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "systemic pressures",
+          "observation": "systemicとsystematicの意味を区別",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "a robot named Damon",
+          "observation": "原著と英語上演版の人物差を注釈",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "need not exclude one another",
+          "observation": "必要性の否定と禁止を区別",
+          "sourceIds": []
+        }
+      ]
+    },
+    "translation": {
+      "score": 9,
+      "rationale": "全9段落を対照して仮説、因果、否定、対照、解釈の帰属を保持した。人工生命・労働・再生産に関する語を一貫させたが、独立した訳文校閲は行っていないため1点減。",
+      "evidence": [
+        {
+          "chapterId": "ch2",
+          "excerpt": "The play does not establish a biological law",
+          "observation": "登場人物の仮説を生物学的事実と誤訳しない",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "not because he knows the secret",
+          "observation": "生き残る理由について否定の対照を維持",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "rather than demonstrating a recovered manufacturing process",
+          "observation": "可能性と製法回復の実証を分ける",
+          "sourceIds": []
+        }
+      ]
+    },
+    "accuracyRights": {
+      "score": 8,
+      "rationale": "MY-64 dossierの22主張と原語版・上演版の対応情報を用い、ダモンの版差や出生停止・分断案の不確定性を明記。原文引用ゼロ。今回の全台詞再照合および既存邦訳確認は未実施なので2点減。",
+      "evidence": [
+        {
+          "chapterId": "ch3",
+          "excerpt": "In the Czech text, Domin proposes",
+          "observation": "分断案の提案を実施済みとしない",
+          "sourceIds": [
+            "cz-one"
+          ]
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "Damon is not named in the 1923 English acting version",
+          "observation": "人物の版差を明記",
+          "sourceIds": [
+            "cz-three",
+            "english"
+          ]
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "a present-day computational system feels pain or possesses consciousness",
+          "observation": "現代AIへの応用を意識の実証と区別",
+          "sourceIds": [
+            "act1",
+            "act3",
+            "tdr"
+          ]
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "Published in 1920",
+          "observation": "刊行と上演の時期を区別",
+          "sourceIds": [
+            "premiere",
+            "reception"
+          ]
+        }
+      ]
+    }
+  }
+}
