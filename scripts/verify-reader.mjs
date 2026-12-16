@@ -311,7 +311,7 @@ try{
   await page.waitForURL('**/read/fitzgerald-great-gatsby/');
   assert.ok(await page.locator('#book-guide').isVisible());
   // Editorial English summaries use the same bilingual reading tools as videos, but never fake video controls.
-  for(const [slug,sectionCount] of [['achebe-things-fall-apart',3],['fromm-art-of-loving',4],['weir-the-martian',8],['capek-rur',4],['fromm-escape-from-freedom',8]]){
+  for(const [slug,sectionCount] of [['achebe-things-fall-apart',3],['fromm-art-of-loving',4],['weir-the-martian',8],['capek-rur',4],['fromm-escape-from-freedom',8],['anderson-imagined-communities',11]]){
    await page.goto(base+'/read/'+slug+'/');
    assert.equal(await page.locator('.study-original section.sec:visible').count(),sectionCount);
    const source=JSON.parse(await readFile('src/content/documents/'+slug+'/english-summary.json','utf8'));
