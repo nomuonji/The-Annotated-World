@@ -21,7 +21,8 @@ function renderDocument(document,chapters){
  const isBook=document.format==='洋書';
  const facts=document.facts.map(f=>'<div class="meta-item"><dt>'+escape(f.label)+'</dt><dd>'+(f.url?'<a href="'+escape(f.url)+'" target="_blank" rel="noopener noreferrer">'+escape(f.value)+'</a>':escape(f.value))+'</dd></div>').join('\n');
  const guide=document.bookGuide;
- const bookOutline=guide?'<div class="toc book-guide" id="book-guide"><h2>作品を理解する</h2><p><strong>'+escape(guide.question)+'</strong></p><p>'+escape(guide.thesis)+'</p><h3>主要人物</h3><ul>'+guide.people.map(x=>'<li><strong>'+escape(x.name)+'</strong> — '+escape(x.label)+'</li>').join('')+'</ul><h3>重要な論点</h3>'+guide.themes.map(x=>'<h4>'+escape(x.heading)+'</h4><p>'+escape(x.body)+'</p>').join('')+'<h3>全章の読解案内（本文収録とは別）</h3><ol>'+guide.chapters.map(x=>'<li><strong>'+escape(x.title)+'</strong> — '+escape(x.note)+'</li>').join('')+'</ol><p><a href="'+escape(document.bookSource.dossierUrl)+'" target="_blank" rel="noopener noreferrer">作品全体の調査・出典（Book Discovery）</a></p></div>':'';
+ const summaryMode=document.bookSource?.mode==='summary-excerpts';
+ const bookOutline=guide?'<div class="toc book-guide" id="book-guide"><h2>作品を理解する</h2><p><strong>'+escape(guide.question)+'</strong></p><p>'+escape(guide.thesis)+'</p>'+(guide.overview?'<h3>3〜5分で分かるあらすじ</h3>'+guide.overview.split('\n').map(p=>'<p>'+escape(p)+'</p>').join(''):'')+'<h3>主要人物</h3><ul>'+guide.people.map(x=>'<li><strong>'+escape(x.name)+'</strong> — '+escape(x.label)+'</li>').join('')+'</ul><h3>重要な論点</h3>'+guide.themes.map(x=>'<h4>'+escape(x.heading)+'</h4><p>'+escape(x.body)+'</p>').join('')+'<h3>全章の要点</h3><ol>'+guide.chapters.map(x=>'<li><strong>'+escape(x.title)+'</strong> — '+escape(x.note)+'</li>').join('')+'</ol><p><a href="'+escape(document.bookSource.dossierUrl)+'" target="_blank" rel="noopener noreferrer">作品全体の調査・出典（Book Discovery）</a></p></div>':'';
  const toc=chapters.map((c,i)=>'<li><a href="#'+escape(c.id)+'"><span class="toc-time">'+escape(c.timeRange.match(/\d{1,3}:\d{2}:\d{2}/)?.[0]||'')+'</span>'+(i+1)+'. '+escape(c.title.replace(/^\d+[.．]\s*/,''))+'</a></li>').join('\n');
  const body=chapters.map(c=>'<section class="sec" id="'+escape(c.id)+'">'+
  '<div class="sec-header"><p class="sec-time">'+escape(c.timeRange)+'</p><h2>'+escape(c.title)+'</h2><p class="sec-sub">'+escape(c.summary)+'</p></div>'+
@@ -33,7 +34,7 @@ function renderDocument(document,chapters){
  const sources=document.sources.items.map(s=>'<li>'+escape(s.before)+'<a href="'+escape(s.url)+'" target="_blank" rel="noopener noreferrer">'+escape(s.label)+'</a>'+escape(s.after)+'</li>').join('\n');
  return '<header class="hero"><p class="hero-meta">'+escape(document.heroMeta)+'</p><h1>'+escape(document.title)+'</h1><p class="deck">'+escape(document.description)+'</p><dl class="meta-strip">'+facts+'</dl></header>\n'+
  '<nav class="toc" aria-label="チャプター目次"><h2>'+escape(document.toc.title)+'</h2><p class="toc-lead">'+escape(document.toc.description)+'</p><ol class="toc-list">'+toc+'</ol>'+(guide?'<p><a href="#book-guide">作品全体の解説・人物・章別読解案内へ</a></p>':'')+'</nav>\n'+
- body+'\n'+bookOutline+'\n<footer class="sources"><h2>'+escape(document.sources.title)+'</h2><ol>'+sources+'</ol></footer>';
+ (summaryMode?bookOutline+'\n'+body:body+'\n'+bookOutline)+'\n<footer class="sources"><h2>'+escape(document.sources.title)+'</h2><ol>'+sources+'</ol></footer>';
 }
 
 // New YouTube lessons may only originate from video-specific directly acquired YouTube streams.
@@ -97,6 +98,11 @@ export function verifyBookSource(id,document,chapters){
  if(document.youtubeCapture||document.facts.some(f=>f.label==='元動画'))fail(id,'printed source must not masquerade as video');
  if(!Number.isSafeInteger(b.sourceParagraphCount)||b.sourceParagraphCount<1||!Number.isSafeInteger(b.sourceChapterCount)||b.sourceChapterCount<1||!/^[0-9a-f]{64}$/.test(b.sourceSha256||''))fail(id,'book source count and digest required');
  if(document.bookGuide)verifyBookGuide(document.bookGuide,b);
+ if(b.mode==='summary-excerpts'){
+  if(document.provenance.coverage!=='excerpt'||!text(document.bookGuide?.overview))fail(id,'summary book chapter coverage must be excerpt with overview');
+  if(b.completedChapterIds?.length)fail(id,'summary mode cannot claim continuous chapters');
+  if(chapters&&(chapters.length!==b.sourceChapterCount||chapters.some(c=>!text(c.summary)||c.utterances.length<1||c.utterances.length>3||c.utterances.some(u=>!text(u.sourceLocator)||u.english.split(/\s+/).length>60))))fail(id,'summary book chapter coverage or excerpt budget invalid');
+ }
  if(!chapters)return;
  const units=chapters.flatMap(c=>c.utterances);
  if(units.length!==b.sourceParagraphCount||units.some((u,i)=>u.sourceParagraph!==i+1))fail(id,'book paragraphs omitted, duplicated or reordered');
