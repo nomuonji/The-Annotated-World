@@ -1,5 +1,6 @@
 import {readdir,readFile} from 'node:fs/promises';
 import {join} from 'node:path';
+import {createHash} from 'node:crypto';
 import {load} from 'cheerio';
 
 export const CONTENT_DIR=join(process.cwd(),'src/content/documents');
@@ -16,13 +17,14 @@ const genreSet=new Set(['philosophy','literature','film-culture','society','tech
 
 function renderDocument(document,chapters){
  const isExam=document.format==='大学入試原典';
+ const isBook=document.format==='洋書';
  const facts=document.facts.map(f=>'<div class="meta-item"><dt>'+escape(f.label)+'</dt><dd>'+(f.url?'<a href="'+escape(f.url)+'" target="_blank" rel="noopener noreferrer">'+escape(f.value)+'</a>':escape(f.value))+'</dd></div>').join('\n');
  const toc=chapters.map((c,i)=>'<li><a href="#'+escape(c.id)+'"><span class="toc-time">'+escape(c.timeRange.match(/\d{1,3}:\d{2}:\d{2}/)?.[0]||'')+'</span>'+(i+1)+'. '+escape(c.title.replace(/^\d+[.．]\s*/,''))+'</a></li>').join('\n');
  const body=chapters.map(c=>'<section class="sec" id="'+escape(c.id)+'">'+
  '<div class="sec-header"><p class="sec-time">'+escape(c.timeRange)+'</p><h2>'+escape(c.title)+'</h2><p class="sec-sub">'+escape(c.summary)+'</p></div>'+
  c.utterances.map(u=>'<div class="utterance" id="'+escape(u.id)+'">'+
- '<p class="speaker-line"><span class="'+escape(u.speaker.className)+'">'+escape(u.speaker.name)+'</span>'+(isExam?'':' · '+escape(u.time))+'</p>'+
- '<p class="en">'+(document.provenance.coverage==='full'?escape(u.english):u.english)+'</p><p class="ja">'+(document.provenance.coverage==='full'?escape(u.japanese):u.japanese)+'</p>'+
+ '<p class="speaker-line"><span class="'+escape(u.speaker.className)+'">'+escape(u.speaker.name)+'</span>'+(isExam||isBook?'':' · '+escape(u.time))+'</p>'+
+ '<p class="en">'+(isBook||document.provenance.coverage==='full'?escape(u.english):u.english)+'</p><p class="ja">'+(isBook||document.provenance.coverage==='full'?escape(u.japanese):u.japanese)+'</p>'+
  (u.annotations.length?'<p class="note">'+u.annotations.map(a=>'<span class="note-entry" data-note-id="'+escape(a.id)+'" data-note-kind="'+escape(a.kind)+'"'+(a.anchor?' data-note-anchor="'+escape(a.anchor)+'"':'')+'>'+(a.phrase?'<strong>'+escape(a.phrase)+'</strong>：':'')+escape(a.explanation)+'</span>').join('')+'</p>':'')+'</div>').join('\n')+
  '</section>').join('\n');
  const sources=document.sources.items.map(s=>'<li>'+escape(s.before)+'<a href="'+escape(s.url)+'" target="_blank" rel="noopener noreferrer">'+escape(s.label)+'</a>'+escape(s.after)+'</li>').join('\n');
@@ -82,6 +84,22 @@ function verifyDirectYoutubeCapture(id,document){
  }
 }
 
+export function verifyBookSource(id,document,chapters){
+ const b=document.bookSource;
+ if(document.format!=='洋書'){if(b)fail(id,'bookSource requires book format');return;}
+ if(!b||!['public-domain','licensed'].includes(document.provenance.rights)||document.provenance.transcript!=='not-applicable'||!['excerpt','full'].includes(document.provenance.coverage))
+  fail(id,'book source requires confirmed rights and explicit coverage');
+ if(!text(b.edition)||!text(b.workId)||!text(b.checkedAt)||!text(b.rightsBasis)||!Array.isArray(b.rightsUrls)||!b.rightsUrls.length||b.rightsUrls.some(u=>!urlOk(u))||!urlOk(b.dossierUrl)||!text(b.dossierBlob)||!text(b.scope)||!text(b.territory))
+  fail(id,'book edition, rights evidence, territory, dossier and scope required');
+ if(document.youtubeCapture||document.facts.some(f=>f.label==='元動画'))fail(id,'printed source must not masquerade as video');
+ if(!Number.isSafeInteger(b.sourceParagraphCount)||b.sourceParagraphCount<1||!Number.isSafeInteger(b.sourceChapterCount)||b.sourceChapterCount<1||!/^[0-9a-f]{64}$/.test(b.sourceSha256||''))fail(id,'book source count and digest required');
+ if(!chapters)return;
+ const units=chapters.flatMap(c=>c.utterances);
+ if(units.length!==b.sourceParagraphCount||units.some((u,i)=>u.sourceParagraph!==i+1))fail(id,'book paragraphs omitted, duplicated or reordered');
+ if(document.provenance.coverage==='full'&&chapters.length!==b.sourceChapterCount)fail(id,'full book chapter coverage incomplete');
+ const digest=createHash('sha256').update(JSON.stringify(units.map(u=>u.english))).digest('hex');
+ if(digest!==b.sourceSha256)fail(id,'book source paragraph text changed');
+}
 function verifyDocument(id,document){
  if(!document||typeof document!=='object')fail(id,'document.json is not an object');
  for(const k of ['title','heroMeta','description'])if(!text(document[k]))fail(id,'missing '+k);
@@ -100,9 +118,10 @@ function verifyDocument(id,document){
  if(!Array.isArray(document.people)||!Array.isArray(document.topics))fail(id,'people and topics must be arrays');
  // Content publication is controlled by presence in the repository, never an editorial status flag.
  verifyDirectYoutubeCapture(id,document);
+ verifyBookSource(id,document);
  for(const key of ['status','draft','published','retired','chapterMetadata'])if(Object.hasOwn(document,key))fail(id,'unsupported legacy field '+key);
 }
-function verifyChapter(id,chapter,seen,full=false){
+function verifyChapter(id,chapter,seen,full=false,isBook=false){
  const at=id+'/'+chapter?.id;
  if(!chapter||!chapterId.test(chapter.id))fail(id,'chapter id invalid');
  for(const field of ['title','timeRange','summary'])if(!text(chapter[field]))fail(at,'missing '+field);
@@ -114,8 +133,8 @@ function verifyChapter(id,chapter,seen,full=false){
   if(!utteranceId.test(u.id)||!u.id.startsWith(chapter.id+'-')||seen.has(u.id))fail(at,'duplicate/invalid fixed utterance id '+u.id);
   seen.add(u.id);
   if(!u.speaker||!text(u.speaker.name)||!text(u.speaker.className))fail(u.id,'speaker required');
-  if(!timePattern.test(u.time)||seconds(u.time)<last)fail(u.id,'missing or nonmonotonic timestamp');
-  last=seconds(u.time);
+  if(isBook){if(u.time!==undefined)fail(u.id,'book paragraphs must not have artificial timestamps');}
+  else{if(!timePattern.test(u.time)||seconds(u.time)<last)fail(u.id,'missing or nonmonotonic timestamp');last=seconds(u.time);}
   if(!text(u.english)||!text(u.japanese))fail(u.id,'source English and Japanese are required');
   if(!Array.isArray(u.annotations)||(!full&&!u.annotations.length))fail(u.id,'missing notes');
   if(full){
@@ -129,7 +148,7 @@ function verifyChapter(id,chapter,seen,full=false){
    if(u.japanese.length<Math.max(4,Math.floor(u.english.length*0.30)))
     fail(u.id,'NO OMISSION: Japanese translation suspiciously short for the English source');
   }
-  const sourceEnglish=load('<p>'+u.english+'</p>')('p').text().toLocaleLowerCase();
+  const sourceEnglish=(isBook?u.english:load('<p>'+u.english+'</p>')('p').text()).toLocaleLowerCase();
   for(const a of u.annotations){
    if(!text(a.id)||!a.id.startsWith(u.id+'-note-')||noteIds.has(a.id)||typeof a.phrase!=='string'||!text(a.explanation)||!['language','context'].includes(a.kind))fail(u.id,'invalid note id, phrase, kind or explanation');
    noteIds.add(a.id);
@@ -160,10 +179,11 @@ export async function loadStructuredDocuments(){
    if(!chapterId.test(anchor))fail(id,'invalid chapter id '+anchor);
    const chapter=JSON.parse(await readFile(join(base,'chapters',anchor+'.json'),'utf8'));
    if(chapter.id!==anchor)fail(id,'chapter filename and id mismatch: '+anchor);
-   verifyChapter(id,chapter,seen,document.provenance.coverage==='full');
+   verifyChapter(id,chapter,seen,document.provenance.coverage==='full'&&document.format!=='洋書',document.format==='洋書');
    chapters.push(chapter);
   }
-  if(document.provenance.coverage==='full'){
+  verifyBookSource(id,document,chapters);
+  if(document.provenance.coverage==='full'&&document.format!=='洋書'){
    const cues=chapters.flatMap(c=>c.utterances.flatMap(u=>u.sourceCues));
    const expected=document.youtubeCapture?.sourceCueCount;
    if(cues.length!==expected||cues.some((cue,i)=>cue.index!==i))
