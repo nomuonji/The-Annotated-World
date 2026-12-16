@@ -1,0 +1,20 @@
+{
+  "id": "ch2",
+  "title": "2. 食料と生存期限",
+  "timeRange": "第2〜5章を中心に（編集上の区分）",
+  "summary": "救助を待つには食料が足りない。植物学と工学の知識を使い、限られた資源から食料を育てる方法を考える。問題を一つずつ解くが、その成功は次の問題が起きないことを保証しない。",
+  "genres": [
+    "literature"
+  ],
+  "topics": [
+    {
+      "id": "martian-problem-solving",
+      "name": "問題解決と科学"
+    },
+    {
+      "id": "martian-cooperation",
+      "name": "孤独と協力"
+    }
+  ],
+  "utterances": []
+}
