@@ -1,8 +1,8 @@
 {
   "id": "ch4",
   "title": "4. 来客名簿とギャツビーの経歴",
-  "timeRange": "第4章冒頭・23読解単位",
-  "summary": "イースト・エッグとウェスト・エッグの来客名簿、社交界の職業と肩書、ギャツビーの豪華な車、ニックに経歴を語ろうとする場面。",
+  "timeRange": "第4章冒頭・61読解単位",
+  "summary": "来客名簿と東西エッグの階級差、ギャツビーの自称経歴と物証、ニックの判断、ジョーダンへの仲介依頼、警官との人脈、ニューヨークの都市像。",
   "genres": [
     "literature"
   ],
@@ -651,6 +651,984 @@
           "phrase": "flavoured conversation in his halls",
           "kind": "language",
           "explanation": "flavour は味を付ける。噂が会話に刺激を与えるという比喩。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-24",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 541,
+      "english": "“I’ll tell you God’s truth.” His right hand suddenly ordered divine retribution to stand by. “I am the son of some wealthy people in the Middle West—all dead now. I was brought up in America but educated at Oxford, because all my ancestors have been educated there for many years. It is a family tradition.”",
+      "japanese": "「神に誓って本当のことをお話しします」彼は突然右手を上げ、神の罰にも立ち会わせるかのような仕草をした。「私は中西部の裕福な家に生まれました。家族はもう全員亡くなっています。アメリカで育ちましたが、教育はオックスフォードで受けました。先祖代々、そこで教育を受けてきたからです。家の伝統なのです」",
+      "annotations": [
+        {
+          "id": "ch4-line-24-note-1",
+          "phrase": "God’s truth",
+          "kind": "language",
+          "explanation": "神に誓って本当だという強調。"
+        },
+        {
+          "id": "ch4-line-24-note-2",
+          "phrase": "ordered divine retribution to stand by",
+          "kind": "context",
+          "explanation": "divine retribution は神の罰。右手を上げる誓いの仕草を、神の裁きに待機を命じるように描く皮肉。"
+        },
+        {
+          "id": "ch4-line-24-note-3",
+          "phrase": "I was brought up in America but educated at Oxford",
+          "kind": "language",
+          "explanation": "bring up は育てる。but 以下では was が省略され、育った場所と教育を受けた場所を対比する。"
+        },
+        {
+          "id": "ch4-line-24-note-4",
+          "phrase": "It is a family tradition",
+          "kind": "context",
+          "explanation": "由緒ある家系を強調する自己紹介。ただしこの段階では本人の主張にすぎない。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-25",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 542,
+      "english": "He looked at me sideways—and I knew why Jordan Baker had believed he was lying. He hurried the phrase “educated at Oxford,” or swallowed it, or choked on it, as though it had bothered him before. And with this doubt, his whole statement fell to pieces, and I wondered if there wasn’t something a little sinister about him, after all.",
+      "japanese": "彼は横目で私を見た。ジョーダン・ベイカーが彼の話を嘘だと思った理由が分かった。「オックスフォードで教育を受けた」という言葉を急いで言うか、飲み込むか、喉につかえさせるかしたのだ。以前にもその言葉で困ったことがあるかのように。この疑いによって彼の話全体が崩れ、やはりどこか不吉なところがあるのではないかと思った。",
+      "annotations": [
+        {
+          "id": "ch4-line-25-note-1",
+          "phrase": "looked at me sideways",
+          "kind": "language",
+          "explanation": "sideways は横向きに、横目で。"
+        },
+        {
+          "id": "ch4-line-25-note-2",
+          "phrase": "or swallowed it, or choked on it",
+          "kind": "language",
+          "explanation": "swallow は飲み込む、choke on は喉につかえる。発話の不自然さを身体的な動作で表す。"
+        },
+        {
+          "id": "ch4-line-25-note-3",
+          "phrase": "his whole statement fell to pieces",
+          "kind": "language",
+          "explanation": "fall to pieces はばらばらに崩れる。話全体の信憑性が失われること。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-26",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 543,
+      "english": "“What part of the Middle West?” I inquired casually.",
+      "japanese": "「中西部のどの辺りですか？」と私は何気なく尋ねた。",
+      "annotations": [
+        {
+          "id": "ch4-line-26-note-1",
+          "phrase": "What part of the Middle West",
+          "kind": "language",
+          "explanation": "What part of ... は地域のどの部分かを尋ねる。Middle West は Midwest と同義の米国中西部。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-27",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 544,
+      "english": "“San Francisco.”",
+      "japanese": "「サンフランシスコです」",
+      "annotations": [
+        {
+          "id": "ch4-line-27-note-1",
+          "phrase": "San Francisco",
+          "kind": "context",
+          "explanation": "カリフォルニア州の太平洋岸都市で、中西部には属さない。直前の出自の説明と食い違う。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-28",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 545,
+      "english": "“I see.”",
+      "japanese": "「なるほど」",
+      "annotations": [
+        {
+          "id": "ch4-line-28-note-1",
+          "phrase": "I see",
+          "kind": "language",
+          "explanation": "理解や受け止めを示す短い返答。賛同や信用を必ずしも意味しない。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-29",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 546,
+      "english": "“My family all died and I came into a good deal of money.”",
+      "japanese": "「家族がみな亡くなり、かなりの財産が私の手に入りました」",
+      "annotations": [
+        {
+          "id": "ch4-line-29-note-1",
+          "phrase": "came into a good deal of money",
+          "kind": "language",
+          "explanation": "come into money は相続などで財産を手に入れる。a good deal of はかなりの量の。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-30",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 547,
+      "english": "His voice was solemn, as if the memory of that sudden extinction of a clan still haunted him. For a moment I suspected that he was pulling my leg, but a glance at him convinced me otherwise.",
+      "japanese": "彼の声は厳かだった。一族が突然絶えた記憶がまだ彼につきまとっているかのようだった。一瞬、からかわれているのかと思ったが、彼を一目見るとそうではないと確信した。",
+      "annotations": [
+        {
+          "id": "ch4-line-30-note-1",
+          "phrase": "that sudden extinction of a clan",
+          "kind": "language",
+          "explanation": "extinction は消滅・絶滅。clan は一族。家族の死を大げさな語彙で表す。"
+        },
+        {
+          "id": "ch4-line-30-note-2",
+          "phrase": "he was pulling my leg",
+          "kind": "language",
+          "explanation": "pull someone's leg は人をからかう、冗談でだますという慣用句。"
+        },
+        {
+          "id": "ch4-line-30-note-3",
+          "phrase": "convinced me otherwise",
+          "kind": "language",
+          "explanation": "otherwise はそれとは違う判断を指す。convince someone は人を納得させる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-31",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 548,
+      "english": "“After that I lived like a young rajah in all the capitals of Europe—Paris, Venice, Rome—collecting jewels, chiefly rubies, hunting big game, painting a little, things for myself only, and trying to forget something very sad that had happened to me long ago.”",
+      "japanese": "「その後は若い藩王のようにヨーロッパの主要都市——パリ、ヴェネツィア、ローマ——で暮らしました。宝石、主にルビーを集め、大型の獣を狩り、少し絵も描き、自分のためだけにそういうことをして、ずっと昔に起きたとても悲しいことを忘れようとしていました」",
+      "annotations": [
+        {
+          "id": "ch4-line-31-note-1",
+          "phrase": "like a young rajah",
+          "kind": "language",
+          "explanation": "rajah は南アジアの王・藩王を指す語。ここではぜいたくな暮らしをたとえる。"
+        },
+        {
+          "id": "ch4-line-31-note-2",
+          "phrase": "chiefly rubies",
+          "kind": "language",
+          "explanation": "chiefly は主として。rubies は ruby（ルビー）の複数形。"
+        },
+        {
+          "id": "ch4-line-31-note-3",
+          "phrase": "hunting big game",
+          "kind": "language",
+          "explanation": "game はここでは狩猟の獲物。big game は大型の野生動物。"
+        },
+        {
+          "id": "ch4-line-31-note-4",
+          "phrase": "something very sad that had happened to me long ago",
+          "kind": "context",
+          "explanation": "悲しい出来事の内容は伏せたまま、豪華な放浪生活の理由として提示する。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-32",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 549,
+      "english": "With an effort I managed to restrain my incredulous laughter. The very phrases were worn so threadbare that they evoked no image except that of a turbaned “character” leaking sawdust at every pore as he pursued a tiger through the Bois de Boulogne.",
+      "japanese": "努力して、信じられないという笑いをどうにかこらえた。言い回しそのものがあまりに使い古されていたので、思い浮かぶのは、パリのブローニュの森で虎を追いながら全身の穴からおがくずをこぼす、ターバン姿の「登場人物」くらいだった。",
+      "annotations": [
+        {
+          "id": "ch4-line-32-note-1",
+          "phrase": "restrain my incredulous laughter",
+          "kind": "language",
+          "explanation": "restrain は抑制する。incredulous は信じられないという様子。"
+        },
+        {
+          "id": "ch4-line-32-note-2",
+          "phrase": "worn so threadbare",
+          "kind": "language",
+          "explanation": "threadbare は布地がすり切れて糸が見えるほど古いこと。表現に使うと陳腐な、使い古された。"
+        },
+        {
+          "id": "ch4-line-32-note-3",
+          "phrase": "leaking sawdust at every pore",
+          "kind": "context",
+          "explanation": "pore は細かい穴。おがくずの詰まった作り物のように見えるという比喩で、経歴の語りの人工性を示す。"
+        },
+        {
+          "id": "ch4-line-32-note-4",
+          "phrase": "the Bois de Boulogne",
+          "kind": "context",
+          "explanation": "パリ西部の公園。虎狩りの舞台として登場するのはニックの滑稽な想像である。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-33",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 550,
+      "english": "“Then came the war, old sport. It was a great relief, and I tried very hard to die, but I seemed to bear an enchanted life. I accepted a commission as first lieutenant when it began.",
+      "japanese": "「それから戦争が始まりました、君。大きな救いでした。何とか死のうとしたのですが、どうやら魔法で守られた命だったようです。開戦時に中尉として任官しました。",
+      "annotations": [
+        {
+          "id": "ch4-line-33-note-1",
+          "phrase": "I seemed to bear an enchanted life",
+          "kind": "language",
+          "explanation": "enchanted は魔法にかかった。危険の中でも生き延びたという本人の比喩。"
+        },
+        {
+          "id": "ch4-line-33-note-2",
+          "phrase": "accepted a commission as first lieutenant",
+          "kind": "language",
+          "explanation": "commission はここでは将校への任官。first lieutenant は米陸軍の中尉。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-34",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 551,
+      "english": "In the Argonne Forest I took the remains of my machine-gun battalion so far forward that there was a half mile gap on either side of us where the infantry couldn’t advance. We stayed there two days and two nights, a hundred and thirty men with sixteen Lewis guns, and when the infantry came up at last they found the insignia of three German divisions among the piles of dead. I was promoted to be a major, and every Allied government gave me a decoration—even Montenegro, little Montenegro down on the Adriatic Sea!”",
+      "japanese": "アルゴンヌの森では、機関銃大隊の残存兵を率いて前進したため、歩兵が進めず両側に半マイルの空白ができました。百三十人、十六挺のルイス機関銃で二日二晩そこにとどまりました。ようやく歩兵が追いつくと、戦死者の山にドイツ軍三師団の徽章が見つかったのです。私は少佐に昇進し、連合国のすべての政府から勲章をもらいました。アドリア海に面した小さなモンテネグロからさえ！」",
+      "annotations": [
+        {
+          "id": "ch4-line-34-note-1",
+          "phrase": "the remains of my machine-gun battalion",
+          "kind": "language",
+          "explanation": "remains は残ったもの。battalion は大隊。戦争の回想中の部隊を指す。"
+        },
+        {
+          "id": "ch4-line-34-note-2",
+          "phrase": "I was promoted to be a major",
+          "kind": "language",
+          "explanation": "promote は昇進させる。major は軍の階級で少佐。"
+        },
+        {
+          "id": "ch4-line-34-note-3",
+          "phrase": "every Allied government gave me a decoration",
+          "kind": "context",
+          "explanation": "decoration はここでは勲章。第一次世界大戦の連合国についての本人の主張で、授与歴全体を裏づける証拠ではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-35",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 552,
+      "english": "Little Montenegro! He lifted up the words and nodded at them—with his smile. The smile comprehended Montenegro’s troubled history and sympathized with the brave struggles of the Montenegrin people. It appreciated fully the chain of national circumstances which had elicited this tribute from Montenegro’s warm little heart. My incredulity was submerged in fascination now; it was like skimming hastily through a dozen magazines.",
+      "japanese": "小さなモンテネグロ！　彼はその言葉を持ち上げるように口にして、微笑みながらうなずいた。その微笑みはモンテネグロの苦難の歴史を理解し、勇敢な人々の闘いに共感していた。その国の温かい小さな心からこの敬意を引き出した一連の国家的事情を、余すところなく理解していた。私の不信は今や魅了される感覚にのみ込まれていた。十数冊の雑誌を慌ただしく拾い読みしているようだった。",
+      "annotations": [
+        {
+          "id": "ch4-line-35-note-1",
+          "phrase": "He lifted up the words",
+          "kind": "language",
+          "explanation": "言葉を物のように持ち上げる比喩。国名を丁寧に強調して語る様子。"
+        },
+        {
+          "id": "ch4-line-35-note-2",
+          "phrase": "which had elicited this tribute",
+          "kind": "language",
+          "explanation": "elicit は反応や言葉を引き出す。tribute は敬意の表れ。"
+        },
+        {
+          "id": "ch4-line-35-note-3",
+          "phrase": "My incredulity was submerged in fascination",
+          "kind": "context",
+          "explanation": "incredulity は不信、fascination は強く魅了されること。ニックの反応は証拠の検討よりも語り口に左右されている。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-36",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 553,
+      "english": "He reached in his pocket, and a piece of metal, slung on a ribbon, fell into my palm.",
+      "japanese": "彼はポケットに手を入れ、リボンにつるされた金属片が私の手のひらに落ちた。",
+      "annotations": [
+        {
+          "id": "ch4-line-36-note-1",
+          "phrase": "slung on a ribbon",
+          "kind": "language",
+          "explanation": "slung は sling の過去分詞。ひもなどでつるした状態。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-37",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 554,
+      "english": "“That’s the one from Montenegro.”",
+      "japanese": "「モンテネグロからのものです」",
+      "annotations": [
+        {
+          "id": "ch4-line-37-note-1",
+          "phrase": "the one from Montenegro",
+          "kind": "language",
+          "explanation": "one は直前に出た勲章を指す代用語。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-38",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 555,
+      "english": "To my astonishment, the thing had an authentic look. “Orderi di Danilo,” ran the circular legend, “Montenegro, Nicolas Rex.”",
+      "japanese": "驚いたことに、それには本物らしい外見があった。円周に沿った銘文には「オルデリ・ディ・ダニロ、モンテネグロ、ニコラス・レックス」とあった。",
+      "annotations": [
+        {
+          "id": "ch4-line-38-note-1",
+          "phrase": "had an authentic look",
+          "kind": "language",
+          "explanation": "authentic は真正の、本物の。look は見た目であり、本物だと鑑定したことを意味しない。"
+        },
+        {
+          "id": "ch4-line-38-note-2",
+          "phrase": "the circular legend",
+          "kind": "language",
+          "explanation": "legend はここでは伝説でなく、貨幣や勲章などの銘文。"
+        },
+        {
+          "id": "ch4-line-38-note-3",
+          "phrase": "Nicolas Rex",
+          "kind": "context",
+          "explanation": "Rex はラテン語で王。モンテネグロ国王ニコラ1世を示す銘文として描かれる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-39",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 556,
+      "english": "“Turn it.”",
+      "japanese": "「裏返してみてください」",
+      "annotations": [
+        {
+          "id": "ch4-line-39-note-1",
+          "phrase": "Turn it",
+          "kind": "language",
+          "explanation": "turn はここでは物を裏返すという命令形。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-40",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 557,
+      "english": "“Major Jay Gatsby,” I read, “For Valour Extraordinary.”",
+      "japanese": "「ジェイ・ギャツビー少佐」と私は読んだ。「並外れた勇気に対して」",
+      "annotations": [
+        {
+          "id": "ch4-line-40-note-1",
+          "phrase": "For Valour Extraordinary",
+          "kind": "language",
+          "explanation": "valour は勇気・武勇。extraordinary は並外れた。銘文らしい語順。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-41",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 558,
+      "english": "“Here’s another thing I always carry. A souvenir of Oxford days. It was taken in Trinity Quad—the man on my left is now the Earl of Doncaster.”",
+      "japanese": "「いつも持ち歩いているものがもう一つあります。オックスフォード時代の記念です。トリニティの中庭で撮ったものです。私の左にいる男は今ではドンカスター伯爵です」",
+      "annotations": [
+        {
+          "id": "ch4-line-41-note-1",
+          "phrase": "A souvenir of Oxford days",
+          "kind": "language",
+          "explanation": "souvenir は記念品。主語と動詞を省いた断片的な説明。"
+        },
+        {
+          "id": "ch4-line-41-note-2",
+          "phrase": "Trinity Quad",
+          "kind": "language",
+          "explanation": "quad は quadrangle の略で、大学の建物に囲まれた四角い中庭。"
+        },
+        {
+          "id": "ch4-line-41-note-3",
+          "phrase": "the Earl of Doncaster",
+          "kind": "context",
+          "explanation": "earl は英国の伯爵。貴族とのつながりを示す本人の説明だが、写真に写る人物の身元まで確定したわけではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-42",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 559,
+      "english": "It was a photograph of half a dozen young men in blazers loafing in an archway through which were visible a host of spires. There was Gatsby, looking a little, not much, younger—with a cricket bat in his hand.",
+      "japanese": "写真にはブレザー姿の若い男が六人ほど、アーチの下でのんびり過ごしており、その向こうには無数の尖塔が見えていた。ギャツビーも写っていた。少しだけ、さほどではないが若く見え、手にはクリケットのバットを持っていた。",
+      "annotations": [
+        {
+          "id": "ch4-line-42-note-1",
+          "phrase": "loafing in an archway",
+          "kind": "language",
+          "explanation": "loaf はぶらぶら過ごす。archway はアーチ状の通路。"
+        },
+        {
+          "id": "ch4-line-42-note-2",
+          "phrase": "through which were visible a host of spires",
+          "kind": "language",
+          "explanation": "関係節内で倒置。a host of は多数の、spire は尖塔。"
+        },
+        {
+          "id": "ch4-line-42-note-3",
+          "phrase": "with a cricket bat in his hand",
+          "kind": "context",
+          "explanation": "英国の学校文化を連想させる小道具。写真はその場にいたことを示唆しても、家系や学歴の全主張を証明するわけではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-43",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 560,
+      "english": "Then it was all true. I saw the skins of tigers flaming in his palace on the Grand Canal; I saw him opening a chest of rubies to ease, with their crimson-lighted depths, the gnawings of his broken heart.",
+      "japanese": "するとすべてが本当だったのだと思えた。大運河沿いの宮殿で虎の毛皮が燃えるように輝くのが見えた。彼がルビーの詰まった箱を開け、深紅に照らされたその奥で、傷ついた心をかじり続ける苦痛を和らげるのが見えた。",
+      "annotations": [
+        {
+          "id": "ch4-line-43-note-1",
+          "phrase": "Then it was all true",
+          "kind": "context",
+          "explanation": "限られた物証を見て、ニックは物語全体を真実だと思う。証拠の示す範囲と結論の飛躍に注意。"
+        },
+        {
+          "id": "ch4-line-43-note-2",
+          "phrase": "his palace on the Grand Canal",
+          "kind": "context",
+          "explanation": "ヴェネツィアの大運河。実際に宮殿を見たわけではなく、ギャツビーの話からニックが想像した光景。"
+        },
+        {
+          "id": "ch4-line-43-note-3",
+          "phrase": "the gnawings of his broken heart",
+          "kind": "language",
+          "explanation": "gnaw はかじる。長く心をむしばむ苦痛を表す比喩。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-44",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 561,
+      "english": "“I’m going to make a big request of you today,” he said, pocketing his souvenirs with satisfaction, “so I thought you ought to know something about me. I didn’t want you to think I was just some nobody. You see, I usually find myself among strangers because I drift here and there trying to forget the sad things that happened to me.” He hesitated. “You’ll hear about it this afternoon.”",
+      "japanese": "「今日は大きなお願いをするつもりです」と彼は満足そうに記念品をポケットにしまいながら言った。「だから私のことを少し知っておいていただきたいと思いました。ただの何者でもない男だと思われたくなかったのです。悲しい出来事を忘れようとあちこち渡り歩くものですから、たいてい見知らぬ人の中にいるのです」彼はためらった。「今日の午後、その話をお聞きになるでしょう」",
+      "annotations": [
+        {
+          "id": "ch4-line-44-note-1",
+          "phrase": "make a big request of you",
+          "kind": "language",
+          "explanation": "make a request of someone は人に頼み事をする。"
+        },
+        {
+          "id": "ch4-line-44-note-2",
+          "phrase": "pocketing his souvenirs with satisfaction",
+          "kind": "language",
+          "explanation": "pocket は動詞でポケットに入れる。with satisfaction は満足して。"
+        },
+        {
+          "id": "ch4-line-44-note-3",
+          "phrase": "just some nobody",
+          "kind": "language",
+          "explanation": "nobody は名詞で無名の、取るに足りない人物。some は不特定さを強める。"
+        },
+        {
+          "id": "ch4-line-44-note-4",
+          "phrase": "I drift here and there",
+          "kind": "context",
+          "explanation": "drift は流れに任せて移動する。社交の中心にいながら見知らぬ人ばかりという自己像が語られる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-45",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 562,
+      "english": "“At lunch?”",
+      "japanese": "「昼食のときに？」",
+      "annotations": [
+        {
+          "id": "ch4-line-45-note-1",
+          "phrase": "At lunch",
+          "kind": "language",
+          "explanation": "Will I hear about it at lunch? の省略。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-46",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 563,
+      "english": "“No, this afternoon. I happened to find out that you’re taking Miss Baker to tea.”",
+      "japanese": "「いえ、午後です。ベイカーさんとお茶に行かれると、たまたま知りまして」",
+      "annotations": [
+        {
+          "id": "ch4-line-46-note-1",
+          "phrase": "I happened to find out",
+          "kind": "language",
+          "explanation": "happen to do は偶然〜する。find out は情報を知る。"
+        },
+        {
+          "id": "ch4-line-46-note-2",
+          "phrase": "you’re taking Miss Baker to tea",
+          "kind": "language",
+          "explanation": "take someone to tea は人をお茶に連れて行く。進行形は予定を示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-47",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 564,
+      "english": "“Do you mean you’re in love with Miss Baker?”",
+      "japanese": "「ベイカーさんに恋をしているという意味ですか？」",
+      "annotations": [
+        {
+          "id": "ch4-line-47-note-1",
+          "phrase": "Do you mean",
+          "kind": "language",
+          "explanation": "相手の言葉の意図を確かめる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-48",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 565,
+      "english": "“No, old sport, I’m not. But Miss Baker has kindly consented to speak to you about this matter.”",
+      "japanese": "「いいえ、君、そうではありません。ただベイカーさんがこの件についてあなたにお話しくださることを、快く承諾してくれたのです」",
+      "annotations": [
+        {
+          "id": "ch4-line-48-note-1",
+          "phrase": "has kindly consented to speak to you",
+          "kind": "language",
+          "explanation": "consent to do は〜することを承諾する。kindly は好意的に。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-49",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 566,
+      "english": "I hadn’t the faintest idea what “this matter” was, but I was more annoyed than interested. I hadn’t asked Jordan to tea in order to discuss Mr. Jay Gatsby. I was sure the request would be something utterly fantastic, and for a moment I was sorry I’d ever set foot upon his overpopulated lawn.",
+      "japanese": "「この件」が何なのかさっぱり分からなかったが、興味を引かれるより腹が立った。ジェイ・ギャツビー氏について話し合うためにジョーダンをお茶に誘ったのではない。頼み事はまったく途方もないものに違いないと思い、一瞬、あの人でいっぱいの芝生に足を踏み入れたことさえ後悔した。",
+      "annotations": [
+        {
+          "id": "ch4-line-49-note-1",
+          "phrase": "I hadn’t the faintest idea",
+          "kind": "language",
+          "explanation": "not have the faintest idea はまったく見当がつかない。"
+        },
+        {
+          "id": "ch4-line-49-note-2",
+          "phrase": "more annoyed than interested",
+          "kind": "language",
+          "explanation": "more A than B はBというよりAだという性質の比較。"
+        },
+        {
+          "id": "ch4-line-49-note-3",
+          "phrase": "utterly fantastic",
+          "kind": "language",
+          "explanation": "utterly は完全に、fantastic はここでは現実離れした、途方もない。"
+        },
+        {
+          "id": "ch4-line-49-note-4",
+          "phrase": "I’d ever set foot upon his overpopulated lawn",
+          "kind": "language",
+          "explanation": "set foot upon は場所に足を踏み入れる。overpopulated は人が多すぎる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-50",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 567,
+      "english": "He wouldn’t say another word. His correctness grew on him as we neared the city. We passed Port Roosevelt, where there was a glimpse of red-belted oceangoing ships, and sped along a cobbled slum lined with the dark, undeserted saloons of the faded-gilt nineteen-hundreds. Then the valley of ashes opened out on both sides of us, and I had a glimpse of Mrs. Wilson straining at the garage pump with panting vitality as we went by.",
+      "japanese": "彼はそれ以上何も話さなかった。街に近づくにつれ、いっそう型どおりの態度になった。赤い帯のついた外洋船がちらりと見えるポート・ルーズヴェルトを通り過ぎ、金箔の色あせた一九〇〇年代の、暗いが客の絶えない酒場が並ぶ石畳の貧民街を疾走した。やがて両側に灰の谷が開け、通り過ぎるとき、修理店のポンプを息を弾ませながら力いっぱい動かすウィルソン夫人がちらりと見えた。",
+      "annotations": [
+        {
+          "id": "ch4-line-50-note-1",
+          "phrase": "His correctness grew on him",
+          "kind": "language",
+          "explanation": "correctness はここでは作法にかなった態度。街へ近づくほど堅苦しさが増す。"
+        },
+        {
+          "id": "ch4-line-50-note-2",
+          "phrase": "red-belted oceangoing ships",
+          "kind": "language",
+          "explanation": "oceangoing は外洋を航行する。red-belted は赤い帯状の塗装などを示す。"
+        },
+        {
+          "id": "ch4-line-50-note-3",
+          "phrase": "the faded-gilt nineteen-hundreds",
+          "kind": "context",
+          "explanation": "gilt は金箔。かつての時代の華やかさが色あせた街並みを表す。"
+        },
+        {
+          "id": "ch4-line-50-note-4",
+          "phrase": "straining at the garage pump with panting vitality",
+          "kind": "context",
+          "explanation": "strain at は力を込めて取り組む。第2章のマートルの身体的な生命力と、都会での気取った装いとの対照。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-51",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 568,
+      "english": "With fenders spread like wings we scattered light through half Astoria—only half, for as we twisted among the pillars of the elevated I heard the familiar “jug-jug-spat!” of a motorcycle, and a frantic policeman rode alongside.",
+      "japanese": "フェンダーを翼のように広げ、アストリアの半分に光をまき散らした。半分だけだった。高架鉄道の柱の間を縫って走ると、聞き覚えのあるオートバイの「ジャグ、ジャグ、スパッ！」という音がして、慌てた警官が横に並んだからだ。",
+      "annotations": [
+        {
+          "id": "ch4-line-51-note-1",
+          "phrase": "With fenders spread like wings",
+          "kind": "language",
+          "explanation": "with＋名詞＋過去分詞で付帯状況。fender は車輪の泥よけ。"
+        },
+        {
+          "id": "ch4-line-51-note-2",
+          "phrase": "the pillars of the elevated",
+          "kind": "language",
+          "explanation": "the elevated は elevated railway（高架鉄道）の略。"
+        },
+        {
+          "id": "ch4-line-51-note-3",
+          "phrase": "a frantic policeman rode alongside",
+          "kind": "language",
+          "explanation": "frantic は取り乱した、必死の。alongside は横に並んで。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-52",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 569,
+      "english": "“All right, old sport,” called Gatsby. We slowed down. Taking a white card from his wallet, he waved it before the man’s eyes.",
+      "japanese": "「大丈夫ですよ、君」とギャツビーは声をかけた。私たちは減速した。彼は財布から白いカードを取り出し、警官の目の前で振って見せた。",
+      "annotations": [
+        {
+          "id": "ch4-line-52-note-1",
+          "phrase": "Taking a white card from his wallet",
+          "kind": "language",
+          "explanation": "分詞構文でカードを取り出す動作と次の動作をつなぐ。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-53",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 570,
+      "english": "“Right you are,” agreed the policeman, tipping his cap. “Know you next time, Mr. Gatsby. Excuse me!”",
+      "japanese": "「承知しました」と警官は帽子に手をやり、同意した。「次はお顔を覚えておきます、ギャツビーさん。失礼しました！」",
+      "annotations": [
+        {
+          "id": "ch4-line-53-note-1",
+          "phrase": "Right you are",
+          "kind": "language",
+          "explanation": "同意や了解を表す口語。通常の語順 You are right と異なる定型表現。"
+        },
+        {
+          "id": "ch4-line-53-note-2",
+          "phrase": "tipping his cap",
+          "kind": "language",
+          "explanation": "tip one's cap は帽子に手をやって敬意や挨拶を示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-54",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 571,
+      "english": "“What was that?” I inquired. “The picture of Oxford?”",
+      "japanese": "「今のは何ですか？」と私は尋ねた。「オックスフォードの写真ですか？」",
+      "annotations": [
+        {
+          "id": "ch4-line-54-note-1",
+          "phrase": "What was that",
+          "kind": "language",
+          "explanation": "目の前で起きた事柄や示された物について尋ねる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-55",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 572,
+      "english": "“I was able to do the commissioner a favour once, and he sends me a Christmas card every year.”",
+      "japanese": "「以前、警察長官に便宜を図ることができましてね。毎年クリスマスカードを送ってくれるのです」",
+      "annotations": [
+        {
+          "id": "ch4-line-55-note-1",
+          "phrase": "do the commissioner a favour",
+          "kind": "language",
+          "explanation": "do someone a favour は人のために便宜を図る、頼みを聞く。commissioner はここでは警察の高官。"
+        },
+        {
+          "id": "ch4-line-55-note-2",
+          "phrase": "he sends me a Christmas card every year",
+          "kind": "context",
+          "explanation": "個人的な関係によって公的な規則の適用を免れたように描かれる。具体的な便宜の内容は語られていない。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-56",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 573,
+      "english": "Over the great bridge, with the sunlight through the girders making a constant flicker upon the moving cars, with the city rising up across the river in white heaps and sugar lumps all built with a wish out of nonolfactory money.",
+      "japanese": "大きな橋を渡る。橋桁から差し込む日光が走る車の上で絶えず明滅し、川向こうでは白い山や角砂糖のような街がそびえていた。匂いのない金から願い一つで築かれたような街だった。",
+      "annotations": [
+        {
+          "id": "ch4-line-56-note-1",
+          "phrase": "the sunlight through the girders",
+          "kind": "language",
+          "explanation": "girder は橋などを支える大きな桁。"
+        },
+        {
+          "id": "ch4-line-56-note-2",
+          "phrase": "in white heaps and sugar lumps",
+          "kind": "language",
+          "explanation": "heap は山積み、sugar lump は角砂糖。高層建築群の白い形状を比喩で表す。"
+        },
+        {
+          "id": "ch4-line-56-note-3",
+          "phrase": "nonolfactory money",
+          "kind": "context",
+          "explanation": "olfactory は嗅覚の。nonolfactory は匂いのないという珍しい造語的表現。金の出どころのにおいが消え、都市の建築に変わるようなイメージ。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-57",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 574,
+      "english": "The city seen from the Queensboro Bridge is always the city seen for the first time, in its first wild promise of all the mystery and the beauty in the world.",
+      "japanese": "クイーンズボロ橋から眺める街は、いつも初めて見る街なのだ。世界のあらゆる神秘と美しさを約束する、最初の奔放な輝きの中にある。",
+      "annotations": [
+        {
+          "id": "ch4-line-57-note-1",
+          "phrase": "the city seen for the first time",
+          "kind": "language",
+          "explanation": "過去分詞 seen が city を修飾する。同じ街を毎回初めて見るように感じる。"
+        },
+        {
+          "id": "ch4-line-57-note-2",
+          "phrase": "its first wild promise",
+          "kind": "context",
+          "explanation": "都市が無限の可能性を約束するという感覚。ギャツビーの自己創造と都市の魅力が結びつく。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-58",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 575,
+      "english": "A dead man passed us in a hearse heaped with blooms, followed by two carriages with drawn blinds, and by more cheerful carriages for friends. The friends looked out at us with the tragic eyes and short upper lips of southeastern Europe, and I was glad that the sight of Gatsby’s splendid car was included in their sombre holiday.",
+      "japanese": "花を山のように積んだ霊柩車に乗って、死者が私たちのそばを通り過ぎた。ブラインドを下ろした二台の車と、友人たちのためのもう少し明るい雰囲気の車が続いた。友人たちは南東ヨーロッパの人々らしい悲劇的な目と短い上唇をのぞかせて私たちを見た。彼らの沈痛な特別の日に、ギャツビーの立派な車の光景も加わったことを私はうれしく思った。",
+      "annotations": [
+        {
+          "id": "ch4-line-58-note-1",
+          "phrase": "a hearse heaped with blooms",
+          "kind": "language",
+          "explanation": "hearse は霊柩車。heaped with は〜が山積みになった。blooms は花。"
+        },
+        {
+          "id": "ch4-line-58-note-2",
+          "phrase": "with drawn blinds",
+          "kind": "language",
+          "explanation": "draw the blinds はブラインドを下ろす、閉じる。"
+        },
+        {
+          "id": "ch4-line-58-note-3",
+          "phrase": "the tragic eyes and short upper lips of southeastern Europe",
+          "kind": "context",
+          "explanation": "出身地域を外見に結びつけるのはニックの類型的な描写であり、実際の民族的特徴として一般化できない。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-59",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 576,
+      "english": "As we crossed Blackwell’s Island a limousine passed us, driven by a white chauffeur, in which sat three modish negroes, two bucks and a girl. I laughed aloud as the yolks of their eyeballs rolled toward us in haughty rivalry.",
+      "japanese": "ブラックウェル島を横切ると、白人の運転手が運転するリムジンが通り過ぎた。車内には流行の装いをした黒人の男女三人、男二人と若い女性一人が座っていた。彼らの目が卵の黄身のようにこちらへ動き、尊大な競争心を見せたので、私は声を上げて笑った。",
+      "annotations": [
+        {
+          "id": "ch4-line-59-note-1",
+          "phrase": "Blackwell’s Island",
+          "kind": "context",
+          "explanation": "現在のルーズベルト島。ニューヨークのイースト川にある島の旧称。"
+        },
+        {
+          "id": "ch4-line-59-note-2",
+          "phrase": "three modish negroes, two bucks and a girl",
+          "kind": "context",
+          "explanation": "modish は流行の。原文の人種呼称は時代的なもので、bucks は人に用いると人種差別的な侮蔑を含む。訳では侮蔑語の再生産を避け、ニックの偏見は注釈で明示した。"
+        },
+        {
+          "id": "ch4-line-59-note-3",
+          "phrase": "the yolks of their eyeballs",
+          "kind": "context",
+          "explanation": "目を卵の黄身にたとえる人種化された戯画。語り手の偏見をそのまま事実として受け取らない。"
+        },
+        {
+          "id": "ch4-line-59-note-4",
+          "phrase": "in haughty rivalry",
+          "kind": "language",
+          "explanation": "haughty は高慢な、rivalry は競争・対抗意識。車の豪華さを競うような視線とされる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-60",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 577,
+      "english": "“Anything can happen now that we’ve slid over this bridge,” I thought; “anything at all…”",
+      "japanese": "「この橋を渡ってしまった今、何が起きてもおかしくない」と私は思った。「本当に何だって……」",
+      "annotations": [
+        {
+          "id": "ch4-line-60-note-1",
+          "phrase": "now that we’ve slid over this bridge",
+          "kind": "language",
+          "explanation": "now that は今や〜なのだから、という状況の変化を示す。slid は slide の過去分詞。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-61",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 578,
+      "english": "Even Gatsby could happen, without any particular wonder.",
+      "japanese": "ギャツビーという存在でさえ、何の不思議もなく起こり得るのだった。",
+      "annotations": [
+        {
+          "id": "ch4-line-61-note-1",
+          "phrase": "Even Gatsby could happen",
+          "kind": "context",
+          "explanation": "通常は出来事について使う happen を人間に用いる。都市の可能性の中では、謎めいたギャツビーの存在さえ起こり得るという比喩。"
+        },
+        {
+          "id": "ch4-line-61-note-2",
+          "phrase": "without any particular wonder",
+          "kind": "language",
+          "explanation": "wonder は驚き・不思議に思うこと。特に驚くこともなく。"
         }
       ]
     }
