@@ -1,0 +1,46 @@
+{
+  "id": "ch9",
+  "title": "9. 葬儀とアメリカの夢",
+  "timeRange": "章の要約・重要英文1箇所",
+  "summary": "あれほど大勢を集めたギャツビーの葬儀には、ほとんど誰も来ない。ニックはトムとデイジーが富に守られて責任を免れたと考え、東部を離れる。最後にギャツビーの緑の灯を思い返し、未来を求めながら過去へ押し戻される人間の姿へと物語を広げる。",
+  "genres": [
+    "literature"
+  ],
+  "topics": [
+    {
+      "id": "gatsby-class-and-privilege",
+      "name": "階級と特権"
+    },
+    {
+      "id": "gatsby-narrative-voice",
+      "name": "語り手の視点"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch9-line-1",
+      "speaker": {
+        "name": "原著・第9章",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 9,
+      "sourceLocator": "Project Gutenberg #64317, Chapter 9; exact selected passage",
+      "english": "So we beat on, boats against the current, borne back ceaselessly into the past.",
+      "japanese": "こうして私たちは進み続ける。流れに逆らう舟のように、絶えず過去へ押し戻されながら。",
+      "annotations": [
+        {
+          "id": "ch9-line-1-note-1",
+          "phrase": "boats against the current",
+          "kind": "context",
+          "explanation": "current は水の流れ。未来へ向かう努力と逆向きの力を舟の比喩で示す。"
+        },
+        {
+          "id": "ch9-line-1-note-2",
+          "phrase": "borne back ceaselessly",
+          "kind": "language",
+          "explanation": "borne は bear の過去分詞。ceaselessly は絶え間なく。受動的に押し戻されることと beat on の能動性が対照をなす。"
+        }
+      ]
+    }
+  ]
+}
