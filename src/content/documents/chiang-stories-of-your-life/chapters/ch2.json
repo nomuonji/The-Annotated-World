@@ -1,0 +1,20 @@
+{
+  "id": "ch2",
+  "title": "2. 理解",
+  "timeRange": "第2篇の要点（編集上の見出し）",
+  "summary": "知性の変化によって、知識を表現する言語の限界が見える。",
+  "genres": [
+    "literature"
+  ],
+  "topics": [
+    {
+      "id": "language-and-time",
+      "name": "言語と時間認識"
+    },
+    {
+      "id": "knowledge-and-ethics",
+      "name": "知識と責任"
+    }
+  ],
+  "utterances": []
+}
