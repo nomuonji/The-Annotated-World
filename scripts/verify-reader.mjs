@@ -285,11 +285,11 @@ try{
   // Printed-source reading must work without video controls, and book context must not bury the original.
   await page.goto(base+'/read/fitzgerald-great-gatsby/');
   assert.equal(await page.locator('#original-player,[data-video-seek],[data-utterance-play]').count(),0,'Book must not invent video controls');
-  const bookFirst=page.locator('#ch1-line-1');
+  const bookFirst=page.locator('#ch1-summary-1');
   assert.ok(await bookFirst.locator('.en').isVisible());
   assert.ok(await bookFirst.locator('.in-situ-annotation').first().isVisible());
   assert.equal(await page.locator('#book-guide ol li').count(),9,'Full book outline must be distinct from the printed excerpt');
-  assert.ok(await page.evaluate(()=>document.querySelector('#book-guide').compareDocumentPosition(document.querySelector('#ch1'))&Node.DOCUMENT_POSITION_FOLLOWING),'Summary guide must precede selected reading passages');
+  assert.ok(await page.evaluate(()=>document.querySelector('#ch1').compareDocumentPosition(document.querySelector('#book-guide'))&Node.DOCUMENT_POSITION_FOLLOWING),'English reading must precede supplemental Japanese guide');
   await page.locator('.toc a[href="#book-guide"]').click();
   assert.ok(page.url().endsWith('#book-guide'));
   await page.locator('#reader-annotations').click();
@@ -310,15 +310,22 @@ try{
   await page.locator('.document-entry h3 a[href="/read/fitzgerald-great-gatsby/"]').click();
   await page.waitForURL('**/read/fitzgerald-great-gatsby/');
   assert.ok(await page.locator('#book-guide').isVisible());
-  // Summary-only books must expose their editorial text, not empty study widgets.
+  // Editorial English summaries use the same bilingual reading tools as videos, but never fake video controls.
   for(const [slug,sectionCount] of [['achebe-things-fall-apart',3],['fromm-art-of-loving',4],['weir-the-martian',8],['capek-rur',4]]){
    await page.goto(base+'/read/'+slug+'/');
    assert.equal(await page.locator('.study-original section.sec:visible').count(),sectionCount);
-   assert.equal(await page.locator('.utterance,#study-toolbar,#reader-tools,[data-utterance-play],#original-player').count(),0,'Summary-only must not expose original text or empty learning controls');
+   assert.equal(await page.locator('.utterance').count(),sectionCount,'One original editorial English summary per section');
+   assert.equal(await page.locator('[data-utterance-play],#original-player').count(),0);
+   const firstSummary=page.locator('#ch1-summary-1');
+   assert.ok(await firstSummary.locator('.en').isVisible());
+   assert.ok(await firstSummary.locator('.in-situ-annotation').first().isVisible());
+   assert.equal(await firstSummary.locator('.ja').count(),1);
+   await page.locator('#reader-annotations').click();assert.equal(await firstSummary.locator('.in-situ-annotation').first().isVisible(),false);
+   await page.locator('#reader-annotations').click();assert.ok(await firstSummary.locator('.in-situ-annotation').first().isVisible());
    assert.equal(await page.locator('#book-guide ol li a').count(),sectionCount);
    await page.locator('#book-guide ol li a').last().click();
    assert.ok(page.url().endsWith('#ch'+sectionCount),'Summary outline link fails');
-   assert.ok(await page.locator('#ch'+sectionCount+' .sec-sub').isVisible(),'Summary is inaccessible');
+   assert.ok(await page.locator('#ch'+sectionCount+' .en').isVisible(),'Summary is inaccessible');
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Summary-only causes horizontal overflow');
    if(slug==='fromm-art-of-loving')assert.equal(await page.locator('#book-guide h3').filter({hasText:'主要概念と英語表現'}).count(),1);
    await page.screenshot({path:'world-audit/book-'+slug+'-'+viewport.width+'.png',fullPage:false});
