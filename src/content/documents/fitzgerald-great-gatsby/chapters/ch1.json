@@ -1,8 +1,8 @@
 {
   "id": "ch1",
   "title": "1. ニックの判断と特権",
-  "timeRange": "第1章冒頭・第1〜22段落",
-  "summary": "父の忠告、ギャツビーへの評価、家系と戦争、東部への移住、金融業と教養への期待。ニックの自己像を読む。",
+  "timeRange": "第1章冒頭・第1〜32段落",
+  "summary": "ニックの価値観と東部への移住、東西エッグの階級差、ギャツビーの邸宅とトム夫妻の富。似た地形と異なる社会的地位を読む。",
   "genres": [
     "literature"
   ],
@@ -681,6 +681,306 @@
           "phrase": "life is much more successfully looked at from a single window",
           "kind": "context",
           "explanation": "一つの窓から見るという比喩は、視点の限定を認める語り手の姿勢につながる。全知の視点から描く物語ではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-23",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 23,
+      "english": "It was a matter of chance that I should have rented a house in one of the strangest communities in North America. It was on that slender riotous island which extends itself due east of New York—and where there are, among other natural curiosities, two unusual formations of land.",
+      "japanese": "北米でもひときわ奇妙な地域に家を借りることになったのは偶然だった。そこはニューヨークの真東へ伸びる細長く活気に満ちた島で、数ある珍しい自然の造形の中でも、二つの風変わりな地形があった。",
+      "annotations": [
+        {
+          "id": "ch1-line-23-note-1",
+          "phrase": "It was a matter of chance that I should have rented",
+          "kind": "language",
+          "explanation": "It was a matter of chance that ... は「〜したのは偶然だった」。should have rented はここでは義務でなく、実際に起こったことへの意外さを添える。"
+        },
+        {
+          "id": "ch1-line-23-note-2",
+          "phrase": "due east of New York",
+          "kind": "language",
+          "explanation": "due east は真東。due は方角を正確に限定する副詞。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-24",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 24,
+      "english": "Twenty miles from the city a pair of enormous eggs, identical in contour and separated only by a courtesy bay, jut out into the most domesticated body of salt water in the Western hemisphere, the great wet barnyard of Long Island Sound. They are not perfect ovals—like the egg in the Columbus story, they are both crushed flat at the contact end—but their physical resemblance must be a source of perpetual wonder to the gulls that fly overhead.",
+      "japanese": "市街から20マイル離れたところに、輪郭がそっくりで、申し訳程度の湾に隔てられた二つの巨大な卵が突き出ている。その先は西半球で最も人間の生活に飼い慣らされた海域、ロングアイランド海峡という広大な水浸しの農家の庭だ。二つは完全な楕円形ではない。コロンブスの卵の逸話さながらに、付け根の部分が平らにつぶれている。それでも両者の形の似通い方には、上空を飛ぶカモメたちも絶えず驚かされるに違いない。",
+      "annotations": [
+        {
+          "id": "ch1-line-24-note-1",
+          "phrase": "separated only by a courtesy bay",
+          "kind": "language",
+          "explanation": "courtesy は通常、礼儀・好意。ここではあたかも形式的に両者を隔てるだけの小さな湾だという、遊びのある表現。"
+        },
+        {
+          "id": "ch1-line-24-note-2",
+          "phrase": "jut out into",
+          "kind": "language",
+          "explanation": "〜へ突き出る。海に突き出す半島の形状を示す。"
+        },
+        {
+          "id": "ch1-line-24-note-3",
+          "phrase": "the egg in the Columbus story",
+          "kind": "context",
+          "explanation": "卵の端をつぶして立たせたというコロンブスの卵の逸話。二つの半島の付け根が平らな形を説明する。"
+        },
+        {
+          "id": "ch1-line-24-note-4",
+          "phrase": "the great wet barnyard of Long Island Sound",
+          "kind": "language",
+          "explanation": "海峡を水浸しの農家の庭にたとえる。domesticated とともに、人の生活圏に近い海を描写している。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-25",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 25,
+      "english": "To the wingless a more interesting phenomenon is their dissimilarity in every particular except shape and size.",
+      "japanese": "翼のない者たちにとって、もっと興味深いのは、形と大きさ以外のあらゆる点で二つが異なっていることだ。",
+      "annotations": [
+        {
+          "id": "ch1-line-25-note-1",
+          "phrase": "To the wingless",
+          "kind": "context",
+          "explanation": "直前のカモメと対照的に、翼のない人間を指す。鳥から見れば同じ地形でも、人間の社会では階級差がある。"
+        },
+        {
+          "id": "ch1-line-25-note-2",
+          "phrase": "in every particular except shape and size",
+          "kind": "language",
+          "explanation": "particular は名詞で個々の点・細部。except は例外を示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-26",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 26,
+      "english": "I lived at West Egg, the—well, the less fashionable of the two, though this is a most superficial tag to express the bizarre and not a little sinister contrast between them. My house was at the very tip of the egg, only fifty yards from the Sound, and squeezed between two huge places that rented for twelve or fifteen thousand a season.",
+      "japanese": "私が住んだのはウェスト・エッグ、二つのうち、まあ、あまり上流好みではない方だ。もっともこれは、両者の間にある奇妙で少なからず不穏な対照を表すには、ごく表面的な呼び名にすぎない。私の家は卵の先端、海峡からわずか50ヤードの場所で、ひと夏に1万2千ドルか1万5千ドルもの賃料を取る二軒の大邸宅に挟まれていた。",
+      "annotations": [
+        {
+          "id": "ch1-line-26-note-1",
+          "phrase": "the less fashionable of the two",
+          "kind": "language",
+          "explanation": "二者のうち比較的流行や社交界の評価を得ていない方。well は言い方を探す間投詞。"
+        },
+        {
+          "id": "ch1-line-26-note-2",
+          "phrase": "a most superficial tag",
+          "kind": "language",
+          "explanation": "most はここでは「非常に」。tag は物事に貼る呼び名・レッテル。"
+        },
+        {
+          "id": "ch1-line-26-note-3",
+          "phrase": "not a little sinister",
+          "kind": "language",
+          "explanation": "not a little は「少なからず、かなり」。sinister は不吉な、不穏な。"
+        },
+        {
+          "id": "ch1-line-26-note-4",
+          "phrase": "twelve or fifteen thousand a season",
+          "kind": "context",
+          "explanation": "ニックの月80ドルの借家と対照をなす季節単位の賃料。裕福な近隣住民との経済的隔たりを数字で示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-27",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 27,
+      "english": "The one on my right was a colossal affair by any standard—it was a factual imitation of some Hôtel de Ville in Normandy, with a tower on one side, spanking new under a thin beard of raw ivy, and a marble swimming pool, and more than forty acres of lawn and garden. It was Gatsby’s mansion. Or, rather, as I didn’t know Mr. Gatsby, it was a mansion inhabited by a gentleman of that name.",
+      "japanese": "右隣の邸宅は、どんな基準で見ても巨大な代物だった。ノルマンディーのどこかの市庁舎を忠実に模した建物で、片側には塔があり、まだ生え始めたツタの薄いひげの下には真新しい外壁が見えた。大理石のプールに、40エーカーを超える芝生と庭園まであった。ギャツビーの邸宅だった。いや、当時はギャツビー氏を知らなかったのだから、その名の紳士が住む邸宅といった方が正確だろう。",
+      "annotations": [
+        {
+          "id": "ch1-line-27-note-1",
+          "phrase": "a colossal affair by any standard",
+          "kind": "language",
+          "explanation": "affair はここでは建物を指すくだけた語。by any standard はどんな基準から見ても。"
+        },
+        {
+          "id": "ch1-line-27-note-2",
+          "phrase": "Hôtel de Ville in Normandy",
+          "kind": "context",
+          "explanation": "フランス語の hôtel de ville は市庁舎。ヨーロッパの歴史ある建物を模す新築邸宅が、獲得した富と由緒の演出を結びつける。"
+        },
+        {
+          "id": "ch1-line-27-note-3",
+          "phrase": "spanking new under a thin beard of raw ivy",
+          "kind": "language",
+          "explanation": "spanking new はまったく新しい。ツタを薄いひげにたとえ、新築の建物がまだ古びていないことを示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-28",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 28,
+      "english": "My own house was an eyesore, but it was a small eyesore, and it had been overlooked, so I had a view of the water, a partial view of my neighbour’s lawn, and the consoling proximity of millionaires—all for eighty dollars a month.",
+      "japanese": "自分の家は目障りな建物だったが、小さな目障りにすぎず、見過ごされていた。おかげで水辺を眺められ、隣家の芝生も一部見え、心慰められることに百万長者たちの近くに住めた。それがすべて月80ドルだった。",
+      "annotations": [
+        {
+          "id": "ch1-line-28-note-1",
+          "phrase": "an eyesore",
+          "kind": "language",
+          "explanation": "見るに堪えないもの、景観を損ねるもの。eye と sore を組み合わせた名詞。"
+        },
+        {
+          "id": "ch1-line-28-note-2",
+          "phrase": "the consoling proximity of millionaires",
+          "kind": "context",
+          "explanation": "百万長者に近いこと自体を慰めと感じるという自嘲。ニックが富裕層と距離を取りつつ、その近さを楽しむ矛盾が見える。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-29",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 29,
+      "english": "Across the courtesy bay the white palaces of fashionable East Egg glittered along the water, and the history of the summer really begins on the evening I drove over there to have dinner with the Tom Buchanans. Daisy was my second cousin once removed, and I’d known Tom in college. And just after the war I spent two days with them in Chicago.",
+      "japanese": "申し訳程度の湾の向こうでは、上流のイースト・エッグの白い宮殿が水辺にきらめいていた。この夏の物語が本当に始まるのは、トム・ブキャナン夫妻と夕食をとるため、私が車でそこへ出かけた晩だ。デイジーは私のはとこに一世代のずれがある親戚で、トムとは大学時代からの知り合いだった。戦争が終わった直後にもシカゴで夫妻と二日間を過ごしたことがある。",
+      "annotations": [
+        {
+          "id": "ch1-line-29-note-1",
+          "phrase": "the history of the summer really begins",
+          "kind": "context",
+          "explanation": "ここまでの自己紹介から物語本編へ移る合図。ニックが過去を選び直して語っていることが明瞭になる。"
+        },
+        {
+          "id": "ch1-line-29-note-2",
+          "phrase": "the Tom Buchanans",
+          "kind": "language",
+          "explanation": "夫の姓名を複数形にして夫婦を指す当時の呼び方。"
+        },
+        {
+          "id": "ch1-line-29-note-3",
+          "phrase": "second cousin once removed",
+          "kind": "language",
+          "explanation": "second cousin ははとこ。once removed は世代が一つずれていることを表し、上下どちらの世代かはこの語だけでは確定しない。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-30",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 30,
+      "english": "Her husband, among various physical accomplishments, had been one of the most powerful ends that ever played football at New Haven—a national figure in a way, one of those men who reach such an acute limited excellence at twenty-one that everything afterward savours of anticlimax.",
+      "japanese": "彼女の夫は、さまざまな身体能力の中でも、ニュー・ヘイヴンでフットボールをした歴代のエンドの中で指折りの強力な選手だった。ある意味では全国に名の知れた人物だ。21歳である狭い分野の極端な頂点に達してしまい、その後のすべてが盛り下がりのように感じられる、そういう男の一人だった。",
+      "annotations": [
+        {
+          "id": "ch1-line-30-note-1",
+          "phrase": "one of the most powerful ends",
+          "kind": "context",
+          "explanation": "end は当時のアメリカンフットボールのポジション名。トムの大学時代の競技実績を示す。"
+        },
+        {
+          "id": "ch1-line-30-note-2",
+          "phrase": "such an acute limited excellence at twenty-one",
+          "kind": "language",
+          "explanation": "such ... that ... の結果構文。acute は極端な・鋭い、limited は分野が限定されていること。"
+        },
+        {
+          "id": "ch1-line-30-note-3",
+          "phrase": "savours of anticlimax",
+          "kind": "language",
+          "explanation": "savour of は〜の趣・気配がある。anticlimax は盛り上がりの後の落差。若い頃の成功以後の虚しさを暗示する。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-31",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 31,
+      "english": "His family were enormously wealthy—even in college his freedom with money was a matter for reproach—but now he’d left Chicago and come East in a fashion that rather took your breath away: for instance, he’d brought down a string of polo ponies from Lake Forest. It was hard to realize that a man in my own generation was wealthy enough to do that.",
+      "japanese": "彼の家は途方もない金持ちで、大学時代から金を気前よく使いすぎることが非難の種だった。今ではシカゴを去り、息をのむようなやり方で東部へ移ってきていた。例えばレイク・フォレストからポロ用の馬を何頭も連れてきたのだ。自分と同世代の男にそんなことができるだけの財産があるとは、実感しにくかった。",
+      "annotations": [
+        {
+          "id": "ch1-line-31-note-1",
+          "phrase": "his freedom with money was a matter for reproach",
+          "kind": "language",
+          "explanation": "freedom with money は惜しみなく金を使うこと。a matter for reproach は非難される理由になること。"
+        },
+        {
+          "id": "ch1-line-31-note-2",
+          "phrase": "in a fashion that rather took your breath away",
+          "kind": "language",
+          "explanation": "in a fashion は〜というやり方で。take one's breath away は圧倒して息をのませる。"
+        },
+        {
+          "id": "ch1-line-31-note-3",
+          "phrase": "a string of polo ponies",
+          "kind": "context",
+          "explanation": "string は一群の馬。複数のポロ用馬を移送できることは、トムの継承された富と上流階級の余暇を示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-32",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 32,
+      "english": "Why they came East I don’t know. They had spent a year in France for no particular reason, and then drifted here and there unrestfully wherever people played polo and were rich together. This was a permanent move, said Daisy over the telephone, but I didn’t believe it—I had no sight into Daisy’s heart, but I felt that Tom would drift on forever seeking, a little wistfully, for the dramatic turbulence of some irrecoverable football game.",
+      "japanese": "なぜ夫妻が東部へ来たのかは分からない。特に理由もなくフランスで一年を過ごし、その後は金持ちたちが集まってポロをする場所ならどこへでも、落ち着きなく渡り歩いていた。今度は永住するのだとデイジーは電話で言ったが、私は信じなかった。デイジーの心の内は見えなかったけれど、トムはもう取り戻せないフットボールの試合の劇的な激動を、どこか物惜しげに求めながら、いつまでもさすらうのだろうと思った。",
+      "annotations": [
+        {
+          "id": "ch1-line-32-note-1",
+          "phrase": "Why they came East I don’t know",
+          "kind": "language",
+          "explanation": "間接疑問の Why they came East を文頭に出して、知らないことを際立たせる。"
+        },
+        {
+          "id": "ch1-line-32-note-2",
+          "phrase": "wherever people played polo and were rich together",
+          "kind": "context",
+          "explanation": "裕福な仲間と余暇を楽しむ場所を渡り歩く生活。定住する必然性のない階級の自由と落ち着かなさが重なる。"
+        },
+        {
+          "id": "ch1-line-32-note-3",
+          "phrase": "I had no sight into Daisy’s heart",
+          "kind": "language",
+          "explanation": "have sight into は内面を見通すこと。ニックはデイジーの心理については自分の知識の限界を認めている。"
+        },
+        {
+          "id": "ch1-line-32-note-4",
+          "phrase": "the dramatic turbulence of some irrecoverable football game",
+          "kind": "context",
+          "explanation": "turbulence は激動、irrecoverable は取り戻せない。トムも過去の栄光を追い求めており、後のギャツビーの過去への執着と比較できる。"
         }
       ]
     }
