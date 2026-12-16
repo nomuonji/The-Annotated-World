@@ -1,8 +1,8 @@
 {
   "id": "ch3",
   "title": "3. ギャツビーのパーティーと匿名の社交",
-  "timeRange": "第3章冒頭・99読解単位",
-  "summary": "ギャツビー邸の宴会、匿名の社交、主人の噂、書斎の未裁断の蔵書、ニックとギャツビーの初対面と微笑み、オックスフォードをめぐる疑念。",
+  "timeRange": "第3章冒頭・122読解単位",
+  "summary": "ギャツビー邸の宴会、匿名の社交、主人との初対面、オックスフォードをめぐる疑念、主人の孤立、ジョーダンの呼び出し、宴会終盤の不和。",
   "genres": [
     "literature"
   ],
@@ -2432,6 +2432,600 @@
           "phrase": "They’re so intimate. At small parties there isn’t any privacy.",
           "kind": "context",
           "explanation": "大きな集まりの匿名性が個人的な会話を可能にし、小さな集まりでは他者の目を避けにくいという逆説。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-100",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 427,
+      "english": "There was the boom of a bass drum, and the voice of the orchestra leader rang out suddenly above the echolalia of the garden.",
+      "japanese": "大太鼓がどんと鳴り、楽団の指揮者の声が、庭じゅうの繰り返し響く話し声を越えて突然鳴り渡った。",
+      "annotations": [
+        {
+          "id": "ch3-line-100-note-1",
+          "phrase": "rang out suddenly above",
+          "kind": "language",
+          "explanation": "ring out は音がはっきりと響き渡る。above は周囲の音を圧すること。"
+        },
+        {
+          "id": "ch3-line-100-note-2",
+          "phrase": "the echolalia of the garden",
+          "kind": "language",
+          "explanation": "echolalia は聞いた言葉を反復すること。ここでは客たちのおしゃべりがこだまし合う様子を表す比喩。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-101",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 428,
+      "english": "“Ladies and gentlemen,” he cried. “At the request of Mr. Gatsby we are going to play for you Mr. Vladmir Tostoff’s latest work, which attracted so much attention at Carnegie Hall last May. If you read the papers you know there was a big sensation.” He smiled with jovial condescension, and added: “Some sensation!” Whereupon everybody laughed.",
+      "japanese": "「紳士淑女の皆様」と彼は声を張り上げた。「ギャツビー氏のご要望により、昨年五月にカーネギー・ホールで大いに注目を集めたウラジミール・トストフ氏の最新作をお聴かせします。新聞をお読みなら大変な話題になったことをご存じでしょう」彼は陽気だが上から目線の笑みを浮かべて、「実に大騒ぎでした！」と付け加えた。すると全員が笑った。",
+      "annotations": [
+        {
+          "id": "ch3-line-101-note-1",
+          "phrase": "At the request of Mr. Gatsby",
+          "kind": "language",
+          "explanation": "at the request of は〜の要請により。"
+        },
+        {
+          "id": "ch3-line-101-note-2",
+          "phrase": "attracted so much attention",
+          "kind": "language",
+          "explanation": "attract attention は注目を集める。so much が程度を強調。"
+        },
+        {
+          "id": "ch3-line-101-note-3",
+          "phrase": "with jovial condescension",
+          "kind": "language",
+          "explanation": "jovial は陽気な、condescension は見下すような態度。相反する印象を組み合わせる。"
+        },
+        {
+          "id": "ch3-line-101-note-4",
+          "phrase": "Whereupon everybody laughed",
+          "kind": "language",
+          "explanation": "whereupon はその直後に、そのことを受けて。文語的な接続表現。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-102",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 429,
+      "english": "“The piece is known,” he concluded lustily, “as ‘Vladmir Tostoff’s Jazz History of the World!’ ”",
+      "japanese": "「曲の名は」と彼は威勢よく締めくくった。「『ウラジミール・トストフのジャズ世界史！』です」",
+      "annotations": [
+        {
+          "id": "ch3-line-102-note-1",
+          "phrase": "he concluded lustily",
+          "kind": "language",
+          "explanation": "lustily は力強く、元気いっぱいに。ここでは大声で宣言する様子。"
+        },
+        {
+          "id": "ch3-line-102-note-2",
+          "phrase": "Vladmir Tostoff’s Jazz History of the World",
+          "kind": "context",
+          "explanation": "作中の曲名。ジャズと世界史を結びつけた大仰な題名が、宴会の文化的な華やかさを演出する。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-103",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 430,
+      "english": "The nature of Mr. Tostoff’s composition eluded me, because just as it began my eyes fell on Gatsby, standing alone on the marble steps and looking from one group to another with approving eyes. His tanned skin was drawn attractively tight on his face and his short hair looked as though it were trimmed every day. I could see nothing sinister about him.",
+      "japanese": "トストフ氏の曲がどのようなものだったのか、私には分からなかった。演奏が始まると同時に、大理石の階段に一人立ち、客の輪を次々に満足そうな目で見渡しているギャツビーに目が留まったからだ。日焼けした肌は顔に魅力的なほど張りがあり、短い髪は毎日整えているように見えた。彼には何も不吉なところが見当たらなかった。",
+      "annotations": [
+        {
+          "id": "ch3-line-103-note-1",
+          "phrase": "The nature of Mr. Tostoff’s composition eluded me",
+          "kind": "language",
+          "explanation": "elude someone は人の理解や把握を逃れる。ここでは曲の性質が分からなかったこと。"
+        },
+        {
+          "id": "ch3-line-103-note-2",
+          "phrase": "my eyes fell on Gatsby",
+          "kind": "language",
+          "explanation": "one's eyes fall on は〜に目が留まる。"
+        },
+        {
+          "id": "ch3-line-103-note-3",
+          "phrase": "I could see nothing sinister about him",
+          "kind": "context",
+          "explanation": "sinister は不吉な、邪悪な。殺人やスパイの噂と、ニックの目の前の人物像を対比する。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-104",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 431,
+      "english": "I wondered if the fact that he was not drinking helped to set him off from his guests, for it seemed to me that he grew more correct as the fraternal hilarity increased.",
+      "japanese": "酒を飲んでいないことが彼を客たちから際立たせているのではないかと思った。仲間同士の陽気な騒ぎが高まるほど、彼はますます礼儀正しくなるように見えたからだ。",
+      "annotations": [
+        {
+          "id": "ch3-line-104-note-1",
+          "phrase": "set him off from his guests",
+          "kind": "language",
+          "explanation": "set A off from B はAをBから際立たせる、区別する。"
+        },
+        {
+          "id": "ch3-line-104-note-2",
+          "phrase": "as the fraternal hilarity increased",
+          "kind": "language",
+          "explanation": "fraternal は兄弟のような、仲間同士の。hilarity は陽気な大騒ぎ。as は並行する変化を示す。"
+        },
+        {
+          "id": "ch3-line-104-note-3",
+          "phrase": "he grew more correct",
+          "kind": "context",
+          "explanation": "correct はここでは礼儀や作法にかなった。酔って乱れる客とは逆に、主人の節度が強調される。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-105",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 432,
+      "english": "When the “Jazz History of the World” was over, girls were putting their heads on men’s shoulders in a puppyish, convivial way, girls were swooning backward playfully into men’s arms, even into groups, knowing that someone would arrest their falls—but no one swooned backward on Gatsby, and no French bob touched Gatsby’s shoulder, and no singing quartets were formed with Gatsby’s head for one link.",
+      "japanese": "『ジャズ世界史』が終わると、女性たちは子犬のように人懐っこく男たちの肩に頭を載せ、ふざけて後ろへ倒れて男たちの腕に身を預けていた。誰かが受け止めてくれると知っているので、人の輪の中にさえ倒れ込んだ。しかしギャツビーに倒れかかる者はなく、フランス風のボブヘアが彼の肩に触れることもなく、彼を一員にして歌う四重唱の輪もできなかった。",
+      "annotations": [
+        {
+          "id": "ch3-line-105-note-1",
+          "phrase": "in a puppyish, convivial way",
+          "kind": "language",
+          "explanation": "puppyish は子犬のような、convivial は宴会などで陽気に親しむ様子。"
+        },
+        {
+          "id": "ch3-line-105-note-2",
+          "phrase": "someone would arrest their falls",
+          "kind": "language",
+          "explanation": "arrest はここでは逮捕ではなく、動きや落下を止める。"
+        },
+        {
+          "id": "ch3-line-105-note-3",
+          "phrase": "but no one swooned backward on Gatsby",
+          "kind": "context",
+          "explanation": "no one / no / no の反復で、宴会の中心であるはずの主人が親密な交流から外れていることを強調する。"
+        },
+        {
+          "id": "ch3-line-105-note-4",
+          "phrase": "no French bob touched Gatsby’s shoulder",
+          "kind": "language",
+          "explanation": "bob は短く切りそろえた髪型。ここでは髪型によって女性を指す換喩。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-106",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 433,
+      "english": "“I beg your pardon.”",
+      "japanese": "「失礼いたします」",
+      "annotations": [
+        {
+          "id": "ch3-line-106-note-1",
+          "phrase": "I beg your pardon",
+          "kind": "language",
+          "explanation": "人に声をかける際にも使う丁寧な定型句。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-107",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 434,
+      "english": "Gatsby’s butler was suddenly standing beside us.",
+      "japanese": "いつの間にかギャツビーの執事が私たちのそばに立っていた。",
+      "annotations": [
+        {
+          "id": "ch3-line-107-note-1",
+          "phrase": "was suddenly standing beside us",
+          "kind": "language",
+          "explanation": "過去進行形で、気づいた時にはそばに立っていた状態を描く。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-108",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 435,
+      "english": "“Miss Baker?” he inquired. “I beg your pardon, but Mr. Gatsby would like to speak to you alone.”",
+      "japanese": "「ベイカー様でしょうか」と彼は尋ねた。「失礼いたしますが、ギャツビー様がお二人だけでお話ししたいとのことです」",
+      "annotations": [
+        {
+          "id": "ch3-line-108-note-1",
+          "phrase": "would like to speak to you alone",
+          "kind": "language",
+          "explanation": "would like to は want to より丁寧な希望表現。alone は他の人を交えずに。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-109",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 436,
+      "english": "“With me?” she exclaimed in surprise.",
+      "japanese": "「私と？」と彼女は驚いて声を上げた。",
+      "annotations": [
+        {
+          "id": "ch3-line-109-note-1",
+          "phrase": "With me?",
+          "kind": "language",
+          "explanation": "Does he want to speak with me? に相当する省略疑問。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-110",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 437,
+      "english": "“Yes, madame.”",
+      "japanese": "「はい、奥様」",
+      "annotations": [
+        {
+          "id": "ch3-line-110-note-1",
+          "phrase": "madame",
+          "kind": "language",
+          "explanation": "女性への丁寧な呼びかけ。ここでは執事の接客上の敬称で、結婚していることを示すものではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-111",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 438,
+      "english": "She got up slowly, raising her eyebrows at me in astonishment, and followed the butler toward the house. I noticed that she wore her evening-dress, all her dresses, like sports clothes—there was a jauntiness about her movements as if she had first learned to walk upon golf courses on clean, crisp mornings.",
+      "japanese": "彼女は驚いて私に向かって眉を上げながらゆっくり立ち上がり、執事について屋敷へ向かった。彼女がイブニングドレスを、いや、どんなドレスでもスポーツウェアのように着こなすことに私は気づいた。すがすがしい朝のゴルフ場で初めて歩くことを覚えたかのように、身のこなしには軽快さがあった。",
+      "annotations": [
+        {
+          "id": "ch3-line-111-note-1",
+          "phrase": "raising her eyebrows at me in astonishment",
+          "kind": "language",
+          "explanation": "raise one's eyebrows は眉を上げる。in astonishment は驚いて。"
+        },
+        {
+          "id": "ch3-line-111-note-2",
+          "phrase": "there was a jauntiness about her movements",
+          "kind": "language",
+          "explanation": "jauntiness は軽快さ、自信に満ちた身のこなし。"
+        },
+        {
+          "id": "ch3-line-111-note-3",
+          "phrase": "as if she had first learned to walk upon golf courses",
+          "kind": "context",
+          "explanation": "ゴルフ選手であるジョーダンの動作を、幼い頃からゴルフ場で歩いたかのように形容する比喩。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-112",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 439,
+      "english": "I was alone and it was almost two. For some time confused and intriguing sounds had issued from a long, many-windowed room which overhung the terrace. Eluding Jordan’s undergraduate, who was now engaged in an obstetrical conversation with two chorus girls, and who implored me to join him, I went inside.",
+      "japanese": "私は一人になり、もう二時近かった。しばらく前からテラスに張り出した窓の多い長い部屋から、入り混じった興味をそそる音が聞こえていた。今は二人のコーラスガールと出産をめぐる話に夢中で、私にも加わってくれと懇願するジョーダンの同伴の大学生をかわし、私は中へ入った。",
+      "annotations": [
+        {
+          "id": "ch3-line-112-note-1",
+          "phrase": "sounds had issued from",
+          "kind": "language",
+          "explanation": "issue from は〜から発する、出てくる。過去完了は入室前から聞こえていたことを示す。"
+        },
+        {
+          "id": "ch3-line-112-note-2",
+          "phrase": "which overhung the terrace",
+          "kind": "language",
+          "explanation": "overhang は〜の上に張り出す。"
+        },
+        {
+          "id": "ch3-line-112-note-3",
+          "phrase": "an obstetrical conversation",
+          "kind": "language",
+          "explanation": "obstetrical は産科・出産に関する。酔った客たちの話題の奇妙さを示す。"
+        },
+        {
+          "id": "ch3-line-112-note-4",
+          "phrase": "who implored me to join him",
+          "kind": "language",
+          "explanation": "implore someone to do は人に〜するよう懇願する。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-113",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 440,
+      "english": "The large room was full of people. One of the girls in yellow was playing the piano, and beside her stood a tall, red-haired young lady from a famous chorus, engaged in song. She had drunk a quantity of champagne, and during the course of her song she had decided, ineptly, that everything was very, very sad—she was not only singing, she was weeping too. Whenever there was a pause in the song she filled it with gasping, broken sobs, and then took up the lyric again in a quavering soprano.",
+      "japanese": "大きな部屋には人があふれていた。黄色い服の女性の一人がピアノを弾き、その隣では有名なコーラス団の背の高い赤毛の若い女性が歌っていた。彼女は大量のシャンパンを飲んでいて、歌っている途中で、見当違いにも何もかもがとてもとても悲しいと決め込んだ。歌うだけでなく泣いてもいた。歌が途切れるたび、息を詰まらせた途切れ途切れのすすり泣きで間を埋め、それから震えるソプラノで再び歌詞を歌い始めた。",
+      "annotations": [
+        {
+          "id": "ch3-line-113-note-1",
+          "phrase": "engaged in song",
+          "kind": "language",
+          "explanation": "be engaged in は〜に従事している。"
+        },
+        {
+          "id": "ch3-line-113-note-2",
+          "phrase": "she had decided, ineptly",
+          "kind": "language",
+          "explanation": "ineptly は不適切に、場にそぐわない形で。語り手の評価を表す挿入副詞。"
+        },
+        {
+          "id": "ch3-line-113-note-3",
+          "phrase": "gasping, broken sobs",
+          "kind": "language",
+          "explanation": "gasp は息をあえがせる、sob はすすり泣く。"
+        },
+        {
+          "id": "ch3-line-113-note-4",
+          "phrase": "in a quavering soprano",
+          "kind": "language",
+          "explanation": "quavering は声などが震えている。soprano は高音域の声。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-114",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 441,
+      "english": "The tears coursed down her cheeks—not freely, however, for when they came into contact with her heavily beaded eyelashes they assumed an inky colour, and pursued the rest of their way in slow black rivulets. A humorous suggestion was made that she sing the notes on her face, whereupon she threw up her hands, sank into a chair, and went off into a deep vinous sleep.",
+      "japanese": "涙が彼女の頬を流れた。ただしすんなりとは流れなかった。濃く飾り立てたまつ毛に触れるとインクのような色になり、黒い細い流れとなってゆっくり残りの道をたどったからだ。顔についている音符を歌ったらどうかという冗談が飛ぶと、彼女は両手を上げ、椅子に沈み込み、酒に酔った深い眠りに落ちた。",
+      "annotations": [
+        {
+          "id": "ch3-line-114-note-1",
+          "phrase": "The tears coursed down her cheeks",
+          "kind": "language",
+          "explanation": "course はここでは流れる、勢いよく進むという動詞。"
+        },
+        {
+          "id": "ch3-line-114-note-2",
+          "phrase": "in slow black rivulets",
+          "kind": "language",
+          "explanation": "rivulet は小さな流れ。化粧と混じった涙を細い川にたとえる。"
+        },
+        {
+          "id": "ch3-line-114-note-3",
+          "phrase": "that she sing the notes on her face",
+          "kind": "language",
+          "explanation": "suggestion に続く that 節で動詞原形 sing を用いる仮定法現在。notes は顔の黒い筋を音符に見立てた冗談。"
+        },
+        {
+          "id": "ch3-line-114-note-4",
+          "phrase": "a deep vinous sleep",
+          "kind": "language",
+          "explanation": "vinous はワインに関する、酒に酔った。文語的な形容詞。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-115",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 442,
+      "english": "“She had a fight with a man who says he’s her husband,” explained a girl at my elbow.",
+      "japanese": "「旦那さんだと言っている男と喧嘩したのよ」と、私のすぐ隣の女性が説明した。",
+      "annotations": [
+        {
+          "id": "ch3-line-115-note-1",
+          "phrase": "a man who says he’s her husband",
+          "kind": "context",
+          "explanation": "夫だと言っている男という距離のある表現。宴会の匿名性の中で人間関係の確かさも曖昧になる。"
+        },
+        {
+          "id": "ch3-line-115-note-2",
+          "phrase": "at my elbow",
+          "kind": "language",
+          "explanation": "人のすぐそばに、肘の届く距離に。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-116",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 443,
+      "english": "I looked around. Most of the remaining women were now having fights with men said to be their husbands. Even Jordan’s party, the quartet from East Egg, were rent asunder by dissension. One of the men was talking with curious intensity to a young actress, and his wife, after attempting to laugh at the situation in a dignified and indifferent way, broke down entirely and resorted to flank attacks—at intervals she appeared suddenly at his side like an angry diamond, and hissed: “You promised!” into his ear.",
+      "japanese": "私は辺りを見回した。残っている女性の大半が、夫だとされる男たちと喧嘩していた。ジョーダンの仲間であるイースト・エッグの四人組でさえ、不和でばらばらになっていた。男の一人は若い女優と妙に熱を入れて話し、妻は品位を保って無関心そうに笑い飛ばそうとしたものの、すっかり取り乱して側面攻撃に出た。時折、怒れるダイヤモンドのように夫のそばに突然現れ、「約束したでしょ！」と耳元で鋭くささやいた。",
+      "annotations": [
+        {
+          "id": "ch3-line-116-note-1",
+          "phrase": "men said to be their husbands",
+          "kind": "language",
+          "explanation": "said to be は〜だと言われる。men を後ろから修飾する過去分詞句。"
+        },
+        {
+          "id": "ch3-line-116-note-2",
+          "phrase": "were rent asunder by dissension",
+          "kind": "language",
+          "explanation": "rent は rend（引き裂く）の過去分詞。asunder はばらばらに、dissension は不和。"
+        },
+        {
+          "id": "ch3-line-116-note-3",
+          "phrase": "resorted to flank attacks",
+          "kind": "language",
+          "explanation": "resort to はやむを得ず〜という手段に訴える。flank attacks は側面攻撃で、夫婦喧嘩を軍事用語でたとえる。"
+        },
+        {
+          "id": "ch3-line-116-note-4",
+          "phrase": "like an angry diamond",
+          "kind": "context",
+          "explanation": "宝石のきらびやかさと妻の怒りを一つの比喩に重ね、上品さの演出と実際の感情を対照させる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-117",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 444,
+      "english": "The reluctance to go home was not confined to wayward men. The hall was at present occupied by two deplorably sober men and their highly indignant wives. The wives were sympathizing with each other in slightly raised voices.",
+      "japanese": "帰りたがらないのは気ままな男たちだけではなかった。広間には目も当てられないほど素面の男二人と、ひどく憤慨したその妻たちがいた。妻たちは少し声を張り上げて互いに同情し合っていた。",
+      "annotations": [
+        {
+          "id": "ch3-line-117-note-1",
+          "phrase": "was not confined to wayward men",
+          "kind": "language",
+          "explanation": "be confined to は〜に限られる。wayward はわがままな、思い通りに振る舞う。"
+        },
+        {
+          "id": "ch3-line-117-note-2",
+          "phrase": "two deplorably sober men",
+          "kind": "context",
+          "explanation": "deplorably は嘆かわしいほど。酔っていないことを欠点のように表す皮肉。"
+        },
+        {
+          "id": "ch3-line-117-note-3",
+          "phrase": "their highly indignant wives",
+          "kind": "language",
+          "explanation": "indignant は不当な扱いなどに憤慨した。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-118",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 445,
+      "english": "“Whenever he sees I’m having a good time he wants to go home.”",
+      "japanese": "「私が楽しんでいると分かると、いつだって帰りたがるのよ」",
+      "annotations": [
+        {
+          "id": "ch3-line-118-note-1",
+          "phrase": "Whenever he sees",
+          "kind": "language",
+          "explanation": "whenever は〜するたびに。反復する出来事を表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-119",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 446,
+      "english": "“Never heard anything so selfish in my life.”",
+      "japanese": "「そんな自分勝手な話、生まれてこのかた聞いたことがないわ」",
+      "annotations": [
+        {
+          "id": "ch3-line-119-note-1",
+          "phrase": "Never heard anything so selfish in my life",
+          "kind": "language",
+          "explanation": "I've が省略された口語。never ... in my life は経験したことがないという強調。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-120",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 447,
+      "english": "“We’re always the first ones to leave.”",
+      "japanese": "「私たちはいつも真っ先に帰るんだから」",
+      "annotations": [
+        {
+          "id": "ch3-line-120-note-1",
+          "phrase": "the first ones to leave",
+          "kind": "language",
+          "explanation": "ones は人々の代用語。to leave は first ones を修飾する。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-121",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 448,
+      "english": "“So are we.”",
+      "japanese": "「うちもそうよ」",
+      "annotations": [
+        {
+          "id": "ch3-line-121-note-1",
+          "phrase": "So are we",
+          "kind": "language",
+          "explanation": "so＋be動詞＋主語の倒置。直前の肯定文への同意。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-122",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 449,
+      "english": "“Well, we’re almost the last tonight,” said one of the men sheepishly. “The orchestra left half an hour ago.”",
+      "japanese": "「でも今夜はほとんど最後だよ」と男の一人がばつが悪そうに言った。「楽団は三十分前に帰ったんだ」",
+      "annotations": [
+        {
+          "id": "ch3-line-122-note-1",
+          "phrase": "said one of the men sheepishly",
+          "kind": "language",
+          "explanation": "sheepishly は恥ずかしそうに、ばつが悪そうに。"
+        },
+        {
+          "id": "ch3-line-122-note-2",
+          "phrase": "we’re almost the last tonight",
+          "kind": "context",
+          "explanation": "いつも最初に帰らされるという妻の訴えに、今夜の状況を示して反論する。"
         }
       ]
     }
