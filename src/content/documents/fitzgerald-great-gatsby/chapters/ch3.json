@@ -1,8 +1,8 @@
 {
   "id": "ch3",
   "title": "3. ギャツビーのパーティーと匿名の社交",
-  "timeRange": "第3章冒頭・18読解単位",
-  "summary": "ギャツビー邸の豪華な宴会と、その準備・後始末をする使用人。招かれない客、商売の機会を求める人々、主人を探すニック。",
+  "timeRange": "第3章冒頭・58読解単位",
+  "summary": "ギャツビー邸の宴会、招待と匿名の社交、ジョーダンとの合流、主人の噂と旧来の富の一団、書斎の本物の蔵書と未裁断のページ。",
   "genres": [
     "literature"
   ],
@@ -584,6 +584,918 @@
           "phrase": "address cordial remarks to the passersby",
           "kind": "language",
           "explanation": "address remarks to は人に言葉を向ける。cordial は親しみのある。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-19",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 346,
+      "english": "“Hello!” I roared, advancing toward her. My voice seemed unnaturally loud across the garden.",
+      "japanese": "「やあ！」私は彼女に近づきながら大声で呼んだ。庭を渡る自分の声が不自然なほど大きく感じられた。",
+      "annotations": [
+        {
+          "id": "ch3-line-19-note-1",
+          "phrase": "advancing toward her",
+          "kind": "language",
+          "explanation": "advance toward は〜に向かって進む。分詞句で挨拶と移動の同時性を表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-20",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 347,
+      "english": "“I thought you might be here,” she responded absently as I came up. “I remembered you lived next door to—”",
+      "japanese": "「来ているかもと思ったわ」と、私が近づくと彼女は上の空で答えた。「隣に住んでいたのを覚えていたから——」",
+      "annotations": [
+        {
+          "id": "ch3-line-20-note-1",
+          "phrase": "responded absently",
+          "kind": "language",
+          "explanation": "absently は上の空で、注意が別のことに向いている様子。"
+        },
+        {
+          "id": "ch3-line-20-note-2",
+          "phrase": "as I came up",
+          "kind": "language",
+          "explanation": "come up はここでは相手のところまで近づく。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-21",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 348,
+      "english": "She held my hand impersonally, as a promise that she’d take care of me in a minute, and gave ear to two girls in twin yellow dresses, who stopped at the foot of the steps.",
+      "japanese": "彼女はすぐに私の相手をするという約束でもするように、よそよそしく私の手を握り、階段の下で立ち止まったお揃いの黄色いドレスの二人の女性に耳を傾けた。",
+      "annotations": [
+        {
+          "id": "ch3-line-21-note-1",
+          "phrase": "held my hand impersonally",
+          "kind": "context",
+          "explanation": "親密さを示すような動作を impersonally（個人的な感情を交えずに）と形容することで、社交上の身振りに変えている。"
+        },
+        {
+          "id": "ch3-line-21-note-2",
+          "phrase": "gave ear to",
+          "kind": "language",
+          "explanation": "give ear to は耳を傾ける。listen to より文語的。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-22",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 349,
+      "english": "“Hello!” they cried together. “Sorry you didn’t win.”",
+      "japanese": "「こんにちは！」二人は声をそろえて言った。「優勝できなくて残念だったわね」",
+      "annotations": [
+        {
+          "id": "ch3-line-22-note-1",
+          "phrase": "Sorry you didn’t win",
+          "kind": "language",
+          "explanation": "I'm sorry that の主語・動詞が省略された口語。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-23",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 350,
+      "english": "That was for the golf tournament. She had lost in the finals the week before.",
+      "japanese": "ゴルフ大会のことだった。彼女は前の週、決勝で敗れていた。",
+      "annotations": [
+        {
+          "id": "ch3-line-23-note-1",
+          "phrase": "had lost in the finals",
+          "kind": "language",
+          "explanation": "過去完了で、パーティーより前の敗戦を説明する。finals は決勝段階。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-24",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 351,
+      "english": "“You don’t know who we are,” said one of the girls in yellow, “but we met you here about a month ago.”",
+      "japanese": "「私たちが誰だか分からないでしょうけど」と黄色い服の一人が言った。「一か月くらい前、ここで会っているのよ」",
+      "annotations": [
+        {
+          "id": "ch3-line-24-note-1",
+          "phrase": "You don’t know who we are",
+          "kind": "language",
+          "explanation": "who we are は間接疑問。疑問文の who are we と異なり主語が動詞の前に来る。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-25",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 352,
+      "english": "“You’ve dyed your hair since then,” remarked Jordan, and I started, but the girls had moved casually on and her remark was addressed to the premature moon, produced like the supper, no doubt, out of a caterer’s basket. With Jordan’s slender golden arm resting in mine, we descended the steps and sauntered about the garden. A tray of cocktails floated at us through the twilight, and we sat down at a table with the two girls in yellow and three men, each one introduced to us as Mr. Mumble.",
+      "japanese": "「それから髪を染めたのね」とジョーダンが言い、私はぎょっとした。しかし二人は何気なく先へ進んでいて、その言葉は早く出すぎた月に向けられた格好だった。月も夕食と同様、きっと仕出し屋の籠から出てきたのだろう。ジョーダンの細い金色の腕を私の腕に預け、私たちは階段を下りて庭をぶらぶら歩いた。薄暮の中からカクテルの盆が私たちの方へ漂ってきて、黄色い服の二人と、どの人も聞き取れない名前で紹介された三人の男と同じテーブルに着いた。",
+      "annotations": [
+        {
+          "id": "ch3-line-25-note-1",
+          "phrase": "I started",
+          "kind": "language",
+          "explanation": "start はここでは驚いてびくっとする。begin の意味ではない。"
+        },
+        {
+          "id": "ch3-line-25-note-2",
+          "phrase": "the premature moon",
+          "kind": "context",
+          "explanation": "まだ早い時間に出た月まで仕出し屋が用意したように描く。宴会の人工的な華やかさが自然にまで及ぶ。"
+        },
+        {
+          "id": "ch3-line-25-note-3",
+          "phrase": "sauntered about the garden",
+          "kind": "language",
+          "explanation": "saunter は気ままにぶらぶら歩く。"
+        },
+        {
+          "id": "ch3-line-25-note-4",
+          "phrase": "each one introduced to us as Mr. Mumble",
+          "kind": "context",
+          "explanation": "mumble はぼそぼそ言うこと。名前を聞き取れない三人を一律にマムブル氏と呼び、匿名的な社交を強調する。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-26",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 353,
+      "english": "“Do you come to these parties often?” inquired Jordan of the girl beside her.",
+      "japanese": "「こういうパーティーにはよく来るの？」とジョーダンは隣の女性に尋ねた。",
+      "annotations": [
+        {
+          "id": "ch3-line-26-note-1",
+          "phrase": "inquired Jordan of the girl",
+          "kind": "language",
+          "explanation": "inquire of someone は人に尋ねる。会話の帰属を示す倒置。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-27",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 354,
+      "english": "“The last one was the one I met you at,” answered the girl, in an alert confident voice. She turned to her companion: “Wasn’t it for you, Lucille?”",
+      "japanese": "「前に来たのはあなたに会ったときよ」と彼女はきびきびした自信のある声で答えた。連れに向き直り、「あなたもそうだったでしょ、ルシール？」と言った。",
+      "annotations": [
+        {
+          "id": "ch3-line-27-note-1",
+          "phrase": "the one I met you at",
+          "kind": "language",
+          "explanation": "the one が party を指す。at を関係節の末尾に置く自然な口語。"
+        },
+        {
+          "id": "ch3-line-27-note-2",
+          "phrase": "Wasn’t it for you",
+          "kind": "language",
+          "explanation": "あなたにとってもそうだったのでは、と確認する短い疑問。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-28",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 355,
+      "english": "It was for Lucille, too.",
+      "japanese": "ルシールもそうだった。",
+      "annotations": [
+        {
+          "id": "ch3-line-28-note-1",
+          "phrase": "It was for Lucille, too",
+          "kind": "language",
+          "explanation": "直前の last one was ... を受けた省略表現。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-29",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 356,
+      "english": "“I like to come,” Lucille said. “I never care what I do, so I always have a good time. When I was here last I tore my gown on a chair, and he asked me my name and address—inside of a week I got a package from Croirier’s with a new evening gown in it.”",
+      "japanese": "「ここに来るのが好きなの」とルシールは言った。「何をしても気にしないから、いつも楽しく過ごせるの。前に来たとき椅子でドレスを破ったら、彼が名前と住所を尋ねてきてね。一週間もしないうちにクロワリエから新しいイブニングドレスの入った包みが届いたのよ」",
+      "annotations": [
+        {
+          "id": "ch3-line-29-note-1",
+          "phrase": "tore my gown on a chair",
+          "kind": "language",
+          "explanation": "tear A on B はBに引っ掛けてAを破る。"
+        },
+        {
+          "id": "ch3-line-29-note-2",
+          "phrase": "inside of a week",
+          "kind": "language",
+          "explanation": "一週間以内に、という米国の口語表現。"
+        },
+        {
+          "id": "ch3-line-29-note-3",
+          "phrase": "a new evening gown in it",
+          "kind": "context",
+          "explanation": "客が破損したドレスを高価な新品で補うという主人の振る舞いが、かえって来客の疑念を生む。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-30",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 357,
+      "english": "“Did you keep it?” asked Jordan.",
+      "japanese": "「受け取ったままにしたの？」とジョーダンは尋ねた。",
+      "annotations": [
+        {
+          "id": "ch3-line-30-note-1",
+          "phrase": "Did you keep it",
+          "kind": "language",
+          "explanation": "keep はここでは返さずに自分のものにしておく。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-31",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 358,
+      "english": "“Sure I did. I was going to wear it tonight, but it was too big in the bust and had to be altered. It was gas blue with lavender beads. Two hundred and sixty-five dollars.”",
+      "japanese": "「もちろん。今夜着るつもりだったけど、胸周りが大きすぎて直さなくちゃならなかったの。ガスの炎のような青にラベンダー色のビーズが付いてたわ。二百六十五ドルよ」",
+      "annotations": [
+        {
+          "id": "ch3-line-31-note-1",
+          "phrase": "too big in the bust",
+          "kind": "language",
+          "explanation": "bust は衣服の胸周り。in は大きすぎる箇所を示す。"
+        },
+        {
+          "id": "ch3-line-31-note-2",
+          "phrase": "had to be altered",
+          "kind": "language",
+          "explanation": "have to の過去形と受動態。衣服の寸法を直す必要があった。"
+        },
+        {
+          "id": "ch3-line-31-note-3",
+          "phrase": "Two hundred and sixty-five dollars",
+          "kind": "context",
+          "explanation": "価格をわざわざ口にすることで、贈り物の価値への関心が示される。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-32",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 359,
+      "english": "“There’s something funny about a fellow that’ll do a thing like that,” said the other girl eagerly. “He doesn’t want any trouble with anybody.”",
+      "japanese": "「そんなことをする男って、どこか変だわ」ともう一人が熱心に言った。「誰とも揉め事を起こしたくないのよ」",
+      "annotations": [
+        {
+          "id": "ch3-line-32-note-1",
+          "phrase": "something funny about a fellow",
+          "kind": "language",
+          "explanation": "funny はここでは面白いではなく、どこか変だ、疑わしい。"
+        },
+        {
+          "id": "ch3-line-32-note-2",
+          "phrase": "He doesn’t want any trouble with anybody",
+          "kind": "context",
+          "explanation": "寛大な贈り物を好意ではなく、揉め事を避けようとする行為と解釈する人物の発言。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-33",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 360,
+      "english": "“Who doesn’t?” I inquired.",
+      "japanese": "「誰が？」と私は尋ねた。",
+      "annotations": [
+        {
+          "id": "ch3-line-33-note-1",
+          "phrase": "Who doesn’t",
+          "kind": "language",
+          "explanation": "want any trouble の部分が省略されている。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-34",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 361,
+      "english": "“Gatsby. Somebody told me—”",
+      "japanese": "「ギャツビーよ。ある人に聞いたんだけど——」",
+      "annotations": [
+        {
+          "id": "ch3-line-34-note-1",
+          "phrase": "Somebody told me",
+          "kind": "language",
+          "explanation": "噂の情報源を不特定の somebody として示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-35",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 362,
+      "english": "The two girls and Jordan leaned together confidentially.",
+      "japanese": "二人の女性とジョーダンは内緒話をするように身を寄せた。",
+      "annotations": [
+        {
+          "id": "ch3-line-35-note-1",
+          "phrase": "leaned together confidentially",
+          "kind": "language",
+          "explanation": "confidentially は内密に、秘密を共有するように。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-36",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 363,
+      "english": "“Somebody told me they thought he killed a man once.”",
+      "japanese": "「昔、人を殺したんじゃないかって言っていた人がいたわ」",
+      "annotations": [
+        {
+          "id": "ch3-line-36-note-1",
+          "phrase": "Somebody told me they thought",
+          "kind": "context",
+          "explanation": "伝聞の中に推測が含まれる二重の不確実性。作中で確定した事実ではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-37",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 364,
+      "english": "A thrill passed over all of us. The three Mr. Mumbles bent forward and listened eagerly.",
+      "japanese": "私たち全員にぞくぞくするような興奮が走った。三人のマムブル氏も身を乗り出し、熱心に聞いた。",
+      "annotations": [
+        {
+          "id": "ch3-line-37-note-1",
+          "phrase": "A thrill passed over all of us",
+          "kind": "language",
+          "explanation": "thrill はぞくっとする興奮。"
+        },
+        {
+          "id": "ch3-line-37-note-2",
+          "phrase": "bent forward",
+          "kind": "language",
+          "explanation": "bend forward は前へ身をかがめる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-38",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 365,
+      "english": "“I don’t think it’s so much that,” argued Lucille sceptically; “It’s more that he was a German spy during the war.”",
+      "japanese": "「そういうことじゃないと思うわ」とルシールは疑わしげに反論した。「むしろ戦争中にドイツのスパイだったのよ」",
+      "annotations": [
+        {
+          "id": "ch3-line-38-note-1",
+          "phrase": "I don’t think it’s so much that",
+          "kind": "language",
+          "explanation": "not so much A as B に近い言い方。AよりむしろBだ、という対比を次の文へつなぐ。"
+        },
+        {
+          "id": "ch3-line-38-note-2",
+          "phrase": "a German spy during the war",
+          "kind": "context",
+          "explanation": "第一次世界大戦を指す。これもギャツビーについての噂にすぎない。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-39",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 366,
+      "english": "One of the men nodded in confirmation.",
+      "japanese": "男の一人が同意するようにうなずいた。",
+      "annotations": [
+        {
+          "id": "ch3-line-39-note-1",
+          "phrase": "in confirmation",
+          "kind": "language",
+          "explanation": "確認・同意のしるしとして。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-40",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 367,
+      "english": "“I heard that from a man who knew all about him, grew up with him in Germany,” he assured us positively.",
+      "japanese": "「彼のことを何でも知っている人から聞いたんです。ドイツで一緒に育った人ですよ」と彼は確信たっぷりに請け合った。",
+      "annotations": [
+        {
+          "id": "ch3-line-40-note-1",
+          "phrase": "grew up with him",
+          "kind": "language",
+          "explanation": "grow up with someone は人と一緒に育つ。"
+        },
+        {
+          "id": "ch3-line-40-note-2",
+          "phrase": "assured us positively",
+          "kind": "context",
+          "explanation": "確信を込めた語り口と証拠の確かさは別である。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-41",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 368,
+      "english": "“Oh, no,” said the first girl, “it couldn’t be that, because he was in the American army during the war.” As our credulity switched back to her she leaned forward with enthusiasm. “You look at him sometimes when he thinks nobody’s looking at him. I’ll bet he killed a man.”",
+      "japanese": "「いいえ、それは違うわ」と最初の女性が言った。「戦争中はアメリカ軍にいたんだもの」私たちの信じやすい気持ちが彼女の方へ戻ると、彼女は熱心に身を乗り出した。「誰にも見られていないと思っているときの彼を見てごらんなさい。きっと人を殺したことがあるわ」",
+      "annotations": [
+        {
+          "id": "ch3-line-41-note-1",
+          "phrase": "our credulity switched back to her",
+          "kind": "language",
+          "explanation": "credulity は物事を簡単に信じてしまう性質。switch back to は〜へ戻る。"
+        },
+        {
+          "id": "ch3-line-41-note-2",
+          "phrase": "I’ll bet he killed a man",
+          "kind": "language",
+          "explanation": "I'll bet は確信めいた推測。賭けそのものを提案しているとは限らない。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-42",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 369,
+      "english": "She narrowed her eyes and shivered. Lucille shivered. We all turned and looked around for Gatsby. It was testimony to the romantic speculation he inspired that there were whispers about him from those who had found little that it was necessary to whisper about in this world.",
+      "japanese": "彼女は目を細めて身震いした。ルシールも身震いした。私たちはみな振り返り、ギャツビーを探して辺りを見回した。この世でわざわざひそひそ話をする必要のあることなどほとんど見つけてこなかった人々まで彼についてささやいているのは、彼がどれほど物語めいた憶測をかき立てていたかの証しだった。",
+      "annotations": [
+        {
+          "id": "ch3-line-42-note-1",
+          "phrase": "It was testimony to",
+          "kind": "language",
+          "explanation": "testimony to は〜を示す証拠。後続の that 節が何を証拠としているか示す。"
+        },
+        {
+          "id": "ch3-line-42-note-2",
+          "phrase": "the romantic speculation he inspired",
+          "kind": "context",
+          "explanation": "romantic は恋愛に限らず、想像をかき立てる非日常的・物語的なという意味。ギャツビーの実像より周囲が作る物語が先行する。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-43",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 370,
+      "english": "The first supper—there would be another one after midnight—was now being served, and Jordan invited me to join her own party, who were spread around a table on the other side of the garden. There were three married couples and Jordan’s escort, a persistent undergraduate given to violent innuendo, and obviously under the impression that sooner or later Jordan was going to yield him up her person to a greater or lesser degree.",
+      "japanese": "最初の夕食が出され始めた。真夜中過ぎにはもう一度出る予定だった。ジョーダンは庭の反対側のテーブルを囲む自分の仲間に加わるよう私を誘った。三組の夫婦と、彼女の同伴者がいた。その同伴者はしつこい大学生で、露骨なほのめかしを好み、遅かれ早かれジョーダンが多かれ少なかれ自分に身を任せるものと思い込んでいるようだった。",
+      "annotations": [
+        {
+          "id": "ch3-line-43-note-1",
+          "phrase": "a persistent undergraduate given to violent innuendo",
+          "kind": "language",
+          "explanation": "be given to は〜しがちである。innuendo は含みのあるほのめかし。"
+        },
+        {
+          "id": "ch3-line-43-note-2",
+          "phrase": "under the impression that",
+          "kind": "language",
+          "explanation": "〜だと思い込んで、という表現。"
+        },
+        {
+          "id": "ch3-line-43-note-3",
+          "phrase": "to a greater or lesser degree",
+          "kind": "language",
+          "explanation": "程度の差はあれ、多かれ少なかれ。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-44",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 371,
+      "english": "Instead of rambling, this party had preserved a dignified homogeneity, and assumed to itself the function of representing the staid nobility of the countryside—East Egg condescending to West Egg and carefully on guard against its spectroscopic gaiety.",
+      "japanese": "ほかの客のように歩き回ることなく、この一団は品位ある均質性を保ち、この地方の堅実な貴族階級を代表する役割を自ら引き受けていた。イースト・エッグがウェスト・エッグに恩着せがましく接し、その色とりどりの陽気さに用心深く警戒しているのだった。",
+      "annotations": [
+        {
+          "id": "ch3-line-44-note-1",
+          "phrase": "a dignified homogeneity",
+          "kind": "language",
+          "explanation": "homogeneity は均質性。同じ社会階層の仲間でまとまっていること。"
+        },
+        {
+          "id": "ch3-line-44-note-2",
+          "phrase": "East Egg condescending to West Egg",
+          "kind": "context",
+          "explanation": "condescend to は上位者の立場から相手に接する。第1章で提示された新旧の富の区別が、宴会内のグループにも現れる。"
+        },
+        {
+          "id": "ch3-line-44-note-3",
+          "phrase": "its spectroscopic gaiety",
+          "kind": "language",
+          "explanation": "spectroscopic は分光器のような。さまざまな色の華やかさを表現する珍しい比喩。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-45",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 372,
+      "english": "“Let’s get out,” whispered Jordan, after a somehow wasteful and inappropriate half-hour; “this is much too polite for me.”",
+      "japanese": "「抜け出しましょう」と、何となく無駄で場違いな三十分の後、ジョーダンはささやいた。「私には上品すぎるわ」",
+      "annotations": [
+        {
+          "id": "ch3-line-45-note-1",
+          "phrase": "much too polite for me",
+          "kind": "language",
+          "explanation": "much は too を強める。polite は礼儀正しいが、ここでは堅苦しさも含む。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-46",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 373,
+      "english": "We got up, and she explained that we were going to find the host: I had never met him, she said, and it was making me uneasy. The undergraduate nodded in a cynical, melancholy way.",
+      "japanese": "私たちは立ち上がった。彼女は主人を探しに行くと説明した。私がまだ会ったことがなく、落ち着かないのだという。大学生は皮肉っぽく憂鬱そうにうなずいた。",
+      "annotations": [
+        {
+          "id": "ch3-line-46-note-1",
+          "phrase": "it was making me uneasy",
+          "kind": "language",
+          "explanation": "make＋目的語＋形容詞。主人に会っていないことが私を不安にしている。"
+        },
+        {
+          "id": "ch3-line-46-note-2",
+          "phrase": "in a cynical, melancholy way",
+          "kind": "language",
+          "explanation": "cynical は冷笑的、melancholy は憂鬱な。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-47",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 374,
+      "english": "The bar, where we glanced first, was crowded, but Gatsby was not there. She couldn’t find him from the top of the steps, and he wasn’t on the veranda. On a chance we tried an important-looking door, and walked into a high Gothic library, panelled with carved English oak, and probably transported complete from some ruin overseas.",
+      "japanese": "最初にのぞいたバーは混み合っていたが、ギャツビーはいなかった。階段の上からも見つけられず、ベランダにもいなかった。ひょっとしてと思い、立派そうな扉を開けてみると、天井の高いゴシック様式の書斎に入った。彫刻を施した英国産のオーク材で内張りされ、おそらく海外のどこかの廃墟からそっくり運んできたものだろう。",
+      "annotations": [
+        {
+          "id": "ch3-line-47-note-1",
+          "phrase": "On a chance",
+          "kind": "language",
+          "explanation": "うまくいくかもしれないと思って、試しに。"
+        },
+        {
+          "id": "ch3-line-47-note-2",
+          "phrase": "panelled with carved English oak",
+          "kind": "language",
+          "explanation": "panel は板材で内張りする。carved は彫刻を施した。"
+        },
+        {
+          "id": "ch3-line-47-note-3",
+          "phrase": "probably transported complete from some ruin overseas",
+          "kind": "context",
+          "explanation": "古い欧州の建物を丸ごと移したような書斎。ニックの推測を含む描写で、実際の来歴は確定していない。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-48",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 375,
+      "english": "A stout, middle-aged man, with enormous owl-eyed spectacles, was sitting somewhat drunk on the edge of a great table, staring with unsteady concentration at the shelves of books. As we entered he wheeled excitedly around and examined Jordan from head to foot.",
+      "japanese": "フクロウの目のような巨大な眼鏡をかけた恰幅のよい中年男が、大きなテーブルの縁に少し酔って腰掛け、不安定ながらも集中した様子で書棚を見つめていた。私たちが入ると彼は興奮してくるりと向き直り、ジョーダンを頭から足まで眺めた。",
+      "annotations": [
+        {
+          "id": "ch3-line-48-note-1",
+          "phrase": "owl-eyed spectacles",
+          "kind": "context",
+          "explanation": "眼鏡をフクロウの目にたとえた描写。後にこの人物を呼ぶ特徴となる。"
+        },
+        {
+          "id": "ch3-line-48-note-2",
+          "phrase": "wheeled excitedly around",
+          "kind": "language",
+          "explanation": "wheel around はくるりと向き直る。"
+        },
+        {
+          "id": "ch3-line-48-note-3",
+          "phrase": "from head to foot",
+          "kind": "language",
+          "explanation": "頭の先から足まで、全身を。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-49",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 376,
+      "english": "“What do you think?” he demanded impetuously.",
+      "japanese": "「どう思う？」と彼は性急に問いかけた。",
+      "annotations": [
+        {
+          "id": "ch3-line-49-note-1",
+          "phrase": "demanded impetuously",
+          "kind": "language",
+          "explanation": "impetuously は衝動的に、勢いに任せて。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-50",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 377,
+      "english": "“About what?”",
+      "japanese": "「何についてですか？」",
+      "annotations": [
+        {
+          "id": "ch3-line-50-note-1",
+          "phrase": "About what",
+          "kind": "language",
+          "explanation": "What do you mean? に近い聞き返し。前置詞 about と疑問詞だけを残している。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-51",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 378,
+      "english": "He waved his hand toward the bookshelves.",
+      "japanese": "彼は書棚の方へ手を振った。",
+      "annotations": [
+        {
+          "id": "ch3-line-51-note-1",
+          "phrase": "waved his hand toward",
+          "kind": "language",
+          "explanation": "wave は手を振る。toward は方向を示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-52",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 379,
+      "english": "“About that. As a matter of fact you needn’t bother to ascertain. I ascertained. They’re real.”",
+      "japanese": "「あれだよ。実際のところ、わざわざ確かめなくていい。私が確かめた。本物だよ」",
+      "annotations": [
+        {
+          "id": "ch3-line-52-note-1",
+          "phrase": "you needn’t bother to ascertain",
+          "kind": "language",
+          "explanation": "needn't bother to do はわざわざ〜する必要はない。ascertain は事実を確認する。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-53",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 380,
+      "english": "“The books?”",
+      "japanese": "「本が？」",
+      "annotations": [
+        {
+          "id": "ch3-line-53-note-1",
+          "phrase": "The books",
+          "kind": "language",
+          "explanation": "They’re real の they が何を指すかを確認する短い聞き返し。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-54",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 381,
+      "english": "He nodded.",
+      "japanese": "彼はうなずいた。",
+      "annotations": [
+        {
+          "id": "ch3-line-54-note-1",
+          "phrase": "He nodded",
+          "kind": "context",
+          "explanation": "本が本物だという話を確認する動作。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-55",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 382,
+      "english": "“Absolutely real—have pages and everything. I thought they’d be a nice durable cardboard. Matter of fact, they’re absolutely real. Pages and—Here! Lemme show you.”",
+      "japanese": "「完全に本物だ。ページも何もかもある。丈夫な厚紙で作った立派な偽物だと思っていたんだ。ところが本当に本物だ。ページも——ほら！ 見せてやろう」",
+      "annotations": [
+        {
+          "id": "ch3-line-55-note-1",
+          "phrase": "have pages and everything",
+          "kind": "language",
+          "explanation": "and everything は「その他も全部」という口語。have の主語は books。"
+        },
+        {
+          "id": "ch3-line-55-note-2",
+          "phrase": "Lemme show you",
+          "kind": "language",
+          "explanation": "Lemme は let me の発音を写した非標準表記。"
+        },
+        {
+          "id": "ch3-line-55-note-3",
+          "phrase": "a nice durable cardboard",
+          "kind": "context",
+          "explanation": "見栄のための偽物を予想していた客が、本物の本に驚く。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-56",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 383,
+      "english": "Taking our scepticism for granted, he rushed to the bookcases and returned with Volume One of the Stoddard Lectures.",
+      "japanese": "私たちが疑っているものと決めつけ、彼は書棚へ駆け寄り、『ストッダード講演集』第一巻を持って戻ってきた。",
+      "annotations": [
+        {
+          "id": "ch3-line-56-note-1",
+          "phrase": "Taking our scepticism for granted",
+          "kind": "language",
+          "explanation": "take A for granted はAを当然と考える、疑わない。"
+        },
+        {
+          "id": "ch3-line-56-note-2",
+          "phrase": "Volume One of the Stoddard Lectures",
+          "kind": "context",
+          "explanation": "ジョン・L・ストッダードの旅行講演をまとめた書籍。具体的な本を取り出すことで本棚の物質的な実在を示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-57",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 384,
+      "english": "“See!” he cried triumphantly. “It’s a bona-fide piece of printed matter. It fooled me. This fella’s a regular Belasco. It’s a triumph. What thoroughness! What realism! Knew when to stop, too—didn’t cut the pages. But what do you want? What do you expect?”",
+      "japanese": "「ほら！」と彼は得意げに叫んだ。「正真正銘の印刷物だ。私はだまされたよ。この男はまるでベラスコだ。大成功だよ。なんて徹底しているんだ！ なんてリアルなんだ！ しかもどこでやめるか分かっている。ページは切り開いていない。でも、それ以上何を望む？ 何を期待する？」",
+      "annotations": [
+        {
+          "id": "ch3-line-57-note-1",
+          "phrase": "a bona-fide piece of printed matter",
+          "kind": "language",
+          "explanation": "bona fide は真正の、本物の。printed matter は印刷物。"
+        },
+        {
+          "id": "ch3-line-57-note-2",
+          "phrase": "a regular Belasco",
+          "kind": "context",
+          "explanation": "デイヴィッド・ベラスコは写実的な舞台演出で知られた演劇人。本物の小道具で作る舞台のように書斎を捉えている。"
+        },
+        {
+          "id": "ch3-line-57-note-3",
+          "phrase": "didn’t cut the pages",
+          "kind": "context",
+          "explanation": "当時の本には紙の折り目を切り開かないと読めないものがあった。ページが未裁断なら未読の可能性が高い。本物の蔵書と実際の読書を区別する重要な描写。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-58",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 385,
+      "english": "He snatched the book from me and replaced it hastily on its shelf, muttering that if one brick was removed the whole library was liable to collapse.",
+      "japanese": "彼は私から本をひったくり、慌てて棚へ戻した。一つ煉瓦を取り除けば書斎全体が崩れかねない、とぶつぶつ言いながら。",
+      "annotations": [
+        {
+          "id": "ch3-line-58-note-1",
+          "phrase": "snatched the book from me",
+          "kind": "language",
+          "explanation": "snatch は素早く奪い取る。"
+        },
+        {
+          "id": "ch3-line-58-note-2",
+          "phrase": "was liable to collapse",
+          "kind": "language",
+          "explanation": "be liable to do は〜しやすい、〜するおそれがある。"
+        },
+        {
+          "id": "ch3-line-58-note-3",
+          "phrase": "if one brick was removed",
+          "kind": "context",
+          "explanation": "蔵書を建物の煉瓦に見立てる。書斎が崩れるという発言は誇張であり、演出された外観の脆さとも読める。"
         }
       ]
     }
