@@ -37,7 +37,7 @@
         "before": "原文：",
         "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
         "label": "Project Gutenberg #64317, Chapters I–IX",
-        "after": " — 各章の重要英文を選択。独自訳・独自注釈、既存邦訳不使用。選択箇所の独立照合待ち。"
+        "after": " — 各章の重要英文9箇所を独立原典照合済み。独自訳・独自注釈、既存邦訳不使用。翻訳の独立校閲は未実施。"
       },
       {
         "before": "作品解説：",
@@ -112,7 +112,7 @@
     "transcript": "not-applicable",
     "translation": "unverified",
     "rights": "public-domain",
-    "basis": "1925年英語原著。全9章の独自要約と重要英文のみを掲載する構成。日米の原著保護期間満了を確認した範囲で制作し、現代の翻訳・注釈・表紙は転載しない。日米以外の個別法・独立翻訳校閲は未確認。",
+    "basis": "1925年英語原著。全9章の独自要約と重要英文9箇所。原文の選択箇所はProject Gutenberg #64317との機械照合済み（CI 49890869761、49893242046の照合ステップ）。日米の原著保護期間満了を確認した範囲で制作。現代の翻訳・注釈・表紙は転載しない。日米以外の個別法・独立翻訳校閲は未確認。",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
   },
   "bookSource": {
@@ -128,7 +128,7 @@
     ],
     "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/gatsby.json",
     "dossierBlob": "ad040faf07704bc0dc537655018b60709c8b6eed",
-    "scope": "Whole-work summary, nine short selected excerpts (one per chapter); not a continuous text or complete translation. Independent excerpt collation pending.",
+    "scope": "Whole-work summary and nine selected excerpts, independently matched to Project Gutenberg #64317 (CI 49890869761 and 49893242046 collation step). Not continuous text or full translation.",
     "sourceChapterCount": 9,
     "sourceParagraphCount": 9,
     "sourceSha256": "0abc759fee4e7cbc884e8b86b31ffe7b00d6112d483a8be363c2d773c916f8c2",
