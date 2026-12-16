@@ -21,7 +21,7 @@ jobs:
         if: ${{ hashFiles('scripts/audit-gatsby-source.test.mjs') != '' }}
         run: node --test scripts/audit-gatsby-source.test.mjs
       - name: Collate Gatsby against independent Gutenberg source
-        if: ${{ startsWith(github.head_ref, 'feature/annotated-books') || github.event_name == 'workflow_dispatch' }}
+        if: ${{ startsWith(github.head_ref, 'feature/annotated-books') || github.head_ref == 'quality/english-book-minimum' || github.event_name == 'workflow_dispatch' }}
         run: node scripts/audit-gatsby-source.mjs
       - run: npm run check
       - name: Ensure retired image paths have no runtime references
