@@ -3,82 +3,295 @@
   "sections": [
     {
       "chapterId": "ch1",
-      "english": "Okonkwo earns respect in his Igbo community through physical strength and hard work, determined not to resemble his indebted father. His fear of appearing weak makes him harsh toward his family. He takes part in the killing of Ikemefuna, a boy who regards him as a father, and alienates his son Nwoye. An accidental death at a funeral forces him into exile.",
-      "japanese": "オコンクウォは借金を抱えた父のようになるまいと決意し、体力と勤勉さによってイボの共同体で尊敬を得る。弱く見られる恐れから家族に厳しく接する。自分を父と慕う少年イケメフナの殺害に加わり、息子ンウォイェとの距離を広げる。葬儀での事故死により追放される。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "determined not to resemble",
-          "explanation": "～に似るまいと決意して。determined は主語の状態を説明。",
-          "kind": "language"
+          "english": "Achebe introduces Okonkwo through a wrestling victory at the age of eighteen. His defeat of a celebrated opponent earns him a reputation beyond his village. The spectators, musicians and elders are almost as important to the scene as the two wrestlers: the contest becomes part of the community's shared memory. The older generation even relates the achievement to a story about the village's founder. Individual strength acquires public significance through the people who witness and remember it. This opening prepares a contrast with the conclusion, when Okonkwo can no longer count on the community's recognition.",
+          "japanese": "アチェベは18歳のオコンクウォのレスリングでの勝利を通して彼を紹介する。名高い対戦相手を倒したことで、彼は村を越えて名声を得る。観客、演奏者、年長者たちは二人の力士に劣らず重要だ。勝負は共同体の共有する記憶の一部となる。年長世代はその偉業を村の始祖の物語にまで結びつける。個人の強さは、それを目撃し記憶する人々を通じて社会的な意味を得る。この冒頭は、共同体からの承認をもはや期待できない結末との対照を準備する。",
+          "annotations": [
+            {
+              "phrase": "a celebrated opponent",
+              "explanation": "名高い対戦相手。celebrated は広く知られ称賛されているという意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "earns him a reputation",
+              "explanation": "彼に名声をもたらす。earn＋人＋物の形。",
+              "kind": "language"
+            },
+            {
+              "phrase": "acquires public significance",
+              "explanation": "社会的な意味を得る。significance は重要性や意味合い。",
+              "kind": "language"
+            },
+            {
+              "phrase": "can no longer count on",
+              "explanation": "もはや～を当てにできない。count on は頼りにする。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the community's shared memory",
+              "explanation": "冒頭では個人の勝利が村の伝承に組み込まれる。結末で村人が彼に追随しないこととの対照が読解の鍵になる。",
+              "kind": "context"
+            }
+          ]
         },
         {
-          "phrase": "alienates his son",
-          "explanation": "alienate＝人の心を遠ざける。",
-          "kind": "language"
+          "english": "Okonkwo is determined not to resemble his father, Unoka, whose debts and lack of material success embarrass him. Nevertheless, the narrator gives Unoka qualities that his son refuses to value. He plays the flute, enjoys music and receives invitations from other villages. His financial difficulties coexist with cultural accomplishment. As the critic C. P. Sarvan suggests, readers should distinguish Okonkwo's assessment of his father from the novel's own perspective. Failure according to one social standard does not exhaust the meaning of a person's life. The father's music is particularly significant in a novel that later depicts his grandson's response to a hymn.",
+          "japanese": "オコンクウォは、借金と経済的な成功のなさを恥ずかしく思う父ウノカに似るまいと決意する。しかし語り手は、息子が価値を認めようとしない資質をウノカに与える。彼は笛を吹き、音楽を楽しみ、よその村からも招かれる。経済的困難と文化的な達成が共存している。批評家C・P・サーヴァンが示唆するように、読者はオコンクウォによる父の評価と小説そのものの視点を区別すべきだ。一つの社会的基準での失敗が、人の人生の意味を説明し尽くすわけではない。後に孫の讃美歌への反応を描く小説では、父の音楽はとりわけ重要だ。",
+          "annotations": [
+            {
+              "phrase": "whose debts",
+              "explanation": "その人の借金。whose は先行詞 Unoka を受ける所有格の関係代名詞。",
+              "kind": "language"
+            },
+            {
+              "phrase": "refuses to value",
+              "explanation": "価値を認めようとしない。value は動詞では重んじるという意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "coexist with",
+              "explanation": "～と共存する。対照的な性質が同時に存在すること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "does not exhaust the meaning",
+              "explanation": "意味を説明し尽くさない。exhaust は使い果たす、余すところなく扱う。",
+              "kind": "language"
+            },
+            {
+              "phrase": "C. P. Sarvan",
+              "explanation": "論文 The Flute and the Matchet は、主人公の父親評と作者の評価を混同しない読み方を提示する。音楽はその手掛かりになる。",
+              "kind": "context"
+            }
+          ]
         },
         {
-          "phrase": "forces him into exile",
-          "explanation": "追放生活を強いる。exile は国外だけでなく共同体からの追放も指す。",
-          "kind": "language"
-        },
-        {
-          "phrase": "Igbo community",
-          "kind": "context",
-          "explanation": "イボはナイジェリア南東部を中心とする民族。本作は植民地支配以前の村の制度や生活も描く。主人公一人をイボ社会全体と同一視しない。"
+          "english": "The distinction between collective custom and individual responsibility becomes crucial when Ikemefuna, a boy entrusted to Okonkwo's household, is condemned to die. An elder advises Okonkwo not to participate because the boy regards him as a father. He nevertheless takes part, afraid that restraint will be mistaken for weakness. His conduct alienates Nwoye, his own son. Later, an accidental death at a funeral forces Okonkwo into exile. His friend Obierika helps destroy his property in accordance with custom, yet continues to care about his welfare. These incidents reveal that membership in the same community does not eliminate differences in moral judgment.",
+          "japanese": "共同体の慣習と個人の責任の区別は、オコンクウォの家に預けられた少年イケメフナに死が決まると重要になる。少年が父と慕っているため、長老はオコンクウォ本人に参加しないよう忠告する。それにもかかわらず、自制が弱さと誤解されるのを恐れて彼は加わる。その行動は実の息子ンウォイェの心を遠ざける。後に葬儀での事故死により追放される。友人オビエリカは慣習に従って彼の財産を破壊するのを手伝いながらも、その境遇を案じ続ける。これらの出来事は、同じ共同体への所属が道徳判断の違いを消すわけではないことを示す。",
+          "annotations": [
+            {
+              "phrase": "entrusted to Okonkwo's household",
+              "explanation": "オコンクウォの家に預けられた。entrust A to B＝AをBに託す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "restraint will be mistaken for weakness",
+              "explanation": "自制が弱さと誤解される。mistake A for B の受動態。",
+              "kind": "language"
+            },
+            {
+              "phrase": "alienates Nwoye",
+              "explanation": "ンウォイェの心を遠ざける。alienate は心理的な距離や反感を生む動詞。",
+              "kind": "language"
+            },
+            {
+              "phrase": "in accordance with custom",
+              "explanation": "慣習に従って。in accordance with は規則や基準に沿うこと。",
+              "kind": "language"
+            },
+            {
+              "phrase": "An elder advises Okonkwo not to participate",
+              "explanation": "長老の忠告があるため、共同体の決定と主人公の個人的選択を区別できる。慣習だけを原因とする説明ではこの事実が抜ける。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch2",
-      "english": "During seven years among his mother's people, Okonkwo learns that Christian missionaries have arrived in the region. Their religion appeals to some people who feel excluded by existing customs, including Nwoye. The conversion of his son deepens their estrangement. Achebe shows that colonial influence exploits tensions already present within the community.",
-      "japanese": "母方の人々のもとで七年を過ごす間に、オコンクウォはこの地域にキリスト教の宣教師が来たことを知る。新しい宗教は、従来の慣習から排除されていると感じる人々を惹きつける。ンウォイェもその一人だ。息子の改宗は二人の疎遠を深める。アチェベは植民地勢力の影響が共同体内部にすでに存在した対立につけ込むことを描く。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "appeals to",
-          "explanation": "～の心を引く。appeal は魅力を感じさせるという意味。",
-          "kind": "language"
+          "english": "During his seven years of exile among his mother's relatives, Okonkwo loses the position he has worked so hard to establish. Meanwhile, Christian missionaries establish a presence in the region. Their religion does not affect everyone in the same way. Those who have benefited from the existing social order may see it as a threat, while others find a new source of belonging. For people whose experiences have been difficult to reconcile with established customs, conversion can offer a different way of understanding their lives. The novel therefore presents religious change through individual histories as well as the expansion of outside influence.",
+          "japanese": "母方の親族のもとで七年間の追放生活を送る間、オコンクウォは努力して築いた地位を失う。その間にキリスト教の宣教師がこの地域に拠点を築く。彼らの宗教は誰にも同じ影響を与えるわけではない。既存の社会秩序から利益を得た人々には脅威に見えるかもしれないが、別の人々は新たな帰属先を見つける。経験と確立された慣習を折り合わせることが難しかった人にとって、改宗は自分の人生を理解する別の方法になりうる。したがって小説は、外部の影響力の拡大とともに個々の人生の経緯を通して宗教的変化を描く。",
+          "annotations": [
+            {
+              "phrase": "establish a presence",
+              "explanation": "活動拠点や存在感を確立する。presence は物理的・社会的な存在を含む。",
+              "kind": "language"
+            },
+            {
+              "phrase": "have benefited from",
+              "explanation": "～から利益を得てきた。現在完了で過去からの経緯を示す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "reconcile with established customs",
+              "explanation": "確立された慣習と折り合わせる。reconcile A with B は両者を調和させる。",
+              "kind": "language"
+            },
+            {
+              "phrase": "a new source of belonging",
+              "explanation": "新たな帰属先。belonging は集団とのつながりや所属感。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Christian missionaries",
+              "explanation": "伝道活動と後の植民地行政の拡大には関連があるが、両者は同じ活動ではない。改宗する人物の事情も一様ではない。",
+              "kind": "context"
+            }
+          ]
         },
         {
-          "phrase": "deepens their estrangement",
-          "explanation": "estrangement＝疎遠、心理的な隔たり。",
-          "kind": "language"
+          "english": "Nwoye's response to a Christian hymn illustrates this complexity. What moves him is not primarily a theological argument but a song that resonates with memories of suffering. He has struggled to understand the death of Ikemefuna and the treatment of abandoned twins. As literary scholar F. Abiola Irele explains in his discussion of the conversion scene, these memories help explain the emotional appeal of the new faith. Nwoye's departure from his father's household is thus connected to unresolved questions within the community. It cannot be adequately explained as a simple victory of foreign missionaries over local beliefs.",
+          "japanese": "キリスト教の讃美歌に対するンウォイェの反応はこの複雑さを示す。彼を動かすのは主として神学的議論ではなく、苦しみの記憶と響き合う歌だ。イケメフナの死や捨てられた双子の扱いを理解できずにきた。文学研究者F・アビオラ・イレレが改宗場面の考察で説明するように、これらの記憶は新たな信仰が感情に訴える理由を明らかにする。したがって父の家から離れることは、共同体内部の未解決の問いとつながっている。外国の宣教師が土地の信仰に勝ったというだけでは十分に説明できない。",
+          "annotations": [
+            {
+              "phrase": "What moves him",
+              "explanation": "彼の心を動かすもの。what は先行詞を含む関係代名詞。",
+              "kind": "language"
+            },
+            {
+              "phrase": "not primarily a theological argument",
+              "explanation": "第一に神学的議論というわけではない。primarily は主として。",
+              "kind": "language"
+            },
+            {
+              "phrase": "resonates with memories",
+              "explanation": "記憶と響き合う。resonate は音の共鳴から感情の共鳴にも使う。",
+              "kind": "language"
+            },
+            {
+              "phrase": "cannot be adequately explained",
+              "explanation": "十分に説明することはできない。adequately は必要な水準を満たす程度に。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the treatment of abandoned twins",
+              "explanation": "イレレ論文が引用・分析する改宗場面では、少年の死と双子をめぐる痛みが讃美歌への反応につながる。",
+              "kind": "context"
+            }
+          ]
         },
         {
-          "phrase": "exploits tensions",
-          "explanation": "既存の対立を利用する。植民地主義を正当化する意味ではない。",
-          "kind": "language"
-        },
-        {
-          "phrase": "Christian missionaries",
-          "kind": "context",
-          "explanation": "宣教師の活動は村に新しい選択肢を生む一方、やがて植民地統治の拡大と結びつく。宗教の受容と政治的支配を区別する。"
+          "english": "The competing interpretations of Nwoye's decision are equally important. His father regards his conduct as a failure of masculinity, whereas missionaries may understand his break with his family as evidence of religious commitment. Neither interpretation necessarily captures the full range of the young man's experience. The distinction matters when readers assess the novel's account of colonialism: acknowledging the appeal of Christianity to some characters does not justify colonial domination, and opposing colonial domination does not require idealizing every local custom. Achebe gives us room to question both the power of the colonizer and the assumptions of the protagonist.",
+          "japanese": "ンウォイェの決断をめぐる対立する解釈も同様に重要だ。父は彼の行動を男らしさの欠如と見なすが、宣教師は家族との決別を信仰への献身の証拠と理解するかもしれない。どちらの解釈も青年の経験の全体を捉えているとは限らない。この区別は小説の植民地主義の描写を評価する際に重要だ。キリスト教が一部の人物を惹きつけたと認めても植民地支配は正当化されず、植民地支配に反対しても土地の慣習をすべて理想化する必要はない。アチェベは植民者の権力と主人公の前提の両方を問い直す余地を与える。",
+          "annotations": [
+            {
+              "phrase": "competing interpretations",
+              "explanation": "対立する解釈。competing は市場競争だけでなく見方の対立も指す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "whereas missionaries may understand",
+              "explanation": "一方、宣教師は理解するかもしれない。whereas は二つの事柄を対照する接続詞。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the full range of",
+              "explanation": "～の全範囲。range は経験や可能性の幅も表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "does not require idealizing",
+              "explanation": "理想化する必要はない。require＋動名詞は何かを必要とするという意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "evidence of religious commitment",
+              "explanation": "父の価値判断と宣教師の宗教的解釈の対照は渡邉裕之の書評にも見られる。本人の経験をどちらかの説明に還元しない読解。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch3",
-      "english": "When Okonkwo returns home, missionary activity and colonial administration have transformed the village. He seeks collective resistance, but the community no longer shares his determination. After a violent confrontation, he takes his own life. The colonial administrator then considers reducing Okonkwo's story to a brief passage in his own book, exposing how imperial power can erase the complexity of another society.",
-      "japanese": "帰郷すると、宣教師の活動と植民地行政によって村は変わっている。オコンクウォは集団で抵抗することを求めるが、共同体はもはや彼と同じ決意を持たない。暴力的な衝突の後、彼は自ら命を絶つ。植民地行政官は彼の人生を自分の本の短い一節に縮めようと考える。帝国の権力が他社会の複雑さを消し去りうることが示される。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "collective resistance",
-          "explanation": "集団的な抵抗。collective は個人ではなく集団の。",
-          "kind": "language"
+          "english": "When Okonkwo returns to Umuofia, he discovers that religious divisions have been accompanied by the expansion of colonial political authority. He wants to organize resistance, but Obierika identifies an obstacle that cannot be removed by confronting outsiders alone: some members of their own community have embraced the new faith. A campaign against the newcomers would also raise questions about the position of relatives and neighbors. Okonkwo's wish to restore the former order presupposes a unity that no longer exists. His estrangement from Nwoye, which once seemed a private tragedy, helps illuminate the difficulty of collective action.",
+          "japanese": "オコンクウォがウムオフィアへ帰ると、宗教的な分裂に植民地の政治権力の拡大が伴っていると知る。彼は抵抗を組織しようとするが、オビエリカは外部の者に立ち向かうだけでは取り除けない障害を指摘する。仲間の一部が新しい信仰を受け入れているのだ。新参者に対する運動は親族や隣人の立場も問題にする。以前の秩序を取り戻したいという願いは、もはや存在しない結束を前提とする。かつては個人的な悲劇に見えたンウォイェとの疎遠は、集団行動の難しさを理解する手掛かりとなる。",
+          "annotations": [
+            {
+              "phrase": "have been accompanied by",
+              "explanation": "～を伴ってきた。現在完了受動態。",
+              "kind": "language"
+            },
+            {
+              "phrase": "identifies an obstacle",
+              "explanation": "障害を特定する。identify は人物の身元確認だけでなく問題の特定にも使う。",
+              "kind": "language"
+            },
+            {
+              "phrase": "have embraced the new faith",
+              "explanation": "新たな信仰を受け入れている。embrace は考え・制度を受け入れる意味もある。",
+              "kind": "language"
+            },
+            {
+              "phrase": "presupposes a unity",
+              "explanation": "結束を前提とする。presuppose は議論の前提を暗に置く。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Obierika identifies an obstacle",
+              "explanation": "第20章末に関する版元案内とイレレ論文が根拠。村の内部で抵抗への合意が作れない事情が示される。",
+              "kind": "context"
+            }
+          ]
         },
         {
-          "phrase": "reducing Okonkwo's story to",
-          "explanation": "reduce A to B＝AをBに縮小する。ここでは人生の単純化。",
-          "kind": "language"
+          "english": "The decisive confrontation comes when colonial messengers interrupt a village meeting. Okonkwo kills one of them, but his action does not provoke the collective resistance he expects. He subsequently takes his own life. Read alongside the wrestling match that opens the novel, the episode reverses the relationship between courage and communal recognition. In his youth he could act alone and be celebrated by the village; now his willingness to confront danger is no longer sufficient to make him representative of the community. His tragedy lies partly in the gap between his conception of collective duty and the choices made by other people.",
+          "japanese": "決定的な衝突は植民地政府の使いが村の集会を中断するときに起こる。オコンクウォはその一人を殺すが、期待する集団的な抵抗は生じない。その後、彼は自ら命を絶つ。小説冒頭のレスリングの勝負と並べて読むと、この場面は勇気と共同体からの承認の関係を逆転させる。若いころは一人で行動して村から称賛された。しかし今は危険に立ち向かう意思だけでは共同体の代表となるのに十分ではない。悲劇の一部は、集団的義務についての彼の考えと他の人々の選択の隔たりにある。",
+          "annotations": [
+            {
+              "phrase": "The decisive confrontation",
+              "explanation": "決定的な衝突。decisive は後の展開を左右するという意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "does not provoke",
+              "explanation": "～を引き起こさない。provoke は反応や感情を誘発する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Read alongside the wrestling match",
+              "explanation": "レスリングの勝負と並べて読めば。過去分詞句の意味上の主語は the episode。",
+              "kind": "language"
+            },
+            {
+              "phrase": "representative of the community",
+              "explanation": "共同体を代表する。representative of は集団の特質を示すという意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "reverses the relationship between courage and communal recognition",
+              "explanation": "冒頭と結末を比較する編集上の読解。強さそのものではなく、周囲がその行動に意味を与えるかどうかに注目する。",
+              "kind": "context"
+            }
+          ]
         },
         {
-          "phrase": "imperial power",
-          "explanation": "帝国の権力。植民地支配と、歴史を記述する権力の関係が論点。",
-          "kind": "language"
-        },
-        {
-          "phrase": "a brief passage in his own book",
-          "kind": "context",
-          "explanation": "行政官の視点に移る結末。読者が長く追った一人の人生が、支配者の記録ではごく短い記述に縮められるという構造。"
+          "english": "The final shift in narrative perspective makes the political significance of storytelling especially clear. A colonial administrator considers how Okonkwo's life might fit into the book he intends to write. An existence that the reader has followed through a complex network of relatives, friendships, obligations and losses may occupy only a short passage in his account. Achebe's novel has given us precisely the details that such a compressed record would omit: Unoka's music, Nwoye's response to a hymn and Obierika's divided loyalties. The ending asks us to consider not merely who exercises political authority, but who has the power to determine how another person's life will be remembered.",
+          "japanese": "最後の語りの視点の変化は、物語を語ることの政治的な意味をとりわけ明確にする。植民地行政官はオコンクウォの生涯を自分が書こうとする本にどう収めるか考える。読者が親族、友情、義務、喪失の複雑なつながりを通して追った人生は、彼の記録では短い一節しか占めないかもしれない。アチェベの小説はまさにそのような圧縮された記録が省く細部を提示してきた。ウノカの音楽、ンウォイェの讃美歌への反応、オビエリカの分かれた忠誠心である。結末は誰が政治権力を行使するかだけでなく、他人の人生がどう記憶されるかを決める力を誰が持つのかを考えるよう促す。",
+          "annotations": [
+            {
+              "phrase": "shift in narrative perspective",
+              "explanation": "語りの視点の変化。perspective はものの見方や語りの位置。",
+              "kind": "language"
+            },
+            {
+              "phrase": "might fit into",
+              "explanation": "～に収まるかもしれない。fit into は枠や構成に収まる。",
+              "kind": "language"
+            },
+            {
+              "phrase": "that such a compressed record would omit",
+              "explanation": "そのような圧縮された記録が省くであろう。that は details を修飾する関係代名詞。",
+              "kind": "language"
+            },
+            {
+              "phrase": "divided loyalties",
+              "explanation": "相反する忠誠心。loyalty は人や集団への誠実さ・忠誠。",
+              "kind": "language"
+            },
+            {
+              "phrase": "only a short passage",
+              "explanation": "終幕で行政官は主人公の人生をわずかな紙幅で扱おうとする。Sidesの論文も冒頭と終幕の対照を扱う。要約者自身が何を省くかという問いにもつながる。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     }
