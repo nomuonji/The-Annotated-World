@@ -1,0 +1,407 @@
+{
+  "title": "Escape from Freedom — 自由からの逃走｜英文要約と日本語注釈",
+  "heroMeta": "Erich Fromm · 1941年刊 · 英語原著に基づく独自英文解説",
+  "description": "自由と孤独、権威主義、機械的画一性、社会的性格を830語の英文と日本語注釈で読み解く。",
+  "facts": [
+    {
+      "label": "著者",
+      "value": "Erich Fromm（エーリッヒ・フロム）"
+    },
+    {
+      "label": "初版",
+      "value": "1941年・英語原著"
+    },
+    {
+      "label": "収録範囲",
+      "value": "全7章と付録の独自英文解説8段落・注釈41件（原著本文の転載なし）"
+    },
+    {
+      "label": "原著",
+      "value": "Macmillan / Henry Holt 英語版",
+      "url": "https://us.macmillan.com/books/9780805031492/escapefromfreedom/"
+    },
+    {
+      "label": "作品全体の調査",
+      "value": "MY-64 書籍解説",
+      "url": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/fromm-escape-from-freedom.json"
+    }
+  ],
+  "toc": {
+    "title": "全7章・付録の要点",
+    "description": "自由の二面性から逃避の仕組み、積極的自由と社会的性格へ。"
+  },
+  "sources": {
+    "title": "参考文献・確認範囲",
+    "items": [
+      {
+        "before": "",
+        "label": "自由からの逃走｜エーリッヒ・フロム／日高六郎訳",
+        "url": "https://www.tsogen.co.jp/np/isbn/9784488006518",
+        "after": " — ISBN、著訳者、叢書、338頁、初版1951年12月30日の表記と内容紹介を確認。初版日は個々の刷の刊行日ではない。"
+      },
+      {
+        "before": "",
+        "label": "自由からの逃走 新版｜目次",
+        "url": "https://librize.com/items/31044?locale=ja",
+        "after": " — 日高六郎訳の全7章と付録、見出し・節順を照合した。1984年4月の発行表記を初版刊行日としてはいない。"
+      },
+      {
+        "before": "",
+        "label": "Escape from Freedom",
+        "url": "https://us.macmillan.com/books/9780805031492/escapefromfreedom/",
+        "after": " — 原題、1941年の初刊、権威主義と孤立をめぐる紹介を確認。リンク先は初版の全文ではない。"
+      },
+      {
+        "before": "",
+        "label": "Erich Fromm Glossary：masochism",
+        "url": "https://fromm-online.org/wp-content/uploads/glossar/085-230.pdf",
+        "after": " — 英語原著1941年版221頁、266–267頁として掲載された箇所を参照。服従と支配に共通する動機を確認。"
+      },
+      {
+        "before": "",
+        "label": "Erich Fromm Glossary：social character",
+        "url": "https://fromm-online.org/wp-content/uploads/glossar/048-278.pdf",
+        "after": " — 1941年版298–299頁の部分と、1949年および1976年の別の著作からの箇所を区別。個人と社会の相互作用を照合した。"
+      },
+      {
+        "before": "",
+        "label": "山下剛「マズロー自己実現論の経営学における意味：フロムの自由論の視点から」",
+        "url": "https://kitakyu.repo.nii.ac.jp/record/429/files/%EF%BC%88SR00501234YT%29%E5%B1%B1%E4%B8%8B%E5%89%9BP.171%EF%BD%9EP.197.pdf#page=16",
+        "after": " — 論文186–188頁付近の自発性、独創性、愛と仕事の議論と、三つの逃避を確認。論者が参照した英語版の頁を邦訳の頁には置き換えていない。"
+      },
+      {
+        "before": "",
+        "label": "C. George Boeree, Personality Theories: Erich Fromm",
+        "url": "https://webspace.ship.edu/cgboer/fromm.html",
+        "after": " — 個人化と孤立、服従と支配、破壊、周囲との同一化を説明する箇所を参照。講義者の現代例は原著の記述と区別する。"
+      },
+      {
+        "before": "",
+        "label": "Rainer Funk, Erich Fromm: The Courage to Be Human",
+        "url": "https://fromm-online.org/wp-content/uploads/FUNK/Funk_R_1982b.pdf#page=125",
+        "after": " — 注105（公開版の125–126枚目）にある『自由からの逃走』英語版81頁への言及を確認。ルターについてのフロムの解釈であり、宗教改革の定説ではない。"
+      },
+      {
+        "before": "",
+        "label": "Neil McLaughlin, Sociology in a World at War: Escape from Freedom",
+        "url": "https://www.cambridge.org/core/books/abs/erich-fromm-and-global-public-sociology/sociology-in-a-world-at-war-escape-from-freedom/5DAE8D7A4BA0BDB5AF270C6666BE2813",
+        "after": " — ニューヨーク亡命中の執筆と、欧州でのファシズム拡大を背景とする1941年の刊行を確認。章全文は未確認。"
+      },
+      {
+        "before": "",
+        "label": "田中浩ほか「自由からの逃走」",
+        "url": "https://kotobank.jp/word/%E8%87%AA%E7%94%B1%E3%81%8B%E3%82%89%E3%81%AE%E9%80%83%E8%B5%B0-76808",
+        "after": " — 日本大百科全書の社会心理学的な問い、ブリタニカの下層中産階級への着目、世界大百科事典の二つの自由についての説明を参照。"
+      },
+      {
+        "before": "",
+        "label": "Conan Fischer, The formation of the Nazi constituency: the working classes",
+        "url": "https://www.cambridge.org/core/books/abs/rise-of-the-nazis/formation-of-the-nazi-constituency-the-working-classes/B20FCF54CDEDC82BB253469AD088F0CE",
+        "after": " — 労働者の支持と失業、年齢、政治文化など複数の要因を扱う概要を確認。フロムに直接反論する章とはみなさない。"
+      },
+      {
+        "before": "",
+        "label": "矢野秀武「自由からの逃走（エーリッヒ・フロム著；日高六郎訳）」",
+        "url": "https://www.komazawa-u.ac.jp/facilities/library/plan-special-feature/gannoubichoku/2021/0901-12672.html",
+        "after": " — 身分・地縁からの解放と孤独、権威主義の両面の説明を確認。SNSの例は紹介者が考えたものである。"
+      },
+      {
+        "before": "MY-64：",
+        "label": "調査資料",
+        "url": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/fromm-escape-from-freedom.json",
+        "after": " — 原著公開抜粋と二次資料。全章・邦訳全文は未照合。"
+      }
+    ]
+  },
+  "chapterOrder": [
+    "ch1",
+    "ch2",
+    "ch3",
+    "ch4",
+    "ch5",
+    "ch6",
+    "ch7",
+    "ch8"
+  ],
+  "genre": "philosophy",
+  "format": "洋書",
+  "difficulty": "B2",
+  "englishFeatures": [],
+  "people": [
+    {
+      "id": "erich-fromm",
+      "name": "Erich Fromm",
+      "ja": "エーリッヒ・フロム"
+    }
+  ],
+  "topics": [
+    {
+      "id": "fromm-freedom",
+      "name": "自由と自立"
+    },
+    {
+      "id": "fromm-authority",
+      "name": "権威主義と同調"
+    }
+  ],
+  "provenance": {
+    "coverage": "summary",
+    "transcript": "not-applicable",
+    "translation": "unverified",
+    "rights": "original",
+    "basis": "原著は著作権保護中として扱う。独自英文要約とその和訳・解説のみ。原著・既存邦訳・表紙の転載なし。公開抜粋・研究・書誌に基づき、全章本文未照合。",
+    "sourceUrl": "https://us.macmillan.com/books/9780805031492/escapefromfreedom/"
+  },
+  "bookSource": {
+    "mode": "summary-only",
+    "workId": "fromm-escape-from-freedom",
+    "edition": "1941 English original; Macmillan / Henry Holt edition; Japanese bibliographic reference Hidaka translation",
+    "checkedAt": "2026-12-17",
+    "territory": "Original work rights not cleared; editorial summaries only, no source text.",
+    "rightsBasis": "No original passage, existing translation or cover reproduction. Independently authored commentary only.",
+    "rightsUrls": [
+      "https://us.macmillan.com/books/9780805031492/escapefromfreedom/",
+      "https://laws.e-gov.go.jp/law/345AC0000000048"
+    ],
+    "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/fromm-escape-from-freedom.json",
+    "dossierBlob": "fc38f7b70a1072659884eceb630ec06728ddd13f",
+    "scope": "Editorial overview of seven chapters and appendix. No original quotations; full text not collated.",
+    "sourceChapterCount": 7,
+    "summarySectionCount": 8,
+    "sourceParagraphCount": 0,
+    "sourceSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "completedChapterIds": [],
+    "sourceLocator": "MY-64 dossier and its cited public excerpts, publisher, research and bibliography; no original excerpts."
+  },
+  "bookGuide": {
+    "workId": "fromm-escape-from-freedom",
+    "dossierBlob": "fc38f7b70a1072659884eceb630ec06728ddd13f",
+    "question": "人はなぜ自由を得ても、自ら権威への服従を選ぶことがあるのか。",
+    "thesis": "拘束からの解放と、自分の個性を生かして世界と関係を結ぶ自由を区別し、社会条件によって育つ不安と欲求を考える。",
+    "overview": "1941年に刊行された本書は、自由を制限する権力に人々がなぜ自発的に従うことがあるかを問う。拘束がなくなることは選択肢を増やすが、孤独や無力感も生みうる。フロムは権威主義、破壊性、機械的画一性という逃避の仕組みを区別する。積極的自由とは、他者との関係を断つことではなく、個性を保ちながら自発的に関わることだ。社会的性格の議論は、社会条件と人々の欲求が互いに作用することを示す。心理学的な分析は歴史の全要因を説明するものではない。",
+    "people": [
+      {
+        "id": "from",
+        "name": "〜からの自由",
+        "label": "身分や権威などに行き先を決められなくなること。消極的自由とも呼ばれる。「消極的」は悪いという意味ではない。",
+        "refs": [
+          "jpstudy",
+          "yamashita"
+        ]
+      },
+      {
+        "id": "isolation",
+        "name": "孤立と無力感",
+        "label": "個人として独立する一方で、自分が必要とされる確信や、周りに働きかけられる感覚を失うことがある。",
+        "refs": [
+          "us",
+          "yan"
+        ]
+      },
+      {
+        "id": "authority",
+        "name": "権威主義",
+        "label": "他人との関係を上下に固定して、独りで立つ不安を和らげようとする。支配と服従の両面がある。",
+        "refs": [
+          "depend",
+          "boeree"
+        ]
+      },
+      {
+        "id": "destroy",
+        "name": "破壊性",
+        "label": "相手を従わせて関係を保つより、脅威に感じる対象そのものを取り除こうとする。",
+        "refs": [
+          "boeree",
+          "toc"
+        ]
+      },
+      {
+        "id": "conform",
+        "name": "機械的画一性",
+        "label": "合わせている自覚すら薄れ、周囲の人が求める考え方や感じ方を、自分本来のものとして受け入れる。",
+        "refs": [
+          "boeree",
+          "yamashita"
+        ]
+      },
+      {
+        "id": "to",
+        "name": "〜への自由",
+        "label": "みずから考え、感じ、働きかけることで、個性を保ったまま人や世界と結びつけること。積極的自由ともいう。",
+        "refs": [
+          "yamashita",
+          "jpstudy"
+        ]
+      },
+      {
+        "id": "social",
+        "name": "社会的性格",
+        "label": "似た条件で暮らす人々に育つ、共通の欲求や感じ方の傾向。全員に同じ性格を割り振る言葉ではない。",
+        "refs": [
+          "social",
+          "jpstudy"
+        ]
+      }
+    ],
+    "themes": [
+      {
+        "id": "freedom",
+        "heading": "選択肢の多さだけでは測れない自由",
+        "body": "外から指定されないことと、自分の経験を通して判断することを区別する。他者と同じ選択をしても自発的でありうる。",
+        "refs": [
+          "jpstudy",
+          "yamashita"
+        ]
+      },
+      {
+        "id": "history",
+        "heading": "心理的説明と歴史的説明",
+        "body": "フロムが描く服従への欲求と、実際の政治運動の支持層や制度・経済条件の研究は異なる説明水準である。",
+        "refs": [
+          "jpstudy",
+          "history"
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch1",
+        "title": "自由を心理学から問う",
+        "note": "権威への自発的な服従が魅力を持つ理由を、個人の心理と社会の条件の関係から問う。",
+        "refs": [
+          "us",
+          "war",
+          "jpstudy"
+        ]
+      },
+      {
+        "id": "ch2",
+        "title": "個人の解放と自由の二面性",
+        "note": "拘束がなくなることと、自分の力で意味ある選択をできることは同じではない。",
+        "refs": [
+          "jpstudy",
+          "yamashita",
+          "yan"
+        ]
+      },
+      {
+        "id": "ch3",
+        "title": "宗教改革と権威",
+        "note": "教会の仲介からの解放と神への依存が両立しうるというフロムの宗教改革解釈を扱う。",
+        "refs": [
+          "funk",
+          "toc"
+        ]
+      },
+      {
+        "id": "ch4",
+        "title": "近代社会と個人の不安",
+        "note": "形式的な独立が増えても、市場や社会的評価への依存から孤立や無力感が生まれうる。",
+        "refs": [
+          "yan",
+          "jpstudy"
+        ]
+      },
+      {
+        "id": "ch5",
+        "title": "逃避の三つの仕組み",
+        "note": "権威主義、破壊性、機械的画一性を区別し、服従と支配に共通する依存に注目する。",
+        "refs": [
+          "toc",
+          "depend",
+          "boeree"
+        ]
+      },
+      {
+        "id": "ch6",
+        "title": "ナチズムと心理的説明の限界",
+        "note": "ナチズムへの支持をめぐる心理的分析と、歴史・経済・政治的要因による説明を区別する。",
+        "refs": [
+          "jpstudy",
+          "history"
+        ]
+      },
+      {
+        "id": "ch7",
+        "title": "自由と自発性",
+        "note": "愛や創造的な活動を通して、個人性を保ったまま他者と関係を結ぶ積極的自由を考える。",
+        "refs": [
+          "yamashita",
+          "jpstudy"
+        ]
+      },
+      {
+        "id": "ch8",
+        "title": "社会的性格と欲求の形成",
+        "note": "社会条件が欲求を育て、育った欲求が制度を支え返すという相互作用を考察する。",
+        "refs": [
+          "social"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "jp",
+        "title": "自由からの逃走｜エーリッヒ・フロム／日高六郎訳",
+        "url": "https://www.tsogen.co.jp/np/isbn/9784488006518"
+      },
+      {
+        "id": "toc",
+        "title": "自由からの逃走 新版｜目次",
+        "url": "https://librize.com/items/31044?locale=ja"
+      },
+      {
+        "id": "us",
+        "title": "Escape from Freedom",
+        "url": "https://us.macmillan.com/books/9780805031492/escapefromfreedom/"
+      },
+      {
+        "id": "depend",
+        "title": "Erich Fromm Glossary：masochism",
+        "url": "https://fromm-online.org/wp-content/uploads/glossar/085-230.pdf"
+      },
+      {
+        "id": "social",
+        "title": "Erich Fromm Glossary：social character",
+        "url": "https://fromm-online.org/wp-content/uploads/glossar/048-278.pdf"
+      },
+      {
+        "id": "yamashita",
+        "title": "山下剛「マズロー自己実現論の経営学における意味：フロムの自由論の視点から」",
+        "url": "https://kitakyu.repo.nii.ac.jp/record/429/files/%EF%BC%88SR00501234YT%29%E5%B1%B1%E4%B8%8B%E5%89%9BP.171%EF%BD%9EP.197.pdf#page=16"
+      },
+      {
+        "id": "boeree",
+        "title": "C. George Boeree, Personality Theories: Erich Fromm",
+        "url": "https://webspace.ship.edu/cgboer/fromm.html"
+      },
+      {
+        "id": "funk",
+        "title": "Rainer Funk, Erich Fromm: The Courage to Be Human",
+        "url": "https://fromm-online.org/wp-content/uploads/FUNK/Funk_R_1982b.pdf#page=125"
+      },
+      {
+        "id": "war",
+        "title": "Neil McLaughlin, Sociology in a World at War: Escape from Freedom",
+        "url": "https://www.cambridge.org/core/books/abs/erich-fromm-and-global-public-sociology/sociology-in-a-world-at-war-escape-from-freedom/5DAE8D7A4BA0BDB5AF270C6666BE2813"
+      },
+      {
+        "id": "jpstudy",
+        "title": "田中浩ほか「自由からの逃走」",
+        "url": "https://kotobank.jp/word/%E8%87%AA%E7%94%B1%E3%81%8B%E3%82%89%E3%81%AE%E9%80%83%E8%B5%B0-76808"
+      },
+      {
+        "id": "history",
+        "title": "Conan Fischer, The formation of the Nazi constituency: the working classes",
+        "url": "https://www.cambridge.org/core/books/abs/rise-of-the-nazis/formation-of-the-nazi-constituency-the-working-classes/B20FCF54CDEDC82BB253469AD088F0CE"
+      },
+      {
+        "id": "yan",
+        "title": "矢野秀武「自由からの逃走（エーリッヒ・フロム著；日高六郎訳）」",
+        "url": "https://www.komazawa-u.ac.jp/facilities/library/plan-special-feature/gannoubichoku/2021/0901-12672.html"
+      }
+    ],
+    "peopleHeading": "主要概念と英語表現"
+  }
+}

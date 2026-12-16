@@ -1,0 +1,174 @@
+{
+  "policy": "AWB-Q1",
+  "fingerprint": "f209eb8288463174005e67a9146dc4e0fff01a7fc005eb29b96001cfa623c16c",
+  "dossierBlob": "fc38f7b70a1072659884eceb630ec06728ddd13f",
+  "reviewedAt": "2026-12-17",
+  "reviewer": "ChatGPT (editorial self-review)",
+  "method": "self-review",
+  "blockingIssues": [],
+  "limitations": [
+    "MY-64の公開原著抜粋、研究、書誌に基づく全7章と付録の主要論点の概説。原著全章・日高六郎訳全文は未照合。宗教改革の全分析、民主主義の制度論の細部は扱わない。",
+    "Fischerの歴史研究とMcLaughlinの成立事情は公開要旨の範囲。家業・読書会の例は編集上の説明であり原著の逸話や実証研究ではない。",
+    "原著、既存翻訳、表紙の転載なし。独立校閲と学習者による難易度検証は未実施。"
+  ],
+  "axes": {
+    "understanding": {
+      "score": 26,
+      "rationale": "全7章・付録を通して自由の二面性、宗教改革、経済生活、三つの逃避、ナチズムの心理、積極的自由、社会的性格を接続した。カルヴァンや具体的制度改革等の論点は資料不足で扱わず4点減。",
+      "evidence": [
+        {
+          "chapterId": "ch2",
+          "excerpt": "the loosening of inherited bonds",
+          "observation": "拘束からの自由と主体性を分ける",
+          "sourceIds": [
+            "jpstudy",
+            "yamashita"
+          ]
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "In Fromm's interpretation of Luther",
+          "observation": "宗教史の断定ではなく著者の解釈に限定",
+          "sourceIds": [
+            "funk"
+          ]
+        },
+        {
+          "chapterId": "ch5",
+          "excerpt": "Automaton conformity",
+          "observation": "三つの逃避の異なる仕組み",
+          "sourceIds": [
+            "toc",
+            "boeree",
+            "depend"
+          ]
+        },
+        {
+          "chapterId": "ch6",
+          "excerpt": "is not equivalent to explaining how a political movement gains power",
+          "observation": "心理と歴史的説明の区別",
+          "sourceIds": [
+            "history",
+            "jpstudy"
+          ]
+        },
+        {
+          "chapterId": "ch8",
+          "excerpt": "shared dispositions",
+          "observation": "社会条件と個人の欲求の相互作用",
+          "sourceIds": [
+            "social"
+          ]
+        }
+      ]
+    },
+    "english": {
+      "score": 22,
+      "rationale": "830語の独自英文。対照、分詞構文、関係詞、倒置、条件や抽象名詞を論旨に応じて使用した。説明文のリズムや抽象語の密度には改善余地があり3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "Writing in exile in New York",
+          "observation": "分詞構文で歴史背景を簡潔に提示",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "nor does it establish that",
+          "observation": "否定の倒置で解釈の限界を述べる",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch7",
+          "excerpt": "preserving, rather than eliminating",
+          "observation": "対照的な動名詞句で論点を明確化",
+          "sourceIds": []
+        }
+      ]
+    },
+    "annotations": {
+      "score": 22,
+      "rationale": "語学32件、背景9件。語義だけでなく前置詞付き関係詞、単数they、分詞構文、倒置、必要性の否定、歴史背景を説明。読者実測による表示密度調整は未実施で3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "the conditions under which",
+          "observation": "前置詞と関係詞を解説",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch2",
+          "excerpt": "whether the person can make it their own",
+          "observation": "単数のtheirの用法",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "nor does it establish that",
+          "observation": "否定語による倒置",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch5",
+          "excerpt": "Automaton conformity",
+          "observation": "行動の一致と期待の内面化を区別",
+          "sourceIds": []
+        }
+      ]
+    },
+    "translation": {
+      "score": 9,
+      "rationale": "全8段落の独自英文と和訳を対照し、主体、否定、因果、留保、著者の解釈と編集例を区別した。独立校閲未実施につき1点減。",
+      "evidence": [
+        {
+          "chapterId": "ch2",
+          "excerpt": "need not represent a surrender of freedom",
+          "observation": "必要性の否定を維持",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch6",
+          "excerpt": "cannot be reduced to a single psychological motive",
+          "observation": "単一原因への還元を否定",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch8",
+          "excerpt": "The pattern is illustrative, not an empirical finding",
+          "observation": "編集例と実証結果の区別",
+          "sourceIds": []
+        }
+      ]
+    },
+    "accuracyRights": {
+      "score": 8,
+      "rationale": "MY-64の9主張と出典を再利用し、ルターの解釈・ナチズムの説明水準・読書会の例を区別した。原著・訳文転載なし。全原著未照合と一部二次資料の要旨への依存により2点減。",
+      "evidence": [
+        {
+          "chapterId": "ch3",
+          "excerpt": "His interpretation should not be mistaken",
+          "observation": "ルター研究の定説と混同しない",
+          "sourceIds": [
+            "funk"
+          ]
+        },
+        {
+          "chapterId": "ch6",
+          "excerpt": "Historical research on the Nazi constituency",
+          "observation": "歴史研究の公開要旨に接続",
+          "sourceIds": [
+            "history"
+          ]
+        },
+        {
+          "chapterId": "ch8",
+          "excerpt": "social character",
+          "observation": "1941年版付録の公開抜粋に接続",
+          "sourceIds": [
+            "social"
+          ]
+        }
+      ]
+    }
+  }
+}
