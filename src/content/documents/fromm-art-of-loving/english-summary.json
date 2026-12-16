@@ -36,8 +36,8 @@
           ]
         },
         {
-          "english": "Calling love an art does not imply that feelings can be switched on at will. It means that an enduring relationship requires abilities that can be cultivated through knowledge and repeated practice. Think of a musician who owns an excellent instrument but has never learned to play it: possession alone produces no music. This analogy is an illustration of Fromm's distinction, not a quotation from the book. The point is that love involves a way of acting toward another person, not merely a favorable emotional state. That change of emphasis prepares the ground for the theory developed in the second chapter.",
-          "japanese": "愛を技術と呼ぶことは、感情を思い通りに生み出せるという意味ではない。長く続く関係には、知識と繰り返しの実践によって育てられる能力が必要だということだ。優れた楽器を持っていても演奏を習ったことのない音楽家を考えてみよう。所有するだけでは音楽は生まれない。このたとえはフロムの区別を説明する編集上の例であり、本書からの引用ではない。要点は、愛が好ましい感情の状態だけでなく、他者に対する行動のあり方を含むことだ。この重点の移動が、第2章で展開される理論の土台になる。",
+          "english": "Calling love an art does not imply that feelings can be switched on at will. It means that an enduring relationship requires abilities that can be cultivated through knowledge and repeated practice. Think of a person who owns an excellent instrument but has never learned to play it: possession alone produces no music. This analogy is an illustration of Fromm's distinction, not a quotation from the book. The point is that love involves a way of acting toward another person, not merely a favorable emotional state. That change of emphasis prepares the ground for the theory developed in the second chapter.",
+          "japanese": "愛を技術と呼ぶことは、感情を思い通りに生み出せるという意味ではない。長く続く関係には、知識と繰り返しの実践によって育てられる能力が必要だということだ。優れた楽器を持っていても演奏を習ったことのない人を考えてみよう。所有するだけでは音楽は生まれない。このたとえはフロムの区別を説明する編集上の例であり、本書からの引用ではない。要点は、愛が好ましい感情の状態だけでなく、他者に対する行動のあり方を含むことだ。この重点の移動が、第2章で展開される理論の土台になる。",
           "annotations": [
             {
               "phrase": "does not imply that",
@@ -72,7 +72,7 @@
       "chapterId": "ch2",
       "paragraphs": [
         {
-          "english": "The second chapter places love within a broader account of the human condition. We need to belong to other people, yet we also need to remain individuals capable of making our own decisions. Dependence may relieve the anxiety of separation, but it does so at a cost if one person gives up independent judgment or the other assumes control. Fromm treats submission and domination as contrasting ways of escaping isolation that share an underlying failure: the relationship no longer respects the separateness of its participants. Mature love aims at connection without dissolving individuality.",
+          "english": "The second chapter places love within a broader account of the human condition. We need a sense of belonging, yet we also need to remain individuals capable of making our own decisions. Dependence may relieve the anxiety of separation, but it does so at a cost if one person gives up independent judgment or the other assumes control. Fromm treats submission and domination as contrasting ways of escaping isolation that share an underlying failure: the relationship no longer respects the separateness of its participants. Mature love aims at connection without dissolving individuality.",
           "japanese": "第2章は愛を、人間のあり方についてのより広い説明の中に位置づける。私たちは他者とのつながりを必要とする一方、自分で判断できる個人であり続ける必要もある。依存は分離の不安を和らげるかもしれない。しかし一方が独立した判断を手放したり、他方が支配権を握ったりするなら、代償を伴う。フロムは服従と支配を、孤立から逃れる対照的な方法でありながら、根本的には同じ問題を抱えるものとして捉える。関係が当事者それぞれの独立性を尊重しなくなるのだ。成熟した愛は個人性を消さずにつながることを目指す。",
           "annotations": [
             {
@@ -161,6 +161,11 @@
               "phrase": "maternal and paternal roles",
               "kind": "context",
               "explanation": "フロムの母性・父性に関する類型は歴史的な理論。子の自立を支えるという論点と、性別に固定した役割を現代にも適用することは区別する。"
+            },
+            {
+              "phrase": "brotherly love",
+              "kind": "context",
+              "explanation": "兄弟愛という訳語でも、実の兄弟間の情愛だけを指すわけではない。他者一般を人間として大切にする愛という意味で読む。"
             }
           ]
         }
