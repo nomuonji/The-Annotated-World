@@ -1,8 +1,8 @@
 {
   "id": "ch4",
   "title": "4. 来客名簿とギャツビーの経歴",
-  "timeRange": "第4章冒頭・131読解単位",
-  "summary": "来客名簿、自称経歴と物証、ウルフシャイムとの昼食と社会的信用、野球の八百長事件、トムとの遭遇。",
+  "timeRange": "第4章末尾まで・177読解単位",
+  "summary": "来客名簿、自称経歴と物証、ウルフシャイムとの昼食、ジョーダンが語る過去、デイジーの結婚、ギャツビーの再会の計画。",
   "genres": [
     "literature"
   ],
@@ -3139,6 +3139,1155 @@
           "phrase": "he was no longer there",
           "kind": "context",
           "explanation": "no longer はもはや〜ない。トムとの短い対面の直後にギャツビーが姿を消すが、理由はここでは明言されない。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-132",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 649,
+      "breakBefore": true,
+      "english": "One October day in nineteen-seventeen—",
+      "japanese": "一九一七年の十月のある日——",
+      "annotations": [
+        {
+          "id": "ch4-line-132-note-1",
+          "phrase": "One October day",
+          "kind": "language",
+          "explanation": "one＋時を表す名詞で、ある日のこと。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-133",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 650,
+      "english": "(said Jordan Baker that afternoon, sitting up very straight on a straight chair in the tea-garden at the Plaza Hotel)",
+      "japanese": "（その日の午後、プラザホテルのティーガーデンで背もたれのまっすぐな椅子に背筋をぴんと伸ばして座り、ジョーダン・ベイカーは語った）",
+      "annotations": [
+        {
+          "id": "ch4-line-133-note-1",
+          "phrase": "sitting up very straight on a straight chair",
+          "kind": "language",
+          "explanation": "sit up straight は背筋を伸ばして座る。straight を椅子にも繰り返し、姿勢を印象づける。"
+        },
+        {
+          "id": "ch4-line-133-note-2",
+          "phrase": "said Jordan Baker that afternoon",
+          "kind": "context",
+          "explanation": "ここからニックの回想の中にジョーダン自身の一人称の回想が入る。語り手の交代に注意。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-134",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 651,
+      "english": "—I was walking along from one place to another, half on the sidewalks and half on the lawns. I was happier on the lawns because I had on shoes from England with rubber knobs on the soles that bit into the soft ground. I had on a new plaid skirt also that blew a little in the wind, and whenever this happened the red, white, and blue banners in front of all the houses stretched out stiff and said tut-tut-tut-tut, in a disapproving way.",
+      "japanese": "——私はあちこち歩き回っていて、半分は歩道、半分は芝生の上を歩いていた。イギリス製の靴を履いていて、靴底のゴムの突起が柔らかな地面に食い込むので、芝生の方が楽しかった。新しい格子柄のスカートも履いており、風で少しひるがえるたび、家々の前の赤、白、青の旗がぴんと張り、ちっ、ちっ、ちっ、ちっと非難するような音を立てた。",
+      "annotations": [
+        {
+          "id": "ch4-line-134-note-1",
+          "phrase": "rubber knobs on the soles",
+          "kind": "language",
+          "explanation": "knob は突起。sole は靴底。"
+        },
+        {
+          "id": "ch4-line-134-note-2",
+          "phrase": "that bit into the soft ground",
+          "kind": "language",
+          "explanation": "bite into は〜に食い込む。"
+        },
+        {
+          "id": "ch4-line-134-note-3",
+          "phrase": "said tut-tut-tut-tut, in a disapproving way",
+          "kind": "context",
+          "explanation": "tut-tut は不満や非難を示す舌打ち。風にはためく旗を擬人化している。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-135",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 652,
+      "english": "The largest of the banners and the largest of the lawns belonged to Daisy Fay’s house. She was just eighteen, two years older than me, and by far the most popular of all the young girls in Louisville. She dressed in white, and had a little white roadster, and all day long the telephone rang in her house and excited young officers from Camp Taylor demanded the privilege of monopolizing her that night. “Anyways, for an hour!”",
+      "japanese": "いちばん大きな旗といちばん広い芝生はデイジー・フェイの家のものだった。彼女はちょうど十八歳、私より二歳年上で、ルイヴィルの若い娘たちの中では群を抜いて人気があった。白い服を着て、小さな白いオープンカーを持っていた。一日中家の電話が鳴り、キャンプ・テイラーの興奮した若い将校たちは、その夜彼女を独占する特権を求めた。「せめて一時間だけでも！」",
+      "annotations": [
+        {
+          "id": "ch4-line-135-note-1",
+          "phrase": "by far the most popular",
+          "kind": "language",
+          "explanation": "by far は最上級や比較級を強調し、群を抜いてという意味。"
+        },
+        {
+          "id": "ch4-line-135-note-2",
+          "phrase": "a little white roadster",
+          "kind": "language",
+          "explanation": "roadster は小型の二人乗りなどのオープンカー。"
+        },
+        {
+          "id": "ch4-line-135-note-3",
+          "phrase": "the privilege of monopolizing her",
+          "kind": "language",
+          "explanation": "monopolize は独占する。privilege は特権。"
+        },
+        {
+          "id": "ch4-line-135-note-4",
+          "phrase": "Daisy Fay",
+          "kind": "context",
+          "explanation": "結婚前のデイジーの姓。白い衣服と車、屋敷の広さは彼女の社会的位置を描く。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-136",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 653,
+      "english": "When I came opposite her house that morning her white roadster was beside the kerb, and she was sitting in it with a lieutenant I had never seen before. They were so engrossed in each other that she didn’t see me until I was five feet away.",
+      "japanese": "その朝、彼女の家の向かいに来ると、白い車は縁石のそばにあり、彼女は見たことのない中尉と車の中に座っていた。二人は互いに夢中で、私がすぐそばまで近づくまで彼女は気づかなかった。",
+      "annotations": [
+        {
+          "id": "ch4-line-136-note-1",
+          "phrase": "beside the kerb",
+          "kind": "language",
+          "explanation": "kerb は歩道と車道を区切る縁石。米国綴りは curb。"
+        },
+        {
+          "id": "ch4-line-136-note-2",
+          "phrase": "so engrossed in each other that",
+          "kind": "language",
+          "explanation": "be engrossed in は〜に夢中になる。so ... that で程度と結果を示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-137",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 654,
+      "english": "“Hello, Jordan,” she called unexpectedly. “Please come here.”",
+      "japanese": "「こんにちは、ジョーダン」と彼女は不意に呼びかけた。「ちょっと来て」",
+      "annotations": [
+        {
+          "id": "ch4-line-137-note-1",
+          "phrase": "she called unexpectedly",
+          "kind": "language",
+          "explanation": "call はここでは声をかける。unexpectedly は不意に。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-138",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 655,
+      "english": "I was flattered that she wanted to speak to me, because of all the older girls I admired her most. She asked me if I was going to the Red Cross to make bandages. I was. Well, then, would I tell them that she couldn’t come that day? The officer looked at Daisy while she was speaking, in a way that every young girl wants to be looked at sometime, and because it seemed romantic to me I have remembered the incident ever since.",
+      "japanese": "彼女が私と話したがっていることがうれしかった。年上の娘たちの中で最も憧れていたからだ。彼女は赤十字へ包帯を作りに行くのかと尋ねた。そうだった。それなら今日は来られないと伝えてくれないかという。将校は彼女が話す間、どんな若い娘もいつかはそんなふうに見つめられたいと思うような目でデイジーを見ていた。それが私にはロマンチックに思えたので、以来ずっとその出来事を覚えている。",
+      "annotations": [
+        {
+          "id": "ch4-line-138-note-1",
+          "phrase": "I was flattered that",
+          "kind": "language",
+          "explanation": "be flattered は光栄に感じる、うれしく思う。"
+        },
+        {
+          "id": "ch4-line-138-note-2",
+          "phrase": "would I tell them that she couldn’t come",
+          "kind": "language",
+          "explanation": "間接話法の中に依頼の疑問形式を残した叙述。"
+        },
+        {
+          "id": "ch4-line-138-note-3",
+          "phrase": "in a way that every young girl wants to be looked at sometime",
+          "kind": "context",
+          "explanation": "恋愛の理想を重ねた若いジョーダンの視点。将校の視線が強い印象を残す。"
+        },
+        {
+          "id": "ch4-line-138-note-4",
+          "phrase": "ever since",
+          "kind": "language",
+          "explanation": "それ以来ずっと。現在完了とよく組み合わせる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-139",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 656,
+      "english": "His name was Jay Gatsby, and I didn’t lay eyes on him again for over four years—even after I’d met him on Long Island I didn’t realize it was the same man.",
+      "japanese": "彼の名はジェイ・ギャツビーだった。それから四年以上も彼を見かけなかった。ロングアイランドで会ってからも、同じ男だとは気づかなかった。",
+      "annotations": [
+        {
+          "id": "ch4-line-139-note-1",
+          "phrase": "didn’t lay eyes on him again",
+          "kind": "language",
+          "explanation": "lay eyes on は人や物を目にする。"
+        },
+        {
+          "id": "ch4-line-139-note-2",
+          "phrase": "I didn’t realize it was the same man",
+          "kind": "context",
+          "explanation": "現在のギャツビーと過去の将校が同一人物だったことを、ジョーダンが結びつける。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-140",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 657,
+      "english": "That was nineteen-seventeen. By the next year I had a few beaux myself, and I began to play in tournaments, so I didn’t see Daisy very often. She went with a slightly older crowd—when she went with anyone at all. Wild rumours were circulating about her—how her mother had found her packing her bag one winter night to go to New York and say goodbye to a soldier who was going overseas. She was effectually prevented, but she wasn’t on speaking terms with her family for several weeks.",
+      "japanese": "それが一九一七年のこと。翌年までには私にも何人かの求婚者ができ、競技会に出るようになったので、デイジーとはあまり会わなかった。彼女は少し年上の仲間と付き合っていた——誰かと付き合うときには、だが。彼女についてとんでもない噂が流れていた。冬のある夜、海外へ出征する兵士に別れを告げにニューヨークへ行こうと荷造りしているところを母親が見つけたという。結局行くのを阻まれ、何週間も家族と口をきかなかったそうだ。",
+      "annotations": [
+        {
+          "id": "ch4-line-140-note-1",
+          "phrase": "a few beaux",
+          "kind": "language",
+          "explanation": "beaux は beau の複数形。恋人や求婚者を指す。"
+        },
+        {
+          "id": "ch4-line-140-note-2",
+          "phrase": "Wild rumours were circulating",
+          "kind": "language",
+          "explanation": "circulate は情報や噂が広まる。"
+        },
+        {
+          "id": "ch4-line-140-note-3",
+          "phrase": "was effectually prevented",
+          "kind": "language",
+          "explanation": "effectually は実際に効果を上げて。何を阻止されたかは直前から補う。"
+        },
+        {
+          "id": "ch4-line-140-note-4",
+          "phrase": "wasn’t on speaking terms with her family",
+          "kind": "language",
+          "explanation": "be on speaking terms with は人と口をきく間柄である。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-141",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 658,
+      "english": "After that she didn’t play around with the soldiers any more, but only with a few flat-footed, shortsighted young men in town, who couldn’t get into the army at all.",
+      "japanese": "それ以来、彼女は兵士たちと遊ばなくなり、軍隊には到底入れない扁平足や近視の町の若者たち数人とだけ付き合った。",
+      "annotations": [
+        {
+          "id": "ch4-line-141-note-1",
+          "phrase": "flat-footed, shortsighted young men",
+          "kind": "language",
+          "explanation": "flat-footed は扁平足の、shortsighted は近視の。ここでは身体的な意味。"
+        },
+        {
+          "id": "ch4-line-141-note-2",
+          "phrase": "couldn’t get into the army at all",
+          "kind": "context",
+          "explanation": "戦時下の若者の交際相手を軍への参加資格で分類するジョーダンの見方。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-142",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 659,
+      "english": "By the next autumn she was gay again, gay as ever. She had a début after the armistice, and in February she was presumably engaged to a man from New Orleans. In June she married Tom Buchanan of Chicago, with more pomp and circumstance than Louisville ever knew before. He came down with a hundred people in four private cars, and hired a whole floor of the Muhlbach Hotel, and the day before the wedding he gave her a string of pearls valued at three hundred and fifty thousand dollars.",
+      "japanese": "翌年の秋までには彼女はまた以前と同じように陽気になっていた。休戦後に社交界にデビューし、二月にはニューオーリンズの男と婚約したらしかった。六月にはシカゴのトム・ブキャナンと、ルイヴィルがかつて経験したことのないほど盛大な式で結婚した。彼は百人を四両の専用車両に乗せてやって来て、ミュールバッハ・ホテルの一階分を丸ごと借り切った。結婚式の前日には三十五万ドルの価値がある真珠の首飾りを彼女に贈った。",
+      "annotations": [
+        {
+          "id": "ch4-line-142-note-1",
+          "phrase": "a début after the armistice",
+          "kind": "language",
+          "explanation": "début は社交界への正式な初登場。armistice は休戦、ここでは第一次世界大戦の休戦。"
+        },
+        {
+          "id": "ch4-line-142-note-2",
+          "phrase": "with more pomp and circumstance",
+          "kind": "language",
+          "explanation": "pomp and circumstance は華々しい儀礼や格式。"
+        },
+        {
+          "id": "ch4-line-142-note-3",
+          "phrase": "four private cars",
+          "kind": "context",
+          "explanation": "文脈上は多数の客を運ぶ専用鉄道車両。自家用車四台に百人を乗せたという意味ではない。"
+        },
+        {
+          "id": "ch4-line-142-note-4",
+          "phrase": "a string of pearls valued at three hundred and fifty thousand dollars",
+          "kind": "context",
+          "explanation": "婚礼の高価な贈り物がトムの富を示す。金額は作中の当時のドル表記。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-143",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 660,
+      "english": "I was a bridesmaid. I came into her room half an hour before the bridal dinner, and found her lying on her bed as lovely as the June night in her flowered dress—and as drunk as a monkey. She had a bottle of Sauterne in one hand and a letter in the other.",
+      "japanese": "私は花嫁の付添人だった。婚礼の夕食会の三十分前に彼女の部屋へ入ると、花柄のドレスで六月の夜のように美しく——そして猿のようにひどく酔って——ベッドに横たわっていた。片手にソーテルヌの瓶、もう片方に手紙を持っていた。",
+      "annotations": [
+        {
+          "id": "ch4-line-143-note-1",
+          "phrase": "a bridesmaid",
+          "kind": "language",
+          "explanation": "花嫁の付添人。"
+        },
+        {
+          "id": "ch4-line-143-note-2",
+          "phrase": "as drunk as a monkey",
+          "kind": "language",
+          "explanation": "as ... as の直喩。ひどく酔っていることを滑稽に強調する。"
+        },
+        {
+          "id": "ch4-line-143-note-3",
+          "phrase": "a letter in the other",
+          "kind": "context",
+          "explanation": "豪華な結婚の直前に現れる手紙。差出人はこの箇所で明示されない。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-144",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 661,
+      "english": "“ ’Gratulate me,” she muttered. “Never had a drink before, but oh how I do enjoy it.”",
+      "japanese": "「祝ってちょうだい」と彼女はつぶやいた。「今までお酒なんか飲んだことなかったけど、ああ、なんて楽しいの」",
+      "annotations": [
+        {
+          "id": "ch4-line-144-note-1",
+          "phrase": "’Gratulate me",
+          "kind": "language",
+          "explanation": "Congratulate me の語頭が脱落した発音表記。"
+        },
+        {
+          "id": "ch4-line-144-note-2",
+          "phrase": "oh how I do enjoy it",
+          "kind": "language",
+          "explanation": "do が enjoy を強調する感嘆表現。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-145",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 662,
+      "english": "“What’s the matter, Daisy?”",
+      "japanese": "「どうしたの、デイジー？」",
+      "annotations": [
+        {
+          "id": "ch4-line-145-note-1",
+          "phrase": "What’s the matter",
+          "kind": "language",
+          "explanation": "相手の様子を見て、何があったのか尋ねる定型句。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-146",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 663,
+      "english": "I was scared, I can tell you; I’d never seen a girl like that before.",
+      "japanese": "本当に怖かったわ。あんな娘の姿はそれまで一度も見たことがなかった。",
+      "annotations": [
+        {
+          "id": "ch4-line-146-note-1",
+          "phrase": "I can tell you",
+          "kind": "language",
+          "explanation": "断言や強調を添える会話の挿入句。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-147",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 664,
+      "english": "“Here, dearies.” She groped around in a wastebasket she had with her on the bed and pulled out the string of pearls. “Take ’em downstairs and give ’em back to whoever they belong to. Tell ’em all Daisy’s change’ her mine. Say: ‘Daisy’s change’ her mine!’ ”",
+      "japanese": "「ほら、ねえ」彼女はベッドに持ち込んだくずかごの中を手探りし、真珠の首飾りを取り出した。「下へ持っていって、持ち主に返して。みんなにデイジーは気が変わったって言って。『デイジーは気が変わった！』って」",
+      "annotations": [
+        {
+          "id": "ch4-line-147-note-1",
+          "phrase": "groped around in a wastebasket",
+          "kind": "language",
+          "explanation": "grope around は手探りする。wastebasket はくずかご。"
+        },
+        {
+          "id": "ch4-line-147-note-2",
+          "phrase": "give ’em back to whoever they belong to",
+          "kind": "language",
+          "explanation": "’em は them。whoever は〜する人なら誰でも。belong to は所有者を示す。"
+        },
+        {
+          "id": "ch4-line-147-note-3",
+          "phrase": "Daisy’s change’ her mine",
+          "kind": "language",
+          "explanation": "Daisy has changed her mind の酔った発音。change one's mind は気を変える。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-148",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 665,
+      "english": "She began to cry—she cried and cried. I rushed out and found her mother’s maid, and we locked the door and got her into a cold bath. She wouldn’t let go of the letter. She took it into the tub with her and squeezed it up in a wet ball, and only let me leave it in the soap-dish when she saw that it was coming to pieces like snow.",
+      "japanese": "彼女は泣き出した。泣いて泣いて止まらなかった。私は飛び出して母親のメイドを見つけ、二人で扉に鍵をかけて彼女を冷たい風呂に入れた。彼女は手紙を放そうとしなかった。浴槽にも持ち込み、濡れた球のように握りしめた。雪のように崩れていくのを見てようやく石鹸皿に置かせてくれた。",
+      "annotations": [
+        {
+          "id": "ch4-line-148-note-1",
+          "phrase": "wouldn’t let go of the letter",
+          "kind": "language",
+          "explanation": "let go of は握っているものを放す。wouldn't は拒む意思を示す。"
+        },
+        {
+          "id": "ch4-line-148-note-2",
+          "phrase": "coming to pieces like snow",
+          "kind": "context",
+          "explanation": "手紙が水で崩れていく描写。文字の内容が語られないまま、過去とのつながりが消えていく。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-149",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 666,
+      "english": "But she didn’t say another word. We gave her spirits of ammonia and put ice on her forehead and hooked her back into her dress, and half an hour later, when we walked out of the room, the pearls were around her neck and the incident was over. Next day at five o’clock she married Tom Buchanan without so much as a shiver, and started off on a three months’ trip to the South Seas.",
+      "japanese": "しかし彼女はもう一言も話さなかった。私たちはアンモニアの気付け薬を与え、額に氷を置き、ドレスの留め具を掛け直した。三十分後に部屋を出るときには真珠が首に掛かり、一件は終わっていた。翌日の五時に、彼女は身震い一つせずトム・ブキャナンと結婚し、南洋への三か月の旅行に出発した。",
+      "annotations": [
+        {
+          "id": "ch4-line-149-note-1",
+          "phrase": "spirits of ammonia",
+          "kind": "context",
+          "explanation": "当時の気付け薬を指す歴史的表現。現代の酩酊への処置として推奨するものではない。"
+        },
+        {
+          "id": "ch4-line-149-note-2",
+          "phrase": "hooked her back into her dress",
+          "kind": "language",
+          "explanation": "hook は留め金で留める。back into は元の状態に戻すこと。"
+        },
+        {
+          "id": "ch4-line-149-note-3",
+          "phrase": "without so much as a shiver",
+          "kind": "language",
+          "explanation": "without so much as は〜すらせずに。shiver は身震い。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-150",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 667,
+      "english": "I saw them in Santa Barbara when they came back, and I thought I’d never seen a girl so mad about her husband. If he left the room for a minute she’d look around uneasily, and say: “Where’s Tom gone?” and wear the most abstracted expression until she saw him coming in the door. She used to sit on the sand with his head in her lap by the hour, rubbing her fingers over his eyes and looking at him with unfathomable delight. It was touching to see them together—it made you laugh in a hushed, fascinated way.",
+      "japanese": "旅行から戻った二人にサンタバーバラで会い、あれほど夫に夢中な娘は見たことがないと思った。彼が一分でも部屋を出ると彼女は不安そうに見回し、「トムはどこへ行ったの？」と言い、彼が戻ってくるまでひどく上の空の表情だった。砂浜に何時間も座り、彼の頭を膝に載せ、指で目の辺りをなで、計り知れないほどの喜びを浮かべて見つめていた。二人の姿は心を打ち、声をひそめて見入るように笑ってしまうほどだった。",
+      "annotations": [
+        {
+          "id": "ch4-line-150-note-1",
+          "phrase": "so mad about her husband",
+          "kind": "language",
+          "explanation": "be mad about は〜に夢中である。怒っているという意味ではない。"
+        },
+        {
+          "id": "ch4-line-150-note-2",
+          "phrase": "by the hour",
+          "kind": "language",
+          "explanation": "何時間も続けて。"
+        },
+        {
+          "id": "ch4-line-150-note-3",
+          "phrase": "with unfathomable delight",
+          "kind": "language",
+          "explanation": "unfathomable は深さを測れない、計り知れない。"
+        },
+        {
+          "id": "ch4-line-150-note-4",
+          "phrase": "It was touching to see them together",
+          "kind": "context",
+          "explanation": "結婚直前の動揺と、結婚後に観察された愛情が並ぶ。デイジーの感情を一つに単純化できない。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-151",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 668,
+      "english": "That was in August. A week after I left Santa Barbara Tom ran into a wagon on the Ventura road one night, and ripped a front wheel off his car. The girl who was with him got into the papers, too, because her arm was broken—she was one of the chambermaids in the Santa Barbara Hotel.",
+      "japanese": "それが八月だった。私がサンタバーバラを去って一週間後、トムはある夜ヴェンチュラ街道で荷車と衝突し、車の前輪をもぎ取った。同乗していた女性も腕を骨折したため新聞に載った。サンタバーバラ・ホテルの客室係の一人だった。",
+      "annotations": [
+        {
+          "id": "ch4-line-151-note-1",
+          "phrase": "ran into a wagon",
+          "kind": "language",
+          "explanation": "run into はここでは衝突する。wagon は荷車。"
+        },
+        {
+          "id": "ch4-line-151-note-2",
+          "phrase": "got into the papers",
+          "kind": "language",
+          "explanation": "get into the papers は新聞に取り上げられる。"
+        },
+        {
+          "id": "ch4-line-151-note-3",
+          "phrase": "one of the chambermaids",
+          "kind": "context",
+          "explanation": "chambermaid は客室係の女性。新婚後まもないトムの行動が、前段落の親密な夫婦像を揺さぶる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-152",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 669,
+      "english": "The next April Daisy had her little girl, and they went to France for a year. I saw them one spring in Cannes, and later in Deauville, and then they came back to Chicago to settle down. Daisy was popular in Chicago, as you know. They moved with a fast crowd, all of them young and rich and wild, but she came out with an absolutely perfect reputation. Perhaps because she doesn’t drink. It’s a great advantage not to drink among hard-drinking people.",
+      "japanese": "翌年の四月にデイジーは女の子を産み、二人は一年間フランスへ行った。ある春カンヌで、その後ドーヴィルで会い、それから彼らはシカゴへ戻って落ち着いた。ご存じのようにデイジーはシカゴでも人気だった。若く裕福で奔放な派手な仲間と付き合っていたが、彼女の評判はまったく傷つかなかった。おそらく酒を飲まないからだろう。大酒飲みの中で飲まないのは大きな利点なのだ。",
+      "annotations": [
+        {
+          "id": "ch4-line-152-note-1",
+          "phrase": "to settle down",
+          "kind": "language",
+          "explanation": "settle down は生活を落ち着かせる、定住する。"
+        },
+        {
+          "id": "ch4-line-152-note-2",
+          "phrase": "They moved with a fast crowd",
+          "kind": "language",
+          "explanation": "move with は交際する。fast はここでは奔放な生活をするという意味。"
+        },
+        {
+          "id": "ch4-line-152-note-3",
+          "phrase": "came out with an absolutely perfect reputation",
+          "kind": "context",
+          "explanation": "come out with は結果として〜を保つ。実際の行動と社会的な評判を区別する。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-153",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 670,
+      "english": "You can hold your tongue and, moreover, you can time any little irregularity of your own so that everybody else is so blind that they don’t see or care. Perhaps Daisy never went in for amour at all—and yet there’s something in that voice of hers…",
+      "japanese": "黙っていられるし、しかも自分のちょっとした不品行の時機を見計らって、ほかの皆が酔って何も見えず気にも留めないようにできる。デイジーはそもそも恋の火遊びなどしなかったのかもしれない——それでも、彼女のあの声には何かがある……",
+      "annotations": [
+        {
+          "id": "ch4-line-153-note-1",
+          "phrase": "hold your tongue",
+          "kind": "language",
+          "explanation": "黙っている、言いたいことを言わずにいる。"
+        },
+        {
+          "id": "ch4-line-153-note-2",
+          "phrase": "time any little irregularity of your own",
+          "kind": "language",
+          "explanation": "time は動詞で時機を調整する。irregularity はここでは規範から外れた行動。"
+        },
+        {
+          "id": "ch4-line-153-note-3",
+          "phrase": "went in for amour",
+          "kind": "language",
+          "explanation": "go in for は〜を好んで行う。amour は恋愛、特に情事を指すことがある。"
+        },
+        {
+          "id": "ch4-line-153-note-4",
+          "phrase": "that voice of hers",
+          "kind": "context",
+          "explanation": "デイジーの声についての含みを残す。ジョーダンの推測であり、不倫を断定する証拠ではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-154",
+      "speaker": {
+        "name": "Jordan Baker",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 671,
+      "english": "Well, about six weeks ago, she heard the name Gatsby for the first time in years. It was when I asked you—do you remember?—if you knew Gatsby in West Egg. After you had gone home she came into my room and woke me up, and said: “What Gatsby?” and when I described him—I was half asleep—she said in the strangest voice that it must be the man she used to know. It wasn’t until then that I connected this Gatsby with the officer in her white car.",
+      "japanese": "さて、六週間ほど前、彼女は何年ぶりかにギャツビーの名を聞いた。覚えている？ 私があなたにウェスト・エッグのギャツビーを知っているか尋ねたとき。あなたが帰った後、彼女は私の部屋へ来て起こし、「どのギャツビー？」と聞いた。半分眠りながら私が彼のことを説明すると、奇妙な声で、昔知っていた男に違いないと言った。そのとき初めて、今のギャツビーと白い車の中の将校が結びついた。",
+      "annotations": [
+        {
+          "id": "ch4-line-154-note-1",
+          "phrase": "for the first time in years",
+          "kind": "language",
+          "explanation": "何年ぶりかに初めて。"
+        },
+        {
+          "id": "ch4-line-154-note-2",
+          "phrase": "It wasn’t until then that",
+          "kind": "language",
+          "explanation": "It was not until A that B はAになって初めてBした、という強調構文。"
+        },
+        {
+          "id": "ch4-line-154-note-3",
+          "phrase": "connected this Gatsby with the officer",
+          "kind": "context",
+          "explanation": "現在の人物と過去の記憶のつながりが確定する場面。第1章でデイジーが名前に反応した理由が明らかになる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-155",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 672,
+      "breakBefore": true,
+      "english": "When Jordan Baker had finished telling all this we had left the Plaza for half an hour and were driving in a victoria through Central Park. The sun had gone down behind the tall apartments of the movie stars in the West Fifties, and the clear voices of children, already gathered like crickets on the grass, rose through the hot twilight:",
+      "japanese": "ジョーダン・ベイカーがこの話を終えたとき、私たちはプラザを出て三十分ほどたち、ヴィクトリア馬車でセントラルパークを走っていた。西五十番台の映画スターたちの高い集合住宅の向こうに太陽は沈み、芝生にコオロギのように集まった子供たちの澄んだ声が、暑い薄暮の中に立ち上っていた。",
+      "annotations": [
+        {
+          "id": "ch4-line-155-note-1",
+          "phrase": "driving in a victoria",
+          "kind": "language",
+          "explanation": "victoria は屋根を折りたためる軽量の馬車。"
+        },
+        {
+          "id": "ch4-line-155-note-2",
+          "phrase": "gathered like crickets on the grass",
+          "kind": "context",
+          "explanation": "子供たちの集まりと声をコオロギにたとえる。回想から現在の街の音へと戻る。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-156",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 673,
+      "english": "“I’m the Sheik of Araby.\nYour love belongs to me.\nAt night when you’re asleep\nInto your tent I’ll creep—”",
+      "japanese": "「僕はアラビーの族長。\n君の愛は僕のもの。\n夜、君が眠っているとき\n君のテントへ忍び込む——」",
+      "annotations": [
+        {
+          "id": "ch4-line-156-note-1",
+          "phrase": "the Sheik of Araby",
+          "kind": "context",
+          "explanation": "1921年発表の流行歌の題名。恋愛を所有や異国趣味と結びつける当時の大衆文化が、二人の会話の間に挟まれる。"
+        },
+        {
+          "id": "ch4-line-156-note-2",
+          "phrase": "Into your tent I’ll creep",
+          "kind": "language",
+          "explanation": "場所を表す句を文頭に置いた語順。creep は静かに忍び寄る。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-157",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 674,
+      "english": "“It was a strange coincidence,” I said.",
+      "japanese": "「奇妙な偶然だね」と私は言った。",
+      "annotations": [
+        {
+          "id": "ch4-line-157-note-1",
+          "phrase": "a strange coincidence",
+          "kind": "language",
+          "explanation": "coincidence は偶然の一致。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-158",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 675,
+      "english": "“But it wasn’t a coincidence at all.”",
+      "japanese": "「でも、全然偶然ではなかったの」",
+      "annotations": [
+        {
+          "id": "ch4-line-158-note-1",
+          "phrase": "wasn’t a coincidence at all",
+          "kind": "language",
+          "explanation": "not ... at all はまったく〜ない。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-159",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 676,
+      "english": "“Why not?”",
+      "japanese": "「どうして？」",
+      "annotations": [
+        {
+          "id": "ch4-line-159-note-1",
+          "phrase": "Why not",
+          "kind": "language",
+          "explanation": "Why wasn't it a coincidence? の省略。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-160",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 677,
+      "english": "“Gatsby bought that house so that Daisy would be just across the bay.”",
+      "japanese": "「デイジーがちょうど湾の向こうにいるように、ギャツビーはあの屋敷を買ったの」",
+      "annotations": [
+        {
+          "id": "ch4-line-160-note-1",
+          "phrase": "so that Daisy would be just across the bay",
+          "kind": "context",
+          "explanation": "so that は目的を示す。豪邸の立地が、偶然ではなくデイジーへの接近のために選ばれたというジョーダンの説明。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-161",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 678,
+      "english": "Then it had not been merely the stars to which he had aspired on that June night. He came alive to me, delivered suddenly from the womb of his purposeless splendour.",
+      "japanese": "では、あの六月の夜に彼が憧れたのは、単に星々だけではなかったのだ。目的のない華やかさという胎内から突然生まれ出たように、彼は私にとって生きた人間になった。",
+      "annotations": [
+        {
+          "id": "ch4-line-161-note-1",
+          "phrase": "the stars to which he had aspired",
+          "kind": "language",
+          "explanation": "aspire to は〜を熱望する。関係代名詞の前に前置詞 to を置いた文語的な形。"
+        },
+        {
+          "id": "ch4-line-161-note-2",
+          "phrase": "the womb of his purposeless splendour",
+          "kind": "context",
+          "explanation": "womb は子宮、splendour は華麗さ。豪華な生活に目的が見つかり、ニックにとって人物像が生まれ直す比喩。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-162",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 679,
+      "english": "“He wants to know,” continued Jordan, “if you’ll invite Daisy to your house some afternoon and then let him come over.”",
+      "japanese": "「知りたいのはね」とジョーダンは続けた。「ある午後にデイジーをあなたの家へ招いて、それから自分もお邪魔させてもらえるかってこと」",
+      "annotations": [
+        {
+          "id": "ch4-line-162-note-1",
+          "phrase": "if you’ll invite Daisy",
+          "kind": "language",
+          "explanation": "if はここでは条件ではなく「〜かどうか」という間接疑問。"
+        },
+        {
+          "id": "ch4-line-162-note-2",
+          "phrase": "let him come over",
+          "kind": "language",
+          "explanation": "let＋人＋動詞原形で許可を表す。come over は人の家などを訪ねる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-163",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 680,
+      "english": "The modesty of the demand shook me. He had waited five years and bought a mansion where he dispensed starlight to casual moths—so that he could “come over” some afternoon to a stranger’s garden.",
+      "japanese": "その要求のささやかさに私は揺さぶられた。彼は五年待ち、たまたま訪れる蛾たちに星明かりを振りまく豪邸を買った。ある午後、見知らぬ人間の庭に「お邪魔する」ために。",
+      "annotations": [
+        {
+          "id": "ch4-line-163-note-1",
+          "phrase": "The modesty of the demand shook me",
+          "kind": "language",
+          "explanation": "modesty は控えめであること。shake は精神的に大きな衝撃を与える。"
+        },
+        {
+          "id": "ch4-line-163-note-2",
+          "phrase": "dispensed starlight to casual moths",
+          "kind": "context",
+          "explanation": "第3章の蛾のような客の比喩を再利用する。豪華な宴会の規模と、ごく小さな面会の希望を対照させる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-164",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 681,
+      "english": "“Did I have to know all this before he could ask such a little thing?”",
+      "japanese": "「そんな小さな頼み事をする前に、僕はこれを全部知る必要があったのかい？」",
+      "annotations": [
+        {
+          "id": "ch4-line-164-note-1",
+          "phrase": "such a little thing",
+          "kind": "language",
+          "explanation": "such a＋形容詞＋単数名詞で程度を強調する。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-165",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 682,
+      "english": "“He’s afraid, he’s waited so long. He thought you might be offended. You see, he’s regular tough underneath it all.”",
+      "japanese": "「怖いのよ。あまりに長く待ったから。あなたが気を悪くするかもしれないと思ったの。ほら、あの外見の下は本当に粗野な男なのよ」",
+      "annotations": [
+        {
+          "id": "ch4-line-165-note-1",
+          "phrase": "he’s waited so long",
+          "kind": "language",
+          "explanation": "he's は he has。現在完了で待ち続けた時間を表す。"
+        },
+        {
+          "id": "ch4-line-165-note-2",
+          "phrase": "he’s regular tough underneath it all",
+          "kind": "language",
+          "explanation": "regular は口語で強調、tough は粗野な、たくましい。underneath it all は外見の下の本質を指す。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-166",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 683,
+      "english": "Something worried me.",
+      "japanese": "気がかりなことがあった。",
+      "annotations": [
+        {
+          "id": "ch4-line-166-note-1",
+          "phrase": "Something worried me",
+          "kind": "language",
+          "explanation": "人ではなく気がかりの原因が主語になる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-167",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 684,
+      "english": "“Why didn’t he ask you to arrange a meeting?”",
+      "japanese": "「なぜ君に会う段取りを頼まなかったの？」",
+      "annotations": [
+        {
+          "id": "ch4-line-167-note-1",
+          "phrase": "arrange a meeting",
+          "kind": "language",
+          "explanation": "面会の手配をする。ask someone to do は人に〜するよう頼む。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-168",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 685,
+      "english": "“He wants her to see his house,” she explained. “And your house is right next door.”",
+      "japanese": "「自分の家を彼女に見てもらいたいのよ」と彼女は説明した。「あなたの家はすぐ隣でしょう」",
+      "annotations": [
+        {
+          "id": "ch4-line-168-note-1",
+          "phrase": "He wants her to see his house",
+          "kind": "context",
+          "explanation": "再会だけでなく、自分が築いた富の象徴を見せたいという目的が語られる。"
+        },
+        {
+          "id": "ch4-line-168-note-2",
+          "phrase": "right next door",
+          "kind": "language",
+          "explanation": "right は位置の近さを強調する。next door はすぐ隣。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-169",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 686,
+      "english": "“Oh!”",
+      "japanese": "「ああ！」",
+      "annotations": [
+        {
+          "id": "ch4-line-169-note-1",
+          "phrase": "Oh",
+          "anchor": "“Oh!”",
+          "kind": "language",
+          "explanation": "説明を聞いて理解したときの間投詞。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-170",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 687,
+      "english": "“I think he half expected her to wander into one of his parties, some night,” went on Jordan, “but she never did. Then he began asking people casually if they knew her, and I was the first one he found. It was that night he sent for me at his dance, and you should have heard the elaborate way he worked up to it. Of course, I immediately suggested a luncheon in New York—and I thought he’d go mad:",
+      "japanese": "「ある晩、彼女がふらりとパーティーに来てくれるかもしれないと、半ば期待していたんだと思う」とジョーダンは続けた。「でも一度も来なかった。それで彼女を知っているか人々にさりげなく尋ね始め、最初に見つかったのが私だったの。あの舞踏会の夜に私を呼び出したでしょう。どれほど手の込んだ話の運び方だったか、聞かせてあげたかったわ。もちろん私はすぐニューヨークで昼食にしたらと提案したのだけど、彼は気が変になりそうだったのよ」",
+      "annotations": [
+        {
+          "id": "ch4-line-170-note-1",
+          "phrase": "half expected her to wander into",
+          "kind": "language",
+          "explanation": "half expect は半ば予想する。wander into はふらりと入る。"
+        },
+        {
+          "id": "ch4-line-170-note-2",
+          "phrase": "he sent for me",
+          "kind": "language",
+          "explanation": "send for は人を呼びにやる。"
+        },
+        {
+          "id": "ch4-line-170-note-3",
+          "phrase": "the elaborate way he worked up to it",
+          "kind": "language",
+          "explanation": "work up to は段階を踏んで本題に近づく。elaborate は手の込んだ。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-171",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 688,
+      "english": "“ ‘I don’t want to do anything out of the way!’ he kept saying. ‘I want to see her right next door.’",
+      "japanese": "「『変わったことはしたくないんです！』と繰り返し言っていたわ。『すぐ隣で彼女に会いたいんです』って」",
+      "annotations": [
+        {
+          "id": "ch4-line-171-note-1",
+          "phrase": "anything out of the way",
+          "kind": "language",
+          "explanation": "out of the way はここでは通常の範囲を外れた、特別な。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-172",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 689,
+      "english": "“When I said you were a particular friend of Tom’s, he started to abandon the whole idea. He doesn’t know very much about Tom, though he says he’s read a Chicago paper for years just on the chance of catching a glimpse of Daisy’s name.”",
+      "japanese": "「あなたがトムと特に親しい友人だと言うと、全部諦めかけたわ。トムのことはあまり知らないのだけど、デイジーの名前がちらっと載るかもしれないというだけで、何年もシカゴの新聞を読んできたそうよ」",
+      "annotations": [
+        {
+          "id": "ch4-line-172-note-1",
+          "phrase": "a particular friend of Tom’s",
+          "kind": "language",
+          "explanation": "a friend of Tom's はトムの友人の一人。particular はここでは特に親しい。"
+        },
+        {
+          "id": "ch4-line-172-note-2",
+          "phrase": "on the chance of catching a glimpse of",
+          "kind": "language",
+          "explanation": "on the chance of はわずかな可能性を期待して。catch a glimpse of はちらりと目にする。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-173",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 690,
+      "english": "It was dark now, and as we dipped under a little bridge I put my arm around Jordan’s golden shoulder and drew her toward me and asked her to dinner. Suddenly I wasn’t thinking of Daisy and Gatsby any more, but of this clean, hard, limited person, who dealt in universal scepticism, and who leaned back jauntily just within the circle of my arm. A phrase began to beat in my ears with a sort of heady excitement: “There are only the pursued, the pursuing, the busy, and the tired.”",
+      "japanese": "もう暗くなっていた。小さな橋の下へ下りていくとき、ジョーダンの日焼けした肩に腕を回し、引き寄せて夕食に誘った。突然デイジーやギャツビーのことは考えず、この清潔で強靱で限界のある、あらゆることに懐疑的な態度を取り、私の腕の輪の内側に軽やかにもたれる人物のことを考えていた。ある言葉が、酔うような興奮とともに耳の中で打ち始めた。「追われる者、追う者、忙しい者、疲れた者しかいない」",
+      "annotations": [
+        {
+          "id": "ch4-line-173-note-1",
+          "phrase": "who dealt in universal scepticism",
+          "kind": "language",
+          "explanation": "deal in は〜を扱う。scepticism は懐疑主義。ここではあらゆるものを疑う態度。"
+        },
+        {
+          "id": "ch4-line-173-note-2",
+          "phrase": "a sort of heady excitement",
+          "kind": "language",
+          "explanation": "heady は酔わせるような、強い興奮をもたらす。"
+        },
+        {
+          "id": "ch4-line-173-note-3",
+          "phrase": "the pursued, the pursuing, the busy, and the tired",
+          "kind": "context",
+          "explanation": "the＋分詞・形容詞で人々を分類する。欲望や恋愛を追う側と追われる側として見るニックの一般化。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-174",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 691,
+      "english": "“And Daisy ought to have something in her life,” murmured Jordan to me.",
+      "japanese": "「それに、デイジーの人生にも何かがあっていいはずよ」とジョーダンは私にささやいた。",
+      "annotations": [
+        {
+          "id": "ch4-line-174-note-1",
+          "phrase": "ought to have something in her life",
+          "kind": "context",
+          "explanation": "デイジーにも何か充実したものが必要だというジョーダンの見方。面会を正当化する発言でもある。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-175",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 692,
+      "english": "“Does she want to see Gatsby?”",
+      "japanese": "「彼女はギャツビーに会いたいのかい？」",
+      "annotations": [
+        {
+          "id": "ch4-line-175-note-1",
+          "phrase": "Does she want to see Gatsby",
+          "kind": "context",
+          "explanation": "ギャツビーの希望とは別に、デイジー自身の意思を尋ねる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-176",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 693,
+      "english": "“She’s not to know about it. Gatsby doesn’t want her to know. You’re just supposed to invite her to tea.”",
+      "japanese": "「彼女には知らせないことになっているの。ギャツビーが知られたくないのよ。あなたはただ彼女をお茶に誘えばいいの」",
+      "annotations": [
+        {
+          "id": "ch4-line-176-note-1",
+          "phrase": "She’s not to know about it",
+          "kind": "language",
+          "explanation": "be to do は予定・指示を表す。ここでは知らせてはならないという取り決め。"
+        },
+        {
+          "id": "ch4-line-176-note-2",
+          "phrase": "You’re just supposed to invite her to tea",
+          "kind": "language",
+          "explanation": "be supposed to は〜することになっている。just が役割を限定する。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-177",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 694,
+      "english": "We passed a barrier of dark trees, and then the façade of Fifty-Ninth Street, a block of delicate pale light, beamed down into the park. Unlike Gatsby and Tom Buchanan, I had no girl whose disembodied face floated along the dark cornices and blinding signs, and so I drew up the girl beside me, tightening my arms. Her wan, scornful mouth smiled, and so I drew her up again closer, this time to my face.",
+      "japanese": "暗い木々の壁を通り過ぎると、五十九丁目の建物の正面が淡い繊細な光の塊となって公園を照らした。ギャツビーやトム・ブキャナンと違い、私には身体から離れた顔が暗い軒飾りやまぶしい看板の間に漂うような女性はいなかった。そこで隣の女性を引き寄せ、腕に力を込めた。彼女の青白い、軽蔑するような口元に笑みが浮かんだので、もう一度、今度は顔の近くまで引き寄せた。",
+      "annotations": [
+        {
+          "id": "ch4-line-177-note-1",
+          "phrase": "a block of delicate pale light",
+          "kind": "language",
+          "explanation": "block は街区・塊。街並みの光を一つの塊として描く。"
+        },
+        {
+          "id": "ch4-line-177-note-2",
+          "phrase": "whose disembodied face floated",
+          "kind": "context",
+          "explanation": "disembodied は身体から切り離された。思いを寄せる女性の顔が都市の風景に重なるという想像上の描写。"
+        },
+        {
+          "id": "ch4-line-177-note-3",
+          "phrase": "Her wan, scornful mouth smiled",
+          "kind": "language",
+          "explanation": "wan は青白い、弱々しい。scornful は軽蔑的な。対照的な感情が笑みに混じる。"
         }
       ]
     }
