@@ -1,8 +1,8 @@
 {
   "id": "ch2",
   "title": "2. 灰の谷と広告の目",
-  "timeRange": "第2章冒頭・6読解単位",
-  "summary": "灰の谷の荒涼とした風景と、エックルバーグ博士の巨大な広告看板。トムの愛人との出会いに向かう。",
+  "timeRange": "第2章冒頭・25読解単位",
+  "summary": "灰の谷とエックルバーグ博士の広告、ウィルソンの修理店、マートルとの出会い。トムの経済的優位と夫婦関係を読む。",
   "genres": [
     "literature"
   ],
@@ -206,6 +206,450 @@
           "phrase": "literally forced me from the car",
           "kind": "context",
           "explanation": "car はここでは鉄道車両。第1章でニックを駒のように動かしたトムの強引さが再び現れる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-7",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 183,
+      "english": "“We’re getting off,” he insisted. “I want you to meet my girl.”",
+      "japanese": "「ここで降りるぞ」と彼は言い張った。「俺の女に会わせたいんだ」",
+      "annotations": [
+        {
+          "id": "ch2-line-7-note-1",
+          "phrase": "We’re getting off",
+          "kind": "language",
+          "explanation": "get off は列車などから降りる。進行形で直近の予定を断定する。"
+        },
+        {
+          "id": "ch2-line-7-note-2",
+          "phrase": "my girl",
+          "kind": "context",
+          "explanation": "ここでは娘ではなく愛人を指す。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-8",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 184,
+      "english": "I think he’d tanked up a good deal at luncheon, and his determination to have my company bordered on violence. The supercilious assumption was that on Sunday afternoon I had nothing better to do.",
+      "japanese": "昼食で相当飲んだのだと思う。私を同行させようとする彼の決意は、暴力すれすれだった。日曜日の午後に私にはほかにすることがないという、傲慢な決めつけがあった。",
+      "annotations": [
+        {
+          "id": "ch2-line-8-note-1",
+          "phrase": "tanked up a good deal at luncheon",
+          "kind": "language",
+          "explanation": "tank up は口語で酒を大量に飲む。luncheon は昼食。"
+        },
+        {
+          "id": "ch2-line-8-note-2",
+          "phrase": "bordered on violence",
+          "kind": "language",
+          "explanation": "border on はほとんど〜に近い。"
+        },
+        {
+          "id": "ch2-line-8-note-3",
+          "phrase": "The supercilious assumption",
+          "kind": "context",
+          "explanation": "相手の時間を当然のように使えると考えるトムの尊大さ。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-9",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 185,
+      "english": "I followed him over a low whitewashed railroad fence, and we walked back a hundred yards along the road under Doctor Eckleburg’s persistent stare. The only building in sight was a small block of yellow brick sitting on the edge of the waste land, a sort of compact Main Street ministering to it, and contiguous to absolutely nothing. One of the three shops it contained was for rent and another was an all-night restaurant, approached by a trail of ashes; the third was a garage—Repairs. George B. Wilson.",
+      "japanese": "白く塗られた低い鉄道柵を越えて彼についていき、エックルバーグ博士の絶え間ない視線の下を、道に沿って百ヤードほど引き返した。見える建物は荒地の縁の黄色い煉瓦の小さな一棟だけだった。荒地の需要に応える小さな目抜き通りのようなもので、ほかには何も隣接していない。三つの店の一つは貸店舗、もう一つは灰の小道を通って入る終夜営業の食堂、残りは自動車修理店だった——修理。ジョージ・B・ウィルソン。",
+      "annotations": [
+        {
+          "id": "ch2-line-9-note-1",
+          "phrase": "under Doctor Eckleburg’s persistent stare",
+          "kind": "context",
+          "explanation": "広告の目を人物の視線として描く比喩を引き継ぐ。"
+        },
+        {
+          "id": "ch2-line-9-note-2",
+          "phrase": "a sort of compact Main Street ministering to it",
+          "kind": "language",
+          "explanation": "minister to は必要に応える。Main Street は町の中心的な商店街を連想させる。"
+        },
+        {
+          "id": "ch2-line-9-note-3",
+          "phrase": "contiguous to absolutely nothing",
+          "kind": "language",
+          "explanation": "contiguous to は〜と隣接する。何もないという表現で孤立を強調する。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-10",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 186,
+      "english": "Cars bought and sold.—and I followed Tom inside.",
+      "japanese": "自動車売買。——私はトムについて中へ入った。",
+      "annotations": [
+        {
+          "id": "ch2-line-10-note-1",
+          "phrase": "Cars bought and sold",
+          "kind": "language",
+          "explanation": "看板の省略表現。Cars are bought and sold here の意味。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-11",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 187,
+      "english": "The interior was unprosperous and bare; the only car visible was the dust-covered wreck of a Ford which crouched in a dim corner. It had occurred to me that this shadow of a garage must be a blind, and that sumptuous and romantic apartments were concealed overhead, when the proprietor himself appeared in the door of an office, wiping his hands on a piece of waste. He was a blond, spiritless man, anaemic, and faintly handsome. When he saw us a damp gleam of hope sprang into his light blue eyes.",
+      "japanese": "内部はさびれて何もなく、見える車は薄暗い隅にうずくまる埃まみれの壊れたフォード一台だけだった。この修理店の影のようなものは目くらましで、上には豪華でロマンチックな部屋が隠されているに違いないと思ったとき、主人自身が事務室の戸口に現れ、ぼろ布で手を拭いていた。金髪で気力のない、血色が悪く、わずかに整った顔立ちの男だった。私たちを見ると、淡い青い目に湿ったような希望の光が宿った。",
+      "annotations": [
+        {
+          "id": "ch2-line-11-note-1",
+          "phrase": "this shadow of a garage must be a blind",
+          "kind": "language",
+          "explanation": "blind は目隠し、偽装。must be は強い推量で、ニックの想像を示す。"
+        },
+        {
+          "id": "ch2-line-11-note-2",
+          "phrase": "wiping his hands on a piece of waste",
+          "kind": "language",
+          "explanation": "waste はここでは拭き取り用の廃布。on は手をこすりつける対象。"
+        },
+        {
+          "id": "ch2-line-11-note-3",
+          "phrase": "a damp gleam of hope",
+          "kind": "context",
+          "explanation": "商売の期待が目に現れる。トムとの経済的な力関係を準備する描写。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-12",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 188,
+      "english": "“Hello, Wilson, old man,” said Tom, slapping him jovially on the shoulder. “How’s business?”",
+      "japanese": "「やあ、ウィルソン、元気か」とトムは陽気に肩をたたいた。「商売はどうだ？」",
+      "annotations": [
+        {
+          "id": "ch2-line-12-note-1",
+          "phrase": "old man",
+          "kind": "language",
+          "explanation": "親しげな呼びかけ。実際の年齢を表すとは限らない。"
+        },
+        {
+          "id": "ch2-line-12-note-2",
+          "phrase": "slapping him jovially on the shoulder",
+          "kind": "language",
+          "explanation": "jovially は陽気に、愛想よく。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-13",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 189,
+      "english": "“I can’t complain,” answered Wilson unconvincingly. “When are you going to sell me that car?”",
+      "japanese": "「まあ、悪くはありません」とウィルソンは説得力のない調子で答えた。「あの車はいつ売ってくださるんです？」",
+      "annotations": [
+        {
+          "id": "ch2-line-13-note-1",
+          "phrase": "I can’t complain",
+          "kind": "language",
+          "explanation": "不満はない、まあまあです、という挨拶の返答。"
+        },
+        {
+          "id": "ch2-line-13-note-2",
+          "phrase": "answered Wilson unconvincingly",
+          "kind": "context",
+          "explanation": "返事と店の貧しい実態が食い違う。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-14",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 190,
+      "english": "“Next week; I’ve got my man working on it now.”",
+      "japanese": "「来週だ。今、うちの人間に手を入れさせている」",
+      "annotations": [
+        {
+          "id": "ch2-line-14-note-1",
+          "phrase": "I’ve got my man working on it",
+          "kind": "language",
+          "explanation": "have got＋人＋現在分詞で、人に作業をさせている状態を表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-15",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 191,
+      "english": "“Works pretty slow, don’t he?”",
+      "japanese": "「ずいぶん仕事が遅いんですね？」",
+      "annotations": [
+        {
+          "id": "ch2-line-15-note-1",
+          "phrase": "Works pretty slow, don’t he",
+          "kind": "language",
+          "explanation": "主語 he の省略、標準文法では doesn't he? となる付加疑問。人物の口語を残している。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-16",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 192,
+      "english": "“No, he doesn’t,” said Tom coldly. “And if you feel that way about it, maybe I’d better sell it somewhere else after all.”",
+      "japanese": "「そんなことはない」とトムは冷たく言った。「そんなふうに思うなら、やっぱりほかに売った方がいいかもしれんな」",
+      "annotations": [
+        {
+          "id": "ch2-line-16-note-1",
+          "phrase": "if you feel that way about it",
+          "kind": "language",
+          "explanation": "その件についてそう感じているなら、という条件。"
+        },
+        {
+          "id": "ch2-line-16-note-2",
+          "phrase": "maybe I’d better sell it somewhere else after all",
+          "kind": "context",
+          "explanation": "取引を取り消す可能性を示すことで、トムが交渉上優位に立つ。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-17",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 193,
+      "english": "“I don’t mean that,” explained Wilson quickly. “I just meant—”",
+      "japanese": "「そういうつもりじゃありません」とウィルソンは慌てて釈明した。「ただ——」",
+      "annotations": [
+        {
+          "id": "ch2-line-17-note-1",
+          "phrase": "I don’t mean that",
+          "kind": "language",
+          "explanation": "その意味で言ったのではない、という釈明。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-18",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 194,
+      "english": "His voice faded off and Tom glanced impatiently around the garage. Then I heard footsteps on a stairs, and in a moment the thickish figure of a woman blocked out the light from the office door. She was in the middle thirties, and faintly stout, but she carried her flesh sensuously as some women can.",
+      "japanese": "彼の声は消え入るようになり、トムは苛立たしげに修理店を見回した。すると階段の足音が聞こえ、まもなくややふくよかな女性の姿が事務室の戸口の光を遮った。三十代半ばで少し太めだったが、ある女性たちがそうできるように、その肉体には官能的な身のこなしがあった。",
+      "annotations": [
+        {
+          "id": "ch2-line-18-note-1",
+          "phrase": "His voice faded off",
+          "kind": "language",
+          "explanation": "fade off は次第に弱まり消える。"
+        },
+        {
+          "id": "ch2-line-18-note-2",
+          "phrase": "blocked out the light",
+          "kind": "language",
+          "explanation": "block out は遮る。人影が光を遮って登場する。"
+        },
+        {
+          "id": "ch2-line-18-note-3",
+          "phrase": "she carried her flesh sensuously",
+          "kind": "context",
+          "explanation": "ニックはマートルの容姿だけでなく身体の使い方を描写し、夫の気力のなさと対照させる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-19",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 195,
+      "english": "Her face, above a spotted dress of dark blue crêpe-de-chine, contained no facet or gleam of beauty, but there was an immediately perceptible vitality about her as if the nerves of her body were continually smouldering. She smiled slowly and, walking through her husband as if he were a ghost, shook hands with Tom, looking him flush in the eye. Then she wet her lips, and without turning around spoke to her husband in a soft, coarse voice:",
+      "japanese": "濃紺のクレープデシンの水玉模様の服の上にある顔には、美しさのかけらも輝きもなかった。だが彼女には、全身の神経が絶えずくすぶっているかのような、すぐに感じ取れる生命力があった。ゆっくり微笑むと、夫が幽霊ででもあるかのようにその存在を無視して通り抜け、トムと握手し、彼の目をまっすぐ見た。それから唇を湿らせ、振り返りもせず、柔らかいが粗野な声で夫に言った。",
+      "annotations": [
+        {
+          "id": "ch2-line-19-note-1",
+          "phrase": "crêpe-de-chine",
+          "kind": "language",
+          "explanation": "クレープデシン。細かな縮れのある薄手の織物。"
+        },
+        {
+          "id": "ch2-line-19-note-2",
+          "phrase": "an immediately perceptible vitality",
+          "kind": "language",
+          "explanation": "perceptible は知覚できる、vitality は活力。"
+        },
+        {
+          "id": "ch2-line-19-note-3",
+          "phrase": "as if the nerves of her body were continually smouldering",
+          "kind": "language",
+          "explanation": "smoulder は炎を上げずくすぶる。抑えられた熱を身体に重ねる。"
+        },
+        {
+          "id": "ch2-line-19-note-4",
+          "phrase": "walking through her husband as if he were a ghost",
+          "kind": "context",
+          "explanation": "夫を幽霊のように扱う比喩で、三者の関係を行動から示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-20",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 196,
+      "english": "“Get some chairs, why don’t you, so somebody can sit down.”",
+      "japanese": "「椅子を持ってきてよ。誰かが座れるように」",
+      "annotations": [
+        {
+          "id": "ch2-line-20-note-1",
+          "phrase": "why don’t you",
+          "kind": "language",
+          "explanation": "ここでは命令に添える口語表現。提案よりも指図に近い。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-21",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 197,
+      "english": "“Oh, sure,” agreed Wilson hurriedly, and went toward the little office, mingling immediately with the cement colour of the walls. A white ashen dust veiled his dark suit and his pale hair as it veiled everything in the vicinity—except his wife, who moved close to Tom.",
+      "japanese": "「ああ、もちろん」とウィルソンは慌てて応じ、小さな事務室へ向かった。すぐ壁のセメント色に溶け込んでしまった。白い灰の粉が彼の黒い服と淡い髪を覆い、辺りのすべてを覆っていた。ただ一人、トムに近づいた彼の妻を除いて。",
+      "annotations": [
+        {
+          "id": "ch2-line-21-note-1",
+          "phrase": "mingling immediately with the cement colour of the walls",
+          "kind": "context",
+          "explanation": "灰の谷の風景とウィルソンが同化する描写。マートルの生命力と対比される。"
+        },
+        {
+          "id": "ch2-line-21-note-2",
+          "phrase": "A white ashen dust veiled",
+          "kind": "language",
+          "explanation": "veil は覆う、隠す。ashen は灰のような。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-22",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 198,
+      "english": "“I want to see you,” said Tom intently. “Get on the next train.”",
+      "japanese": "「会いたい」とトムは真剣に言った。「次の列車に乗れ」",
+      "annotations": [
+        {
+          "id": "ch2-line-22-note-1",
+          "phrase": "said Tom intently",
+          "kind": "language",
+          "explanation": "intently は集中して、強い関心を示して。"
+        },
+        {
+          "id": "ch2-line-22-note-2",
+          "phrase": "Get on the next train",
+          "kind": "language",
+          "explanation": "get on は列車などに乗る。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-23",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 199,
+      "english": "“All right.”",
+      "japanese": "「分かったわ」",
+      "annotations": [
+        {
+          "id": "ch2-line-23-note-1",
+          "phrase": "All right",
+          "kind": "language",
+          "explanation": "相手の指示や提案を受け入れる短い応答。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-24",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 200,
+      "english": "“I’ll meet you by the newsstand on the lower level.”",
+      "japanese": "「下の階の新聞売り場のそばで会おう」",
+      "annotations": [
+        {
+          "id": "ch2-line-24-note-1",
+          "phrase": "by the newsstand on the lower level",
+          "kind": "language",
+          "explanation": "by はすぐそばに。newsstand は新聞・雑誌の売店。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-25",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 201,
+      "english": "She nodded and moved away from him just as George Wilson emerged with two chairs from his office door.",
+      "japanese": "彼女はうなずき、ジョージ・ウィルソンが椅子を二脚持って事務室の戸口から現れたちょうどそのとき、トムから離れた。",
+      "annotations": [
+        {
+          "id": "ch2-line-25-note-1",
+          "phrase": "just as George Wilson emerged",
+          "kind": "language",
+          "explanation": "just as はちょうど〜したとき。二つの行動の同時性を示す。"
         }
       ]
     }
