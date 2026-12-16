@@ -1,7 +1,7 @@
 {
   "title": "The Great Gatsby — グレート・ギャツビー（第1章冒頭）",
   "heroMeta": "F. Scott Fitzgerald · 1925年刊 · 第1章冒頭の注釈付き読解",
-  "description": "貧しい出自から富を築いたギャツビーは、かつて愛したデイジーを取り戻そうとする。しかし金銭では家柄、相手の意思、過ぎた時間を自由にはできない。物語を語るニック自身も裕福な家の出身だ。第1章の冒頭では、他人を裁かないという彼の自己像と、特権や他者への距離感がにじむ。本教材は冒頭14段落の試読版。",
+  "description": "貧しい出自から富を築いたギャツビーは、かつて愛したデイジーを取り戻そうとする。しかし金銭では家柄、相手の意思、過ぎた時間を自由にはできない。物語を語るニック自身も裕福な家の出身だ。第1章の冒頭では、他人を裁かないという彼の自己像と、特権や他者への距離感がにじむ。本教材は冒頭22段落の試読版。",
   "facts": [
     {
       "label": "著者",
@@ -13,7 +13,7 @@
     },
     {
       "label": "収録範囲",
-      "value": "全9章中、第1章冒頭14段落のみ"
+      "value": "全9章中、第1章冒頭22段落のみ"
     },
     {
       "label": "原典",
@@ -37,7 +37,7 @@
         "before": "原文：",
         "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
         "label": "Project Gutenberg #64317, Chapter I",
-        "after": " — 2025-01-26更新版の冒頭14段落。独自日本語訳、既存邦訳を使用しない。"
+        "after": " — 2025-01-26更新版の冒頭22段落。独自日本語訳、既存邦訳を使用しない。"
       },
       {
         "before": "作品解説：",
@@ -92,7 +92,7 @@
     "transcript": "not-applicable",
     "translation": "unverified",
     "rights": "public-domain",
-    "basis": "1925年英語原著。著者1940年没、米国PDと日本の旧法＋戦時加算を確認。原文は冒頭14段落のみ。第三者の邦訳・現代版注釈・表紙を転載しない。日本・米国以外の個別法は未確認。独自翻訳は独立校閲未実施。",
+    "basis": "1925年英語原著。著者1940年没、米国PDと日本の旧法＋戦時加算を確認。原文は冒頭22段落のみ。第三者の邦訳・現代版注釈・表紙を転載しない。日本・米国以外の個別法は未確認。独自翻訳は独立校閲未実施。",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
   },
   "bookSource": {
@@ -108,11 +108,11 @@
     ],
     "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/gatsby.json",
     "dossierBlob": "ad040faf07704bc0dc537655018b60709c8b6eed",
-    "scope": "Chapter I opening fourteen paragraphs; not complete book",
+    "scope": "Chapter I opening twenty-two paragraphs; not complete book",
     "sourceChapterCount": 9,
-    "sourceParagraphCount": 14,
-    "sourceSha256": "686b3d37cd2e509b251905f95c2d31308a92d92b2501f763049c20b91cc8c118",
-    "sourceLocator": "Project Gutenberg #64317, Chapter I, opening 14 prose paragraphs, lines 45–61 in 2026-12-17 web extraction; section break before paragraph 11."
+    "sourceParagraphCount": 22,
+    "sourceSha256": "f52d28a6f022ffc44a852d53306172fc242a30434e8eed08665c07f582c10227",
+    "sourceLocator": "Project Gutenberg #64317, Chapter I, opening 22 prose paragraphs, lines 45–71 in 2026-12-17 web extraction; section break before paragraph 11."
   },
   "bookGuide": {
     "workId": "fitzgerald-great-gatsby",
