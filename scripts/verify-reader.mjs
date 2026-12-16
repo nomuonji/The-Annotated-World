@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {spawn} from 'node:child_process';
-import {mkdir,writeFile} from 'node:fs/promises';
+import {mkdir,writeFile,readFile} from 'node:fs/promises';
 const readingSpace=[];
 const port=4173,base='http://127.0.0.1:'+port;
 
@@ -314,7 +314,9 @@ try{
   for(const [slug,sectionCount] of [['achebe-things-fall-apart',3],['fromm-art-of-loving',4],['weir-the-martian',8],['capek-rur',4]]){
    await page.goto(base+'/read/'+slug+'/');
    assert.equal(await page.locator('.study-original section.sec:visible').count(),sectionCount);
-   assert.equal(await page.locator('.utterance').count(),sectionCount,'One original editorial English summary per section');
+   const source=JSON.parse(await readFile('src/content/documents/'+slug+'/english-summary.json','utf8'));
+   const paragraphCount=source.sections.reduce((n,s)=>n+(s.paragraphs?.length??1),0);
+   assert.equal(await page.locator('.utterance').count(),paragraphCount,'All original editorial paragraphs must render');
    assert.equal(await page.locator('[data-utterance-play],#original-player').count(),0);
    const firstSummary=page.locator('#ch1-summary-1');
    assert.ok(await firstSummary.locator('.en').isVisible());
@@ -325,7 +327,7 @@ try{
    assert.equal(await page.locator('#book-guide ol li a').count(),sectionCount);
    await page.locator('#book-guide ol li a').last().click();
    assert.ok(page.url().endsWith('#ch'+sectionCount),'Summary outline link fails');
-   assert.ok(await page.locator('#ch'+sectionCount+' .en').isVisible(),'Summary is inaccessible');
+   assert.ok(await page.locator('#ch'+sectionCount+' .en').first().isVisible(),'Summary is inaccessible');
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Summary-only causes horizontal overflow');
    if(slug==='fromm-art-of-loving')assert.equal(await page.locator('#book-guide h3').filter({hasText:'主要概念と英語表現'}).count(),1);
    await page.screenshot({path:'world-audit/book-'+slug+'-'+viewport.width+'.png',fullPage:false});

@@ -1,0 +1,185 @@
+{
+  "policy": "AWB-Q1",
+  "fingerprint": "46f6c7e6e100ad3d19d211864522c252330ee59ac158c0e5b5101bfeb64d2b51",
+  "dossierBlob": "ad040faf07704bc0dc537655018b60709c8b6eed",
+  "reviewedAt": "2026-12-17",
+  "reviewer": "ChatGPT (editorial self-review)",
+  "method": "self-review",
+  "blockingIssues": [],
+  "limitations": [
+    "MY-64 dossierに登録された原著全9章の主要場面と参照位置、研究・歴史資料を再利用。今回の改稿で原著全編を再読したわけではない。村上春樹訳の本文および研究論文の未取得箇所は未確認。",
+    "象徴・階級・語り手の評価に関する論述は編集上の読解であり、作者の唯一の意図ではない。独立校閲・学習者テストは未実施。",
+    "原著引用は既存の9箇所のみ。独自英文と分離し、日米の権利根拠を保持。他地域の個別法は未確認。既存邦訳・表紙の転載なし。"
+  ],
+  "axes": {
+    "understanding": {
+      "score": 28,
+      "rationale": "全9章を通して語り手の評価、階級移動、噂と事実、緑の灯、自己形成と過去、事故の証言、責任と結末を具体的な場面から結びつけた。時代背景と副人物の全論点までは扱わないため2点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "inherited wealth carries social authority",
+          "observation": "新旧の富を所得だけでは説明しない",
+          "sourceIds": [
+            "ch1",
+            "ch7",
+            "cain"
+          ]
+        },
+        {
+          "chapterId": "ch2",
+          "excerpt": "her route depends on someone else's position",
+          "observation": "マートルとギャツビーの階級上昇の違い",
+          "sourceIds": [
+            "ch2",
+            "ch6"
+          ]
+        },
+        {
+          "chapterId": "ch5",
+          "excerpt": "Achieving the dream changes the dream itself",
+          "observation": "再会と緑の灯の意味の変化",
+          "sourceIds": [
+            "ch5",
+            "ch1",
+            "ch9"
+          ]
+        },
+        {
+          "chapterId": "ch7",
+          "excerpt": "Nick did not witness the accident",
+          "observation": "証言と目撃の区別",
+          "sourceIds": [
+            "ch7"
+          ]
+        },
+        {
+          "chapterId": "ch9",
+          "excerpt": "Jordan's criticism also complicates Nick's claim to honesty",
+          "observation": "語り手自身の責任を検討",
+          "sourceIds": [
+            "ch3",
+            "ch9"
+          ]
+        }
+      ]
+    },
+    "english": {
+      "score": 23,
+      "rationale": "992語の一貫した英文で、比較、間接疑問、関係詞、仮定法倒置、抽象語と具体描写を組み合わせた。高度な文学批評語彙が重なる部分は読者実測で調整できるため2点減。",
+      "evidence": [
+        {
+          "chapterId": "ch2",
+          "excerpt": "would rather pass through than inhabit",
+          "observation": "場所への態度を比較構文で具体化",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "Had the novel presented his life in chronological order",
+          "observation": "仮定法倒置を物語構成の考察に自然に使う",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch6",
+          "excerpt": "as though the intervening years could be erased",
+          "observation": "時間に対する非現実的な願望を表す",
+          "sourceIds": []
+        }
+      ]
+    },
+    "annotations": {
+      "score": 23,
+      "rationale": "語学37件、背景19件。語義にとどまらず、間接疑問、仮定法倒置、関係詞、構文、ニュアンスと原著中の場面同士のつながりを解説。読者による難易度・密度の検証は未実施で2点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "whose dock it marks",
+          "observation": "間接疑問の語順を説明",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "Had the novel presented",
+          "observation": "if省略と倒置の説明",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch7",
+          "excerpt": "makes the limits of Gatsby's dream explicit",
+          "observation": "make＋目的語＋補語の具体的構文",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch5",
+          "excerpt": "the green light loses",
+          "observation": "3章間の象徴の変化を注釈",
+          "sourceIds": []
+        }
+      ]
+    },
+    "translation": {
+      "score": 9,
+      "rationale": "全9段落を英文と対照し、推測・否定・比較・時制・語り手と人物の発言の区別を維持。デイジーの発言の日本語を自然に修正した。第三者校閲は未実施のため1点減。",
+      "evidence": [
+        {
+          "chapterId": "ch7",
+          "excerpt": "cannot truthfully declare that she never loved Tom",
+          "observation": "正直には言えないという意味を保持",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch8",
+          "excerpt": "conjectural rather than an eyewitness record",
+          "observation": "推測と目撃記録を区別",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch9",
+          "excerpt": "this does not establish that",
+          "observation": "証言から確定できないことを日本語でも明示",
+          "sourceIds": []
+        }
+      ]
+    },
+    "accuracyRights": {
+      "score": 9,
+      "rationale": "原著の章別証拠を利用し、事故・夫妻の会話・最期の内面を断定せず、ニックの情報経路を示した。新規原著転載なし。既存9引用は別枠で保持し、日米の権利根拠を記録。全文再照合および他地域の個別法未確認につき1点減。",
+      "evidence": [
+        {
+          "chapterId": "ch2",
+          "excerpt": "he had borrowed the clothes",
+          "observation": "マートル本人の説明として記述",
+          "sourceIds": [
+            "ch2"
+          ]
+        },
+        {
+          "chapterId": "ch5",
+          "excerpt": "Nick imagines",
+          "observation": "所有物の価値について語り手の推測と明示",
+          "sourceIds": [
+            "ch5"
+          ]
+        },
+        {
+          "chapterId": "ch9",
+          "excerpt": "this does not establish that he knew who had been driving",
+          "observation": "トムの証言から運転者を知っていたと断定しない",
+          "sourceIds": [
+            "ch7",
+            "ch9"
+          ]
+        },
+        {
+          "chapterId": "ch8",
+          "excerpt": "conjectural rather than an eyewitness record",
+          "observation": "最期の思考をニックの推測と区別",
+          "sourceIds": [
+            "ch8"
+          ]
+        }
+      ]
+    }
+  }
+}

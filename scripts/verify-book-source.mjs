@@ -25,7 +25,8 @@ test('existing structured loader supports book and legacy documents',async()=>{
  assert.ok(book);
  assert.deepEqual(book.chapters.map(c=>c.id),doc.chapterOrder);
  assert.equal(book.chapters.flatMap(c=>c.utterances).filter(u=>u.textKind==='source-excerpt').length,doc.bookSource.sourceParagraphCount);
- assert.equal(book.chapters.flatMap(c=>c.utterances).filter(u=>u.textKind==='editorial-summary').length,9);
+ const editorial=JSON.parse(await readFile(dir+'english-summary.json','utf8'));
+ assert.equal(book.chapters.flatMap(c=>c.utterances).filter(u=>u.textKind==='editorial-summary').length,editorial.sections.reduce((n,s)=>n+(s.paragraphs?.length??1),0));
  assert.equal(book.document.bookGuide.chapters.length,9);
  assert.ok(book.bodyHtml.includes('全章の要点'));
  assert.ok(book.bodyHtml.includes('Book Discovery'));
@@ -67,7 +68,15 @@ test('protected-work summary-only permits no source text, but rejects a single i
 test('English summary layer rejects missing chapters, non-English body, missing Japanese notes and falsely attributed prose',async()=>{
  const data=JSON.parse(await readFile(dir+'english-summary.json','utf8'));
  assert.equal(attachEnglishBookSummary('gatsby',doc,chapters,data).length,9);
- for(const change of [d=>d.sections.pop(),d=>d.sections.reverse(),d=>d.sections[0].english='日本語だけの要約',d=>d.sections[0].annotations=[],d=>d.sections[0].annotations=d.sections[0].annotations.filter(a=>a.kind!=='context'),d=>d.sections[0].sourceLocator='Original',d=>d.sections[0].annotations[0].phrase='not present in the text']){
+ for(const change of [d=>d.sections.pop(),d=>d.sections.reverse(),d=>{const p=d.sections[0].paragraphs?.[0]??d.sections[0];p.english='日本語だけの要約'},d=>{const p=d.sections[0].paragraphs?.[0]??d.sections[0];p.annotations=[]},d=>{const p=d.sections[0].paragraphs?.[0]??d.sections[0];p.annotations=p.annotations.filter(a=>a.kind!=='context')},d=>d.sections[0].sourceLocator='Original',d=>{const p=d.sections[0].paragraphs?.[0]??d.sections[0];p.annotations[0].phrase='not present in the text'}]){
   const bad=structuredClone(data);change(bad);assert.throws(()=>attachEnglishBookSummary('gatsby',doc,chapters,bad));
  }
+});
+
+test('multiple editorial paragraphs retain separate English, translation and source excerpt',async()=>{
+ const data=JSON.parse(await readFile(dir+'english-summary.json','utf8'));
+ const section=data.sections[0];const first=section.paragraphs?.[0]??{english:section.english,japanese:section.japanese,annotations:section.annotations};
+ data.sections[0]={chapterId:section.chapterId,paragraphs:[structuredClone(first),structuredClone(first)]};
+ const c=attachEnglishBookSummary('gatsby',doc,chapters,data)[0];
+ assert.equal(c.utterances[0].textKind,'editorial-summary');assert.equal(c.utterances[1].textKind,'editorial-summary');assert.notEqual(c.utterances[0].id,c.utterances[1].id);assert.equal(c.utterances[2].textKind,'source-excerpt');
 });

@@ -1,0 +1,194 @@
+{
+  "policy": "AWB-Q1",
+  "fingerprint": "896c4ed8019518d3872cb0007e4da3ff9683e08a67b30dbc7d977b101f0a477f",
+  "dossierBlob": "2296fcfae41ea32624743e3f602b51aa1f071037",
+  "reviewedAt": "2026-12-17",
+  "reviewer": "ChatGPT (editorial self-review)",
+  "method": "self-review",
+  "blockingIssues": [],
+  "limitations": [
+    "MY-64 dossierの第1章公開抜粋、著者インタビュー、版元読書案内、章解説、版比較研究を再利用。原著全章の直接照合と既存邦訳の校合は未実施。",
+    "英語商業版と自主出版版の末尾の違いは既存版比較研究に依拠。日本語新版の本文異同は未確認。",
+    "作中技術の現実の火星での実現可能性は未検証。原著・既存邦訳の転載なし。独立した校閲は未実施。"
+  ],
+  "axes": {
+    "understanding": {
+      "score": 27,
+      "rationale": "8区分の展開に沿い、日誌の語り、食料の消費と生産、衛星による推論、通信の成立、撤退時の情報格差、救助案のリスク配分、再度の通信断、協働と結末を説明。個々の技術的試行や副人物の詳細は省いたため3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "The logbook format",
+          "observation": "日誌と事後回想の違いを説明",
+          "sourceIds": [
+            "excerpt",
+            "log"
+          ]
+        },
+        {
+          "chapterId": "ch2",
+          "excerpt": "a source of replenishment",
+          "observation": "食料消費と生産の違いを説明",
+          "sourceIds": [
+            "math",
+            "overview"
+          ]
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "observation and inference",
+          "observation": "衛星画像の観察と生存推論を区別",
+          "sourceIds": [
+            "ch6",
+            "overview"
+          ]
+        },
+        {
+          "chapterId": "ch5",
+          "excerpt": "asymmetry of information",
+          "observation": "判断当時の知識と結果を区別",
+          "sourceIds": [
+            "ch12",
+            "reader"
+          ]
+        },
+        {
+          "chapterId": "ch6",
+          "excerpt": "The two proposals distribute risk differently",
+          "observation": "救助の共通目的とリスクの分配を説明",
+          "sourceIds": [
+            "ch16",
+            "reader"
+          ]
+        },
+        {
+          "chapterId": "ch8",
+          "excerpt": "In the commercial English edition",
+          "observation": "版ごとの結末の差を扱う",
+          "sourceIds": [
+            "edits",
+            "endcross"
+          ]
+        }
+      ]
+    },
+    "english": {
+      "score": 22,
+      "rationale": "836語の英文で、関係詞、受動態、比較、対照、分詞句と自然な語彙の組合せを使い、具体的な出来事から議論を展開した。抽象的な対照表現がやや反復し、文章のリズムに改善余地があるため3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch2",
+          "excerpt": "the day on which his food runs out",
+          "observation": "関係詞で時間上の制約を表現",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch5",
+          "excerpt": "solely in light of its outcome",
+          "observation": "判断と結果を区別する自然な表現",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch8",
+          "excerpt": "be brought into alignment",
+          "observation": "技術的場面の語法を具体化",
+          "sourceIds": []
+        }
+      ]
+    },
+    "annotations": {
+      "score": 22,
+      "rationale": "36語学注釈と10背景注釈。語義だけでなく前置詞と関係詞、受動態、目的を表す不定詞、抽象語の意味差と作品固有の情報を説明。学習者による難易度と注釈密度の検証は未実施で3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch2",
+          "excerpt": "the day on which",
+          "observation": "前置詞と関係代名詞を解説",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "observation and inference",
+          "observation": "観察と推論を区別",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch7",
+          "excerpt": "For the rescue to succeed",
+          "observation": "for＋名詞＋不定詞の機能",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch8",
+          "excerpt": "In the commercial English edition",
+          "observation": "英語版改稿と日本語分冊の区別",
+          "sourceIds": []
+        }
+      ]
+    },
+    "translation": {
+      "score": 9,
+      "rationale": "8段落の和訳を英文と対照し、否定、比較、因果、可能性、意思決定の主体を維持。専門語は意味を文脈に合わせた。独立校閲は未実施のため1点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "without guaranteeing",
+          "observation": "生存を保証しないという含意を保持",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch6",
+          "excerpt": "Both positions involve an effort to save Watney",
+          "observation": "両案の共通目的を保持",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch8",
+          "excerpt": "an exclusively individual accomplishment",
+          "observation": "個人だけの成果という限定を保持",
+          "sourceIds": []
+        }
+      ]
+    },
+    "accuracyRights": {
+      "score": 8,
+      "rationale": "MY-64 dossierの12主張と資料を使い、語りの分析と作中の事実、商業版の末尾と日本語分冊を区別した。原著転載なし。全原著・邦訳未取得および章解説への依存で2点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "he understands why they had to leave",
+          "observation": "冒頭の仲間への伝言に対応",
+          "sourceIds": [
+            "excerpt"
+          ]
+        },
+        {
+          "chapterId": "ch6",
+          "excerpt": "With assistance offered by China",
+          "observation": "中国の協力と補給先変更を区別",
+          "sourceIds": [
+            "ch16",
+            "overview"
+          ]
+        },
+        {
+          "chapterId": "ch7",
+          "excerpt": "a developing dust storm",
+          "observation": "終盤の嵐と通信断を資料に接続",
+          "sourceIds": [
+            "overview",
+            "endcross"
+          ]
+        },
+        {
+          "chapterId": "ch8",
+          "excerpt": "the ending gives particular weight",
+          "observation": "商業版の末尾について版比較研究を参照",
+          "sourceIds": [
+            "edits"
+          ]
+        }
+      ]
+    }
+  }
+}

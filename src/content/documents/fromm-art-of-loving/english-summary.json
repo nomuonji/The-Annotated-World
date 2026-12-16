@@ -3,109 +3,305 @@
   "sections": [
     {
       "chapterId": "ch1",
-      "english": "Fromm begins by questioning the assumption that love is mainly a matter of finding the right person. People often devote their energy to becoming attractive rather than developing the capacity to love. He treats love as an art that requires knowledge and practice, shifting attention from being chosen by someone to the way we relate to others.",
-      "japanese": "フロムは、愛とは主として適切な相手を見つける問題だという前提を疑うことから始める。人は愛する能力を育てるより、自分を魅力的にすることに力を注ぎがちだ。彼は愛を知識と実践が必要な技術と捉え、他者に選ばれることから他者との関わり方へと関心を移す。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "the assumption that",
-          "explanation": "～という前提。that節は assumption の内容を説明する。",
-          "kind": "language"
+          "english": "Why do people spend so much effort making themselves attractive, yet so little effort learning how to love? Fromm argues that this imbalance reflects a mistaken understanding of the problem. We tend to assume that love will follow naturally once we find a suitable partner. Accordingly, we cultivate qualities that might make us desirable, such as appearance, professional success or social confidence. But the ability to attract someone is not necessarily the ability to sustain a relationship with that person. The opening chapter asks us to distinguish between finding an object of love and developing a capacity to love.",
+          "japanese": "なぜ人は自分を魅力的に見せるためにこれほど努力するのに、愛する方法を学ぶことにはほとんど力を注がないのか。フロムは、この不均衡が問題の捉え違いを反映していると論じる。私たちは適切な相手を見つけさえすれば、愛は自然に生まれると考えがちだ。そのため、外見、職業上の成功、人付き合いでの自信など、自分を魅力的に見せる資質を磨く。しかし人を惹きつける能力と、その人との関係を維持する能力は必ずしも同じではない。第1章は、愛の対象を見つけることと愛する能力を育てることを区別するよう促す。",
+          "annotations": [
+            {
+              "phrase": "this imbalance reflects",
+              "kind": "language",
+              "explanation": "この不均衡は～を反映する。reflect は鏡に映す意味から、ある状態を示しているという意味にもなる。"
+            },
+            {
+              "phrase": "once we find",
+              "kind": "language",
+              "explanation": "いったん～を見つければ。once は時を示す接続詞で、条件が満たされた後の結果を表す。"
+            },
+            {
+              "phrase": "cultivate qualities",
+              "kind": "language",
+              "explanation": "資質を磨く。cultivate は耕作するという意味から、能力・習慣を意識的に育てる意味に広がる。"
+            },
+            {
+              "phrase": "sustain a relationship",
+              "kind": "language",
+              "explanation": "関係を維持する。sustain には単に始めるのではなく、継続させるという含意がある。"
+            },
+            {
+              "phrase": "an object of love",
+              "kind": "context",
+              "explanation": "愛の対象。フロムの問いは相手を物として扱えという意味ではなく、適切な相手を探すことと愛する力そのものを区別することにある。"
+            }
+          ]
         },
         {
-          "phrase": "devote their energy to",
-          "explanation": "～に力を注ぐ。to の後は名詞または動名詞。",
-          "kind": "language"
-        },
-        {
-          "phrase": "the capacity to love",
-          "explanation": "愛する能力。capacity は可能性や能力を指す。",
-          "kind": "language"
-        },
-        {
-          "phrase": "an art that requires knowledge and practice",
-          "kind": "context",
-          "explanation": "art は絵画などの芸術だけでなく習得する技術。愛を偶然の出会いではなく能力として捉えるという本書の出発点。"
+          "english": "Calling love an art does not imply that feelings can be switched on at will. It means that an enduring relationship requires abilities that can be cultivated through knowledge and repeated practice. Think of a person who owns an excellent instrument but has never learned to play it: possession alone produces no music. This analogy is an illustration of Fromm's distinction, not a quotation from the book. The point is that love involves a way of acting toward another person, not merely a favorable emotional state. That change of emphasis prepares the ground for the theory developed in the second chapter.",
+          "japanese": "愛を技術と呼ぶことは、感情を思い通りに生み出せるという意味ではない。長く続く関係には、知識と繰り返しの実践によって育てられる能力が必要だということだ。優れた楽器を持っていても演奏を習ったことのない人を考えてみよう。所有するだけでは音楽は生まれない。このたとえはフロムの区別を説明する編集上の例であり、本書からの引用ではない。要点は、愛が好ましい感情の状態だけでなく、他者に対する行動のあり方を含むことだ。この重点の移動が、第2章で展開される理論の土台になる。",
+          "annotations": [
+            {
+              "phrase": "does not imply that",
+              "kind": "language",
+              "explanation": "～を意味するわけではない。imply は明言せずに含意することも表す。"
+            },
+            {
+              "phrase": "at will",
+              "kind": "language",
+              "explanation": "意のままに、好きなときに。at one's discretion より自由に操作できる含みが強い。"
+            },
+            {
+              "phrase": "an enduring relationship",
+              "kind": "language",
+              "explanation": "長く続く関係。enduring は一時的なものではなく持続するという意味。"
+            },
+            {
+              "phrase": "prepares the ground for",
+              "kind": "language",
+              "explanation": "～の土台を作る。後に続く議論の前提を整える比喩的表現。"
+            },
+            {
+              "phrase": "Calling love an art",
+              "kind": "context",
+              "explanation": "art はここでは美術ではなく、理論と実践を通して身につける技術。原題 The Art of Loving の中心にある考え方。"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch2",
-      "english": "Human beings seek to overcome isolation, but submission and domination sacrifice the independence of one or both partners. Mature love, in Fromm's account, combines closeness with respect for individuality. Care, responsibility, respect and knowledge help explain what such a relationship involves. His theory extends beyond romantic love to friendship, family relationships and love of oneself.",
-      "japanese": "人間は孤立を乗り越えようとするが、服従と支配は一方または双方の独立性を犠牲にする。フロムの考える成熟した愛は、親密さと個人性の尊重を両立させる。配慮、責任、尊重、理解は、そのような関係の内容を説明する手掛かりとなる。理論は恋愛を越えて友愛、家族関係、自己への愛にも及ぶ。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "submission and domination",
-          "explanation": "服従と支配。どちらも相手の自立性を損ないうる関係。",
-          "kind": "language"
+          "english": "The second chapter places love within a broader account of the human condition. We need a sense of belonging, yet we also need to remain individuals capable of making our own decisions. Dependence may relieve the anxiety of separation, but it does so at a cost if one person gives up independent judgment or the other assumes control. Fromm treats submission and domination as contrasting ways of escaping isolation that share an underlying failure: the relationship no longer respects the separateness of its participants. Mature love aims at connection without dissolving individuality.",
+          "japanese": "第2章は愛を、人間のあり方についてのより広い説明の中に位置づける。私たちは他者とのつながりを必要とする一方、自分で判断できる個人であり続ける必要もある。依存は分離の不安を和らげるかもしれない。しかし一方が独立した判断を手放したり、他方が支配権を握ったりするなら、代償を伴う。フロムは服従と支配を、孤立から逃れる対照的な方法でありながら、根本的には同じ問題を抱えるものとして捉える。関係が当事者それぞれの独立性を尊重しなくなるのだ。成熟した愛は個人性を消さずにつながることを目指す。",
+          "annotations": [
+            {
+              "phrase": "the human condition",
+              "kind": "language",
+              "explanation": "人間という存在の基本的なあり方・条件。哲学や文学で頻出する表現。"
+            },
+            {
+              "phrase": "relieve the anxiety of separation",
+              "kind": "language",
+              "explanation": "分離に伴う不安を和らげる。relieve は痛みや苦しみを軽減する動詞。"
+            },
+            {
+              "phrase": "at a cost",
+              "kind": "language",
+              "explanation": "代償を伴って。金銭だけでなく自由や時間などの犠牲も指す。"
+            },
+            {
+              "phrase": "an underlying failure",
+              "kind": "language",
+              "explanation": "根底にある問題。underlying は表面に現れない原因や構造を表す。"
+            },
+            {
+              "phrase": "connection without dissolving individuality",
+              "kind": "context",
+              "explanation": "自由と所属の両立はフロムの思想の中心的問題。愛の関係でも孤独から逃れるために自分や相手の独立性を失わないことを重視する。"
+            }
+          ]
         },
         {
-          "phrase": "in Fromm's account",
-          "explanation": "フロムの説明では。account はここでは記述・説明。",
-          "kind": "language"
+          "english": "Fromm identifies four interdependent aspects of mature love: care, responsibility, respect and knowledge. Suppose a close friend is considering leaving a secure job. Concern for the friend's welfare illustrates care, and a willingness to respond when help is needed illustrates responsibility. Yet neither justifies deciding the friend's future on their behalf. Respect requires allowing them to choose, while knowledge requires listening carefully enough to understand why they want to leave. The example shows how an apparently generous action can become controlling when respect or understanding is absent. These dimensions are not a numerical test for measuring how much someone loves.",
+          "japanese": "フロムは成熟した愛の相互に関係する四つの側面として、配慮、責任、尊重、理解を挙げる。親しい友人が安定した仕事を辞めようとしているとしよう。その生活を心配することは配慮の例であり、助けが必要なときに応じようとすることは責任の例だ。しかし、どちらも友人に代わってその将来を決める正当な理由にはならない。尊重には本人の選択を認めることが、理解には辞めたい理由が分かるまで丁寧に話を聞くことが必要だ。この例は、一見思いやりのある行動でも尊重や理解がなければ支配的になりうることを示す。四つの側面は愛の程度を数値で測る検査ではない。",
+          "annotations": [
+            {
+              "phrase": "four interdependent aspects",
+              "kind": "language",
+              "explanation": "相互に依存する四つの側面。inter- は相互、dependent は依存する。"
+            },
+            {
+              "phrase": "on their behalf",
+              "kind": "language",
+              "explanation": "本人に代わって。単数の friend を性別に依存しない they/their で受けている。"
+            },
+            {
+              "phrase": "apparently generous action",
+              "kind": "language",
+              "explanation": "一見すると寛大な行動。apparently は見た目と実際が異なる可能性を残す。"
+            },
+            {
+              "phrase": "when respect or understanding is absent",
+              "kind": "language",
+              "explanation": "尊重や理解が欠けているとき。absent は人の欠席だけでなく要素が存在しないことも指す。"
+            },
+            {
+              "phrase": "Suppose a close friend",
+              "kind": "context",
+              "explanation": "転職の例は編集上の説明。四要素が互いを補うという理論を、現代の日常場面に応用したもの。"
+            }
+          ]
         },
         {
-          "phrase": "respect for individuality",
-          "explanation": "個人性の尊重。individuality＝その人固有のあり方。",
-          "kind": "language"
-        },
-        {
-          "phrase": "Care, responsibility, respect and knowledge",
-          "kind": "context",
-          "explanation": "本書の愛の理論の中心となる四要素。責任は相手の人生を支配することではなく、必要に応じることと捉える。"
+          "english": "The theory is not confined to romantic relationships. Fromm discusses brotherly love, parental love, erotic love, self-love and love of God. In the discussion of parental love, an important tension lies between protecting a child and enabling the child to become independent. His distinctions between maternal and paternal roles reflect the assumptions of his time and need not be accepted as fixed rules for contemporary families. Likewise, love of oneself is not equivalent to selfishness: valuing one's own existence is compatible with recognizing other people as valuable. The different forms of love invite us to examine a general orientation toward life rather than a single attachment.",
+          "japanese": "この理論は恋愛に限られない。フロムは兄弟愛、親子の愛、性愛、自己愛、神への愛を論じる。親子の愛では、子どもを守ることと子どもが自立できるようにすることの間に重要な緊張関係がある。母性的役割と父性的役割の区別は当時の前提を反映しており、現代の家族の固定的な規則として受け入れる必要はない。同様に自己愛は利己主義と同じではない。自分の存在を大切にすることと、他者も価値ある存在として認めることは両立する。愛の諸形態は、一つの愛着だけでなく、人生に対する全般的な姿勢を検討するよう促す。",
+          "annotations": [
+            {
+              "phrase": "is not confined to",
+              "kind": "language",
+              "explanation": "～に限られない。confine は範囲を制限するという意味。"
+            },
+            {
+              "phrase": "enabling the child to become independent",
+              "kind": "language",
+              "explanation": "子どもが自立できるようにすること。enable A to do はAが～することを可能にする。"
+            },
+            {
+              "phrase": "is not equivalent to",
+              "kind": "language",
+              "explanation": "～と同等ではない。equivalent は意味・価値・機能などが等しいこと。"
+            },
+            {
+              "phrase": "a general orientation toward life",
+              "kind": "language",
+              "explanation": "人生に向き合う全般的な姿勢。orientation はここでは方向性や基本的な態度。"
+            },
+            {
+              "phrase": "maternal and paternal roles",
+              "kind": "context",
+              "explanation": "フロムの母性・父性に関する類型は歴史的な理論。子の自立を支えるという論点と、性別に固定した役割を現代にも適用することは区別する。"
+            },
+            {
+              "phrase": "brotherly love",
+              "kind": "context",
+              "explanation": "兄弟愛という訳語でも、実の兄弟間の情愛だけを指すわけではない。他者一般を人間として大切にする愛という意味で読む。"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch3",
-      "english": "Fromm connects the difficulties of love with the structure of modern society. When success and personal worth are measured through competition and exchange, relationships can become transactions between people who assess each other's market value. His criticism is not simply about individual selfishness; it concerns the social conditions that shape our expectations of intimacy.",
-      "japanese": "フロムは愛の難しさを近代社会の構造と結びつける。成功や人の価値が競争と交換によって測られると、人間関係は互いの市場価値を評価する者同士の取引になりうる。批判は単なる個人の利己心に向けられるのではなく、親密さへの期待を形作る社会的条件に向けられる。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "are measured through",
-          "explanation": "～を通じて測定される。受動態。",
-          "kind": "language"
+          "english": "The third chapter asks why mature love may be difficult to develop under particular social conditions. Fromm's criticism of modern Western society concerns the extension of market values into human relationships. A person may learn to evaluate others as bundles of desirable characteristics and to present themselves as an attractive offering in return. In such a setting, the pursuit of a partner can resemble a negotiation over relative value. This does not mean that considering practical compatibility is inherently wrong. The deeper issue is what happens when the terms of exchange become the sole basis on which another person is valued.",
+          "japanese": "第3章は、特定の社会的条件のもとで成熟した愛を育てることがなぜ難しいのかを問う。フロムの近代西洋社会批判は、市場の価値基準が人間関係にまで広がることに向けられる。人は他者を望ましい特徴の集まりとして評価し、自分も魅力的な取引対象として提示するようになるかもしれない。そのような状況では、相手を求める行為は相対的な価値をめぐる交渉に似てくる。現実的な相性を考えること自体が本質的に悪いという意味ではない。より深い問題は、取引条件が他者を評価する唯一の基準になったときに何が起こるかだ。",
+          "annotations": [
+            {
+              "phrase": "under particular social conditions",
+              "kind": "language",
+              "explanation": "特定の社会的条件のもとで。under は制度や条件の影響下にあることも示す。"
+            },
+            {
+              "phrase": "bundles of desirable characteristics",
+              "kind": "language",
+              "explanation": "望ましい特徴の束。bundle はひとまとめにされたもの。人を複数の評価項目として扱う比喩。"
+            },
+            {
+              "phrase": "inherently wrong",
+              "kind": "language",
+              "explanation": "それ自体が本質的に間違っている。inherently は性質として備わっていることを表す。"
+            },
+            {
+              "phrase": "the sole basis on which",
+              "kind": "language",
+              "explanation": "～する唯一の根拠。前置詞 on＋関係代名詞 which で basis を修飾する。"
+            },
+            {
+              "phrase": "market values into human relationships",
+              "kind": "context",
+              "explanation": "ここでの市場社会批判は、個人の利己心を責めるだけの議論ではない。社会が報酬や成功を定義する仕方と、人が関係に求めるもののつながりを問う。"
+            }
+          ]
         },
         {
-          "phrase": "assess each other's market value",
-          "explanation": "互いの市場価値を評価する。assess＝査定・評価する。",
-          "kind": "language"
-        },
-        {
-          "phrase": "social conditions that shape",
-          "explanation": "～を形作る社会的条件。shape は動詞として形成する。",
-          "kind": "language"
-        },
-        {
-          "phrase": "competition and exchange",
-          "kind": "context",
-          "explanation": "フロムは社会心理学・精神分析の視点から市場社会を批判する。これは彼の理論的診断であり、すべての恋愛を説明する実証法則ではない。"
+          "english": "A contemporary example helps clarify the distinction. Someone may reasonably consider a potential partner's working hours or financial circumstances when deciding whether a shared life is feasible. But if that person loses a prestigious job, does the relationship immediately lose its value? This question separates practical judgment from an attitude that reduces the person to a set of marketable attributes. It also shows why Fromm's argument is social as well as psychological: insecurity and competition may shape how people approach intimacy. His analysis is a theoretical criticism of society, not an empirical finding that explains every modern relationship.",
+          "japanese": "現代の例を考えると、この区別が明確になる。生活を共にできるか判断する際に、相手候補の労働時間や経済状況を考慮することには合理性がある。しかし、その人が社会的評価の高い仕事を失ったとき、関係の価値もただちに失われるのだろうか。この問いは現実的な判断と、人を市場で評価される属性の集まりに還元する態度を分ける。またフロムの議論が心理的であると同時に社会的でもある理由を示す。不安定さや競争は、人が親密さに向き合う方法を形作るかもしれない。彼の分析は社会に対する理論的な批判であり、現代のすべての人間関係を説明する実証的な発見ではない。",
+          "annotations": [
+            {
+              "phrase": "whether a shared life is feasible",
+              "kind": "language",
+              "explanation": "生活を共にすることが可能かどうか。feasible は条件を踏まえて実行可能であることを表す。"
+            },
+            {
+              "phrase": "a prestigious job",
+              "kind": "language",
+              "explanation": "社会的評価の高い仕事。prestigious は名声や権威を伴うという意味。"
+            },
+            {
+              "phrase": "reduces the person to",
+              "kind": "language",
+              "explanation": "人を～に還元する。reduce A to B は複雑なAを限られたBだけで説明するという意味にもなる。"
+            },
+            {
+              "phrase": "an empirical finding",
+              "kind": "language",
+              "explanation": "実証的な研究結果。empirical は観察やデータに基づくという意味で、理論的な主張と区別する。"
+            },
+            {
+              "phrase": "A contemporary example",
+              "kind": "context",
+              "explanation": "労働時間や失職の例は編集部による応用。フロムがこの具体例を本書で使ったと主張するものではない。"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch4",
-      "english": "Learning to love requires habits that extend beyond moments of affection. Fromm emphasizes discipline, concentration and patience as conditions for developing an art. Listening attentively rather than preparing an immediate response is one everyday example. Yet cultivating these abilities cannot guarantee that another person will love us in return; the other person's freedom must remain intact.",
-      "japanese": "愛することを学ぶには、愛情を感じる瞬間を越えて続く習慣が必要だ。フロムは技術を育てる条件として規律、集中、忍耐を重視する。すぐに返答を用意するより注意深く聞くことは、その日常的な一例である。ただし能力を育てても相手から愛される保証はない。相手の自由は損なわれてはならない。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "extend beyond",
-          "explanation": "～を越えて及ぶ。",
-          "kind": "language"
+          "english": "The last chapter turns from theory to practice. Fromm associates the cultivation of love with discipline, concentration and patience, qualities that cannot be acquired solely during moments of intense feeling. Consider a conversation in which one person is explaining a difficult decision. If the listener is already preparing a rebuttal, they may hear the words without understanding the speaker's reasons. Concentrating on the other person's account, then checking whether it has been understood correctly, is one practical illustration of the capacity Fromm describes. Such a habit is demanding precisely because attention cannot always be sustained by enthusiasm alone.",
+          "japanese": "最終章は理論から実践へと移る。フロムは愛を育てることを規律、集中、忍耐と結びつける。これらの資質は強い感情を抱く瞬間だけで身につくものではない。ある人が難しい決断について説明している会話を考えよう。聞き手がすでに反論を考えているなら、言葉を聞いていても話し手の理由を理解していないかもしれない。相手の説明に集中し、正しく理解できたか確認することは、フロムが述べる能力の実践的な一例である。注意力は熱意だけで常に維持できるわけではないからこそ、そのような習慣には努力が必要になる。",
+          "annotations": [
+            {
+              "phrase": "cannot be acquired solely",
+              "kind": "language",
+              "explanation": "～だけで身につけることはできない。solely は唯一の手段や要因に限定する副詞。"
+            },
+            {
+              "phrase": "preparing a rebuttal",
+              "kind": "language",
+              "explanation": "反論を用意している。rebuttal は主張や根拠に対する反論。"
+            },
+            {
+              "phrase": "whether it has been understood correctly",
+              "kind": "language",
+              "explanation": "それが正しく理解されたかどうか。現在完了受動態で、それまでの理解の結果を問う。"
+            },
+            {
+              "phrase": "precisely because",
+              "kind": "language",
+              "explanation": "まさに～だからこそ。原因を強調する表現。"
+            },
+            {
+              "phrase": "discipline, concentration and patience",
+              "kind": "context",
+              "explanation": "規律・集中・忍耐は技術の習練に関わる重要語。会話の例は実践の可能性を示す編集上の具体例であり、原著の逐語引用ではない。"
+            }
+          ]
         },
         {
-          "phrase": "discipline, concentration and patience",
-          "explanation": "規律・集中・忍耐。本書の習練を理解する中心語彙。",
-          "kind": "language"
-        },
-        {
-          "phrase": "remain intact",
-          "explanation": "損なわれずに残る。intact＝無傷の、完全な。",
-          "kind": "language"
-        },
-        {
-          "phrase": "Listening attentively",
-          "kind": "context",
-          "explanation": "注意深く聞くという行動は編集部による日常的な応用例。著者の原文を引用したものではない。"
+          "english": "There is also a limit to what this approach can promise. Developing one's ability to care for another person cannot compel that person to reciprocate, remove financial hardship, or make an abusive relationship safe. Nor does the book supply a precise procedure by which the quality of love can be measured. Its enduring usefulness lies instead in the questions it makes possible: am I trying to be chosen, or learning to relate to someone? Do my actions support the other person's independence, or merely reduce my own insecurity? Read in this way, Fromm offers a framework for examining love without treating another human being as the predictable result of a technique.",
+          "japanese": "この考え方が約束できることにも限界がある。他者を大切にする力を育てても、相手に愛情を返すよう強制したり、経済的困窮を取り除いたり、虐待的な関係を安全にしたりはできない。また本書は愛の質を測定できる厳密な手続きも示していない。むしろその持続的な有用性は、次のような問いを可能にすることにある。私は選ばれようとしているのか、それとも他者と関わることを学んでいるのか。自分の行動は相手の自立を支えているのか、それとも自分の不安を軽減しているだけなのか。このように読むと、フロムは他者を技術の予測可能な結果として扱うことなく、愛を検討する枠組みを提供する。",
+          "annotations": [
+            {
+              "phrase": "compel that person to reciprocate",
+              "kind": "language",
+              "explanation": "相手に愛情を返すよう強制する。compel A to do はAに～せざるを得なくさせる。reciprocate は好意や行為に応える。"
+            },
+            {
+              "phrase": "Nor does the book supply",
+              "kind": "language",
+              "explanation": "また本書は～を提供していない。否定の nor を文頭に置くため助動詞 does と主語が倒置される。"
+            },
+            {
+              "phrase": "lies instead in",
+              "kind": "language",
+              "explanation": "むしろ～にある。価値や問題の所在を説明する表現。"
+            },
+            {
+              "phrase": "Read in this way",
+              "kind": "language",
+              "explanation": "このように読めば。過去分詞句で、読み方という条件を示す。"
+            },
+            {
+              "phrase": "a precise procedure",
+              "kind": "context",
+              "explanation": "既存研究で紹介される批判の一つは、現代社会で愛の能力を育てる具体的方法が十分には示されない点。理論の価値と、実践効果が実証されたかどうかは区別する。"
+            }
+          ]
         }
       ]
     }

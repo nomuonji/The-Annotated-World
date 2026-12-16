@@ -1,0 +1,174 @@
+{
+  "policy": "AWB-Q1",
+  "fingerprint": "23b5cf97981da61035c1eff28844c3e4bc2bcc8ddbc18650a9561c9a0e036955",
+  "dossierBlob": "4de71658cf4d18eca3e5784a7192d1853f822055",
+  "reviewedAt": "2026-12-17",
+  "reviewer": "ChatGPT (editorial self-review)",
+  "method": "self-review",
+  "blockingIssues": [],
+  "limitations": [
+    "MY-64調査の第1章公開抜粋、版元紹介、書誌、公開研究論文に基づく。第2〜4章の原著全文・邦訳全文は未取得で、原著全体の精読・独立校閲を意味しない。",
+    "母性・父性の歴史的役割や社会診断は理論上の議論。現代の実証的な一般化ではない。",
+    "日常の事例は編集部による独自の説明であり、原著の引用ではない。原著の英文・既存翻訳の転載なし。"
+  ],
+  "axes": {
+    "understanding": {
+      "score": 26,
+      "rationale": "全4章の問い・理論・社会批判・習練をつなぎ、孤立と個人性、四要素、愛の諸形態、社会の条件、実践の限界まで説明した。神への愛の個別理論やフロムの詳細な精神分析の説明は省いたため4点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "developing a capacity to love",
+          "observation": "相手を得る能力と愛する能力の区別を導入",
+          "sourceIds": [
+            "excerpt",
+            "jp"
+          ]
+        },
+        {
+          "chapterId": "ch2",
+          "excerpt": "four interdependent aspects of mature love",
+          "observation": "四要素を同一の具体例に適用し相互依存を説明",
+          "sourceIds": [
+            "study"
+          ]
+        },
+        {
+          "chapterId": "ch2",
+          "excerpt": "His distinctions between maternal and paternal roles",
+          "observation": "歴史的性別役割と現代の家族を区別",
+          "sourceIds": [
+            "study"
+          ]
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "the sole basis on which another person is valued",
+          "observation": "市場的な評価への還元を問題化し相性判断を全面否定しない",
+          "sourceIds": [
+            "jp",
+            "study"
+          ]
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "a precise procedure by which the quality of love can be measured",
+          "observation": "実践の限界と理論の評価を区別",
+          "sourceIds": [
+            "study"
+          ]
+        }
+      ]
+    },
+    "english": {
+      "score": 22,
+      "rationale": "906語の連続した論旨。問い、比較、条件、譲歩、分詞、倒置を自然に使い分ける。抽象語が集中する箇所もあり、文学的な文体の多様性や接続の簡潔さには改善余地があるため3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "does not imply that feelings can be switched on at will",
+          "observation": "誤解を否定してartの含意を明らかにする",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch2",
+          "excerpt": "at a cost if one person gives up independent judgment",
+          "observation": "条件節によって依存の代償を具体化",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "Nor does the book supply",
+          "observation": "倒置を使い前文の限界を自然に補足",
+          "sourceIds": []
+        }
+      ]
+    },
+    "annotations": {
+      "score": 22,
+      "rationale": "36件の語学注釈と10件の文脈注釈。語義に加え構文・前置詞・単数they・語法・ニュアンスを扱い、全注釈の英文アンカーを確認した。語彙のレベル調整や読者実測は未実施で3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch2",
+          "excerpt": "on their behalf",
+          "observation": "単数theyとbehalfの語法を同時に説明",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "the sole basis on which",
+          "observation": "前置詞＋関係代名詞の構造を明示",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "Nor does the book supply",
+          "observation": "否定語文頭の倒置を説明",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch2",
+          "excerpt": "brotherly love",
+          "observation": "実の兄弟だけという誤読を防ぐ背景注釈",
+          "sourceIds": []
+        }
+      ]
+    },
+    "translation": {
+      "score": 9,
+      "rationale": "9段落の英文と日本語を逐段落で対照し、因果・否定・条件・話者の主張と編集例の区別を保持した。独立した翻訳者のレビューは行っていないため1点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "not necessarily the ability to sustain a relationship",
+          "observation": "必ずしも同じではない、と部分否定を保持",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "inherently wrong",
+          "observation": "それ自体が本質的に悪いと訳し、条件考慮を否定しない",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "cannot compel that person to reciprocate",
+          "observation": "相手に愛情を返すよう強制することはできない、と能力と結果を区別",
+          "sourceIds": []
+        }
+      ]
+    },
+    "accuracyRights": {
+      "score": 8,
+      "rationale": "出典dossierの主張と節を照合し、編集例・解釈・理論の限界を明示。原著と既存翻訳は転載しない。第2〜4章の原著全文未照合および研究が二次資料である限界から2点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "not a quotation from the book",
+          "observation": "楽器の例を独自の説明として表示",
+          "sourceIds": [
+            "excerpt",
+            "jp"
+          ]
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "not an empirical finding",
+          "observation": "社会批判を普遍的実証結果と誤認させない",
+          "sourceIds": [
+            "study",
+            "jp"
+          ]
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "a precise procedure",
+          "observation": "具体的実践方法への批判を既存研究に接続",
+          "sourceIds": [
+            "study"
+          ]
+        }
+      ]
+    }
+  }
+}

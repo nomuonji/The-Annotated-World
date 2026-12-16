@@ -3,109 +3,330 @@
   "sections": [
     {
       "chapterId": "ch1",
-      "english": "Helena visits a factory that produces artificial workers known as robots. Domin, its general manager, claims that mass production will free humanity from exhausting labor. Helena questions the treatment of these humanlike beings as merchandise. The play establishes a conflict between technological efficiency and the moral status of the beings that make it possible.",
-      "japanese": "ヘレナはロボットと呼ばれる人工労働者を製造する工場を訪れる。総支配人ドミンは大量生産により人類が過酷な労働から解放されると主張する。ヘレナは人間に似た存在が商品として扱われることを疑問視する。戯曲は技術的効率性と、それを可能にする存在の道徳的地位の対立を設定する。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "mass production",
-          "explanation": "大量生産。",
-          "kind": "language"
+          "english": "The robots in Karel Čapek's play are not the metal machines that the word usually brings to mind today. They are artificially produced living beings designed to perform human labor at a lower cost. The distinction between the elder and younger Rossum is crucial: a scientific discovery becomes the basis of an industrial enterprise. The younger Rossum approaches the human body as something to be redesigned for a particular purpose. Faculties that contribute nothing to production can be omitted. The factory therefore embodies a judgment about what is worth preserving in a living being, rather than a merely technical achievement.",
+          "japanese": "カレル・チャペックの戯曲に登場するロボットは、今日その言葉から通常連想される金属製の機械ではない。人間の労働をより低い費用で担うよう設計された人工生命体である。年長のロッサムと若いロッサムの違いは重要だ。科学的発見が工業的な事業の土台となる。若いロッサムは人体を特定の目的に合わせて再設計できるものとして捉える。生産に寄与しない能力は省ける。したがって工場が体現するのは単なる技術的成果ではなく、生命体の何を残す価値があると判断するかという価値観である。",
+          "annotations": [
+            {
+              "phrase": "brings to mind",
+              "explanation": "思い浮かばせる。bring A to mind はAを思い起こさせる慣用表現。",
+              "kind": "language"
+            },
+            {
+              "phrase": "industrial enterprise",
+              "explanation": "工業的事業。enterprise は企業そのものだけでなく事業や企てを指す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Faculties that contribute nothing to production",
+              "explanation": "生産に寄与しない能力。faculty は知覚や思考などに備わる能力を指す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "what is worth preserving",
+              "explanation": "残す価値があるもの。be worth の後には動名詞を置く。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the elder and younger Rossum",
+              "explanation": "原語版序幕では科学的発見と、生産費を抑えるための設計が区別される。二人の目的の違いが技術と制度の関係を考える入口になる。",
+              "kind": "context"
+            }
+          ]
         },
         {
-          "phrase": "free humanity from",
-          "explanation": "人類を～から解放する。free A from B。",
-          "kind": "language"
-        },
-        {
-          "phrase": "moral status",
-          "explanation": "道徳的地位。ある存在をどのように扱う義務があるかという問題。",
-          "kind": "language"
-        },
-        {
-          "phrase": "artificial workers known as robots",
-          "kind": "context",
-          "explanation": "本作のロボットは一般的な金属製機械ではなく、人工的に生産された生物に近い存在。現代のAIと完全に同一ではない。"
+          "english": "Helena arrives at the factory and challenges the assumption that its products may be treated purely as merchandise. Her encounter with Sulla exposes the difficulty of deciding who deserves moral consideration on the basis of appearance alone. Dr. Gall, meanwhile, discusses pain as a warning against bodily damage. An engineer can explain why a capacity is useful without settling whether a being endowed with that capacity has interests of its own. The opening debate establishes a distinction that the ending will revisit: the properties for which a being is manufactured are not necessarily the properties by which its life should be valued.",
+          "japanese": "ヘレナは工場を訪れ、製品を純然たる商品として扱ってよいという前提を問い直す。スラとの出会いは、外見だけから誰が道徳的配慮に値するかを判断する難しさを明らかにする。一方、ガル博士は身体の損傷を警告する機能として痛みを論じる。技術者はある能力がなぜ有用かを説明できても、その能力を与えられた存在に固有の利害があるかという問題に答えたことにはならない。冒頭の議論は結末で再び問われる区別を設定する。ある存在が製造される目的となる性質と、その生命を評価する基準となる性質は必ずしも同じではない。",
+          "annotations": [
+            {
+              "phrase": "purely as merchandise",
+              "explanation": "純然たる商品として。merchandise は販売用の商品を表す不可算名詞。",
+              "kind": "language"
+            },
+            {
+              "phrase": "deserves moral consideration",
+              "explanation": "道徳的配慮に値する。deserve は相応の扱いを受ける資格があること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "endowed with that capacity",
+              "explanation": "その能力を備えた。endow A with B はAにBを授ける。",
+              "kind": "language"
+            },
+            {
+              "phrase": "by which its life should be valued",
+              "explanation": "それによって生命が評価されるべき。前置詞 by と関係代名詞 which の組合せ。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Dr. Gall",
+              "explanation": "ガル博士は痛覚を身体の損傷を防ぐ機能として説明する。工学的な有用性と道徳的な配慮は別の論点。",
+              "kind": "context"
+            },
+            {
+              "phrase": "Sulla",
+              "explanation": "序幕のスラは外見による判断の問題を示す。終幕のロボットのヘレナとの対照が重要になる。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch2",
-      "english": "Ten years later, artificial labor has spread throughout the world, while human births have ceased. Radius refuses to accept his subordinate position. Helena destroys the record of the robots' manufacture, hoping to prevent further production. The promise of liberation has given rise to a conflict over who is entitled to rule whom.",
-      "japanese": "十年後、人工労働は世界中に広まり、人間の出生は途絶えている。ラディウスは従属的地位を受け入れることを拒む。ヘレナはさらなる生産を防ごうとロボットの製法の記録を焼く。解放の約束は、誰が誰を支配する資格を持つのかという対立を生み出す。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "have ceased",
-          "explanation": "止まってしまった。cease＝停止する。現在完了は結果が続くことを表す。",
-          "kind": "language"
+          "english": "Ten years elapse between the initial visit and the next dramatic division. Artificial workers have spread throughout the world, yet the disappearance of human births has undermined the promise of universal prosperity. Alquist associates the crisis with a society in which human labor has become unnecessary; Gall acknowledges that its cause remains unknown and offers a different conjecture. The play does not establish a biological law linking work to reproduction. Rather, it dramatizes a disagreement over what work means. Domin hopes to abolish labor imposed by poverty, while Alquist defends the value of making things with one's own hands.",
+          "japanese": "最初の訪問と次の幕の間に十年が経過する。人工労働者は世界中に普及したが、人間の出生が途絶えたことで万人の繁栄という約束は揺らぐ。アルクイストは危機を人間の労働が不要になった社会と結びつける。ガルは原因が不明だと認め、別の仮説を示す。戯曲が労働と生殖を結びつける生物学的法則を確立しているわけではない。むしろ仕事の意味をめぐる対立を舞台化している。ドミンは貧困によって強いられる労働を廃止したいと願い、アルクイストは自らの手でものを作る価値を擁護する。",
+          "annotations": [
+            {
+              "phrase": "Ten years elapse",
+              "explanation": "十年が経過する。elapse は時間が過ぎることを表す自動詞。",
+              "kind": "language"
+            },
+            {
+              "phrase": "has undermined the promise",
+              "explanation": "約束の信頼性を揺るがした。undermine は土台を徐々に弱めること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "offers a different conjecture",
+              "explanation": "別の推測を示す。conjecture は十分な確証のない仮説。",
+              "kind": "language"
+            },
+            {
+              "phrase": "labor imposed by poverty",
+              "explanation": "貧困によって強いられる労働。imposed by は labor を修飾する過去分詞句。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the disappearance of human births",
+              "explanation": "出生停止について原語版第一幕で語られる説明は登場人物の仮説であり、確定した因果関係ではない。",
+              "kind": "context"
+            }
+          ]
         },
         {
-          "phrase": "subordinate position",
-          "explanation": "従属的な地位。subordinate＝下位の、従属する。",
-          "kind": "language"
-        },
-        {
-          "phrase": "given rise to",
-          "explanation": "～を生み出した。give rise to は原因から結果が生じることを表す。",
-          "kind": "language"
-        },
-        {
-          "phrase": "who is entitled to rule whom",
-          "kind": "context",
-          "explanation": "人間がロボットを従属させる構造が、ロボットによる人間支配の要求へ反転する。支配者の交代と自由の実現を区別する。"
+          "english": "Helena's efforts to change the situation have consequences that she cannot fully control. She has asked Gall to modify the robots, hoping to overcome the distance and hostility between them and human beings. Her decision to destroy the manufacturing formula arises from a different concern: she hopes that ending production will make a return to earlier forms of life possible. These choices should not be collapsed into a single explanation of the rebellion. Radius, for example, rejects subordination but does not simply demand equality. His desire to dominate human beings reveals that replacing the rulers is not the same as dismantling the structure of domination.",
+          "japanese": "ヘレナが状況を変えようとした努力は、本人にも完全には制御できない結果を生む。彼女はロボットと人間の隔たりや敵意を克服したいと願い、ガルにロボットの改変を頼んでいる。一方、製法を焼却する決断は別の懸念から生まれる。生産を終えれば以前の生活に戻れるようになると望んだのだ。これらの選択を反乱についての一つの説明にまとめてしまうべきではない。例えばラディウスは従属を拒否するが、単に平等を要求するのではない。人間を支配したいという欲望は、支配者を入れ替えることと支配の構造を解体することが同じではないと示す。",
+          "annotations": [
+            {
+              "phrase": "have consequences that she cannot fully control",
+              "explanation": "本人が完全には制御できない結果を伴う。consequence はしばしば重大な帰結を表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "arises from a different concern",
+              "explanation": "別の懸念から生じる。arise from は原因や起源を示す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "should not be collapsed into",
+              "explanation": "～に一括して還元すべきではない。collapse into は複数の区別をなくす比喩的表現。",
+              "kind": "language"
+            },
+            {
+              "phrase": "dismantling the structure of domination",
+              "explanation": "支配構造を解体すること。dismantle は機械や制度を取り崩すこと。",
+              "kind": "language"
+            },
+            {
+              "phrase": "destroy the manufacturing formula",
+              "explanation": "製法焼却と改変依頼の動機は異なる。ヘレナ一人に反乱の責任を帰すと、企業や需要の役割を見落とす。",
+              "kind": "context"
+            },
+            {
+              "phrase": "Radius",
+              "explanation": "ラディウスの要求は平等にとどまらない。能力に応じて支配してよいという論理そのものは変わっていない。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch3",
-      "english": "As the robots' uprising reaches the factory, the managers disagree over responsibility for the crisis. Neither commercial negotiation nor technical ingenuity offers an escape. The robots overcome the humans but spare Alquist, who has been associated with manual labor. The dream of universal freedom has collapsed because it depended on the subjection of others.",
-      "japanese": "ロボットの反乱が工場に迫ると、経営陣は危機の責任をめぐって意見が対立する。商取引による交渉も技術的な工夫も逃げ道を提供しない。ロボットは人間たちに勝利するが、手仕事を行ってきたアルクイストは生かしておく。万人の自由という夢は、他者の従属に依存していたため崩壊する。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "uprising reaches the factory",
-          "explanation": "反乱が工場に達する。uprising＝蜂起。",
-          "kind": "language"
+          "english": "As the uprising closes in on the factory, the managers disagree over the origins of the crisis. Helena accepts responsibility for requesting the modifications, Gall claims responsibility for his experiments, and Busman points to the relatively small number of modified robots compared with the scale of production driven by demand. Their arguments distinguish personal decisions from systemic pressures. Another exchange makes the economic conflict explicit: Alquist criticizes the pursuit of shareholders' dividends, whereas Domin insists that his own ambition was to free people from exhausting labor and poverty. A manager's humanitarian intentions do not necessarily determine the behavior of the enterprise as a whole.",
+          "japanese": "反乱が工場に迫ると、経営陣は危機の原因をめぐって対立する。ヘレナは改変を依頼した責任を引き受け、ガルは自分の実験の責任を主張する。ブスマンは需要に押されて拡大した生産規模に比べ、改変されたロボットの数が少ないことを指摘する。彼らの議論は個人の判断と制度的な圧力を区別している。別のやり取りでは経済上の対立が明らかになる。アルクイストは株主配当の追求を批判するが、ドミンは自らの野望が人々を過酷な労働と貧困から解放することだったと主張する。経営者の人道的な意図が企業全体の行動を必ずしも決めるわけではない。",
+          "annotations": [
+            {
+              "phrase": "closes in on",
+              "explanation": "～に迫る。close in on は距離を縮め、包囲するように近づくこと。",
+              "kind": "language"
+            },
+            {
+              "phrase": "compared with the scale of production",
+              "explanation": "生産規模と比較して。compared with は比較の基準を示す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "systemic pressures",
+              "explanation": "制度や仕組み全体に由来する圧力。systematic は体系的、systemic はシステムに内在する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "shareholders' dividends",
+              "explanation": "株主への配当。dividend は企業利益から株主へ分配される金額。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Busman points to",
+              "explanation": "原語版第二幕でブスマンは世界的な需要と大量生産に原因を求める。これは登場人物の説明であり、唯一の原因として確定されない。",
+              "kind": "context"
+            },
+            {
+              "phrase": "Domin insists",
+              "explanation": "株主の目的とドミン個人の理想を区別することで、経営者の善意だけでは解消できない制度の矛盾が見える。",
+              "kind": "context"
+            }
+          ]
         },
         {
-          "phrase": "Neither commercial negotiation nor technical ingenuity",
-          "explanation": "商業的交渉も技術的な創意も～ない。neither A nor B。",
-          "kind": "language"
-        },
-        {
-          "phrase": "subjection of others",
-          "explanation": "他者を従属させること。subjection＝支配下に置くこと。",
-          "kind": "language"
-        },
-        {
-          "phrase": "spare Alquist",
-          "kind": "context",
-          "explanation": "アルクイストは建築士で、手仕事を続ける人物。ロボットから労働する者として扱われ、生き残る点が終幕につながる。"
+          "english": "The company's attempts to preserve its position reveal the political dimension of its business. In the Czech text, Domin proposes manufacturing robots with different languages and appearances so that hostility among them will protect human supremacy. Helena objects to the proposal. The robot movement, in turn, invokes its own superiority as a justification for power. Neither strategy establishes a relationship among equals. When the humans are overcome, Alquist is spared because he performs manual labor, not because he knows the secret of robot manufacture. The categories once used to judge artificial workers are now applied to human beings themselves.",
+          "japanese": "企業が自らの地位を守ろうとする試みは、事業の政治的側面を明らかにする。チェコ語原著でドミンは、言語や外見の異なるロボットを作り、彼らの間の敵意によって人間の優位を守る案を出す。ヘレナは反対する。今度はロボットの運動が自らの優越性を権力の正当化に用いる。どちらの方策も対等な者同士の関係を作らない。人間が敗れると、アルクイストは手仕事をしているため生かされるのであって、ロボット製造の秘密を知っているからではない。かつて人工労働者を評価するための分類が今は人間自身に適用される。",
+          "annotations": [
+            {
+              "phrase": "preserve its position",
+              "explanation": "自らの地位を維持する。preserve は既存の状態を守ること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "so that hostility among them",
+              "explanation": "彼らの間の敵意が～するように。so that はここでは提案の目的を表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "invokes its own superiority",
+              "explanation": "自らの優越性を持ち出す。invoke は権威や理由を根拠として持ち出す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "is spared because",
+              "explanation": "～という理由で命を助けられる。spare は害や処罰を免れさせる。",
+              "kind": "language"
+            },
+            {
+              "phrase": "In the Czech text",
+              "explanation": "分断策は原語版第一幕で提案される。実際にその計画が実行されたとは断定しない。",
+              "kind": "context"
+            },
+            {
+              "phrase": "Alquist is spared",
+              "explanation": "生存理由と、製法を知らないという後の応答を結びつけると、権力の獲得と自律の獲得の違いが見える。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch4",
-      "english": "Alquist is unable to recover the lost method of manufacturing robots. Yet when Primus and the robot Helena show a willingness to protect one another, he recognizes a possibility of new life. The ending shifts the question from the production of useful bodies to the recognition of beings capable of caring for others.",
-      "japanese": "アルクイストは失われたロボットの製造方法を復元できない。しかしプリムスとロボットのヘレナが互いを守ろうとする意志を示すと、新しい生命の可能性を認める。終幕は問いを、役に立つ身体の製造から、他者を気にかけることのできる存在の承認へ移す。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "recover the lost method",
-          "explanation": "失われた方法を取り戻す。recover＝回復する、取り戻す。",
-          "kind": "language"
+          "english": "The surviving robots discover that political victory has not secured their future. Without the lost formula, they depend on Alquist to recover the means of reproduction. In the Czech original, a robot named Damon agrees to become the subject of an experiment intended to save the collective, yet the experience brings his own desire to live to the surface. This episode reveals the tension between collective survival and individual life. Damon is not named in the 1923 English acting version, so readers should not assume that every character and scene is identical across these two versions of the play.",
+          "japanese": "生き残ったロボットは政治的勝利によって自分たちの未来が保障されたわけではないと知る。失われた製法がなければ、再生産の手段を取り戻すためアルクイストに依存する。チェコ語原著ではダモンというロボットが集団を救うための実験の対象となることに同意するが、その経験によって自分自身の生きたいという願いが表面化する。この場面は集団の存続と個体の生命との緊張を明らかにする。1923年の英語上演版にはダモンという名前が登場しないため、二つの版の人物と場面がすべて同じだと思ってはならない。",
+          "annotations": [
+            {
+              "phrase": "has not secured their future",
+              "explanation": "未来を確保できていない。secure は安全を確保する、必要なものを得るという意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the means of reproduction",
+              "explanation": "再生産の手段。means は単複同形で手段や方法を表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "brings his own desire to live to the surface",
+              "explanation": "生きたいという願いを表面化させる。bring A to the surface は隠れていたものを明らかにする。",
+              "kind": "language"
+            },
+            {
+              "phrase": "intended to save the collective",
+              "explanation": "集団を救うための。intended to do は目的を示す過去分詞句。",
+              "kind": "language"
+            },
+            {
+              "phrase": "a robot named Damon",
+              "explanation": "ダモンの場面はチェコ語原著第三幕に基づく。上演版の幕構成や人物表との違いを踏まえて読む必要がある。",
+              "kind": "context"
+            }
+          ]
         },
         {
-          "phrase": "a willingness to protect",
-          "explanation": "守ろうとする意志。willingness は自発的にする意思。",
-          "kind": "language"
+          "english": "The final encounter with Primus and the robot Helena changes the nature of Alquist's inquiry. Both are willing to protect the other, and Alquist responds to their conduct as a sign of new life. The biblical imagery of the ending allows the audience to recognize familiar human values in beings previously classified as products. No actual birth is shown, however; the ending expresses a possibility rather than demonstrating a recovered manufacturing process. Read in the context of the play as a whole, the scene shifts the central question from how to produce useful workers to how to recognize lives that cannot simply be exchanged for others.",
+          "japanese": "プリムスとロボットのヘレナとの最後の出会いは、アルクイストの探究の性質を変える。二人は互いを守ろうとし、アルクイストはその行為を新たな生命の兆しとして受け止める。結末の聖書的なイメージは、それまで製品として分類されていた存在に親しみのある人間的価値を観客が認めることを可能にする。ただし実際の出生は描かれない。結末が表すのは可能性であって、製造工程の回復が実証されるわけではない。戯曲全体の文脈で読むと、この場面は中心となる問いを、有用な労働者の生産方法から、単純に別の存在と交換できない生命をどう認めるかへと移している。",
+          "annotations": [
+            {
+              "phrase": "changes the nature of",
+              "explanation": "～の性質を変える。nature は自然だけでなく物事の本質も意味する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "previously classified as products",
+              "explanation": "以前は製品として分類されていた。classify A as B＝AをBに分類する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "rather than demonstrating",
+              "explanation": "実証するのではなく。rather than は対照的な選択肢を示す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Read in the context of",
+              "explanation": "～の文脈で読めば。過去分詞句が主節の解釈条件を示す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "The biblical imagery of the ending",
+              "explanation": "アルクイストが二人にアダムとエバを重ねる原語版の結末。希望の象徴と実際の出生を区別する。",
+              "kind": "context"
+            },
+            {
+              "phrase": "Primus and the robot Helena",
+              "explanation": "終幕のヘレナは工場を訪れた人間のヘレナとは別の存在。互いをかけがえのない存在として扱う行為が鍵となる。",
+              "kind": "context"
+            }
+          ]
         },
         {
-          "phrase": "shifts the question from",
-          "explanation": "問いの焦点を～から移す。from A to B で変化を表す。",
-          "kind": "language"
-        },
-        {
-          "phrase": "Primus and the robot Helena",
-          "kind": "context",
-          "explanation": "プリムスとロボットのヘレナ。人間のヘレナとは別の存在である。互いを守ろうとする行為が終幕の生命の認識に結びつく。"
+          "english": "Published in 1920, R.U.R. belongs to a historical moment in which industrial technology promised greater prosperity while the recent world war had exposed its destructive potential. The play can be read as a criticism of profit-driven production, of revolutionary domination, or of the reduction of persons to interchangeable members of a collective. These readings need not exclude one another. Modern artificial intelligence makes some of the questions newly relevant, but the comparison has limits: a fictional biological worker cannot establish that a present-day computational system feels pain or possesses consciousness. What remains useful is the question of who benefits from automation and who bears its costs.",
+          "japanese": "1920年に刊行された『ロボット』は、工業技術がさらなる繁栄を約束する一方、直近の世界大戦がその破壊的な可能性を露呈した時代に属する。戯曲は利益を求める生産への批判としても、革命による支配への批判としても、個人を交換可能な集団の構成員へと還元することへの批判としても読める。これらの解釈は互いを排除する必要はない。現代の人工知能によって一部の問いは新たな意味を持つが、比較には限界がある。架空の生物的な労働者から、現在の計算システムが痛みを感じたり意識を持ったりすることは証明できない。今も役立つのは、自動化から誰が利益を受け、誰が費用を負担するかという問いである。",
+          "annotations": [
+            {
+              "phrase": "belongs to a historical moment",
+              "explanation": "ある歴史的時期に属する。作品を同時代の社会状況に位置づける表現。",
+              "kind": "language"
+            },
+            {
+              "phrase": "profit-driven production",
+              "explanation": "利益追求によって動かされる生産。-driven は活動を駆動する要因を示す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "need not exclude one another",
+              "explanation": "互いを排除する必要はない。need not は必要性の否定であり、must not の禁止とは異なる。",
+              "kind": "language"
+            },
+            {
+              "phrase": "bears its costs",
+              "explanation": "その費用を負担する。bear は金銭・責任・苦痛などを引き受ける意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Published in 1920",
+              "explanation": "第一次世界大戦後に刊行され、1921年に上演された。現代AIの予言としてのみ読むと当時の労働や集団化への問題意識を見落とす。",
+              "kind": "context"
+            },
+            {
+              "phrase": "revolutionary domination",
+              "explanation": "初期受容についてのPilnýの研究は資本主義批判と革命運動批判の双方を扱う。現代AIとの比較は編集上の応用であり意識についての実証ではない。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     }

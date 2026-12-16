@@ -3,249 +3,380 @@
   "sections": [
     {
       "chapterId": "ch1",
-      "english": "In 1922, Nick Carraway moves to Long Island to work in the bond business. Across the bay live his cousin Daisy and her wealthy husband, Tom, who is having an affair. One night Nick notices his mysterious neighbor Gatsby reaching toward a distant green light. The gesture suggests a longing whose object is not yet clear.",
-      "japanese": "1922年、ニック・キャラウェイは債券業に就くためロングアイランドに移り住む。湾の向こうには親戚のデイジーと、不倫をしている裕福な夫トムが住む。ある夜、ニックは謎めいた隣人ギャツビーが遠い緑の灯に手を伸ばす姿を見る。その仕草は、まだ何に向けられたか分からない憧れを感じさせる。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "bond business",
-          "explanation": "債券を扱う金融業。bond はここでは人間関係の絆ではなく債券。",
-          "kind": "language"
-        },
-        {
-          "phrase": "is having an affair",
-          "explanation": "have an affair＝不倫をする。進行形は関係が継続中であることを表す。",
-          "kind": "language"
-        },
-        {
-          "phrase": "a longing whose object",
-          "explanation": "longing は切実な憧れ。whose は人だけでなく抽象名詞にも使い、その憧れが向かう対象を示す。",
-          "kind": "language"
-        },
-        {
-          "phrase": "a distant green light",
-          "kind": "context",
-          "explanation": "デイジーの家の桟橋にある灯。第1章のニックには意味がまだ分からず、第5章で再会が実現すると象徴の意味が変化する。"
+          "english": "Nick Carraway introduces himself as someone reluctant to judge other people, but the story he tells ends with a remarkably severe judgment. In 1922 he moves east to enter the bond business, renting a small house next to Gatsby's mansion in West Egg. Across the bay, his cousin Daisy and her husband Tom inhabit the more established world of East Egg. The difference is not simply one of income: inherited wealth carries social authority that newly acquired money cannot automatically confer. When Nick notices Gatsby reaching toward a distant green light, he does not yet know whose dock it marks or what the gesture means.",
+          "japanese": "ニック・キャラウェイは他人を裁くことに慎重な人物として自己紹介するが、彼が語る物語は驚くほど厳しい判断で終わる。1922年、彼は債券業に就くため東部へ移り、ウェスト・エッグにあるギャツビーの豪邸の隣に小さな家を借りる。湾の向こうのイースト・エッグでは、親戚のデイジーと夫トムが、より確立された上流社会に暮らす。違いは単なる所得の差ではない。相続した富には、獲得したばかりの財産では自動的には得られない社会的権威が伴う。ニックが遠い緑の灯へ手を伸ばすギャツビーを見たとき、まだそれが誰の桟橋の灯であり、仕草が何を意味するのか知らない。",
+          "annotations": [
+            {
+              "phrase": "reluctant to judge",
+              "explanation": "判断することに気が進まない。reluctant は積極的にはしたくない気持ちを表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "inhabit the more established world",
+              "explanation": "より確立された社会に暮らす。inhabit は場所や社会的世界に住むこと。established は既に地位を確立したという含み。",
+              "kind": "language"
+            },
+            {
+              "phrase": "cannot automatically confer",
+              "explanation": "自動的には与えられない。confer は権利や地位などを付与する動詞。",
+              "kind": "language"
+            },
+            {
+              "phrase": "whose dock it marks",
+              "explanation": "誰の桟橋を示しているのか。whose を用いた間接疑問なので主語 it の後に動詞 marks が続く。",
+              "kind": "language"
+            },
+            {
+              "phrase": "inherited wealth",
+              "explanation": "イースト・エッグとウェスト・エッグは古い富と新しい富の対照を表す。トムの人種的優越を唱える発言も既存の支配を守ろうとする姿勢と関連するが、その発言自体は差別的な見解である。",
+              "kind": "context"
+            },
+            {
+              "phrase": "a remarkably severe judgment",
+              "explanation": "ニックの冒頭の自己紹介と第9章のトム夫妻への批判を対照すると、出来事そのものと語り手の評価を区別して読む必要が見える。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch2",
-      "english": "Between the wealthy suburbs and Manhattan lies a desolate industrial landscape known as the valley of ashes. Tom introduces Nick to his mistress, Myrtle Wilson, who hopes to escape her modest circumstances. At a party, Tom's violence exposes the inequality hidden beneath the glamour of the age.",
-      "japanese": "裕福な郊外とマンハッタンの間には、灰の谷と呼ばれる荒涼とした工業地帯がある。トムはニックに愛人マートル・ウィルソンを紹介する。彼女は質素な境遇から抜け出したいと願っている。宴会でトムが振るう暴力は、時代の華やかさの下に隠れた不平等を露呈させる。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "lies a desolate industrial landscape",
-          "explanation": "場所を文頭に置いた倒置。desolate＝荒涼とした。",
-          "kind": "language"
-        },
-        {
-          "phrase": "modest circumstances",
-          "explanation": "ここで modest は謙虚ではなく、経済的に豊かではないという意味。",
-          "kind": "language"
-        },
-        {
-          "phrase": "beneath the glamour",
-          "explanation": "華やかさの下に。glamour は人を魅了する見栄えや雰囲気。",
-          "kind": "language"
-        },
-        {
-          "phrase": "the valley of ashes",
-          "kind": "context",
-          "explanation": "灰の谷。富裕層の住宅地と都市の間にある荒地で、繁栄を支える社会の不平等を表すと読める。"
+          "english": "The journey between Long Island and Manhattan introduces a landscape that the wealthy characters would rather pass through than inhabit. In the valley of ashes, George Wilson runs a garage, while his wife Myrtle seeks access to a different social world through her relationship with Tom. Her disappointment with George is expressed through a strikingly concrete detail: he had borrowed the clothes in which he married her. She reads clothing as evidence of a man's prospects. Like Gatsby, Myrtle aspires to cross a social boundary, but her route depends on someone else's position. Tom's violence at the apartment party exposes how little protection that arrangement offers her.",
+          "japanese": "ロングアイランドとマンハッタンの間の移動は、裕福な登場人物が暮らすよりも通り過ぎたいと思うような風景を物語に導入する。灰の谷でジョージ・ウィルソンは自動車修理工場を営み、妻マートルはトムとの関係を通じて別の社会に入ろうとする。夫への失望は、非常に具体的な細部によって表される。結婚式で彼が着た服は借り物だったのだ。彼女は衣服を男の将来性の証拠として読む。ギャツビーと同じく階級の境界を越えたいと願うが、その方法は他者の地位に依存する。アパートの宴会でトムが振るう暴力は、その関係が彼女をほとんど守らないことを露呈させる。",
+          "annotations": [
+            {
+              "phrase": "would rather pass through than inhabit",
+              "explanation": "住むより通り過ぎたい。would rather A than B は二つの行動の好みを比較する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the clothes in which he married her",
+              "explanation": "彼が結婚式で着ていた服。in which は服を着ている状態を示す関係詞の形。",
+              "kind": "language"
+            },
+            {
+              "phrase": "a man's prospects",
+              "explanation": "男の将来性。prospects は将来成功する可能性や見通し。",
+              "kind": "language"
+            },
+            {
+              "phrase": "aspires to cross",
+              "explanation": "越えたいと望む。aspire to do は高い目標や地位を求めること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the valley of ashes",
+              "explanation": "灰の谷は富裕層の住宅地と都市をつなぐ場所にある。華やかな生活の背景に存在する労働や経済格差を可視化する風景として読める。",
+              "kind": "context"
+            },
+            {
+              "phrase": "he had borrowed the clothes",
+              "explanation": "結婚式の借り物の服は第2章でマートル自身が語る失望の理由。彼女の発言を語り手や作者の判断と同一視しない。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch3",
-      "english": "Gatsby's extravagant parties attract guests who spread rumors about their host. Nick finally meets Gatsby and finds him unexpectedly courteous. In his library, the books are genuine but apparently unread. The contrast between material splendor and personal isolation makes Gatsby's wealth seem more like a performance than a source of happiness.",
-      "japanese": "ギャツビーの豪勢な宴会には、主人について噂を広める客が集まる。ニックはようやく本人に会い、意外にも礼儀正しいと知る。書斎の本は本物だが、読まれていないらしい。物質的な豪華さと個人的な孤独の対照により、彼の富は幸福の源というよりも演出に見えてくる。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "extravagant parties",
-          "explanation": "extravagant＝贅沢な、度を越した。",
-          "kind": "language"
-        },
-        {
-          "phrase": "genuine but apparently unread",
-          "explanation": "genuine＝本物の。unread は読まれていない状態。",
-          "kind": "language"
-        },
-        {
-          "phrase": "more like a performance than",
-          "explanation": "more like A than B は「BというよりAに近い」。ここでは富が幸福の源というより社会的演出に見える。",
-          "kind": "language"
-        },
-        {
-          "phrase": "material splendor and personal isolation",
-          "kind": "context",
-          "explanation": "豪華な宴会の中心にいるはずの主人が孤独だという対照。読まれていない蔵書は教養の外見を演出する富を考える手掛かり。"
+          "english": "At Gatsby's parties, abundance is easy to observe and intimacy is much harder to find. Guests speculate about their host's past, even though many enjoy his hospitality without having met him. Nick's eventual introduction to Gatsby disrupts the image created by the rumors: the man himself seems unexpectedly courteous. In the library, a visitor discovers genuine books whose pages apparently have not been cut. Wealth can purchase the outward signs of cultivation without guaranteeing that others understand the person displaying them. Jordan's conversation with Nick about careless driving introduces a related problem: what happens when someone assumes that other people will absorb the consequences of their conduct?",
+          "japanese": "ギャツビーの宴会では物質的な豊かさは容易に観察できるが、親密な関係ははるかに見つけにくい。客の多くは主人に会ったことすらないのにもてなしを楽しみ、彼の過去について憶測を交わす。ニックがついにギャツビーに紹介されると、噂によって作られた像が崩れる。本人は意外にも礼儀正しく見える。書斎では来客が本物の書物を見つけるが、どうやらページは切り開かれていない。富は教養の外見上のしるしを買うことができても、それを見せる人物が他者から理解されるとは限らない。不注意な運転をめぐるジョーダンとニックの会話は、別の関連する問題を導入する。自分の行動の結果を他人が引き受けてくれると考えたら、何が起こるのか。",
+          "annotations": [
+            {
+              "phrase": "speculate about their host's past",
+              "explanation": "主人の過去を憶測する。speculate は確証がない段階で推測すること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "even though many enjoy",
+              "explanation": "多くの人が楽しんでいるにもかかわらず。even though は事実に対する譲歩。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the outward signs of cultivation",
+              "explanation": "教養の外見上のしるし。cultivation はここでは知性・文化的な教養を育てること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "absorb the consequences",
+              "explanation": "結果を引き受ける。absorb は吸収するだけでなく衝撃や費用を受け止める意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "whose pages apparently have not been cut",
+              "explanation": "当時の製本ではページを切り開く必要のある本もあった。実物でありながら読んでいないらしい蔵書が、教養の演出という解釈につながる。",
+              "kind": "context"
+            },
+            {
+              "phrase": "careless driving",
+              "explanation": "第3章の運転談義は第9章でジョーダンがニックに返す比喩にもなる。責任を問う語り手自身が批判から免れるわけではない。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch4",
-      "english": "Gatsby tells Nick an impressive story about his background, yet his connections raise doubts about how he acquired his fortune. Jordan reveals that Gatsby once loved Daisy and bought his mansion to be near her. Gatsby asks Nick to arrange a meeting, turning the mystery of his wealth into the story of an unfinished romance.",
-      "japanese": "ギャツビーは華々しい経歴をニックに語るが、彼の人脈は財産の築き方に疑いを抱かせる。ジョーダンは、彼がかつてデイジーを愛し、彼女の近くにいるため豪邸を買ったと明かす。ギャツビーはニックに再会の仲介を頼み、富をめぐる謎は未完の恋の物語へと変わる。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "acquired his fortune",
-          "explanation": "acquire＝獲得する。fortune はここでは大きな財産。",
-          "kind": "language"
-        },
-        {
-          "phrase": "arrange a meeting",
-          "explanation": "会う機会を設ける。",
-          "kind": "language"
-        },
-        {
-          "phrase": "an unfinished romance",
-          "explanation": "終わっていない恋。富の目的を説明する文学的な解釈。",
-          "kind": "language"
-        },
-        {
-          "phrase": "bought his mansion to be near her",
-          "kind": "context",
-          "explanation": "豪邸の立地は単なる富の誇示ではない。第1章の対岸の緑の灯とここでつながる。"
+          "english": "The fourth chapter begins to transform Gatsby from a public spectacle into a person with a particular history. His account of his background is impressive, but his association with Meyer Wolfsheim raises questions about the origins of his fortune. More decisive for the plot is Jordan's recollection of Daisy's earlier relationship with Gatsby. Her account explains why he bought a mansion across the bay and why he needs Nick's help arranging a meeting. The reader learns about the purpose of his wealth only after seeing its display. Had the novel presented his life in chronological order, the mansion would have carried a different meaning from the outset.",
+          "japanese": "第4章ではギャツビーが人々の注目を集める存在から、特定の過去を持つ人物へと変わり始める。彼が語る経歴は華々しいが、マイヤー・ウルフシャイムとの関係は財産の由来に疑問を生む。筋書きにとってより決定的なのは、デイジーとギャツビーの以前の関係についてのジョーダンの回想だ。その話は、彼がなぜ湾の向こうに豪邸を買い、再会の仲介にニックを必要とするのかを説明する。読者は富の誇示を見た後になって初めて、その目的を知る。もし小説が彼の人生を時系列順に描いていたなら、豪邸は最初から違った意味を持っていただろう。",
+          "annotations": [
+            {
+              "phrase": "a public spectacle",
+              "explanation": "人々の注目を集める見世物・光景。spectacle は見る者を引き付ける大がかりな光景を表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "raises questions about the origins",
+              "explanation": "由来に疑問を生じさせる。raise questions about は説明の確実性を問い直す表現。",
+              "kind": "language"
+            },
+            {
+              "phrase": "More decisive for the plot is",
+              "explanation": "筋書きにとってより決定的なのは～である。形容詞句を前に出した倒置。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Had the novel presented",
+              "explanation": "もし小説が描いていたなら。if を省略し had を主語より前に置く仮定法過去完了。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Meyer Wolfsheim",
+              "explanation": "事業上の関係者。第9章で本人はギャツビーを事業へ引き入れたと語るが、その証言だけで財産全体の由来は確定しない。",
+              "kind": "context"
+            },
+            {
+              "phrase": "Jordan's recollection",
+              "explanation": "ジョーダンの回想によって再会の目的が明かされる。ニック自身が過去の恋愛を目撃したわけではないという情報経路も重要。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch5",
-      "english": "Nick invites Daisy to his house, where she meets Gatsby again after years apart. Their initial awkwardness gives way to affection, and Gatsby proudly shows her his mansion. Yet the real Daisy cannot fully match the ideal he has built in his imagination. Attaining his dream begins to reveal its limitations.",
-      "japanese": "ニックはデイジーを自宅に招き、彼女は何年も離れていたギャツビーと再会する。最初のぎこちなさは親愛の情に変わり、ギャツビーは誇らしげに豪邸を案内する。しかし現実のデイジーは、彼の想像の中で築かれた理想に完全には一致しない。夢の実現がその限界を明らかにし始める。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "gives way to",
-          "explanation": "～に取って代わられる。awkwardness＝ぎこちなさ。",
-          "kind": "language"
-        },
-        {
-          "phrase": "match the ideal",
-          "explanation": "理想に合致する。match はここでは競争でなく一致。",
-          "kind": "language"
-        },
-        {
-          "phrase": "Attaining his dream",
-          "explanation": "attain＝達成する。動名詞句が文の主語になっている。",
-          "kind": "language"
-        },
-        {
-          "phrase": "the real Daisy",
-          "kind": "context",
-          "explanation": "現実に生きるデイジーと、ギャツビーが五年間育てた理想像を区別して読む。"
+          "english": "When Nick brings Daisy and Gatsby together, the objects surrounding the reunion acquire unusual importance. An awkward moment involving a clock suggests the pressure of the time they have spent apart. Later, Gatsby displays his possessions, and Daisy's emotional reaction to his shirts complicates any simple account of the scene as a celebration of wealth. Nick imagines that Gatsby now measures the value of his belongings through her response. Even the green light loses some of its special significance once the distance between the lovers has been overcome. Achieving the dream changes the dream itself, because the object once contemplated from afar has become a person standing before him.",
+          "japanese": "ニックがデイジーとギャツビーを引き合わせると、再会を取り囲む物が特別な意味を持つ。時計をめぐるぎこちない瞬間は、離れて過ごした時間の重みを示唆する。後にギャツビーは所有物を披露するが、シャツへのデイジーの感情的な反応は、この場面を単なる富の賛美と説明することを難しくする。ニックはギャツビーが今では彼女の反応を通じて所有物の価値を測っていると考える。二人の間の距離がなくなると、緑の灯も特別な意味の一部を失う。かつて遠くから思い描いていた対象が目の前の人になったため、夢の実現は夢そのものを変えてしまう。",
+          "annotations": [
+            {
+              "phrase": "the objects surrounding the reunion",
+              "explanation": "再会を取り囲む物。surrounding は objects を修飾する現在分詞。",
+              "kind": "language"
+            },
+            {
+              "phrase": "complicates any simple account",
+              "explanation": "単純な説明を難しくする。account はここでは出来事の記述や解釈。",
+              "kind": "language"
+            },
+            {
+              "phrase": "once the distance",
+              "explanation": "いったん距離が～すれば。once は条件が成立した後の時間を表す接続詞。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the object once contemplated from afar",
+              "explanation": "かつて遠くから思い描いていた対象。contemplated は object を修飾する過去分詞。from afar は遠くから。",
+              "kind": "language"
+            },
+            {
+              "phrase": "An awkward moment involving a clock",
+              "explanation": "第5章の時計とシャツは、過去の時間と現在の富を同じ願望に結びつける手掛かり。ただしデイジーの涙の理由を財産への欲望だけに限定できない。",
+              "kind": "context"
+            },
+            {
+              "phrase": "the green light loses",
+              "explanation": "灯の意味が薄れたという解釈はニックの推測を含む。第1章の遠い光、第5章の再会、第9章の未来の象徴を比較すると意味の変化が見える。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch6",
-      "english": "Gatsby was born James Gatz into a poor family and reinvented himself. Daisy is unimpressed by one of his parties, but he refuses to accept that their relationship has changed. He wants to recover the past rather than simply begin a new life with her. His ambition is directed backward as much as forward.",
-      "japanese": "ギャツビーは貧しい家にジェイムズ・ギャッツとして生まれ、自らを作り替えた。デイジーは宴会に感心しないが、彼は二人の関係が変化したことを受け入れようとしない。彼が望むのは、彼女との新生活を始めるだけでなく過去を取り戻すことだ。その野心は未来と同じくらい過去へ向いている。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "reinvented himself",
-          "explanation": "自分を作り替えた。reinvent は既存のものを新しく生まれ変わらせる意味。",
-          "kind": "language"
-        },
-        {
-          "phrase": "is unimpressed by",
-          "explanation": "～に感銘を受けない。",
-          "kind": "language"
-        },
-        {
-          "phrase": "rather than simply",
-          "explanation": "単に～するのではなく。二つの目的を区別する。",
-          "kind": "language"
-        },
-        {
-          "phrase": "James Gatz",
-          "kind": "context",
-          "explanation": "ギャツビーの本名。名前を変えたことは、出自を越えて自分を作り直すというアメリカン・ドリームの主題に関わる。"
+          "english": "The revelation that Gatsby was born James Gatz changes the way we understand his ambition. His imagined identity predates his relationship with Daisy; becoming Jay Gatsby was already a project of escaping his origins. The young man's encounter with Dan Cody offers a glimpse of a world he wants to enter. Yet self-invention does not give him control over other people's histories. When Daisy fails to enjoy one of his parties, he cannot accept that the life he has constructed may not correspond to her wishes. He wants to recover an earlier relationship on its original terms, as though the intervening years could be erased.",
+          "japanese": "ギャツビーがジェイムズ・ギャッツとして生まれたという事実が明かされると、彼の野心の理解が変わる。彼が思い描いた自己像はデイジーとの関係以前から存在した。ジェイ・ギャツビーになることは、もともと自らの出自から抜け出そうとする企てだった。青年とダン・コーディーの出会いは、彼が入りたいと願う世界を垣間見せる。しかし自己の作り替えは、他人が送ってきた人生を支配する力を彼に与えない。デイジーが宴会を楽しめないと、彼は築いてきた生活が彼女の望みと一致しないかもしれないことを受け入れられない。間に過ぎた年月を消せるかのように、以前の関係を当時の条件のまま取り戻そうとする。",
+          "annotations": [
+            {
+              "phrase": "predates his relationship",
+              "explanation": "彼の関係より前から存在する。predate はある出来事より時期が早いことを表す他動詞。",
+              "kind": "language"
+            },
+            {
+              "phrase": "offers a glimpse of",
+              "explanation": "～を垣間見せる。glimpse は短い、部分的な見え方。",
+              "kind": "language"
+            },
+            {
+              "phrase": "may not correspond to her wishes",
+              "explanation": "彼女の望みと一致しないかもしれない。correspond to は対応・一致するという意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "as though the intervening years could be erased",
+              "explanation": "その間の年月を消せるかのように。as though は非現実的な比喩にも使う。intervening は二つの時点の間にあること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "James Gatz",
+              "explanation": "第6章で明かされる本名。少年期の自己形成は恋愛以前の願望であり、第9章に父が持参する自己改善の記録ともつながる。",
+              "kind": "context"
+            },
+            {
+              "phrase": "self-invention",
+              "explanation": "自分自身を作り変えること。ギャツビーの努力を認めることと、デイジーに過去を否定するよう求める行為を評価することは別である。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch7",
-      "english": "During a confrontation in a Manhattan hotel, Gatsby demands that Daisy deny ever having loved Tom. She cannot do so, and Tom challenges Gatsby's social standing and business dealings. On the journey home, Daisy accidentally kills Myrtle while driving Gatsby's car. Gatsby decides to protect Daisy, while the Buchanans retreat into their privileged world.",
-      "japanese": "マンハッタンのホテルで対立が起き、ギャツビーはデイジーにトムを愛したことは一度もないと言うよう迫る。彼女にはできず、トムはギャツビーの社会的地位や商取引を問題にする。帰途、デイジーはギャツビーの車を運転中に誤ってマートルを死なせる。ギャツビーは彼女を守ると決め、ブキャナン夫妻は特権的な世界に引きこもる。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "deny ever having loved",
-          "explanation": "過去に愛したことがあるという事実を否定する。having loved は deny より前の行為。",
-          "kind": "language"
-        },
-        {
-          "phrase": "social standing",
-          "explanation": "社会的地位。standing は評判や位置づけ。",
-          "kind": "language"
-        },
-        {
-          "phrase": "retreat into their privileged world",
-          "explanation": "特権的な世界へ退く。富によって責任を免れるという解釈。",
-          "kind": "language"
-        },
-        {
-          "phrase": "the Buchanans",
-          "kind": "context",
-          "explanation": "トムとデイジー夫妻。ギャツビーと異なり、家柄と財産に守られているという階級の違いが結末につながる。"
+          "english": "The confrontation at the hotel makes the limits of Gatsby's dream explicit. Daisy's daughter has already made the intervening years visible, and Daisy cannot truthfully declare that she never loved Tom. Tom, meanwhile, challenges Gatsby's business dealings and social standing. The conflict is therefore not merely a contest between two men for a woman's affection; it is also a struggle over whose account of the past will prevail. After Myrtle is killed by Gatsby's car, Gatsby tells Nick that Daisy was driving and that he intends to protect her. Nick did not witness the accident, and his later observation of the Buchanans together cannot establish exactly what they agreed to do.",
+          "japanese": "ホテルでの対立はギャツビーの夢の限界を明らかにする。デイジーの娘はすでに二人が離れていた年月を目に見えるものにしており、デイジーはトムを一度も愛したことがないとは、正直には言えない。一方、トムはギャツビーの事業上の取引と社会的地位を問題にする。したがって対立は、二人の男が女性の愛情を奪い合うだけでなく、誰の過去についての説明が優勢になるかをめぐる争いでもある。ギャツビーの車によってマートルが命を落とした後、ギャツビーは運転していたのはデイジーで、彼女を守るつもりだとニックに話す。ニックは事故を目撃していない。また後でブキャナン夫妻が一緒にいる姿を見ても、二人が正確に何をすることに合意したのかは確定できない。",
+          "annotations": [
+            {
+              "phrase": "makes the limits of Gatsby's dream explicit",
+              "kind": "language",
+              "explanation": "ギャツビーの夢の限界を明確にする。make＋目的語（the limits of Gatsby's dream）＋形容詞（explicit）で、目的語をある状態にする。"
+            },
+            {
+              "phrase": "cannot truthfully declare",
+              "explanation": "真実として宣言することができない。truthfully は事実に即して、正直にという意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "whose account of the past will prevail",
+              "explanation": "誰の過去についての説明が優勢になるか。prevail は対立する立場や考えの中で勝ること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "cannot establish exactly",
+              "explanation": "正確に確定することはできない。establish は証拠によって事実を確定する意味もある。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Daisy's daughter",
+              "explanation": "娘パミーの存在は、二人が離れていた期間にデイジーが実際に送った生活を具体化する。ギャツビーが娘の存在を信じていなかったようだという説明はニックの推測。",
+              "kind": "context"
+            },
+            {
+              "phrase": "Gatsby tells Nick",
+              "explanation": "事故の運転者に関する情報はギャツビーの証言。車の所有者、運転者、責任を引き受けようとする人物は区別する必要がある。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch8",
-      "english": "Gatsby waits for a telephone call from Daisy that never comes. Nick remains sympathetic to him despite recognizing his illusions. George Wilson, devastated by Myrtle's death and misled about the circumstances, kills Gatsby and then himself. Gatsby's loyalty to his dream leaves him vulnerable to people who can escape the consequences of their actions.",
-      "japanese": "ギャツビーはデイジーからの電話を待つが、かかってこない。ニックは彼の幻想を認識しながらも同情を寄せる。マートルの死に打ちのめされ、事情について誤った情報を得たジョージ・ウィルソンは、ギャツビーを殺し、自らも命を絶つ。夢への忠実さゆえに、彼は自分の行動の結果から逃れられる人々の前で無防備になる。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "despite recognizing",
-          "explanation": "～を認識しているにもかかわらず。despite の後は名詞または動名詞。",
-          "kind": "language"
-        },
-        {
-          "phrase": "misled about the circumstances",
-          "explanation": "事情について誤った認識へ導かれた。misled は mislead の過去分詞。",
-          "kind": "language"
-        },
-        {
-          "phrase": "leaves him vulnerable",
-          "explanation": "彼を傷つきやすい状態にする。leave＋目的語＋形容詞。",
-          "kind": "language"
-        },
-        {
-          "phrase": "a telephone call from Daisy",
-          "kind": "context",
-          "explanation": "ギャツビーがなお待ち続ける連絡。再会後も彼の希望と現実のずれは解消していない。"
+          "english": "Gatsby remains attached to the possibility of a message from Daisy. Nick listens to the history of their relationship and recognizes a capacity for hope that he admires, despite his objections to Gatsby's conduct. Elsewhere, George Wilson tries to make sense of Myrtle's death. He attributes moral significance to the enormous eyes on an old advertisement, while Michaelis identifies them as nothing more than advertising. The scene shows how an image can become the object of an individual's conviction without guaranteeing the truth of that conviction. George kills Gatsby and then himself. Nick's account of Gatsby's final thoughts, however, is conjectural rather than an eyewitness record.",
+          "japanese": "ギャツビーはデイジーから連絡が来る可能性に執着し続ける。ニックは二人の関係の経緯を聞き、ギャツビーの行動には異議を唱えながらも、希望を抱く力を高く評価する。一方、ジョージ・ウィルソンはマートルの死を理解しようとする。古い広告に描かれた巨大な目に道徳的な意味を見いだすが、マイケリスは単なる広告だと指摘する。この場面は、ある図像が個人の確信の対象となっても、その確信が真実である保証にはならないことを示す。ジョージはギャツビーを殺し、自らも命を絶つ。ただしギャツビーの最期の内面についてのニックの記述は、目撃記録ではなく推測に基づくものだ。",
+          "annotations": [
+            {
+              "phrase": "remains attached to",
+              "explanation": "～に執着し続ける。attached to は物理的な接続に加え心理的な愛着を表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "despite his objections to",
+              "explanation": "～への異議にもかかわらず。despite の後には名詞句を置く。objection to は～に対する反対。",
+              "kind": "language"
+            },
+            {
+              "phrase": "attributes moral significance to",
+              "explanation": "～に道徳的な意味を見いだす。attribute A to B はAをBに帰属させる。",
+              "kind": "language"
+            },
+            {
+              "phrase": "conjectural rather than an eyewitness record",
+              "explanation": "目撃記録ではなく推測に基づく。conjectural は確証のない推測に依存すること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the enormous eyes on an old advertisement",
+              "explanation": "エクルバーグ博士の眼は広告の図像。ジョージの宗教的な解釈とマイケリスの説明が対照されるので、神による裁きだと断定しない。",
+              "kind": "context"
+            },
+            {
+              "phrase": "despite his objections to Gatsby's conduct",
+              "explanation": "第8章でニックはギャツビーを周囲の人々より高く評価する一方、彼の行動に反対していたとも述べる。題名の偉大さを道徳的優秀さと同一視できない。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch9",
-      "english": "Few of the people who enjoyed Gatsby's hospitality attend his funeral. Disillusioned by the carelessness of the wealthy, Nick returns to the Midwest. He reflects on Gatsby's hope and the human tendency to pursue an imagined future while remaining bound to the past. The green light becomes a symbol of aspiration rather than merely a sign of lost love.",
-      "japanese": "ギャツビーのもてなしを楽しんだ人々のうち葬儀に来る者はほとんどいない。富裕層の無責任さに幻滅したニックは中西部へ帰る。彼はギャツビーの希望と、過去に縛られながら想像上の未来を追い求める人間の傾向を考える。緑の灯は失われた恋だけでなく、憧れや向上への願いを象徴するようになる。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "hospitality",
-          "explanation": "客をもてなすこと、歓待。",
-          "kind": "language"
-        },
-        {
-          "phrase": "Disillusioned by",
-          "explanation": "～に幻滅して。過去分詞でニックの状態を説明する。",
-          "kind": "language"
-        },
-        {
-          "phrase": "remaining bound to the past",
-          "explanation": "過去に縛られたままでいる。bound to はここでは束縛の意味。",
-          "kind": "language"
-        },
-        {
-          "phrase": "a symbol of aspiration",
-          "explanation": "aspiration＝向上への願い、志。恋愛を越えた象徴としての解釈。",
-          "kind": "language"
-        },
-        {
-          "phrase": "the Midwest",
-          "kind": "context",
-          "explanation": "ニックが東部から離れて帰る中西部。物語の出発点と帰着点が呼応し、富裕な東部社会への幻滅が表れる。"
+          "english": "The funeral makes visible what Gatsby's parties concealed: the difference between people who enjoy his hospitality and people willing to assume responsibility for a relationship with him. His father arrives with a record of the young man's plans for self-improvement, restoring a part of Gatsby's ambition that precedes the romance with Daisy. Tom admits to Nick that he identified Gatsby as the car's owner, but this does not establish that he knew who had been driving. Nick condemns Tom and Daisy for leaving others to bear the consequences of their actions, yet Jordan's criticism also complicates Nick's claim to honesty. In the closing reflection, the green light comes to signify a future imagined from within the hold of the past. Gatsby's greatness remains inseparable from his failure: aspiration is powerful, but it cannot undo time.",
+          "japanese": "葬儀はギャツビーの宴会が隠していた違いを可視化する。彼のもてなしを楽しむ人々と、彼との関係に責任を引き受ける意思のある人々の違いだ。父は青年期の自己改善計画の記録を持って現れ、デイジーとの恋愛以前の野心を再び読者に示す。トムは車の所有者がギャツビーだとジョージに教えたことをニックに認める。しかし、それだけではトムが誰の運転だったか知っていたことにはならない。ニックは行動の結果を他人に負わせたトムとデイジーを非難するが、ジョーダンの批判はニック自身の誠実さの主張も複雑にする。最後の省察で緑の灯は、過去の束縛の中から思い描かれる未来を意味するようになる。ギャツビーの偉大さは失敗と切り離せない。憧れは強い力を持つが、時間を元に戻すことはできない。",
+          "annotations": [
+            {
+              "phrase": "assume responsibility for",
+              "explanation": "～について責任を引き受ける。assume は推測する意味のほか、役割・義務を引き受ける意味がある。",
+              "kind": "language"
+            },
+            {
+              "phrase": "leaving others to bear",
+              "explanation": "他人に～を負わせる。leave＋目的語＋to不定詞で、他者に行為を委ねること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "from within the hold of the past",
+              "explanation": "過去の束縛の内側から。hold は支配や拘束力を指す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "remains inseparable from",
+              "explanation": "～と切り離せないままである。inseparable は分離できないという意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "a record of the young man's plans for self-improvement",
+              "explanation": "父が示す少年期の生活計画には勉強や貯蓄などの自己改善への志向がある。第6章の改名と結びつき、恋愛だけでは説明できない野心を示す。",
+              "kind": "context"
+            },
+            {
+              "phrase": "Jordan's criticism",
+              "explanation": "第3章の運転の比喩を第9章でジョーダンがニックへ返す。語り手もまた他人との関係の責任を問われる。",
+              "kind": "context"
+            },
+            {
+              "phrase": "the green light comes to signify",
+              "explanation": "結末の舟の比喩は未来へ向かう努力と過去へ引き戻される力を重ねる。ここで個人的な恋愛から、より広い人間の時間経験へ象徴が移る。",
+              "kind": "context"
+            },
+            {
+              "phrase": "this does not establish that",
+              "kind": "language",
+              "explanation": "これだけでは～という事実は確定しない。証言から確実に導ける範囲を限定する表現。"
+            }
+          ]
         }
       ]
     }

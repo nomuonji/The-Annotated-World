@@ -1,0 +1,32 @@
+{
+  "version": "AWB-Q1",
+  "minimumWords": 600,
+  "targetWords": [
+    800,
+    1200
+  ],
+  "minimumTotal": 85,
+  "axes": {
+    "understanding": {
+      "max": 30,
+      "min": 25
+    },
+    "english": {
+      "max": 25,
+      "min": 20
+    },
+    "annotations": {
+      "max": 25,
+      "min": 20
+    },
+    "translation": {
+      "max": 10,
+      "min": 8
+    },
+    "accuracyRights": {
+      "max": 10,
+      "min": 8
+    }
+  },
+  "legacyRework": {}
+}

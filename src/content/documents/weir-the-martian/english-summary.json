@@ -3,217 +3,319 @@
   "sections": [
     {
       "chapterId": "ch1",
-      "english": "After an accident during a Martian expedition, astronaut Mark Watney is presumed dead and left behind when his crew evacuates. He regains consciousness and returns to the habitat, where he discovers that he has no reliable way to contact Earth. He begins keeping a log as he assesses what he needs to survive.",
-      "japanese": "火星探査中の事故の後、宇宙飛行士マーク・ワトニーは死亡したと判断され、仲間の撤退時に取り残される。彼は意識を取り戻して居住施設へ戻り、地球に連絡する確実な手段がないと知る。生き延びるために必要なものを確認しながら日誌をつけ始める。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "is presumed dead",
-          "explanation": "死亡したと推定される。presume＝確証がなくてもそう判断する。",
-          "kind": "language"
-        },
-        {
-          "phrase": "regains consciousness",
-          "explanation": "意識を取り戻す。",
-          "kind": "language"
-        },
-        {
-          "phrase": "keeping a log",
-          "explanation": "日誌をつける。log はここでは記録。",
-          "kind": "language"
-        },
-        {
-          "phrase": "the habitat",
-          "kind": "context",
-          "explanation": "火星の居住施設。ワトニーの日誌形式は孤独な状況でも判断や試行錯誤を読者に伝える役割を持つ。"
+          "english": "The novel begins with a record written by an astronaut who has no assurance that anyone will ever read it. After a storm forces his crewmates to evacuate Mars, Mark Watney regains consciousness and discovers that he has been presumed dead. His initial account is addressed partly to the people who left him behind: he understands why they had to leave. The logbook format gives the reader access to his reasoning, humor and uncertainty without guaranteeing that he will survive to write another entry. Unlike a retrospective autobiography, it does not imply that the narrator has already reached safety.",
+          "japanese": "小説は、誰かに読まれる保証のない宇宙飛行士の記録から始まる。嵐によって仲間が火星から撤退せざるを得なくなった後、マーク・ワトニーは意識を取り戻し、自分が死亡したと思われていることを知る。最初の記録は、彼を残していった人々にも向けられている。彼は仲間が去らざるを得なかった理由を理解している。日誌形式によって読者は彼の推論、ユーモア、不確かさに触れられるが、次の記録を書くまで生き延びる保証はない。事後の自伝とは違い、語り手がすでに安全な場所に到達したことを示唆しない。",
+          "annotations": [
+            {
+              "phrase": "has no assurance that",
+              "explanation": "～という保証がない。assurance は確信や保証を表し、that節が内容を説明する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "has been presumed dead",
+              "explanation": "死亡したとみなされている。presume は十分な証拠がない段階でそう判断すること。現在完了受動態。",
+              "kind": "language"
+            },
+            {
+              "phrase": "is addressed partly to",
+              "explanation": "一部は～に向けられている。address は発言や手紙の宛先を示す動詞。",
+              "kind": "language"
+            },
+            {
+              "phrase": "a retrospective autobiography",
+              "explanation": "過去を振り返る自伝。retrospective は事後に振り返ることを意味する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "The logbook format",
+              "explanation": "著者インタビューでは日誌形式を選んだ理由が説明されている。一人称の回想と異なり、次の記録が存在するかどうかは読者にも分からない。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch2",
-      "english": "Watney realizes that his food supply will run out before a rescue can arrive. Drawing on his knowledge of botany and engineering, he attempts to grow potatoes inside the habitat. Each solution creates new constraints, so survival becomes a process of testing assumptions, measuring resources and adapting to unexpected setbacks.",
-      "japanese": "救助が来る前に食料が尽きるとワトニーは気づく。植物学と工学の知識を活用し、居住施設内でジャガイモを栽培しようとする。解決策ごとに新たな制約が生まれるため、生存は仮定を検証し、資源を計測し、予期せぬ挫折に対応する過程となる。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "will run out",
-          "explanation": "尽きる。run out of ～なら「～を使い果たす」。",
-          "kind": "language"
-        },
-        {
-          "phrase": "Drawing on his knowledge",
-          "explanation": "知識を活用して。draw on＝経験・資源などを利用する。",
-          "kind": "language"
-        },
-        {
-          "phrase": "unexpected setbacks",
-          "explanation": "予期しない後退や失敗。setback は目標達成を遅らせる出来事。",
-          "kind": "language"
-        },
-        {
-          "phrase": "grow potatoes",
-          "kind": "context",
-          "explanation": "主人公は植物学者でもある。食料を日数で考え、足りない資源を特定するという問題解決の過程が本作の特徴。"
+          "english": "Watney soon realizes that survival is a problem of time as much as a problem of supplies. Reducing his daily consumption might postpone the day on which his food runs out, but it cannot create new food. Growing potatoes changes the calculation by introducing a source of replenishment. A harvest, however, is not available every day, and its expected yield depends on the continued functioning of the habitat. His expertise in botany and engineering allows him to identify constraints, test assumptions and revise plans. The interest of these episodes lies less in memorizing technical procedures than in seeing how one solved problem creates another.",
+          "japanese": "ワトニーは間もなく、生き延びることが物資の問題であると同時に時間の問題でもあると気づく。一日の消費量を減らせば食料が尽きる日を遅らせられるかもしれないが、新しい食料は生まれない。ジャガイモの栽培は補充の手段を加えることで計算を変える。しかし収穫は毎日得られるわけではなく、見込まれる収穫量は居住施設が機能し続けることに依存する。植物学と工学の専門知識により、彼は制約を特定し、仮定を検証し、計画を修正できる。これらの場面の面白さは技術的手順を暗記することよりも、一つの問題の解決が別の問題を生み出す過程を見ることにある。",
+          "annotations": [
+            {
+              "phrase": "as much as a problem of supplies",
+              "explanation": "物資の問題であるのと同じくらい。as much A as B は二つの側面の重要性を比較する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the day on which",
+              "explanation": "～する日。on＋関係代名詞 which が day を修飾する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "a source of replenishment",
+              "explanation": "補充の手段。replenish は減った在庫を補う動詞、replenishment はその名詞形。",
+              "kind": "language"
+            },
+            {
+              "phrase": "its expected yield",
+              "explanation": "予想される収穫量。yield は農業では収穫量、金融では利回りを表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "lies less in",
+              "explanation": "～にあるというより。less in A than in B で重点の違いを表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Growing potatoes changes the calculation",
+              "explanation": "著者はインタビューで食料の消費と生産を計算する過程を説明している。これは作中の問題設定であり、現実の火星で栽培が可能だと実証したものではない。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch3",
-      "english": "On Earth, NASA has already mourned Watney's apparent death. Satellite analyst Mindy Park notices signs of recent human activity near the habitat, including changes to equipment. These indirect clues lead NASA to conclude that he is probably alive. The people trying to rescue him now know something that Watney himself does not know: Earth is looking for him.",
-      "japanese": "地球ではNASAがワトニーの死亡を悼んでいる。衛星画像分析担当のミンディ・パークは、施設近くの装備の変化など、最近の人間の活動の痕跡に気づく。間接的な手掛かりからNASAは生存している可能性が高いと判断する。救助を試みる側は、ワトニー自身が知らない事実を知っている。地球は彼を捜しているのだ。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "apparent death",
-          "explanation": "死亡したように見えたこと。apparent は実際とは限らない外見上の判断。",
-          "kind": "language"
-        },
-        {
-          "phrase": "indirect clues",
-          "explanation": "間接的な手掛かり。姿そのものではなく活動の痕跡から推論する。",
-          "kind": "language"
-        },
-        {
-          "phrase": "lead NASA to conclude",
-          "kind": "language",
-          "explanation": "NASAが結論を出すよう導く。lead A to do＝Aに～させる。"
-        },
-        {
-          "phrase": "Mindy Park",
-          "kind": "context",
-          "explanation": "地球側の衛星画像担当者。主人公本人が発信できないとき、間接的な証拠から生存を推測する役割を担う。"
+          "english": "On Earth, the evidence of Watney's survival initially consists not of a photograph of the man himself but of changes in his surroundings. Satellite analyst Mindy Park notices that equipment has been rearranged and that dust has been removed from solar panels. The absence of a visible body would be ambiguous on its own; the signs of maintenance make the alternative explanation more convincing. This episode illustrates an important distinction between observation and inference. NASA can infer that somebody is maintaining the habitat without yet being able to speak to him. The reader knows more than either side can communicate.",
+          "japanese": "地球側が最初に得るワトニーの生存の証拠は、本人の写真ではなく、周囲の変化である。衛星画像分析担当のミンディ・パークは、装備が並べ替えられ、太陽電池の砂が取り除かれていることに気づく。遺体が見当たらないことだけでは解釈が曖昧だが、維持管理の跡によって別の説明がより説得的になる。この場面は観察と推論の重要な違いを示す。NASAは誰かが居住施設を管理していると推論できるが、まだ本人と話すことはできない。読者は両者が互いに伝えられることより多くのことを知っている。",
+          "annotations": [
+            {
+              "phrase": "consists not of",
+              "explanation": "～で構成されているのではない。not of A but of B は構成要素の対照を表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "has been rearranged",
+              "explanation": "並べ替えられている。現在完了受動態で、行為の結果として現在残る状態を示す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "ambiguous on its own",
+              "explanation": "それだけでは解釈が定まらない。on its own は他の根拠から切り離して考えるという意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "observation and inference",
+              "explanation": "観察と推論。inference は観察された事実から導く結論で、事実そのものとは区別する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Satellite analyst Mindy Park",
+              "explanation": "第6章の読書資料が扱う場面。遺体が見えないことと、人間の作業を示す設備の変化を別々の証拠として考える。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch4",
-      "english": "Watney retrieves an old Mars probe and uses it to restore communication with Earth. At first, the exchange is slow and limited, but it allows engineers to provide advice and coordinate plans. His situation changes fundamentally: instead of solving every problem alone, he can now draw on the expertise of people far away.",
-      "japanese": "ワトニーは古い火星探査機を回収し、地球との通信を回復する。最初のやり取りは遅く限定的だが、技術者が助言し計画を調整できるようになる。彼の状況は根本的に変わる。全ての問題を一人で解く代わりに、遠く離れた人々の専門知識を活用できる。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "retrieves an old Mars probe",
-          "explanation": "古い火星探査機を回収する。retrieve＝取り戻す、回収する。",
-          "kind": "language"
-        },
-        {
-          "phrase": "coordinate plans",
-          "explanation": "計画を調整する。",
-          "kind": "language"
-        },
-        {
-          "phrase": "draw on the expertise",
-          "explanation": "専門知識を活用する。expertise は特定分野の専門的能力。",
-          "kind": "language"
-        },
-        {
-          "phrase": "restore communication with Earth",
-          "kind": "context",
-          "explanation": "通信の回復は物語の転換点。個人の生存から、複数の専門家による協働へ問題解決の規模が変わる。"
+          "english": "Watney's recovery of the Pathfinder probe creates a new kind of connection. The movement of its antenna and camera matters because it can be interpreted as a response to something he has deliberately done. A signal becomes communication when each side can recognize that the other has received and understood something. For Watney, the discovery that people on Earth know he is alive is emotionally significant as well as practically useful. His jokes in the log should therefore not be mistaken for proof that isolation has had no effect on him. The narrative distinguishes the voice he chooses to present from the full extent of his experience.",
+          "japanese": "ワトニーがパスファインダー探査機を回収すると、新しい種類のつながりが生まれる。アンテナとカメラの動きが重要なのは、それを彼が意図的に行ったことへの応答と解釈できるからだ。双方が相手に何かが届き、理解されたと認識できるとき、信号はコミュニケーションになる。地球の人々が自分の生存を知っているという発見は、ワトニーにとって実用的に役立つだけでなく、感情的にも重要だ。したがって日誌の冗談を、孤立が彼に何の影響も及ぼしていない証拠と取り違えてはならない。物語は彼が見せようとする語り口と、経験の全体を区別する。",
+          "annotations": [
+            {
+              "phrase": "can be interpreted as a response",
+              "explanation": "応答と解釈できる。interpret A as B の受動態。",
+              "kind": "language"
+            },
+            {
+              "phrase": "has deliberately done",
+              "explanation": "意図的に行った。deliberately は偶然ではなく目的を持って行うことを表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "as well as practically useful",
+              "explanation": "実用的に役立つだけでなく。A as well as B はBに加えてAも成り立つことを示す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "should therefore not be mistaken for",
+              "explanation": "したがって～と取り違えるべきではない。mistake A for B の受動態。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the Pathfinder probe",
+              "explanation": "第11章解説ではアンテナの変化と、ワトニーが用意した札に応じたカメラの動きが扱われる。通信回復の場面では彼の感情も描かれる。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch5",
-      "english": "The novel revisits the original evacuation from the crew's perspective. Commander Lewis had to balance the search for a missing astronaut against the safety of the other crew members. The reader knows that Watney survived, but Lewis could not know that at the time. This difference in available information complicates any judgment of her decision.",
-      "japanese": "小説は最初の撤退を乗組員の視点から振り返る。ルイス隊長は行方不明者の捜索と他の隊員の安全を比較して判断しなければならなかった。読者はワトニーの生存を知るが、当時のルイスには知りえなかった。この情報の差が彼女の判断の評価を難しくする。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "revisits the original evacuation",
-          "explanation": "最初の撤退を改めて取り上げる。evacuation＝避難・撤退。",
-          "kind": "language"
-        },
-        {
-          "phrase": "balance the search",
-          "explanation": "捜索と別の事情の均衡を取る。balance A against B。",
-          "kind": "language"
-        },
-        {
-          "phrase": "available information",
-          "explanation": "利用可能な情報。結果を知った読者と当時の意思決定者を区別する。",
-          "kind": "language"
-        },
-        {
-          "phrase": "the crew's perspective",
-          "kind": "context",
-          "explanation": "同じ撤退を異なる視点で描くことで、結果だけで当時の判断を評価する危うさが示される。"
+          "english": "The story later revisits the original evacuation from the perspective of the crew. Commander Lewis faces a different situation from the one the reader has been following. She must decide whether to continue searching for a missing astronaut while the safety of the remaining five people is increasingly at risk. She does not possess the knowledge that the reader acquired from Watney's first log entries. Evaluating her decision solely in light of its outcome would ignore that asymmetry of information. The later account consequently does more than fill a gap in the chronology: it makes readers reconsider what a responsible decision can mean under uncertainty.",
+          "japanese": "物語は後に、乗組員の視点から最初の撤退を振り返る。ルイス隊長が直面する状況は、読者がこれまで追ってきたものとは異なる。残る五人の安全がますます危険にさらされる中で、行方不明の宇宙飛行士の捜索を続けるかどうかを決めなければならない。彼女にはワトニーの最初の日誌から読者が得た知識がない。結果だけに照らして彼女の判断を評価すれば、この情報の非対称性を無視することになる。したがって後から示される記録は、時系列の空白を埋めるだけではない。不確実性のもとで責任ある判断とは何かを読者に考え直させる。",
+          "annotations": [
+            {
+              "phrase": "from the perspective of",
+              "explanation": "～の視点から。perspective は位置や立場によって異なる物事の見方。",
+              "kind": "language"
+            },
+            {
+              "phrase": "increasingly at risk",
+              "explanation": "ますます危険にさらされて。at risk は危険の可能性がある状態。",
+              "kind": "language"
+            },
+            {
+              "phrase": "solely in light of its outcome",
+              "explanation": "その結果だけに照らして。solely は唯一の要因に限定し、in light of は考慮に入れることを表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "asymmetry of information",
+              "explanation": "情報の非対称性。当事者の間で得られる情報に差があること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "fill a gap in the chronology",
+              "explanation": "時系列の空白を埋める。chronology は出来事の時間的順序。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Commander Lewis",
+              "explanation": "第12章では事故の日が仲間の視点から描かれる。読者がワトニーの生存を知っていることと、撤退を判断する隊長が当時知り得たことを分けて考える。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch6",
-      "english": "An accident destroys Watney's growing crops, and an attempted resupply mission fails. A new rescue plan proposes redirecting the crew's spacecraft toward Mars instead of sending everything directly to Watney. The proposal raises an ethical question alongside its technical challenges: who has the authority to accept additional risk on behalf of the returning crew?",
-      "japanese": "事故が育てていた作物を失わせ、補給任務も失敗する。新たな救助計画では、すべてをワトニーに直接送る代わりに、仲間の宇宙船を火星へ向かわせる。提案は技術的難題と並んで倫理的な問いを生む。帰還する乗組員に代わって追加の危険を引き受ける権限は誰にあるのか。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "attempted resupply mission",
-          "explanation": "試みられた補給任務。resupply＝物資を再補給すること。",
-          "kind": "language"
-        },
-        {
-          "phrase": "redirecting the crew's spacecraft",
-          "explanation": "乗組員の宇宙船の進路を変更すること。",
-          "kind": "language"
-        },
-        {
-          "phrase": "on behalf of",
-          "explanation": "～を代表して、～に代わって。意思決定の権限という論点。",
-          "kind": "language"
-        },
-        {
-          "phrase": "A new rescue plan",
-          "kind": "context",
-          "explanation": "物資をどこへ送るかという計画変更は、帰還中の隊員に新たなリスクを負わせる。技術的可能性と意思決定の正当性が別の論点になる。"
+          "english": "When an accident destroys the crops and the first resupply launch fails, NASA must reconsider not merely the amount of food required but the destination of its delivery. With assistance offered by China, one possible plan is to send supplies directly to Mars. Rich Purnell proposes a different approach: resupply the spacecraft carrying Watney's returning colleagues and redirect their journey toward him. The two proposals distribute risk differently. NASA administrator Teddy Sanders wants to avoid endangering the other crew members, whereas Mitch Henderson believes those who would undertake the additional journey should have an opportunity to decide for themselves. Both positions involve an effort to save Watney.",
+          "japanese": "事故で作物が失われ、最初の補給物資の打ち上げも失敗すると、NASAは必要な食料の量だけでなく配送先も再検討しなければならない。中国が協力を申し出る中、一つの案は物資を火星へ直接送ることだ。リッチ・パーネルは別の方法を提案する。帰還中のワトニーの仲間が乗る宇宙船に補給し、その航路を彼のもとへ向け直すのである。二つの提案は危険を異なる形で配分する。NASA長官テディ・サンダースは他の乗組員を危険にさらすことを避けたい。一方、ミッチ・ヘンダーソンは追加の航行を担う人々自身が判断する機会を得るべきだと考える。どちらの立場にもワトニーを救おうとする努力がある。",
+          "annotations": [
+            {
+              "phrase": "not merely the amount",
+              "explanation": "量だけでなく。not merely A but B はAに加えてBを強調する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "redirect their journey",
+              "explanation": "旅の行き先を変更する。redirect は進路や資源の向け先を変える。",
+              "kind": "language"
+            },
+            {
+              "phrase": "distribute risk differently",
+              "explanation": "危険を異なる形で配分する。誰がどのリスクを負うかという違い。",
+              "kind": "language"
+            },
+            {
+              "phrase": "whereas Mitch Henderson believes",
+              "explanation": "一方、ミッチ・ヘンダーソンは考える。whereas は二つの立場の対照を表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "undertake the additional journey",
+              "explanation": "追加の航行を担う。undertake は責任を伴う仕事や行為を引き受ける。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Rich Purnell proposes a different approach",
+              "explanation": "第16章の論点は補給の宛先の変更。救助を諦めるか否かではなく、別の方法で誰が追加の危険を引き受けるかを問う。",
+              "kind": "context"
+            },
+            {
+              "phrase": "Both positions",
+              "explanation": "サンダースが救助そのものに反対したわけではない。ヘンダーソンとの対立は、組織の責任と当事者の意思決定をめぐるもの。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch7",
-      "english": "To reach the point from which he can be rescued, Watney travels a long distance across Mars. Communication has already failed again, leaving him unaware of dangers visible to observers on Earth. He must interpret local changes in his surroundings and respond to them. The narrative alternates between what he knows and what others can see.",
-      "japanese": "救助される地点に到達するため、ワトニーは火星を長距離移動する。通信はすでに再び途切れており、地球の観測者には見える危険を彼は知らない。周囲の身近な変化を読み取り、それに対応しなければならない。物語は本人が知ることと他者から見えることを交互に描く。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "from which he can be rescued",
-          "explanation": "そこから救出される地点。前置詞 from＋関係代名詞 which。",
-          "kind": "language"
-        },
-        {
-          "phrase": "leaving him unaware",
-          "explanation": "彼を知らない状態にして。分詞構文で結果を表す。",
-          "kind": "language"
-        },
-        {
-          "phrase": "alternates between",
-          "explanation": "～と～を交互に扱う。",
-          "kind": "language"
-        },
-        {
-          "phrase": "observers on Earth",
-          "kind": "context",
-          "explanation": "地球側の観測情報と火星の現地情報が一致しないことが緊張を生む。遠隔支援にも通信という前提条件がある。"
+          "english": "For the rescue to succeed, Watney has to reach the location of a vehicle intended for a later Mars mission. His long journey introduces another imbalance between the information available on Earth and the information available to him. Communication has failed again, and observers can see a developing dust storm that he cannot yet identify. He must infer the changing conditions from local evidence, including the declining efficiency of his solar panels. The episode reverses the reader's earlier position: instead of simply sharing his discoveries, we also share the frustration of people who can observe a danger without being able to warn him.",
+          "japanese": "救助を成功させるため、ワトニーは後の火星探査に使われる予定の機体がある場所まで行かなければならない。長距離移動によって、地球で利用できる情報と彼が利用できる情報の間に再び隔たりが生まれる。通信はまた途切れており、地球の観測者は彼がまだ特定できない砂嵐が発達する様子を見られる。彼は太陽電池の効率低下など、現地の証拠から状況の変化を推論しなければならない。この場面は以前の読者の立場を逆転させる。彼の発見を共有するだけでなく、危険を観測できても本人に警告できない人々のもどかしさも共有するのだ。",
+          "annotations": [
+            {
+              "phrase": "For the rescue to succeed",
+              "explanation": "救助が成功するためには。for＋名詞＋to不定詞は目的や成立条件を表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "intended for a later Mars mission",
+              "explanation": "後の火星探査のために予定された。intend A for B はAをB用とする。",
+              "kind": "language"
+            },
+            {
+              "phrase": "a developing dust storm",
+              "explanation": "発達中の砂嵐。developing は物事が進行・拡大する途中の状態。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the declining efficiency",
+              "explanation": "低下している効率。decline は数量・能力が減少すること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "observers can see",
+              "explanation": "終盤の砂嵐は冒頭の撤退の嵐とは別の出来事。広域の観測と現地への伝達は同じ能力ではない。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     },
     {
       "chapterId": "ch8",
-      "english": "Even after Watney reaches the launch site, the final rendezvous requires precise coordination and improvisation. His crewmates and specialists on Earth contribute to the rescue, and he finally rejoins his crew. The story celebrates problem-solving without presenting survival as an individual achievement alone: knowledge, trust and cooperation all prove indispensable.",
-      "japanese": "ワトニーが打ち上げ地点に着いても、最後の合流には正確な調整と即興の対応が必要だ。仲間と地球の専門家が救助に貢献し、彼はついに乗組員と再会する。物語は問題解決を称えるが、生存を個人だけの成果として描かない。知識、信頼、協力がいずれも不可欠だと分かる。",
-      "annotations": [
+      "paragraphs": [
         {
-          "phrase": "final rendezvous",
-          "explanation": "最後の合流。rendezvous は予定された地点での会合、宇宙では機体の接近・合流。",
-          "kind": "language"
-        },
-        {
-          "phrase": "coordination and improvisation",
-          "explanation": "調整と即興の対応。計画と予期しない問題への対処を区別する。",
-          "kind": "language"
-        },
-        {
-          "phrase": "prove indispensable",
-          "explanation": "不可欠だと分かる。prove＋形容詞は結果として～だと判明する。",
-          "kind": "language"
-        },
-        {
-          "phrase": "an individual achievement alone",
-          "kind": "context",
-          "explanation": "科学知識だけでなく、分担と情報共有により救助が実現するという本作の読み方。"
+          "english": "The final rendezvous requires more than Watney's arrival at the launch site or the return of his crew. The trajectories of two moving vehicles must be brought into alignment, and the remaining distance must be overcome by cooperation. Beck's role in reaching Watney completes a narrative that began with the apparent loss of contact between the astronaut and his colleagues. In the commercial English edition, the ending gives particular weight to the efforts people have made to save someone they might never meet. The novel thus celebrates ingenuity without making survival an exclusively individual accomplishment. Its optimism rests on the possibility that specialized knowledge, institutions and personal concern can work together.",
+          "japanese": "最後の合流には、ワトニーが打ち上げ地点に到達することや仲間の帰還だけでは足りない。移動する二つの機体の軌道を合わせ、残る距離を協力によって埋めなければならない。ワトニーのもとへ向かうベックの役割は、宇宙飛行士と仲間の連絡が失われたと見られるところから始まった物語を完結させる。英語商業版の結末は、会うこともないかもしれない誰かを救うため、人々が払った努力にとりわけ重きを置く。したがって小説は創意工夫を称えるが、生存をもっぱら個人の成果とはしない。その楽観性は、専門知識、制度、個人的な思いやりが協力し得るという可能性に基づいている。",
+          "annotations": [
+            {
+              "phrase": "The final rendezvous",
+              "explanation": "最後の合流。rendezvous は約束した場所での会合で、宇宙飛行では機体同士の合流を指す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "be brought into alignment",
+              "explanation": "位置や方向を合わせられる。bring A into alignment はAを整合させる。",
+              "kind": "language"
+            },
+            {
+              "phrase": "gives particular weight to",
+              "explanation": "～をとりわけ重視する。give weight to は重要性や説得力を認める。",
+              "kind": "language"
+            },
+            {
+              "phrase": "an exclusively individual accomplishment",
+              "explanation": "もっぱら個人だけの成果。exclusively は他を排除して限定する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "rests on the possibility",
+              "explanation": "可能性に基づく。rest on は議論や判断がある根拠に依存すること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "In the commercial English edition",
+              "explanation": "2011年自主出版版と2014年商業版の結末には差がある。版比較研究は商業版で人々の救助への努力を考える末尾が厚くなったことを扱う。日本語新版の上下分冊とは別の変更である。",
+              "kind": "context"
+            },
+            {
+              "phrase": "Beck's role",
+              "explanation": "最後の距離を埋める仲間の役割は、自力で問題を解いてきた主人公の生存が他者の行為に依存することを示す。",
+              "kind": "context"
+            }
+          ]
         }
       ]
     }

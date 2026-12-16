@@ -1,0 +1,178 @@
+{
+  "policy": "AWB-Q1",
+  "fingerprint": "66f3c96b2ae79b2e7a7d7a5730ba290d3aff38904abcc8258a47b3a2b678860a",
+  "dossierBlob": "535ccb5b17d82ca7cf14c8b407a4b6e181ad9a0e",
+  "reviewedAt": "2026-12-17",
+  "reviewer": "ChatGPT (editorial self-review)",
+  "method": "self-review",
+  "blockingIssues": [],
+  "limitations": [
+    "MY-64 dossierの第1章公開冒頭・読書案内・研究・書評に基づく。原著第1章後半以降の全行および既存邦訳全文は未照合。",
+    "冒頭と結末の対応、父と息子の音楽の対照は編集上の読解であり、作者の唯一の意図とは断定しない。",
+    "原著・既存訳の本文転載なし。独立した校閲は未実施。"
+  ],
+  "axes": {
+    "understanding": {
+      "score": 27,
+      "rationale": "三部の展開に加え、父の音楽、長老の忠告、友人の相反する義務、改宗の背景、内部の分裂、語り手の転換を具体的に説明。祭り・女性人物・家族構造の詳細は扱わないため3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "the community's shared memory",
+          "observation": "冒頭の勝利が村の記憶となる構造",
+          "sourceIds": [
+            "opening",
+            "cast"
+          ]
+        },
+        {
+          "chapterId": "ch1",
+          "excerpt": "His financial difficulties coexist with cultural accomplishment",
+          "observation": "父の評価と語り手の評価を区別",
+          "sourceIds": [
+            "opening",
+            "flute"
+          ]
+        },
+        {
+          "chapterId": "ch2",
+          "excerpt": "resonates with memories of suffering",
+          "observation": "改宗に先行する苦しみと讃美歌を関連づける",
+          "sourceIds": [
+            "irele",
+            "column"
+          ]
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "some members of their own community have embraced the new faith",
+          "observation": "内部の対立と抵抗の困難を具体化",
+          "sourceIds": [
+            "guide",
+            "irele"
+          ]
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "only a short passage",
+          "observation": "結末の記述権力を冒頭からの具体例で説明",
+          "sourceIds": [
+            "guide",
+            "sides"
+          ]
+        }
+      ]
+    },
+    "english": {
+      "score": 22,
+      "rationale": "903語の一貫した英文で、関係節・部分否定・対照・分詞構文・抽象語を文脈に沿って使用。批評文の抽象名詞が重なる箇所と反復的な対照表現に改善余地があり3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "does not exhaust the meaning",
+          "observation": "人物評を一つの判断基準に限定しない自然な論述",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch2",
+          "excerpt": "whereas missionaries may understand",
+          "observation": "対照と推量により解釈の差を表現",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "Read alongside the wrestling match",
+          "observation": "分詞句で比較読解の条件を表現",
+          "sourceIds": []
+        }
+      ]
+    },
+    "annotations": {
+      "score": 22,
+      "rationale": "36語学注釈と9背景注釈。語義・語法・関係詞・部分否定・分詞句の意味上の主語を解説し、具体的な作品の背景に接続。読者による難易度・表示密度の評価は未実施で3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "earns him a reputation",
+          "observation": "二重目的語を例示",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch2",
+          "excerpt": "What moves him",
+          "observation": "先行詞を含む関係詞の働きを説明",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "Read alongside the wrestling match",
+          "observation": "意味上の主語を明示",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch2",
+          "excerpt": "the treatment of abandoned twins",
+          "observation": "改宗の背景に関する研究を示す",
+          "sourceIds": []
+        }
+      ]
+    },
+    "translation": {
+      "score": 9,
+      "rationale": "全9段落を対照し、否定・因果・推量・批評上の留保を維持。父を恥じる主体の曖昧さと追放による地位喪失の過剰断定を修正。独立した訳文校閲は未実施で1点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "whose debts and lack of material success embarrass him",
+          "observation": "恥じる主体を主人公と明確化",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch2",
+          "excerpt": "Neither interpretation necessarily captures",
+          "observation": "必ずしも全体を捉えていないと部分否定を保持",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "may occupy only a short passage",
+          "observation": "かもしれないという可能性を保持",
+          "sourceIds": []
+        }
+      ]
+    },
+    "accuracyRights": {
+      "score": 8,
+      "rationale": "dossierの公開冒頭・研究・案内の証拠と章ごとの叙述を照合し、解釈と事実を分けた。原著・既存訳の転載なし。全章原文未取得と二次資料依存のため2点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "An elder advises Okonkwo not to participate",
+          "observation": "少年の死に加わらないよう忠告された根拠を確認",
+          "sourceIds": [
+            "guide",
+            "cast",
+            "flute"
+          ]
+        },
+        {
+          "chapterId": "ch2",
+          "excerpt": "F. Abiola Irele",
+          "observation": "改宗場面の研究に帰属",
+          "sourceIds": [
+            "irele"
+          ]
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "A colonial administrator considers",
+          "observation": "行政官による記録の圧縮を結末の資料に接続",
+          "sourceIds": [
+            "sides",
+            "guide"
+          ]
+        }
+      ]
+    }
+  }
+}
