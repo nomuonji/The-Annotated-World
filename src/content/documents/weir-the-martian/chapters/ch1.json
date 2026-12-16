@@ -1,0 +1,20 @@
+{
+  "id": "ch1",
+  "title": "1. 火星に残された一人",
+  "timeRange": "英語版 第1章（編集上の区分）",
+  "summary": "探査隊の撤退時に事故に遭ったワトニーは、仲間から死亡したと思われ、火星に残る。目を覚ました彼は基地へ戻り、自分の生存条件を確認する。地球との通信手段もなく、日誌に状況を記録し始める。",
+  "genres": [
+    "literature"
+  ],
+  "topics": [
+    {
+      "id": "martian-problem-solving",
+      "name": "問題解決と科学"
+    },
+    {
+      "id": "martian-cooperation",
+      "name": "孤独と協力"
+    }
+  ],
+  "utterances": []
+}
