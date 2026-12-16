@@ -62,7 +62,7 @@ for(const {id,document,chapters,bodyHtml} of sources){
   assert.equal(page('#book-guide').length,1,id+': guide missing');
   assert.equal(page('.toc a[href="#book-guide"]').length,1,id+': guide jump missing');
   assert.equal(page('#book-guide ol li').length,document.bookGuide.chapters.length,id+': guide chapter count');
-  assert.ok(page('#book-guide').prevAll('section.sec').length>0,id+': guide should follow the source');
+  assert.ok(document.bookSource.mode==='summary-excerpts'?page('#book-guide').nextAll('section.sec').length>0:page('#book-guide').prevAll('section.sec').length>0,id+': guide order must match book mode');
   assert.equal(page('[data-utterance-play],[data-video-seek]').length,0,id+': printed book must not expose video controls');
  }
  const expected=chapters.flatMap(c=>c.utterances.map(u=>u.id));
