@@ -52,6 +52,13 @@ for(const {id,document,chapters,bodyHtml} of sources){
     note.id+': note is not immediately after its highlighted source phrase');
   }
  }
+ if(document.format==='洋書'&&document.bookGuide){
+  assert.equal(page('#book-guide').length,1,id+': guide missing');
+  assert.equal(page('.toc a[href="#book-guide"]').length,1,id+': guide jump missing');
+  assert.equal(page('#book-guide ol li').length,document.bookGuide.chapters.length,id+': guide chapter count');
+  assert.ok(page('#book-guide').prevAll('section.sec').length>0,id+': guide should follow the source');
+  assert.equal(page('[data-utterance-play],[data-video-seek]').length,0,id+': printed book must not expose video controls');
+ }
  const expected=chapters.flatMap(c=>c.utterances.map(u=>u.id));
  assert.deepEqual(page('.utterance').toArray().map(e=>page(e).attr('id')),expected,id+': fixed IDs changed');
  if(document.format==='洋書'||document.provenance.coverage!=='full'){
