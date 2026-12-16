@@ -7,7 +7,7 @@ import {resolve} from 'node:path';
 const URL='https://www.gutenberg.org/cache/epub/64317/pg64317-images.html';
 const roman=['I','II','III','IV','V','VI','VII','VIII','IX'];
 // Only collapse typographic whitespace. Never ignore words, punctuation,
-// case, spelling or paragraph boundaries to make a comparison pass.
+// case, spelling or source paragraph boundaries to make a comparison pass.
 export const normalize=s=>s.normalize('NFC').replace(/[\s\u200a\u202f]+/gu,' ').trim();
 const digest=s=>createHash('sha256').update(s).digest('hex');
 
@@ -37,18 +37,53 @@ export function extractGatsby(html){
  if(chapters.length!==9||chapters.some(c=>!c.paragraphs.length))throw Error('Could not identify all nine source chapters');
  return chapters;
 }
-export function compareChapter(source,local,{complete=false}={}){
- const expected=source.paragraphs,actual=local.utterances.map(u=>normalize(u.english));
- const mismatch=[];
- for(let i=0;i<Math.min(expected.length,actual.length);i++){
-  if(expected[i]!==actual[i]){
-   let at=0;while(at<Math.min(expected[i].length,actual[i].length)&&expected[i][at]===actual[i][at])at++;
-   mismatch.push({paragraph:i+1,offset:at,expected:expected[i].slice(Math.max(0,at-25),at+75),actual:actual[i].slice(Math.max(0,at-25),at+75)});
+// Reader units may subdivide long original paragraphs for bilingual study.
+// Compare exact continuous text, while requiring original scene-break offsets.
+// Paragraph boundaries are independently mapped, not mistaken for reader units.
+function offsets(parts){
+ let pos=0;
+ return parts.map((part,i)=>{const start=pos;pos+=part.length+(i===parts.length-1?0:1);return start;});
+}
+function differenceWindows(expected,actual){
+ const a=expected.split(' '),b=actual.split(' '),out=[];
+ let i=0,j=0;
+ while(i<a.length&&j<b.length){
+  if(a[i]===b[j]){i++;j++;continue;}
+  // Find the nearest matching eight-token window to resynchronize diagnostics.
+  // This never relaxes the exact equality required for a passing comparison.
+  let best=null;
+  for(let da=0;da<=40;da++)for(let db=0;db<=40;db++){
+   if(da+db===0||i+da+8>a.length||j+db+8>b.length)continue;
+   if(best&&da+db>=best.da+best.db)continue;
+   if(a.slice(i+da,i+da+8).every((word,k)=>word===b[j+db+k]))best={da,db};
   }
+  const da=best?.da??Math.min(8,a.length-i),db=best?.db??Math.min(8,b.length-j);
+  out.push({sourceToken:i+1,readerToken:j+1,before:a.slice(Math.max(0,i-6),i).join(' '),expected:a.slice(i,i+da).join(' '),actual:b.slice(j,j+db).join(' '),after:a.slice(i+da,i+da+8).join(' ')});
+  i+=da;j+=db;
+  if(out.length>=40)break;
  }
- const sourceBreaks=source.breaks.filter(n=>n<=actual.length);
- const actualBreaks=local.utterances.flatMap((u,i)=>u.breakBefore?[i+1]:[]);
- return {chapter:source.id,sourceCount:expected.length,localCount:actual.length,complete,sourceDigest:digest(JSON.stringify(expected)),localDigest:digest(JSON.stringify(actual)),mismatchCount:mismatch.length,mismatches:mismatch.slice(0,15),sourceBreaks,actualBreaks,passed:mismatch.length===0&&actual.length<=expected.length&&(!complete||actual.length===expected.length)&&JSON.stringify(sourceBreaks)===JSON.stringify(actualBreaks)};
+ if(out.length<40&&(i<a.length||j<b.length))out.push({sourceToken:i+1,readerToken:j+1,before:a.slice(Math.max(0,i-6),i).join(' '),expected:a.slice(i,i+40).join(' '),actual:b.slice(j,j+40).join(' '),remainingSource:a.length-i,remainingReader:b.length-j});
+ return out;
+}
+export function compareChapter(source,local,{complete=false}={}){
+ const expected=source.paragraphs.map(normalize),actual=local.utterances.map(u=>normalize(u.english));
+ const sourceText=expected.join(' '),localText=actual.join(' ');
+ const sourceOffsets=offsets(expected),localOffsets=offsets(actual);
+ const textMatches=actual.every(Boolean)&&(complete?sourceText===localText:(sourceText===localText||sourceText.startsWith(localText+' ')));
+ const comparedSource=complete?sourceText:sourceText.slice(0,localText.length);
+ const sourceBreakOffsets=source.breaks.map(n=>sourceOffsets[n-1]).filter(n=>n<localText.length);
+ const actualBreakOffsets=local.utterances.flatMap((u,i)=>u.breakBefore?[localOffsets[i]]:[]);
+ const breaksMatch=JSON.stringify(sourceBreakOffsets)===JSON.stringify(actualBreakOffsets);
+ // Exact source boundaries must be preserved as reader-unit boundaries.
+ // Extra reader subdivisions are permitted, but original boundaries cannot disappear.
+ const localStarts=new Set(localOffsets);
+ const missingParagraphBoundaries=sourceOffsets.filter(n=>n<localText.length&&!localStarts.has(n));
+ const mismatch=textMatches?[]:differenceWindows(comparedSource,localText);
+ return {chapter:source.id,sourceCount:expected.length,localCount:actual.length,complete,
+  sourceDigest:digest(sourceText),localDigest:digest(localText),textMatches,breaksMatch,
+  mismatchCount:mismatch.length,mismatches:mismatch,sourceBreakOffsets,actualBreakOffsets,
+  missingParagraphBoundaryCount:missingParagraphBoundaries.length,missingParagraphBoundaries:missingParagraphBoundaries.slice(0,30),
+  passed:textMatches&&breaksMatch&&missingParagraphBoundaries.length===0};
 }
 async function main(){
  const root='src/content/documents/fitzgerald-great-gatsby';
