@@ -29,14 +29,6 @@
     }
   },
   "legacyRework": {
-    "capek-rur": {
-      "chapters/ch1.json": "ecad39459835c9c61841087d03b68d3fc8bfef5c",
-      "chapters/ch2.json": "dc9f69d12cc665fce8e1358596551864d766af79",
-      "chapters/ch3.json": "aa028ec26fb2511984f53133c992235c255a7e19",
-      "chapters/ch4.json": "6e0d35ffaad075746fc6eff1ac9d440258243168",
-      "document.json": "efacbd3786648085b6c4faca120457280d25dffa",
-      "english-summary.json": "ec3553e329a41fe811d1723d5f532cf656bdd4c9"
-    },
     "fitzgerald-great-gatsby": {
       "chapters/ch1.json": "fe65d3f5b6d0e5c89070fa7e4a27040bddf67ecb",
       "chapters/ch2.json": "f98363e77c003ca6268204dc1de03c2fc982bc28",
