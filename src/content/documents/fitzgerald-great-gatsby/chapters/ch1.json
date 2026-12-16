@@ -1,8 +1,8 @@
 {
   "id": "ch1",
   "title": "1. ニックの判断と特権",
-  "timeRange": "第1章冒頭・第1〜104段落",
-  "summary": "ニックの自己像、東西エッグの階級差、トム邸の社交と夕食。トムの人種主義的発言を当時の疑似科学と階級的不安の文脈で読む。",
+  "timeRange": "第1章冒頭・第1〜130段落",
+  "summary": "ニックの自己像と東西エッグの階級差、トム邸の夕食と不倫の露呈。声・会話の省略・社交上の取り繕いから人物関係を読む。",
   "genres": [
     "literature"
   ],
@@ -2697,6 +2697,606 @@
           "phrase": "seized upon the momentary interruption",
           "kind": "language",
           "explanation": "seize upon は機会をすかさず利用する。momentary は一瞬の。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-105",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 105,
+      "english": "“I’ll tell you a family secret,” she whispered enthusiastically. “It’s about the butler’s nose. Do you want to hear about the butler’s nose?”",
+      "japanese": "「うちの秘密を教えてあげる」と彼女はうれしそうにささやいた。「執事の鼻の話よ。執事の鼻の話、聞きたい？」",
+      "annotations": [
+        {
+          "id": "ch1-line-105-note-1",
+          "phrase": "a family secret",
+          "kind": "context",
+          "explanation": "重大な秘密を話すかのように執事の鼻の話を始め、トムの演説から話題をそらす。"
+        },
+        {
+          "id": "ch1-line-105-note-2",
+          "phrase": "whispered enthusiastically",
+          "kind": "language",
+          "explanation": "enthusiastically は熱心に、喜んで。小声なのに熱意があるという組み合わせ。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-106",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 106,
+      "english": "“That’s why I came over tonight.”",
+      "japanese": "「その話を聞きに今夜来たんだよ」",
+      "annotations": [
+        {
+          "id": "ch1-line-106-note-1",
+          "phrase": "That’s why I came over",
+          "kind": "language",
+          "explanation": "come over は人の家などを訪ねて来る。ニックは冗談に合わせて返す。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-107",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 107,
+      "english": "“Well, he wasn’t always a butler; he used to be the silver polisher for some people in New York that had a silver service for two hundred people. He had to polish it from morning till night, until finally it began to affect his nose—”",
+      "japanese": "「ええと、昔から執事だったわけじゃないの。ニューヨークのあるお宅で銀器を磨く仕事をしていたのよ。そこには二百人分の銀の食器一式があったの。朝から晩まで磨かなくちゃならなくて、とうとう鼻に影響が出始めて——」",
+      "annotations": [
+        {
+          "id": "ch1-line-107-note-1",
+          "phrase": "he used to be the silver polisher",
+          "kind": "language",
+          "explanation": "used to be は以前はそうだったが今は違う状態。"
+        },
+        {
+          "id": "ch1-line-107-note-2",
+          "phrase": "a silver service for two hundred people",
+          "kind": "context",
+          "explanation": "service はここでは食器一式。二百人分の銀器を所有する富裕層の生活が、使用人の労働を通じて描かれる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-108",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 108,
+      "english": "“Things went from bad to worse,” suggested Miss Baker.",
+      "japanese": "「事態はますます悪くなったのね」とベイカー嬢が口を挟んだ。",
+      "annotations": [
+        {
+          "id": "ch1-line-108-note-1",
+          "phrase": "went from bad to worse",
+          "kind": "language",
+          "explanation": "悪い状態からさらに悪い状態へ進むという定型表現。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-109",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 109,
+      "english": "“Yes. Things went from bad to worse, until finally he had to give up his position.”",
+      "japanese": "「そう。ますます悪くなって、とうとうその仕事を辞めなくちゃならなくなったの」",
+      "annotations": [
+        {
+          "id": "ch1-line-109-note-1",
+          "phrase": "give up his position",
+          "kind": "language",
+          "explanation": "position はここでは職。give up は辞める・手放す。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-110",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 110,
+      "english": "For a moment the last sunshine fell with romantic affection upon her glowing face; her voice compelled me forward breathlessly as I listened—then the glow faded, each light deserting her with lingering regret, like children leaving a pleasant street at dusk.",
+      "japanese": "一瞬、最後の日差しが恋するような優しさで彼女の輝く顔に降り注いだ。その声に引かれ、私は息を詰めて聞きながら身を乗り出した。やがて輝きは消え、一つ一つの光が名残惜しげに彼女を去っていった。夕暮れに楽しい通りを離れる子どもたちのように。",
+      "annotations": [
+        {
+          "id": "ch1-line-110-note-1",
+          "phrase": "her voice compelled me forward breathlessly",
+          "kind": "language",
+          "explanation": "compel は強く駆り立てる。声に引かれて聞き手が身を乗り出す様子。"
+        },
+        {
+          "id": "ch1-line-110-note-2",
+          "phrase": "each light deserting her with lingering regret",
+          "kind": "language",
+          "explanation": "独立した分詞構文。desert は見捨てる、lingering は長く残る。光を人間のように描く。"
+        },
+        {
+          "id": "ch1-line-110-note-3",
+          "phrase": "like children leaving a pleasant street at dusk",
+          "kind": "context",
+          "explanation": "夕日が消える自然現象に、楽しい時間が終わる子どもの名残惜しさを重ねる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-111",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 111,
+      "english": "The butler came back and murmured something close to Tom’s ear, whereupon Tom frowned, pushed back his chair, and without a word went inside. As if his absence quickened something within her, Daisy leaned forward again, her voice glowing and singing.",
+      "japanese": "執事が戻ってきてトムの耳元で何かをささやいた。するとトムは顔をしかめ、椅子を後ろへ引き、一言もなく家の中へ入った。夫がいなくなったことで何かが心の中で活気づいたかのように、デイジーは再び身を乗り出し、声を輝かせ、歌うように話した。",
+      "annotations": [
+        {
+          "id": "ch1-line-111-note-1",
+          "phrase": "whereupon Tom frowned",
+          "kind": "language",
+          "explanation": "whereupon は「すると、それを受けて」。前の出来事の直後の反応をつなぐ。"
+        },
+        {
+          "id": "ch1-line-111-note-2",
+          "phrase": "his absence quickened something within her",
+          "kind": "language",
+          "explanation": "quicken はここでは活気づかせる、生命を吹き込む。夫の不在が彼女に及ぼす変化。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-112",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 112,
+      "english": "“I love to see you at my table, Nick. You remind me of a—of a rose, an absolute rose. Doesn’t he?” She turned to Miss Baker for confirmation: “An absolute rose?”",
+      "japanese": "「私の食卓にあなたがいてくれるの、本当にうれしいわ、ニック。あなたを見ると、あの——薔薇を思い出すの。まったくの薔薇ね。そうでしょ？」彼女は同意を求めてベイカー嬢に向いた。「本当に薔薇そのものよね？」",
+      "annotations": [
+        {
+          "id": "ch1-line-112-note-1",
+          "phrase": "You remind me of",
+          "kind": "language",
+          "explanation": "remind A of B はAにBを思い出させる。"
+        },
+        {
+          "id": "ch1-line-112-note-2",
+          "phrase": "an absolute rose",
+          "kind": "context",
+          "explanation": "唐突で大げさな賛辞。話題の内容より、親密さを作るデイジーの話し方が重要。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-113",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 113,
+      "english": "This was untrue. I am not even faintly like a rose. She was only extemporizing, but a stirring warmth flowed from her, as if her heart was trying to come out to you concealed in one of those breathless, thrilling words. Then suddenly she threw her napkin on the table and excused herself and went into the house.",
+      "japanese": "それは事実ではなかった。私には薔薇に似たところなど少しもない。彼女はただ即興で話していただけだったが、心を揺さぶる温かさが彼女から流れ出てきた。息をのむような胸躍る言葉の一つに隠れて、彼女の心がこちらへ出てこようとするかのようだった。すると突然、彼女はナプキンをテーブルに放り、断りを入れて家の中へ入っていった。",
+      "annotations": [
+        {
+          "id": "ch1-line-113-note-1",
+          "phrase": "not even faintly like a rose",
+          "kind": "language",
+          "explanation": "faintly はかすかに。not even で最小限の類似も否定する。"
+        },
+        {
+          "id": "ch1-line-113-note-2",
+          "phrase": "She was only extemporizing",
+          "kind": "language",
+          "explanation": "extemporize は準備なしに即興で話す・演じる。"
+        },
+        {
+          "id": "ch1-line-113-note-3",
+          "phrase": "as if her heart was trying to come out to you",
+          "kind": "context",
+          "explanation": "ニックは賛辞の事実性を否定しながら、声から感じ取る温かさは認める。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-114",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 114,
+      "english": "Miss Baker and I exchanged a short glance consciously devoid of meaning. I was about to speak when she sat up alertly and said “Sh!” in a warning voice. A subdued impassioned murmur was audible in the room beyond, and Miss Baker leaned forward unashamed, trying to hear. The murmur trembled on the verge of coherence, sank down, mounted excitedly, and then ceased altogether.",
+      "japanese": "ベイカー嬢と私は、わざと何の意味も込めない短い視線を交わした。私が話そうとしたとき、彼女はさっと身を起こし、警告するように「シッ！」と言った。奥の部屋から、声を抑えた激しい話し声が聞こえ、彼女は恥じる様子もなく身を乗り出して聞き取ろうとした。声は言葉として聞き取れそうなところで震え、低くなり、興奮して高まり、そして完全に途絶えた。",
+      "annotations": [
+        {
+          "id": "ch1-line-114-note-1",
+          "phrase": "consciously devoid of meaning",
+          "kind": "language",
+          "explanation": "devoid of は〜を欠いている。意味ありげに見えないよう意図的に交わす視線。"
+        },
+        {
+          "id": "ch1-line-114-note-2",
+          "phrase": "I was about to speak when",
+          "kind": "language",
+          "explanation": "be about to do ... when は「まさに〜しようとしたその時」。"
+        },
+        {
+          "id": "ch1-line-114-note-3",
+          "phrase": "on the verge of coherence",
+          "kind": "language",
+          "explanation": "on the verge of は〜の寸前。coherence は意味がまとまって理解できること。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-115",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 115,
+      "english": "“This Mr. Gatsby you spoke of is my neighbour—” I began.",
+      "japanese": "「さっき話していたギャツビー氏は僕の隣人で——」と私は話し始めた。",
+      "annotations": [
+        {
+          "id": "ch1-line-115-note-1",
+          "phrase": "you spoke of",
+          "kind": "language",
+          "explanation": "speak of は〜について話す。関係代名詞が省略されている。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-116",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 116,
+      "english": "“Don’t talk. I want to hear what happens.”",
+      "japanese": "「しゃべらないで。何が起こるか聞きたいの」",
+      "annotations": [
+        {
+          "id": "ch1-line-116-note-1",
+          "phrase": "hear what happens",
+          "kind": "language",
+          "explanation": "what happens は名詞節で hear の目的語。ジョーダンは室内の会話に注意を向ける。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-117",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 117,
+      "english": "“Is something happening?” I inquired innocently.",
+      "japanese": "「何か起こってるのかい？」と私は無邪気に尋ねた。",
+      "annotations": [
+        {
+          "id": "ch1-line-117-note-1",
+          "phrase": "inquired innocently",
+          "kind": "language",
+          "explanation": "inquire は尋ねる。innocently は事情を知らない様子で。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-118",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 118,
+      "english": "“You mean to say you don’t know?” said Miss Baker, honestly surprised. “I thought everybody knew.”",
+      "japanese": "「知らないっていうの？」ベイカー嬢は本当に驚いて言った。「みんな知ってると思ってたわ」",
+      "annotations": [
+        {
+          "id": "ch1-line-118-note-1",
+          "phrase": "You mean to say",
+          "kind": "language",
+          "explanation": "相手の発言を確認し、驚きを表す口語的な導入。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-119",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 119,
+      "english": "“I don’t.”",
+      "japanese": "「知らないよ」",
+      "annotations": [
+        {
+          "id": "ch1-line-119-note-1",
+          "phrase": "I don’t",
+          "kind": "language",
+          "explanation": "I don't know の know が直前の質問を受けて省略される。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-120",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 120,
+      "english": "“Why—” she said hesitantly. “Tom’s got some woman in New York.”",
+      "japanese": "「だって——」と彼女はためらいながら言った。「トムにはニューヨークに女の人がいるのよ」",
+      "annotations": [
+        {
+          "id": "ch1-line-120-note-1",
+          "phrase": "Tom’s got some woman",
+          "kind": "language",
+          "explanation": "has got は所有・関係を表す口語。ここでは妻以外の女性との関係をほのめかす。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-121",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 121,
+      "english": "“Got some woman?” I repeated blankly.",
+      "japanese": "「女の人がいる？」私はぽかんとして聞き返した。",
+      "annotations": [
+        {
+          "id": "ch1-line-121-note-1",
+          "phrase": "repeated blankly",
+          "kind": "language",
+          "explanation": "blankly は理解できず表情が空白になるような様子で。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-122",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 122,
+      "english": "Miss Baker nodded.",
+      "japanese": "ベイカー嬢はうなずいた。",
+      "annotations": [
+        {
+          "id": "ch1-line-122-note-1",
+          "phrase": "Miss Baker nodded",
+          "kind": "context",
+          "explanation": "言葉を重ねずに先の発言を肯定する。ニックはこの時点では相手の女性の素性を知らない。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-123",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 123,
+      "english": "“She might have the decency not to telephone him at dinner time. Don’t you think?”",
+      "japanese": "「せめて夕食時に電話しないくらいの分別があってもいいのにね。そう思わない？」",
+      "annotations": [
+        {
+          "id": "ch1-line-123-note-1",
+          "phrase": "have the decency not to",
+          "kind": "language",
+          "explanation": "have the decency to do は〜する程度の礼儀をわきまえる。not to で控えるべき行動を示す。"
+        },
+        {
+          "id": "ch1-line-123-note-2",
+          "phrase": "at dinner time",
+          "kind": "context",
+          "explanation": "ジョーダンは不倫そのものより、夕食の場の礼儀に焦点を置く。上流社交の規範が見える。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-124",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 124,
+      "english": "Almost before I had grasped her meaning there was the flutter of a dress and the crunch of leather boots, and Tom and Daisy were back at the table.",
+      "japanese": "彼女の言葉の意味を理解するかしないかのうちに、ドレスのはためく音と革の長靴がきしむ音がして、トムとデイジーが食卓に戻ってきた。",
+      "annotations": [
+        {
+          "id": "ch1-line-124-note-1",
+          "phrase": "before I had grasped her meaning",
+          "kind": "language",
+          "explanation": "grasp はここでは意味を理解する。過去完了で理解の成立を基準にする。"
+        },
+        {
+          "id": "ch1-line-124-note-2",
+          "phrase": "the flutter of a dress and the crunch of leather boots",
+          "kind": "context",
+          "explanation": "二人の帰還を衣服の音で知らせる。説明ではなく感覚的な描写で場面を切り替える。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-125",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 125,
+      "english": "“It couldn’t be helped!” cried Daisy with tense gaiety.",
+      "japanese": "「仕方なかったのよ！」デイジーは張り詰めた明るさで叫んだ。",
+      "annotations": [
+        {
+          "id": "ch1-line-125-note-1",
+          "phrase": "It couldn’t be helped",
+          "kind": "language",
+          "explanation": "仕方がなかった、どうにもならなかったという慣用表現。"
+        },
+        {
+          "id": "ch1-line-125-note-2",
+          "phrase": "with tense gaiety",
+          "kind": "context",
+          "explanation": "gaiety は陽気さ。緊張と陽気さが並び、場を取り繕う声の不自然さが見える。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-126",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 126,
+      "english": "She sat down, glanced searchingly at Miss Baker and then at me, and continued: “I looked outdoors for a minute, and it’s very romantic outdoors. There’s a bird on the lawn that I think must be a nightingale come over on the Cunard or White Star Line. He’s singing away—” Her voice sang: “It’s romantic, isn’t it, Tom?”",
+      "japanese": "彼女は腰を下ろし、探るようにベイカー嬢を見てから私を見て、続けた。「ちょっと外を見てきたの。外はとてもロマンチックよ。芝生に鳥がいて、きっとキュナードかホワイト・スターの船に乗って渡ってきたナイチンゲールだと思うの。ずっと歌ってるわ——」彼女の声も歌うようだった。「ロマンチックでしょ、トム？」",
+      "annotations": [
+        {
+          "id": "ch1-line-126-note-1",
+          "phrase": "glanced searchingly",
+          "kind": "language",
+          "explanation": "searchingly は何かを探り出そうとするように。視線で二人の反応を確かめる。"
+        },
+        {
+          "id": "ch1-line-126-note-2",
+          "phrase": "the Cunard or White Star Line",
+          "kind": "context",
+          "explanation": "大西洋を横断する旅客船会社。欧州の鳥が船で渡ってきたという空想で会話を飾る。"
+        },
+        {
+          "id": "ch1-line-126-note-3",
+          "phrase": "He’s singing away",
+          "kind": "language",
+          "explanation": "動詞＋away は動作を続ける様子。ここでは鳥が歌い続ける。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-127",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 127,
+      "english": "“Very romantic,” he said, and then miserably to me: “If it’s light enough after dinner, I want to take you down to the stables.”",
+      "japanese": "「とてもロマンチックだな」と彼は言い、それから私に向かって惨めそうに言った。「夕食後まだ十分明るかったら、厩舎を見せてやりたい」",
+      "annotations": [
+        {
+          "id": "ch1-line-127-note-1",
+          "phrase": "If it’s light enough after dinner",
+          "kind": "language",
+          "explanation": "形容詞＋enough は十分に〜であること。"
+        },
+        {
+          "id": "ch1-line-127-note-2",
+          "phrase": "take you down to the stables",
+          "kind": "context",
+          "explanation": "stable は馬を飼う厩舎。先に登場したポロ馬の話題に戻り、気まずい場を転換しようとする。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-128",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 128,
+      "english": "The telephone rang inside, startlingly, and as Daisy shook her head decisively at Tom the subject of the stables, in fact all subjects, vanished into air. Among the broken fragments of the last five minutes at table I remember the candles being lit again, pointlessly, and I was conscious of wanting to look squarely at everyone, and yet to avoid all eyes.",
+      "japanese": "家の中で電話が鳴り、皆をぎくりとさせた。デイジーがトムに向かってきっぱり首を振ると、厩舎の話題も、いや、あらゆる話題が空中に消えた。食卓での最後の五分間の断片的な記憶の中で、私は何の意味もなく蝋燭が再び灯されたことを覚えている。そして皆を正面から見たいのに、誰とも目を合わせたくないという気持ちを自覚していた。",
+      "annotations": [
+        {
+          "id": "ch1-line-128-note-1",
+          "phrase": "all subjects, vanished into air",
+          "kind": "language",
+          "explanation": "vanish into air は跡形もなく消える。電話によって会話が成立しなくなる。"
+        },
+        {
+          "id": "ch1-line-128-note-2",
+          "phrase": "the broken fragments of the last five minutes",
+          "kind": "context",
+          "explanation": "記憶を断片として語り、夕食の混乱と語り手の記憶の限界を表す。"
+        },
+        {
+          "id": "ch1-line-128-note-3",
+          "phrase": "wanting to look squarely at everyone, and yet to avoid all eyes",
+          "kind": "language",
+          "explanation": "squarely は正面から、率直に。and yet で相反する二つの欲求を結ぶ。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-129",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 129,
+      "english": "I couldn’t guess what Daisy and Tom were thinking, but I doubt if even Miss Baker, who seemed to have mastered a certain hardy scepticism, was able utterly to put this fifth guest’s shrill metallic urgency out of mind. To a certain temperament the situation might have seemed intriguing—my own instinct was to telephone immediately for the police.",
+      "japanese": "デイジーとトムが何を考えていたかは推し量れなかった。しかし、ある種のたくましい懐疑心を身につけているらしいベイカー嬢でさえ、この五人目の客の甲高く金属的なせき立てる音を完全に意識から追い払えたかどうかは疑わしい。ある性分の人には興味をそそる状況だったかもしれないが、私自身はすぐ警察に電話したいという衝動に駆られた。",
+      "annotations": [
+        {
+          "id": "ch1-line-129-note-1",
+          "phrase": "a certain hardy scepticism",
+          "kind": "language",
+          "explanation": "hardy は困難に耐えられる、scepticism は懐疑的な姿勢。"
+        },
+        {
+          "id": "ch1-line-129-note-2",
+          "phrase": "this fifth guest’s shrill metallic urgency",
+          "kind": "context",
+          "explanation": "四人の食卓に加わる五人目の客として電話を擬人化。不在の女性の存在感が場を支配する。"
+        },
+        {
+          "id": "ch1-line-129-note-3",
+          "phrase": "put this fifth guest’s shrill metallic urgency out of mind",
+          "kind": "language",
+          "explanation": "put A out of mind はAを頭から追い払う。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-130",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 130,
+      "english": "The horses, needless to say, were not mentioned again. Tom and Miss Baker, with several feet of twilight between them, strolled back into the library, as if to a vigil beside a perfectly tangible body, while, trying to look pleasantly interested and a little deaf, I followed Daisy around a chain of connecting verandas to the porch in front. In its deep gloom we sat down side by side on a wicker settee.",
+      "japanese": "言うまでもなく馬の話は二度と出なかった。トムとベイカー嬢は数フィート分の薄暮を間に置いて、確かな形を持つ遺体のそばで夜伽をするかのように、書斎へゆっくり戻った。私は感じよく興味を持っているような、少し耳の遠いような顔をしながら、つながったベランダを回って正面のポーチまでデイジーについていった。その深い暗がりで、私たちは籐の長椅子に並んで腰を下ろした。",
+      "annotations": [
+        {
+          "id": "ch1-line-130-note-1",
+          "phrase": "needless to say",
+          "kind": "language",
+          "explanation": "言うまでもなく。先ほどの馬の話が自然消滅したことを念押しする。"
+        },
+        {
+          "id": "ch1-line-130-note-2",
+          "phrase": "as if to a vigil beside a perfectly tangible body",
+          "kind": "context",
+          "explanation": "vigil は夜通し見守ること。気まずい沈黙を死者のそばの夜伽にたとえる。"
+        },
+        {
+          "id": "ch1-line-130-note-3",
+          "phrase": "trying to look pleasantly interested and a little deaf",
+          "kind": "context",
+          "explanation": "会話に関心を示しながら夫婦の口論は聞こえなかったふりをする、ニックの社交上の態度。"
         }
       ]
     }
