@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {extractGatsby,compareChapter} from './audit-gatsby-source.mjs';
+import {extractGatsby,compareChapter,compareSelectedExcerpts} from './audit-gatsby-source.mjs';
 const headings=['I','II','III','IV','V','VI','VII','VIII','IX'];
 const fixture='<h2>Table of Contents</h2><p>Not the story.</p>'+headings.map((h,i)=>'<h2>'+h+'</h2><p>First '+(i+1)+'.</p><hr><p>Second '+(i+1)+'.</p>').join('')+'<h2>License</h2><p>Not the story either.</p>';
 const chapters=extractGatsby(fixture);
@@ -27,4 +27,11 @@ test('does not disguise omissions, duplicate text or punctuation changes as segm
   assert.equal(result.passed,false);
   assert.ok(result.mismatchCount>0);
  }
+});
+
+test('selected passages allow gaps but reject changes, wrong chapters, duplicates and reversal',()=>{
+ const s={id:'ch1',paragraphs:['First exact words.','Unselected text.','Last exact words.'],breaks:[]};
+ const check=utterances=>compareSelectedExcerpts(s,{utterances:utterances.map(english=>({english}))}).passed;
+ assert.equal(check(['First exact words.','Last exact words.']),true);
+ for(const u of [['First altered words.'],['Last exact words.','First exact words.'],['First exact words.','First exact words.'],['From another chapter.'],[]])assert.equal(check(u),false);
 });
