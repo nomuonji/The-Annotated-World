@@ -1,0 +1,263 @@
+{
+  "title": "The Art of Loving — 愛するということ｜全4章の要約と作品解説",
+  "heroMeta": "Erich Fromm · 1956年刊 · 英語原著・3〜5分の作品理解",
+  "description": "愛されることと愛することは何が違うのか。フロムの愛の理論、社会批判、実践を全4章の要点から理解する。",
+  "facts": [
+    {
+      "label": "著者",
+      "value": "Erich Fromm（エーリッヒ・フロム）"
+    },
+    {
+      "label": "初版",
+      "value": "1956年・英語原著"
+    },
+    {
+      "label": "収録範囲",
+      "value": "全4章の独自要約・主要概念（原著英文・既存訳の転載なし）"
+    },
+    {
+      "label": "原著",
+      "value": "Open Road Media 英語版",
+      "url": "https://openroadmedia.com/ebook/The-Art-of-Loving/9781480402003"
+    },
+    {
+      "label": "作品全体の調査",
+      "value": "MY-64 書籍解説",
+      "url": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/fromm-art-of-loving.json"
+    }
+  ],
+  "toc": {
+    "title": "4章の要点",
+    "description": "愛する能力という問いから、理論・社会批判・習練へ進みます。"
+  },
+  "sources": {
+    "title": "参考文献・確認範囲",
+    "items": [
+      {
+        "before": "英語版：",
+        "url": "https://openroadmedia.com/ebook/The-Art-of-Loving/9781480402003",
+        "label": "The Art of Loving — Open Road Media",
+        "after": " — 原著書誌。本文転載なし。"
+      },
+      {
+        "before": "日本語版の構成：",
+        "url": "https://ci.nii.ac.jp/ncid/BC02309813?l=ja",
+        "label": "CiNii Books『愛するということ』",
+        "after": " — 全4章の構成を参照。"
+      },
+      {
+        "before": "理論の研究：",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13059089/",
+        "label": "Mayer & Mayer (2026), A Psychobiographical Perspective on Erich Fromm’s Life and Love Concepts",
+        "after": " — MY-64で参照した研究。"
+      },
+      {
+        "before": "MY-64：",
+        "url": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/fromm-art-of-loving.json",
+        "label": "Book Discovery dossier (blob 4de71658cf4d18eca3e5784a7192d1853f822055)",
+        "after": " — 第1章公開抜粋と書誌・研究による解説。第2〜4章の全原文および対象邦訳全編は未照合。"
+      }
+    ]
+  },
+  "chapterOrder": [
+    "ch1",
+    "ch2",
+    "ch3",
+    "ch4"
+  ],
+  "genre": "philosophy",
+  "format": "洋書",
+  "difficulty": "B2",
+  "englishFeatures": [],
+  "people": [
+    {
+      "id": "erich-fromm",
+      "name": "Erich Fromm",
+      "ja": "エーリッヒ・フロム"
+    }
+  ],
+  "topics": [
+    {
+      "id": "fromm-love-and-autonomy",
+      "name": "愛と自立"
+    },
+    {
+      "id": "fromm-market-society",
+      "name": "市場社会と人間関係"
+    }
+  ],
+  "provenance": {
+    "coverage": "summary",
+    "transcript": "not-applicable",
+    "translation": "unverified",
+    "rights": "original",
+    "basis": "原著は著作権保護中の作品として扱う。独自要約・分析のみを掲載し、原著英文・第三者の訳文・表紙画像は転載しない。英語の概念名は学習用の一般的な表現であり、原文引用ではない。MY-64の既存調査に基づき、原著第2〜4章の全行と邦訳全編は未照合。",
+    "sourceUrl": "https://openroadmedia.com/ebook/The-Art-of-Loving/9781480402003"
+  },
+  "bookSource": {
+    "mode": "summary-only",
+    "workId": "fromm-art-of-loving",
+    "edition": "1956 English original; Open Road Media English edition; Japanese bibliographic reference 2020",
+    "checkedAt": "2026-12-17",
+    "territory": "Original work rights not cleared; editorial summaries only, no source text.",
+    "rightsBasis": "No original passage, modern translation or cover reproduction. Independently authored commentary only. Original book publication rights are not cleared.",
+    "rightsUrls": [
+      "https://openroadmedia.com/ebook/The-Art-of-Loving/9781480402003",
+      "https://laws.e-gov.go.jp/law/345AC0000000048"
+    ],
+    "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/fromm-art-of-loving.json",
+    "dossierBlob": "4de71658cf4d18eca3e5784a7192d1853f822055",
+    "scope": "Editorial overview of four chapters; no quotations or translation; source full-text not collated.",
+    "sourceChapterCount": 4,
+    "summarySectionCount": 4,
+    "sourceParagraphCount": 0,
+    "sourceSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "completedChapterIds": [],
+    "sourceLocator": "MY-64 dossier and its linked English publisher, chapter-one excerpt, Japanese bibliography and research; no original excerpts."
+  },
+  "bookGuide": {
+    "workId": "fromm-art-of-loving",
+    "dossierBlob": "4de71658cf4d18eca3e5784a7192d1853f822055",
+    "question": "愛されるために努力しても、愛する能力が高くなるとは限らないのはなぜか。",
+    "thesis": "愛とは相手の条件や感情の強さだけではなく、互いの自由を保ちながら他者と結びつく能力である。",
+    "overview": "好きな相手に選ばれることと、その相手を大切にし続けられることは別の問題だ。フロムは、愛を偶然の出会いによって得られるものではなく、学び、実践する能力として捉える。相手を手放せないから従うことも、自分の不安を消すために支配することも、彼の考える成熟した愛とは異なる。\n中心にあるのは、相手の生活に関心を持ち、必要に応じ、自由を尊重し、実際の相手を理解することだ。これは恋人に限らず、友人や親子、自分自身にも関係する。市場の評価や競争が生活を支配すれば、人を条件の束として比較することにもつながる。\n最後にフロムは、愛する能力を日常の習練と結びつける。集中して人の話を聞く、異なる意見を尊重するといった態度は練習できる。ただし愛されることや関係の成功を保証する理論ではない。相手の意思や社会的な条件を、自分の努力だけで変えることはできない。",
+    "people": [
+      {
+        "id": "capacity",
+        "name": "愛する能力（capacity to love）",
+        "label": "相手を獲得することとは別の、関係を育てる力。",
+        "refs": [
+          "excerpt"
+        ]
+      },
+      {
+        "id": "care",
+        "name": "配慮（care）",
+        "label": "相手の生活や成長を気にかけること。",
+        "refs": [
+          "study"
+        ]
+      },
+      {
+        "id": "responsibility",
+        "name": "責任（responsibility）",
+        "label": "相手の必要に応じること。人生を支配することではない。",
+        "refs": [
+          "study"
+        ]
+      },
+      {
+        "id": "respect",
+        "name": "尊重（respect）",
+        "label": "相手を自分と別の人間として扱い、判断を残すこと。",
+        "refs": [
+          "study"
+        ]
+      },
+      {
+        "id": "knowledge",
+        "name": "理解（knowledge）",
+        "label": "思い込みを離れ、相手について知ろうとすること。",
+        "refs": [
+          "study"
+        ]
+      },
+      {
+        "id": "exchange",
+        "name": "交換的な関係（transactional relationship）",
+        "label": "相手の条件や自分の利益だけを基準に関わること。",
+        "refs": [
+          "study",
+          "jp"
+        ]
+      }
+    ],
+    "themes": [
+      {
+        "id": "agency",
+        "heading": "愛されることより、何ができるか",
+        "body": "恋愛市場で選ばれるための努力と、目の前の人を理解する努力は別の能力を育てる。例えば相手の仕事が変わったとき、条件の変化だけを見るか、その人が何を求めているかを聞くかで関わり方は変わる。",
+        "refs": [
+          "excerpt",
+          "study",
+          "jp"
+        ]
+      },
+      {
+        "id": "limit",
+        "heading": "技術といっても、結果を操作する方法ではない",
+        "body": "愛を学べるものとして捉えることは、自分の態度を見直す助けになる。ただし、相手の自由を尊重するという考え方自体が、相手の返答を操作することとは矛盾する。暴力や不誠実な扱いに耐えることまで求めるわけではない。",
+        "refs": [
+          "study",
+          "english"
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch1",
+        "title": "愛は学べるのか",
+        "note": "人は愛されるための魅力や、条件のよい相手を探すことに力を注ぎがちだ。フロムは問いを変え、愛する側にどんな能力が必要かを考える。相手との出会いだけで完成するものではなく、理解と実践によって育つものとして愛を捉える。",
+        "refs": [
+          "excerpt",
+          "jp"
+        ]
+      },
+      {
+        "id": "ch2",
+        "title": "愛する能力の中身",
+        "note": "人間は孤独を乗り越えようとするが、服従や支配によって相手と一体になると、自分か相手の自由が失われる。成熟した愛は、互いの独立性を保ちながら結びつくことを目指す。配慮、責任、尊重、理解がその手掛かりになる。恋愛以外に親子や友愛、自己への愛も扱う。",
+        "refs": [
+          "study",
+          "toc"
+        ]
+      },
+      {
+        "id": "ch3",
+        "title": "市場社会が愛に与える影響",
+        "note": "フロムは愛の困難を個人の性格だけに帰さない。競争や交換価値を重視する社会では、人間関係も条件の比較や損得の計算に傾きやすい。相手を自分に利益をもたらす商品として扱うことと、相手自身を知ろうとすることの違いが問題になる。",
+        "refs": [
+          "toc",
+          "jp",
+          "study"
+        ]
+      },
+      {
+        "id": "ch4",
+        "title": "愛を日常で育てる",
+        "note": "愛する能力は読書だけでは身につかない。規律、集中、忍耐などを普段の生活で育てる必要がある。例えば、相手の話を聞くときに自分の反論を急がず、理解が合っているか確かめる。ただし、相手の気持ちや行動まで自分の努力で変えられるという保証ではない。",
+        "refs": [
+          "study",
+          "english"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "toc",
+        "title": "愛するということ（改訳・新装版）",
+        "url": "https://ci.nii.ac.jp/ncid/BC02309813?l=ja"
+      },
+      {
+        "id": "jp",
+        "title": "愛するということ（2020年版）",
+        "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784314011778"
+      },
+      {
+        "id": "excerpt",
+        "title": "The Art of Loving — Chapter One excerpt",
+        "url": "https://williamwoods.ecampus.com/art-loving-15th-fromm-erich/bk/9780061129735"
+      },
+      {
+        "id": "english",
+        "title": "The Art of Loving",
+        "url": "https://openroadmedia.com/ebook/The-Art-of-Loving/9781480402003"
+      },
+      {
+        "id": "study",
+        "title": "Mayer & Mayer (2026), A Psychobiographical Perspective on Erich Fromm’s Life and Love Concepts",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13059089/"
+      }
+    ]
+  }
+}
