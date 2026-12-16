@@ -1,0 +1,267 @@
+{
+  "kind": "original-english-summary",
+  "sections": [
+    {
+      "chapterId": "ch1",
+      "paragraphs": [
+        {
+          "english": "Carr asks readers to distinguish an event in the past from a fact that matters to a historical explanation. He mentions a gingerbread seller who was killed during a disturbance at a fair in Stalybridge. A witness recorded the incident, and a historian later brought it into a lecture. Whether it will become a familiar part of historical writing depends partly on the questions that subsequent historians ask. The Battle of Hastings must be dated accurately, but accurate dating does not determine which events belong in a historical account. Yet this does not give historians permission to disregard inconvenient evidence. Anyone claiming that Victorian society was uniformly peaceful would have to account for the incident, even if it never became a prominent item in a general history.",
+          "japanese": "カーは過去に起きた出来事と、歴史的な説明にとって重要な事実を区別するよう促す。ステイリブリッジの祭りで騒動の際に殺された生姜菓子売りの事件を取り上げる。目撃者は事件を記録し、後に歴史家が講義で言及した。その出来事が歴史記述のなじみ深い一部となるかどうかは、その後の歴史家がどのような問いを立てるかにも左右される。ヘイスティングズの戦いの年は正確に記さなければならないが、日付の正確さだけではどの出来事を歴史記述に含めるかは決まらない。しかし歴史家が都合の悪い証拠を無視してよいわけではない。ヴィクトリア朝社会が一様に平穏だったと主張する人は、この事件が通史の主要項目にならなかったとしても、考慮しなければならない。",
+          "annotations": [
+            {
+              "phrase": "a disturbance at a fair",
+              "explanation": "祭りでの騒動。disturbance は平穏を乱す出来事、fair はここでは祭りや市。",
+              "kind": "language"
+            },
+            {
+              "phrase": "depends partly on",
+              "explanation": "一部は～に左右される。partly により他の条件もありうることを示す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "disregard inconvenient evidence",
+              "explanation": "都合の悪い証拠を無視する。disregard は重要性を認めず取り合わないこと。",
+              "kind": "language"
+            },
+            {
+              "phrase": "would have to account for",
+              "explanation": "説明・考慮しなければならないだろう。account for は現象を説明する、計算や判断に入れる意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "a gingerbread seller",
+              "explanation": "第1講の同じ事件は二度登場する。歴史記述に定着するかという問いと、特定の主張に反する証拠を考慮する義務は別である。",
+              "kind": "context"
+            },
+            {
+              "phrase": "must be dated accurately",
+              "kind": "language",
+              "explanation": "正確な年代を記さなければならない。date は動詞として出来事の日時を特定すること。must be dated は助動詞を伴う受動態。"
+            },
+            {
+              "phrase": "The Battle of Hastings",
+              "kind": "context",
+              "explanation": "1066年のヘイスティングズの戦い。カーは第1講で正確さを歴史家の当然の義務とし、どの事実に歴史的意義があるかという問題から区別する。"
+            }
+          ]
+        },
+        {
+          "english": "The selection of evidence begins long before a historian opens an archive. After the death of the German foreign minister Gustav Stresemann, his secretary selected material from roughly three hundred boxes for a three-volume collection. An abridged English edition further reduced the prominence of his dealings with the Soviet Union. Returning to the original records can correct this imbalance, but it cannot eliminate the perspective of the people who first recorded their meetings. Carr's own working method responds to this problem through repeated movement between reading and writing. A draft exposes questions that send the historian back to the documents; new evidence can then reshape the draft.",
+          "japanese": "証拠の選択は、歴史家が文書館を訪れるずっと前に始まっている。ドイツ外相グスタフ・シュトレーゼマンの死後、秘書は約300箱の資料から三巻の選集を作った。英語抄訳版ではソ連との外交の比重がさらに小さくなった。原文書に戻ればこの偏りを修正できるが、最初に会談を記録した人々の視点を消すことはできない。カー自身の作業方法は、読むことと書くことの繰り返しを通してこの問題に向き合う。草稿によって新たな問いが生じ、歴史家は文書へ戻る。新たな証拠は今度は草稿を書き換えうる。",
+          "annotations": [
+            {
+              "phrase": "long before",
+              "explanation": "～よりずっと前に。long は時間的隔たりを強調する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "An abridged English edition",
+              "explanation": "英語抄訳版。abridge は重要部分を残して文章を短くする。",
+              "kind": "language"
+            },
+            {
+              "phrase": "further reduced the prominence",
+              "explanation": "重要性・目立ち方をさらに減らした。prominence は際立っている程度。",
+              "kind": "language"
+            },
+            {
+              "phrase": "reshape the draft",
+              "explanation": "草稿の形を作り直す。reshape は構成や考え方を変える意味もある。",
+              "kind": "language"
+            },
+            {
+              "phrase": "roughly three hundred boxes",
+              "explanation": "第1講の外交文書の例。原文書、選集、抄訳の各段階の選択を区別する。外交文書そのものの全調査を今回行ったわけではない。",
+              "kind": "context"
+            },
+            {
+              "phrase": "repeated movement between reading and writing",
+              "explanation": "カーの執筆過程は、歴史家と事実の相互作用という結論を具体化する。解釈が証拠を不要にするという意味ではない。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch2",
+      "paragraphs": [
+        {
+          "english": "The second lecture turns from historical evidence to the relationship between individuals and society. Carr considers a person who decides against getting married for reasons that may seem entirely personal. If thousands of people in similar circumstances make comparable decisions, however, the resulting change in the marriage rate becomes a question for social history. No participant needs to intend that collective outcome. Conversely, simply attributing the decline to society does not explain why those individual decisions occurred. The historian must connect the conditions under which people act with the consequences of their combined actions. Individual agency and social explanation need not be mutually exclusive.",
+          "japanese": "第2講は歴史的証拠から、個人と社会の関係へ移る。カーは一見まったく個人的に見える理由で結婚を見送る人を考える。しかし似た境遇の何千人もが同様の判断をすれば、結果として生じる婚姻率の変化は社会史の問いになる。誰もその集団的な結果を意図する必要はない。逆に、婚姻率低下を単に社会のせいにしても、なぜ個々の決断が起きたかは説明できない。歴史家は人々が行動する条件と、行動が集まった結果を結びつける必要がある。個人の主体性と社会的な説明は必ずしも互いを排除しない。",
+          "annotations": [
+            {
+              "phrase": "decides against getting married",
+              "explanation": "結婚しないことを決める。decide against＋動名詞はある行為をしない判断。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the resulting change",
+              "explanation": "結果として生じる変化。resulting は原因に続いて生じることを表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "attributing the decline to society",
+              "explanation": "低下を社会に帰すること。attribute A to B はAの原因をBに求める。",
+              "kind": "language"
+            },
+            {
+              "phrase": "mutually exclusive",
+              "explanation": "互いに排他的な。二つの条件が同時に成立しないことを表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the marriage rate",
+              "explanation": "第2講の結婚の例。個人の意思決定と統計的な結果を別の説明水準として扱うための思考例であり、実際の婚姻率の調査結果ではない。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch3",
+      "paragraphs": [
+        {
+          "english": "Carr also challenges the assumption that the historian's moral task consists primarily in assessing the private virtues of prominent individuals. A slave owner might have been personally generous toward particular acquaintances, but that possibility does not justify the institution of slavery. The relevant judgment concerns the arrangement that permitted one person to own another. This distinction matters when historical changes create benefits for some groups while imposing severe losses on others. Carr acknowledges the difficulty of comparing such gains and sacrifices. Refusing to turn history into a collection of verdicts on personal character is therefore different from claiming that institutions are beyond moral criticism.",
+          "japanese": "カーはまた、歴史家の道徳的な仕事が主として著名人の私的な美徳を評価することだという前提に異議を唱える。奴隷所有者が特定の知人には個人的に寛大だった可能性はあるが、それによって奴隷制という制度が正当化されるわけではない。ここで重要な判断の対象は、ある人間が別の人間を所有できる仕組みである。この区別は歴史的変化が一部の集団に利益をもたらし、他の集団には深刻な損失を課すときにも重要になる。カーはそうした利益と犠牲を比較する困難さを認める。したがって歴史を個人の品性への判決の集積にしないことと、制度を道徳的に批判できないと主張することは異なる。",
+          "annotations": [
+            {
+              "phrase": "consists primarily in",
+              "explanation": "主として～にある。consist in は物事の本質・要点を示す。consist of は構成要素を示す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "justify the institution",
+              "explanation": "制度を正当化する。justify は正当な理由を示すという意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "while imposing severe losses",
+              "explanation": "一方で深刻な損失を課しながら。impose A on B はAをBに課す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "beyond moral criticism",
+              "explanation": "道徳的批判の対象外にある。beyond は範囲や限界を越えること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the institution of slavery",
+              "explanation": "第3講では人物の私生活を審判することと社会制度への価値判断を区別する。科学的な法則や予測をめぐる同講の全論証はここでは扱っていない。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch4",
+      "paragraphs": [
+        {
+          "english": "In the fourth lecture, Carr illustrates the selection of causes with a hypothetical road accident. A pedestrian named Robinson goes out to buy cigarettes and is killed by a car. The driver's intoxication, defective brakes and poor visibility all help explain the collision. Robinson's errand also belongs to the chain of circumstances, but Carr regards the other conditions as more useful for understanding and preventing comparable accidents. His ranking of causes depends on the kind of explanation he seeks. If the question instead concerns why Robinson was present at that particular place, the purpose of his journey becomes more relevant. A later counterfactual approach can ask whether changing a condition would have changed the outcome, although it cannot simply assume the answer.",
+          "japanese": "第4講でカーは、架空の交通事故を用いて原因の選択を説明する。ロビンソンという歩行者は煙草を買いに外出し、自動車にはねられて死亡する。運転者の飲酒、ブレーキの不具合、見通しの悪さはいずれも衝突の説明に役立つ。ロビンソンの用事も一連の事情の一部だが、カーは他の条件のほうが類似の事故を理解し防ぐために役立つと考える。原因の順位づけは彼が求める説明の種類に依存する。逆に、なぜその場所にロビンソンがいたかという問いなら、外出の目的はより重要になる。後代の反実仮想による方法は、一つの条件が変われば結果も変わったかと問えるが、答えを当然視することはできない。",
+          "annotations": [
+            {
+              "phrase": "a hypothetical road accident",
+              "explanation": "仮想の交通事故。hypothetical は実例と区別して仮定に基づくこと。",
+              "kind": "language"
+            },
+            {
+              "phrase": "belongs to the chain of circumstances",
+              "explanation": "一連の事情に含まれる。chain は連続したつながりを意味する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "comparable accidents",
+              "explanation": "比較可能な類似の事故。comparable は重要な点で比較できること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "whether changing a condition would have changed",
+              "explanation": "条件を変えれば～も変わったか。過去の事実と異なる場合を考える仮定法。",
+              "kind": "language"
+            },
+            {
+              "phrase": "His ranking of causes",
+              "explanation": "カーの重点は別の事件にも応用できる説明にある。後代の反実仮想との比較は歴史哲学の研究に基づくが、同じ理論だとはしていない。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch5",
+      "paragraphs": [
+        {
+          "english": "The fifth lecture develops the idea that historical interpretation changes with the concerns of later generations. Carr goes further than saying that the present influences the study of the past: anticipated future goals can also determine what becomes historically significant. A society pursuing constitutional liberties may concentrate on representative institutions; one concerned with material welfare may examine wages and working conditions. Carr treats the expansion of historical inquiry toward economic and social questions as a form of progress. This judgment raises a problem of its own. If historians disagree about the future they seek, the direction of progress cannot automatically supply a neutral standard for deciding between their interpretations.",
+          "japanese": "第5講は歴史的解釈が後の世代の関心とともに変化するという考えを発展させる。カーは現在が過去の研究に影響するというだけにとどまらない。将来目指す目標も何が歴史的に重要になるかを左右しうる。憲法上の自由を追求する社会は代議制の制度に集中するかもしれない。物質的な生活の充実に関心のある社会は賃金や労働条件を調べるかもしれない。カーは歴史研究が経済・社会の問いへ広がることを進歩の一形態として扱う。この判断はそれ自体が問題を提起する。歴史家が目指す未来について意見を異にするなら、進歩の方向性が解釈を選ぶ中立的基準を自動的に与えるわけではない。",
+          "annotations": [
+            {
+              "phrase": "anticipated future goals",
+              "explanation": "予想される将来の目標。anticipate は将来の事態を予期する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "constitutional liberties",
+              "explanation": "憲法上の自由。constitutional は憲法に関わるという意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "raises a problem of its own",
+              "explanation": "それ自体が別の問題を提起する。of its own は固有の、独自のという意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "a neutral standard",
+              "explanation": "中立的な基準。standard は比較・判断の物差し。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the direction of progress",
+              "explanation": "客観性を歴史の方向に求めるカーの立場はAlun Munslowの再評価でも論点になる。未来を重視することと、特定の未来を進歩と判断することを区別する。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch6",
+      "paragraphs": [
+        {
+          "english": "In the final lecture Carr criticizes a university curriculum in which students could make use of their knowledge of Asian and African history mainly through a subject concerned with European expansion. The problem is not merely the number of non-European places mentioned. Their histories become visible chiefly at moments when Europeans interact with them. This suggests a further way of reading Carr's opening example. A historian might include the death of the gingerbread seller only to challenge a generalization about Victorian crowds. A different inquiry would investigate the seller's occupation and circumstances, if suitable records survive. The same event can become significant in a different way when the question changes. Expanding history consequently involves changing its organizing perspective, not simply adding more entries to an established narrative.",
+          "japanese": "最終講でカーは、学生がアジアやアフリカの歴史の知識を主としてヨーロッパの拡大を扱う科目でしか活用できないような大学のカリキュラムを批判する。問題は単に言及される非ヨーロッパ地域の数ではない。それらの歴史は主にヨーロッパ人と接触するときに姿を現す。この視点からカーの冒頭の例をさらに読み直せる。歴史家はヴィクトリア朝の群衆についての一般化を問い直すためだけに菓子売りの死を取り上げるかもしれない。別の研究では、適切な記録が残っていれば売り手の職業や境遇を調べるだろう。問いが変われば同じ事件も異なる意味で重要になりうる。したがって歴史の拡大は既存の物語に項目を追加するだけでなく、物語を組織する視点を変えることを含む。",
+          "annotations": [
+            {
+              "phrase": "make use of their knowledge",
+              "explanation": "知識を活用する。make use of は持っている資源を利用する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "chiefly at moments when",
+              "explanation": "主として～するときに。chiefly は主な条件に焦点を置く。",
+              "kind": "language"
+            },
+            {
+              "phrase": "challenge a generalization",
+              "explanation": "一般化に異議を唱える。generalization は個別の事例から導いた一般的主張。",
+              "kind": "language"
+            },
+            {
+              "phrase": "if suitable records survive",
+              "explanation": "適切な記録が現存していれば。survive は資料や建築物が残存することにも使う。",
+              "kind": "language"
+            },
+            {
+              "phrase": "A different inquiry",
+              "explanation": "菓子売りの職業や境遇を調べるという提案は、第1講と第6講を結んだ編集上の読解であり、資料の実在やカー自身の調査を主張しない。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

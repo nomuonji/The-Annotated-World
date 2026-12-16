@@ -25,10 +25,20 @@ try{
  const c=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'});
  await c.route('**/*',r=>r.request().resourceType()==='image'||!r.request().url().startsWith(base)?r.abort():r.continue());
  const p=await c.newPage();
- await p.goto(base+'/library/');await p.locator('.aw-cover-failed').first().waitFor();
- assert.equal(await p.locator('.aw-cover-failed .cover-fallback:visible').count(),2);
+ await p.goto(base+'/library/');
+ // Exercise every lazy-loaded illustrated cover, even when new books move it below the viewport.
+ const illustrated=p.locator('#result-grid .document-cover.aw-illustrated-cover');
+ assert.equal(await illustrated.count(),2,'Both illustrated editions must remain in the library');
+ for(const cover of await illustrated.all()){
+  await cover.scrollIntoViewIfNeeded();
+  await cover.locator('.aw-cover-illustration[hidden]').waitFor({state:'attached',timeout:10000});
+  assert.ok((await cover.getAttribute('class')).split(/\s+/).includes('aw-cover-failed'),'Illustrated cover must enter failure state');
+  await cover.locator('.cover-fallback').waitFor({state:'visible',timeout:10000});
+  assert.ok(await cover.locator('.cover-fallback strong').innerText(),'Fallback retains its title');
+ }
+ assert.equal(await p.locator('#result-grid .aw-cover-failed .cover-fallback:visible').count(),2);
  await p.locator('#find').fill('zizek');report.fallbacks.push({path:'/library/',condition:'all images and external resources blocked',pass:true});
- await p.goto(base+'/');assert.equal(await p.locator('#video-shelf .cover-fallback:visible').count(),2);report.fallbacks.push({path:'/',condition:'source thumbnails and scene art blocked',pass:true});
+ await p.goto(base+'/');const videoCovers=p.locator('#video-shelf .document-cover');assert.equal(await videoCovers.count(),2);for(const cover of await videoCovers.all()){await cover.scrollIntoViewIfNeeded();await cover.locator('.source-thumbnail[hidden]').waitFor({state:'attached',timeout:10000});await cover.locator('.cover-fallback').waitFor({state:'visible',timeout:10000});}assert.equal(await p.locator('#video-shelf .cover-fallback:visible').count(),2);report.fallbacks.push({path:'/',condition:'source thumbnails and scene art blocked',pass:true});
  for(const id of ['slavoj-zizek-how-to-become-free','slavoj-zizek-signs-from-the-future']){
   await p.goto(base+'/read/'+id+'/?chapter=ch1');
   assert.ok(await p.locator('.study-original .sec.chapter-selected .en').first().isVisible());

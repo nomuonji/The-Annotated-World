@@ -1,0 +1,407 @@
+{
+  "title": "What Is History? — 歴史とは何か｜英文要約と日本語注釈",
+  "heroMeta": "E. H. Carr · 1961年刊 · 英語原著に基づく独自英文解説",
+  "description": "歴史的事実、史料の選択、個人と社会、因果関係、進歩を800語の独自英文と日本語注釈で読み解く。",
+  "facts": [
+    {
+      "label": "著者",
+      "value": "E. H. Carr（E・H・カー）"
+    },
+    {
+      "label": "初版",
+      "value": "1961年・英語原著"
+    },
+    {
+      "label": "収録範囲",
+      "value": "全6講の主要論点、独自英文7段落・注釈38件（原著本文転載なし）"
+    },
+    {
+      "label": "原著",
+      "value": "Penguin 英語版",
+      "url": "https://www.penguin.co.uk/books/13521/what-is-history-by-carr-e-h/9780141010205"
+    },
+    {
+      "label": "作品全体の調査",
+      "value": "MY-64 書籍解説",
+      "url": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/carr-what-is-history.json"
+    }
+  ],
+  "toc": {
+    "title": "全6講の要点",
+    "description": "事実と解釈から社会・因果・進歩・歴史の視野へ。"
+  },
+  "sources": {
+    "title": "参考文献・確認範囲",
+    "items": [
+      {
+        "before": "",
+        "label": "歴史とは何か（岩波新書）",
+        "url": "https://www.books.or.jp/book-details/9784004130017",
+        "after": " — 著訳者、紙版ISBN、1962年3月刊行、六つの講題と小見出しを確認。章本文とは区別した。"
+      },
+      {
+        "before": "",
+        "label": "歴史とは何か｜岩波新書",
+        "url": "https://ebookstore.sony.jp/title/10451291/",
+        "after": " — 清水幾太郎訳の配信日は2019年9月26日。紙版と電子版の本文異同は未確認。"
+      },
+      {
+        "before": "",
+        "label": "歴史とは何か　新版",
+        "url": "https://www.e-hon.ne.jp/bec/SA/Detail?refISBN=9784000256742",
+        "after": " — 2022年5月、近藤和彦訳、ISBN 9784000256742。書名と版を取り違えないための参照。"
+      },
+      {
+        "before": "",
+        "label": "What Is History? I: The Historian and His Facts",
+        "url": "https://www.penguin.co.uk/books/13521/what-is-history-by-carr-e-h/9780141010205",
+        "after": " — 冒頭の歴史家二人、菓子売りが二度出る箇所、外交文書と執筆過程、末尾の定義を照合。該当箇所はガイドの「主張と根拠」参照。リンク先は本文全文ではない。"
+      },
+      {
+        "before": "",
+        "label": "What Is History?：英語原著 第2〜6講の参照",
+        "url": "https://link.springer.com/book/9780333977019",
+        "after": " — 英語原著の第2〜6講の該当箇所を照合。版元リンクは書誌と版情報で、照合資料の公開画像ではない。ガイドの頁は参照した英語版の紙面の番号。"
+      },
+      {
+        "before": "",
+        "label": "歴史の物語り論（ナラトロジー）論争をめぐって",
+        "url": "https://www.nanzan.ac.jp/archives/publication/item/Archeia11-1_Hattori.pdf#page=4",
+        "after": " — 「議論の背景」で1962年版の事実と解釈についての引用、とくに同版40頁として示された定義を確認。邦訳全体の直接確認ではない。"
+      },
+      {
+        "before": "",
+        "label": "De Lamar Jensen, What Is History?",
+        "url": "https://byustudies.byu.edu/article/what-is-history",
+        "after": " — 歴史家と事実が相互に変化するという読み、社会と個人についての論評を確認。邦訳の書評ではない。"
+      },
+      {
+        "before": "",
+        "label": "Alun Munslow, What is History? (Reappraisal)",
+        "url": "https://archives.history.ac.uk/history-in-focus/Whatishistory/carr1.html",
+        "after": " — 客観性を歴史の方向に求める立場と、歴史記述の形式をめぐる異論を参照。論者による評価はカーの自己説明と区別した。"
+      },
+      {
+        "before": "",
+        "label": "Philosophy of History and Historiography, §3.1.3",
+        "url": "https://plato.stanford.edu/entries/history/",
+        "after": " — ロビンソンの事故と、条件を変えた場合の差を重視する後代の説明法を対照する箇所を確認。"
+      },
+      {
+        "before": "",
+        "label": "Justin Frosini & Mark Gilbert, The Brexit car crash: using EH Carr’s What is History? to explain the result",
+        "url": "https://eprints.lse.ac.uk/105348/1/brexit_2020_06_04_the_brexit_car_crash_using_eh_carrs_what_is_history.pdf#page=1",
+        "after": " — 1〜2頁で交通事故と英国のEU離脱をつなぐ論じ方を参照。後者は2020年の論考の対象であり、カーの扱った事件ではない。"
+      },
+      {
+        "before": "MY-64：",
+        "label": "調査資料",
+        "url": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/carr-what-is-history.json",
+        "after": " — 論点別の原著参照と研究。原著全編・既存邦訳全文は未照合。"
+      }
+    ]
+  },
+  "chapterOrder": [
+    "ch1",
+    "ch2",
+    "ch3",
+    "ch4",
+    "ch5",
+    "ch6"
+  ],
+  "genre": "society",
+  "format": "洋書",
+  "difficulty": "B2",
+  "englishFeatures": [],
+  "people": [
+    {
+      "id": "eh-carr",
+      "name": "E. H. Carr",
+      "ja": "E・H・カー"
+    }
+  ],
+  "topics": [
+    {
+      "id": "historical-evidence",
+      "name": "歴史的事実と史料"
+    },
+    {
+      "id": "historical-causation",
+      "name": "歴史の因果関係"
+    }
+  ],
+  "provenance": {
+    "coverage": "summary",
+    "transcript": "not-applicable",
+    "translation": "unverified",
+    "rights": "original",
+    "basis": "原著は著作権保護中として扱う。独自英文・その和訳と注釈のみ。原著・既存邦訳・表紙転載なし。MY-64の原著該当箇所の調査、書誌、研究に基づく。原著全編・既存邦訳全文未照合。",
+    "sourceUrl": "https://www.penguin.co.uk/books/13521/what-is-history-by-carr-e-h/9780141010205"
+  },
+  "bookSource": {
+    "mode": "summary-only",
+    "workId": "carr-what-is-history",
+    "edition": "1961 English original; Penguin and Palgrave bibliographic references; Japanese Shimizu edition",
+    "checkedAt": "2026-12-17",
+    "territory": "Original rights not cleared; editorial summaries only, no source text.",
+    "rightsBasis": "Independently authored commentary only. No original passages, existing translation or cover reproduction.",
+    "rightsUrls": [
+      "https://www.penguin.co.uk/books/13521/what-is-history-by-carr-e-h/9780141010205",
+      "https://laws.e-gov.go.jp/law/345AC0000000048"
+    ],
+    "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/carr-what-is-history.json",
+    "dossierBlob": "248593032559f5512d6026e39d5fa4ad932de9f1",
+    "scope": "Partial overview of main issues in six lectures, based on dossier source locations. Original full text not collated.",
+    "sourceChapterCount": 6,
+    "summarySectionCount": 6,
+    "sourceParagraphCount": 0,
+    "sourceSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "completedChapterIds": [],
+    "sourceLocator": "MY-64 dossier source locations, bibliography and critical studies; no original quotations."
+  },
+  "bookGuide": {
+    "workId": "carr-what-is-history",
+    "dossierBlob": "248593032559f5512d6026e39d5fa4ad932de9f1",
+    "question": "事実を正確に記録するだけで、歴史は書けるのか。",
+    "thesis": "歴史は問いに照らした証拠の選択と解釈の往復であり、都合の悪い事実を無視する自由ではない。",
+    "overview": "カーは、過去の出来事と歴史的説明に重要な事実を区別する。祭りの菓子売りの事件は、取り上げる問いによって意味が変わる。正確な事実は必要だが、何を調べるべきかまでは自動的に決まらない。外交文書の選集と抄訳には、記録者・編者・訳者の視点が重なる。\n個人の行動が集まって社会的な結果を生み、制度の評価は個人の品性とは別の問いになる。交通事故の例は、一般化できる原因を優先するカーの考え方を示す。\n未来の目標が過去の意味を変えるという議論は、進歩の基準をめぐる問題も生む。欧州中心の歴史教育への批判を踏まえれば、対象を追加するだけでなく、誰の視点から問いを立てるかが重要になる。",
+    "people": [
+      {
+        "id": "occurrence",
+        "name": "過去の出来事",
+        "label": "あとからどんな話に用いられるかとは別に、その出来事が起きたかを史料によって確かめる。",
+        "refs": [
+          "lecture"
+        ]
+      },
+      {
+        "id": "history",
+        "name": "歴史的事実",
+        "label": "確かな出来事のうち、歴史家がある問いに答えるために取り上げるもの。取り上げる理由は後世にも検討される。",
+        "refs": [
+          "lecture"
+        ]
+      },
+      {
+        "id": "problem",
+        "name": "問い",
+        "label": "ある証言を調べる必要があるかどうかを左右する。問いを一度決めれば固定されるわけではない。",
+        "refs": [
+          "lecture",
+          "original"
+        ]
+      },
+      {
+        "id": "challenge",
+        "name": "反証",
+        "label": "書き手が選んだ主題に照らして、その書き手の望む説明を妨げる事実。頻度の推計には別の材料が要る。",
+        "refs": [
+          "lecture"
+        ]
+      },
+      {
+        "id": "record",
+        "name": "史料",
+        "label": "原文書でも、書き残した人がどの場面や発言を選んだかを含んでいる。",
+        "refs": [
+          "lecture"
+        ]
+      },
+      {
+        "id": "selection",
+        "name": "選択",
+        "label": "後世の研究者のほか、記録した当人、選集の編者、訳者も読める範囲を決める。",
+        "refs": [
+          "lecture"
+        ]
+      },
+      {
+        "id": "dialogue",
+        "name": "対話",
+        "label": "事実を選んで解釈を組み立て、その解釈のせいで新たな事実の重要さに気づく往復。",
+        "refs": [
+          "lecture",
+          "japanese"
+        ]
+      },
+      {
+        "id": "social",
+        "name": "社会的な力",
+        "label": "人の行為の集まりが、一人の意図にはなかった結果を生む。歴史家もそうした社会の中にいる。",
+        "refs": [
+          "original",
+          "jensen"
+        ]
+      },
+      {
+        "id": "institution",
+        "name": "制度への判断",
+        "label": "ある仕組みの下で誰が利益を得て、誰が負担するのかを考えること。",
+        "refs": [
+          "original"
+        ]
+      },
+      {
+        "id": "cause",
+        "name": "原因の選択",
+        "label": "結果に関係した条件のうち、どれを重視するかを比較する。カーは他の事例への応用可能性を重んじる。",
+        "refs": [
+          "original",
+          "causality"
+        ]
+      },
+      {
+        "id": "alternative",
+        "name": "反実仮想",
+        "label": "実際には起きなかった場合を考え、結果が変わるか検討する。ここでは後代の理論との比較に用いる。",
+        "refs": [
+          "causality"
+        ]
+      },
+      {
+        "id": "future",
+        "name": "未来の目標",
+        "label": "後の時代が重視する課題によって過去の資料の読み方が変わる。どの目標を進歩と呼べるかは別途争われる。",
+        "refs": [
+          "original",
+          "munslow"
+        ]
+      },
+      {
+        "id": "horizon",
+        "name": "視野の拡大",
+        "label": "新しい地域を扱っても、旧来の中心にとって重要な時だけ登場させるなら、問いは狭いまま残る。",
+        "refs": [
+          "original"
+        ]
+      }
+    ],
+    "themes": [
+      {
+        "id": "evidence",
+        "heading": "証拠を選ぶことと無視することは違う",
+        "body": "問いに関係する反例は、研究者にとって都合が悪くても説明する必要がある。記録を選択する以前に、記録者自身の選択もある。",
+        "refs": [
+          "lecture"
+        ]
+      },
+      {
+        "id": "cause",
+        "heading": "原因の順位は問いに依存する",
+        "body": "事故一般の予防と、その人がなぜそこにいたのかの説明とでは重要な原因が変わる。反実仮想との比較は後代の理論を用いる。",
+        "refs": [
+          "original",
+          "causality"
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch1",
+        "title": "歴史家と事実",
+        "note": "事実が起きたことと、歴史的説明に重要であることを区別し、史料の選択と執筆の相互作用を考える。",
+        "refs": [
+          "lecture",
+          "japanese"
+        ]
+      },
+      {
+        "id": "ch2",
+        "title": "社会と個人",
+        "note": "個人の決断の集積が意図されていない社会的結果を生む。",
+        "refs": [
+          "original",
+          "jensen"
+        ]
+      },
+      {
+        "id": "ch3",
+        "title": "歴史と科学と道徳",
+        "note": "個人の品性への評価と社会制度の道徳的判断を区別する。",
+        "refs": [
+          "original"
+        ]
+      },
+      {
+        "id": "ch4",
+        "title": "歴史における因果関係",
+        "note": "原因の重要性は説明する目的によって変わる。",
+        "refs": [
+          "original",
+          "causality"
+        ]
+      },
+      {
+        "id": "ch5",
+        "title": "進歩としての歴史",
+        "note": "未来の目標は過去の重要性を変えうるが、進歩の基準には争いがある。",
+        "refs": [
+          "original",
+          "munslow"
+        ]
+      },
+      {
+        "id": "ch6",
+        "title": "広がる地平線",
+        "note": "登場する地域や人物を増やすことと、説明の中心を変えることは異なる。",
+        "refs": [
+          "original",
+          "lecture"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "edition",
+        "title": "歴史とは何か（岩波新書）",
+        "url": "https://www.books.or.jp/book-details/9784004130017"
+      },
+      {
+        "id": "digital",
+        "title": "歴史とは何か｜岩波新書",
+        "url": "https://ebookstore.sony.jp/title/10451291/"
+      },
+      {
+        "id": "new",
+        "title": "歴史とは何か　新版",
+        "url": "https://www.e-hon.ne.jp/bec/SA/Detail?refISBN=9784000256742"
+      },
+      {
+        "id": "lecture",
+        "title": "What Is History? I: The Historian and His Facts",
+        "url": "https://www.penguin.co.uk/books/13521/what-is-history-by-carr-e-h/9780141010205"
+      },
+      {
+        "id": "original",
+        "title": "What Is History?：英語原著 第2〜6講の参照",
+        "url": "https://link.springer.com/book/9780333977019"
+      },
+      {
+        "id": "japanese",
+        "title": "歴史の物語り論（ナラトロジー）論争をめぐって",
+        "url": "https://www.nanzan.ac.jp/archives/publication/item/Archeia11-1_Hattori.pdf#page=4"
+      },
+      {
+        "id": "jensen",
+        "title": "De Lamar Jensen, What Is History?",
+        "url": "https://byustudies.byu.edu/article/what-is-history"
+      },
+      {
+        "id": "munslow",
+        "title": "Alun Munslow, What is History? (Reappraisal)",
+        "url": "https://archives.history.ac.uk/history-in-focus/Whatishistory/carr1.html"
+      },
+      {
+        "id": "causality",
+        "title": "Philosophy of History and Historiography, §3.1.3",
+        "url": "https://plato.stanford.edu/entries/history/"
+      },
+      {
+        "id": "application",
+        "title": "Justin Frosini & Mark Gilbert, The Brexit car crash: using EH Carr’s What is History? to explain the result",
+        "url": "https://eprints.lse.ac.uk/105348/1/brexit_2020_06_04_the_brexit_car_crash_using_eh_carrs_what_is_history.pdf#page=1"
+      }
+    ],
+    "peopleHeading": "主要概念と英語表現"
+  }
+}
