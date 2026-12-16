@@ -1,0 +1,20 @@
+{
+  "id": "ch3",
+  "title": "3. 企業の理想の崩壊",
+  "timeRange": "英語上演版第三幕／チェコ語第二幕",
+  "summary": "反乱が工場に迫り、経営陣は生産拡大や研究の責任をめぐって対立する。金銭や交渉による解決も失敗し、人間たちは追い詰められる。働く人間として認められたアルクイストだけが生き残る。",
+  "genres": [
+    "literature"
+  ],
+  "topics": [
+    {
+      "id": "rur-automation-and-labor",
+      "name": "自動化と労働"
+    },
+    {
+      "id": "rur-personhood",
+      "name": "人工生命と主体性"
+    }
+  ],
+  "utterances": []
+}
