@@ -1,0 +1,46 @@
+{
+  "id": "ch6",
+  "title": "6. 自己創造と取り戻せない過去",
+  "timeRange": "章の要約・重要英文1箇所",
+  "summary": "ギャツビーの本名はジェイムズ・ギャッツで、貧しい出身から自分を作り替えたことが明かされる。デイジーは彼の宴会を楽しめず、ギャツビーは失望する。彼が望むのは単なる再会ではなく、デイジーがトムを愛した過去まで消して、五年前の状態を取り戻すことだった。",
+  "genres": [
+    "literature"
+  ],
+  "topics": [
+    {
+      "id": "gatsby-class-and-privilege",
+      "name": "階級と特権"
+    },
+    {
+      "id": "gatsby-narrative-voice",
+      "name": "語り手の視点"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch6-line-1",
+      "speaker": {
+        "name": "原著・第6章",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 6,
+      "sourceLocator": "Project Gutenberg #64317, Chapter 6; exact selected passage",
+      "english": "“Can’t repeat the past?” he cried incredulously. “Why of course you can!”",
+      "japanese": "「過去を繰り返せないだって？」と彼は信じられないように叫んだ。「もちろんできるさ！」",
+      "annotations": [
+        {
+          "id": "ch6-line-1-note-1",
+          "phrase": "repeat the past",
+          "kind": "context",
+          "explanation": "ニックは過去を再現できないと言うが、ギャツビーはそれを否定する。未来を切り開く自己創造が、過去の再現という不可能な目標に結びつく。"
+        },
+        {
+          "id": "ch6-line-1-note-2",
+          "phrase": "cried incredulously",
+          "kind": "language",
+          "explanation": "incredulously は信じられないという態度で。cry はここでは泣くでなく叫ぶ。"
+        }
+      ]
+    }
+  ]
+}
