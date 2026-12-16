@@ -1,0 +1,116 @@
+{
+  "title": "The Great Gatsby — グレート・ギャツビー（第1章冒頭）",
+  "heroMeta": "F. Scott Fitzgerald · 1925年刊 · 第1章冒頭の注釈付き読解",
+  "description": "貧しい出自から富を築いたギャツビーは、かつて愛したデイジーを取り戻そうとする。しかし金銭では家柄、相手の意思、過ぎた時間を自由にはできない。物語を語るニック自身も裕福な家の出身だ。第1章の冒頭では、他人を裁かないという彼の自己像と、特権や他者への距離感がにじむ。本教材は冒頭5段落の試読版。",
+  "facts": [
+    {
+      "label": "著者",
+      "value": "F. Scott Fitzgerald (1896–1940)"
+    },
+    {
+      "label": "初版",
+      "value": "1925年・英語原著"
+    },
+    {
+      "label": "収録範囲",
+      "value": "全9章中、第1章冒頭5段落のみ"
+    },
+    {
+      "label": "原典",
+      "value": "Project Gutenberg #64317（全9章）",
+      "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+    },
+    {
+      "label": "作品全体の調査",
+      "value": "MY-64の書籍解説データ",
+      "url": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/gatsby.json"
+    }
+  ],
+  "toc": {
+    "title": "読解する箇所",
+    "description": "最初にニックの視点をつかむ。本文の全9章は原典リンクから読める。ここでは冒頭のみを掲載。"
+  },
+  "sources": {
+    "title": "底本・出典・権利",
+    "items": [
+      {
+        "before": "原文：",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+        "label": "Project Gutenberg #64317, Chapter I",
+        "after": " — 2025-01-26更新版の冒頭5段落。独自日本語訳、既存邦訳を使用しない。"
+      },
+      {
+        "before": "作品解説：",
+        "url": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/gatsby.json",
+        "label": "Book Discovery dossier (blob ad040faf07704bc0dc537655018b60709c8b6eed)",
+        "after": " — 全9章の主要場面・人物・階級と語り手の論点を再利用。"
+      },
+      {
+        "before": "米国の権利：",
+        "url": "https://www.gutenberg.org/ebooks/64317",
+        "label": "Project Gutenberg 書誌",
+        "after": " — 米国パブリックドメイン。"
+      },
+      {
+        "before": "日本の権利：",
+        "url": "https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html",
+        "label": "文化庁 保護期間延長Q&A",
+        "after": " — 著者1940年没。旧死後50年＋米国戦時加算3794日でも2018年以前に満了する計算。日米以外の個別法は未確認。"
+      }
+    ]
+  },
+  "chapterOrder": [
+    "ch1"
+  ],
+  "genre": "literature",
+  "format": "洋書",
+  "difficulty": "C1",
+  "englishFeatures": [
+    "語り手の留保",
+    "慣用表現",
+    "抽象的な比喩"
+  ],
+  "people": [
+    {
+      "id": "f-scott-fitzgerald",
+      "name": "F. Scott Fitzgerald",
+      "ja": "F・スコット・フィッツジェラルド"
+    }
+  ],
+  "topics": [
+    {
+      "id": "gatsby-class-and-privilege",
+      "name": "階級と特権"
+    },
+    {
+      "id": "gatsby-narrative-voice",
+      "name": "語り手の視点"
+    }
+  ],
+  "provenance": {
+    "coverage": "excerpt",
+    "transcript": "not-applicable",
+    "translation": "unverified",
+    "rights": "public-domain",
+    "basis": "1925年英語原著。著者1940年没、米国PDと日本の旧法＋戦時加算を確認。原文は冒頭5段落のみ。第三者の邦訳・現代版注釈・表紙を転載しない。日本・米国以外の個別法は未確認。独自翻訳は独立校閲未実施。",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+  },
+  "bookSource": {
+    "workId": "fitzgerald-great-gatsby",
+    "edition": "1925 English original, Project Gutenberg #64317 HTML update 2025-01-26",
+    "checkedAt": "2026-12-17",
+    "territory": "JP, US; other jurisdictions not individually checked",
+    "rightsBasis": "US public domain (1925 publication); JP original author died 1940, old 50-year term plus 3794-day wartime extension expired before 2018 extension, no revival; no modern translation or images.",
+    "rightsUrls": [
+      "https://www.gutenberg.org/ebooks/64317",
+      "https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html",
+      "https://fscottfitzgeraldsociety.org/about-us-2/biography/"
+    ],
+    "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/gatsby.json",
+    "dossierBlob": "ad040faf07704bc0dc537655018b60709c8b6eed",
+    "scope": "Chapter I opening five paragraphs; not complete book",
+    "sourceChapterCount": 9,
+    "sourceParagraphCount": 5,
+    "sourceSha256": "82c7cfed1084e2456abb985c08eb98c8f1c9f0fb54013abdff07658bdc92915f"
+  }
+}
