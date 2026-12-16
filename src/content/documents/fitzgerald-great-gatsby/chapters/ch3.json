@@ -1,0 +1,46 @@
+{
+  "id": "ch3",
+  "title": "3. 宴会の華やかさと孤独",
+  "timeRange": "章の要約・重要英文1箇所",
+  "summary": "ギャツビーの大宴会に招待されたニックは、主人についての噂を聞く。本人は意外にも礼儀正しく、来客とは距離を置いている。書斎の本は本物だが未裁断で、読まれていないらしい。宴会後には事故が起きる。ニックはジョーダンの不誠実さを知りながら惹かれ、自分は誠実だと語る。",
+  "genres": [
+    "literature"
+  ],
+  "topics": [
+    {
+      "id": "gatsby-class-and-privilege",
+      "name": "階級と特権"
+    },
+    {
+      "id": "gatsby-narrative-voice",
+      "name": "語り手の視点"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch3-line-1",
+      "speaker": {
+        "name": "原著・第3章",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 3,
+      "sourceLocator": "Project Gutenberg #64317, Chapter 3; exact selected passage",
+      "english": "Knew when to stop, too—didn’t cut the pages.",
+      "japanese": "どこでやめるべきかも分かっていた——ページは切り開いていなかった。",
+      "annotations": [
+        {
+          "id": "ch3-line-1-note-1",
+          "phrase": "Knew when to stop",
+          "kind": "language",
+          "explanation": "主語 He が省かれた口語。when to do は「いつ〜すべきか」。"
+        },
+        {
+          "id": "ch3-line-1-note-2",
+          "phrase": "didn’t cut the pages",
+          "kind": "context",
+          "explanation": "当時は未裁断の本もあった。本物の蔵書であっても、読書のためではなく教養の外見を演出している可能性を示す。"
+        }
+      ]
+    }
+  ]
+}

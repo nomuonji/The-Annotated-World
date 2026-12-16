@@ -1,0 +1,46 @@
+{
+  "id": "ch7",
+  "title": "7. 対決と事故",
+  "timeRange": "章の要約・重要英文1箇所",
+  "summary": "猛暑の日、トムはギャツビーとデイジーの関係を知り、ホテルで二人を追及する。デイジーはトムを愛したことがないとは言えない。トムはギャツビーの事業の疑惑を暴く。帰途、デイジーの運転するギャツビーの車がマートルをはね、ギャツビーは責任を引き受けようとする。デイジーとトムは再び寄り添う。",
+  "genres": [
+    "literature"
+  ],
+  "topics": [
+    {
+      "id": "gatsby-class-and-privilege",
+      "name": "階級と特権"
+    },
+    {
+      "id": "gatsby-narrative-voice",
+      "name": "語り手の視点"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch7-line-1",
+      "speaker": {
+        "name": "原著・第7章",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 7,
+      "sourceLocator": "Project Gutenberg #64317, Chapter 7; exact selected passage",
+      "english": "Her voice is full of money",
+      "japanese": "彼女の声は金で満ちている。",
+      "annotations": [
+        {
+          "id": "ch7-line-1-note-1",
+          "phrase": "is full of money",
+          "kind": "context",
+          "explanation": "デイジーの魅力は声にまで染み込んだ富と家柄の安心感と結びつく。彼女個人への愛と階級への欲望が重なる。"
+        },
+        {
+          "id": "ch7-line-1-note-2",
+          "phrase": "Her voice",
+          "kind": "language",
+          "explanation": "voice は声そのもの。金が詰まっているわけではなく、抽象的な魅力を物質化した比喩。"
+        }
+      ]
+    }
+  ]
+}

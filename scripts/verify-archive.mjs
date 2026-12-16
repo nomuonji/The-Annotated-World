@@ -42,8 +42,14 @@ for(const {id,document,chapters,bodyHtml} of sources){
    assert.ok(targets.length,note.id+': source English is not highlighted');
    if(note.anchor)assert.ok(sourceText.toLowerCase().includes(note.anchor.toLowerCase()),
     note.id+': explicit source anchor missing from English');
-   assert.ok(!gloss.text().includes('語学')&&!gloss.text().includes('背景'),
-    note.id+': redundant annotation-kind text leaked into note');
+   // Legitimate explanations may discuss a physical or historical 背景.
+   // Reject only extra label occurrences introduced by the rendering layer.
+   const authored=(note.phrase||'')+' '+note.explanation;
+   for(const label of ['語学','背景']){
+    const count=value=>value.split(label).length-1;
+    assert.ok(count(gloss.text())<=count(authored),
+     note.id+': redundant annotation-kind text leaked into note');
+   }
    const group=gloss.parent('.annotation-group');
    assert.equal(group.length,1,note.id+': note no longer follows a shared annotation group');
    const previous=group.prev();
@@ -52,9 +58,16 @@ for(const {id,document,chapters,bodyHtml} of sources){
     note.id+': note is not immediately after its highlighted source phrase');
   }
  }
+ if(document.format==='洋書'&&document.bookGuide){
+  assert.equal(page('#book-guide').length,1,id+': guide missing');
+  assert.equal(page('.toc a[href="#book-guide"]').length,1,id+': guide jump missing');
+  assert.equal(page('#book-guide ol li').length,document.bookGuide.chapters.length,id+': guide chapter count');
+  assert.ok(['summary-excerpts','summary-only'].includes(document.bookSource.mode)?page('#book-guide').nextAll('section.sec').length>0:page('#book-guide').prevAll('section.sec').length>0,id+': guide order must match book mode');
+  assert.equal(page('[data-utterance-play],[data-video-seek]').length,0,id+': printed book must not expose video controls');
+ }
  const expected=chapters.flatMap(c=>c.utterances.map(u=>u.id));
  assert.deepEqual(page('.utterance').toArray().map(e=>page(e).attr('id')),expected,id+': fixed IDs changed');
- if(document.provenance.coverage!=='full'){
+ if(document.format==='洋書'||document.provenance.coverage!=='full'){
   assert.equal(page('.utterance .in-situ-annotation').length>=expected.length,true,id+': not every annotated utterance has a note');
   assert.equal(page('.note.annotation-converted').length,expected.length,id+': visible duplicate note panel');
  }else{

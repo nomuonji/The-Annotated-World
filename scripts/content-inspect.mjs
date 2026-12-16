@@ -34,9 +34,9 @@ for(const {id,document,chapters} of sources){
   for(const entry of chapter.utterances){
    if(allAnchors.has(entry.id))err(id,'duplicate fixed utterance id '+entry.id);
    allAnchors.add(entry.id);
-   const stamp=timeOf(entry.time);
-   if(stamp<previous)err(id,'non-monotonic document timestamp '+entry.id);
-   previous=stamp;total++;
+   const stamp=document.format==='洋書'?null:timeOf(entry.time);
+   if(stamp!==null){if(stamp<previous)err(id,'non-monotonic document timestamp '+entry.id);previous=stamp;}
+   total++;
    const $=load('<div class="utterance"><p class="en">'+entry.english+'</p><p class="ja">'+entry.japanese+'</p></div>');
    const en=$('.en').text(),ja=$('.ja').text();
    const terms=$('.en strong.key').toArray().map(n=>$(n).text());

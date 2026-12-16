@@ -1,0 +1,365 @@
+{
+  "title": "The Great Gatsby — グレート・ギャツビー｜全9章の要約と重要英文",
+  "heroMeta": "F. Scott Fitzgerald · 1925年刊 · 3〜5分の作品理解",
+  "description": "華やかな宴会を開く謎の富豪は、なぜ望んだ人生を手に入れられなかったのか。全9章のあらすじと主要論点、重要英文の日本語注釈で読み解く。",
+  "facts": [
+    {
+      "label": "著者",
+      "value": "F. Scott Fitzgerald (1896–1940)"
+    },
+    {
+      "label": "初版",
+      "value": "1925年・英語原著"
+    },
+    {
+      "label": "収録範囲",
+      "value": "全9章の要約・重要英文9箇所（全文翻訳ではありません）"
+    },
+    {
+      "label": "原典",
+      "value": "Project Gutenberg #64317（全9章）",
+      "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+    },
+    {
+      "label": "作品全体の調査",
+      "value": "MY-64の書籍解説データ",
+      "url": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/gatsby.json"
+    }
+  ],
+  "toc": {
+    "title": "章ごとの要約と重要英文",
+    "description": "全体像を先に把握し、興味のある章の英文と注釈へ進めます。"
+  },
+  "sources": {
+    "title": "底本・出典・権利",
+    "items": [
+      {
+        "before": "原文：",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+        "label": "Project Gutenberg #64317, Chapters I–IX",
+        "after": " — 各章の重要英文9箇所を独立原典照合済み。独自訳・独自注釈、既存邦訳不使用。翻訳の独立校閲は未実施。"
+      },
+      {
+        "before": "作品解説：",
+        "url": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/gatsby.json",
+        "label": "Book Discovery dossier (blob ad040faf07704bc0dc537655018b60709c8b6eed)",
+        "after": " — 全9章の主要場面・人物・階級と語り手の論点を再利用。"
+      },
+      {
+        "before": "米国の権利：",
+        "url": "https://www.gutenberg.org/ebooks/64317",
+        "label": "Project Gutenberg 書誌",
+        "after": " — 米国パブリックドメイン。"
+      },
+      {
+        "before": "日本の権利：",
+        "url": "https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html",
+        "label": "文化庁 保護期間延長Q&A",
+        "after": " — 著者1940年没。旧死後50年＋米国戦時加算3794日でも2018年以前に満了する計算。日米以外の個別法は未確認。"
+      },
+      {
+        "before": "第1章・人種主義の歴史的背景：",
+        "url": "https://www.cambridge.org/core/journals/journal-of-american-studies/article/abs/notes-on-f-scott-fitzgerald-and-the-passing-of-the-great-race/52ABAD81A0C793825C2C6C3647AA6DD4",
+        "label": "M. Gidley, Notes on F. Scott Fitzgerald and the Passing of the Great Race",
+        "after": "（Journal of American Studies、1973年）"
+      },
+      {
+        "before": "第1章・架空の書名の典拠：",
+        "url": "https://www.cambridge.org/core/books/decolonizing-the-english-literary-curriculum/reading-for-justice/7CC55A5750E8BE7323BA51B13F4A7013",
+        "label": "Reading for Justice",
+        "after": "（Cambridge University Press、2023年）"
+      }
+    ]
+  },
+  "chapterOrder": [
+    "ch1",
+    "ch2",
+    "ch3",
+    "ch4",
+    "ch5",
+    "ch6",
+    "ch7",
+    "ch8",
+    "ch9"
+  ],
+  "genre": "literature",
+  "format": "洋書",
+  "difficulty": "C1",
+  "englishFeatures": [
+    "語り手の留保",
+    "慣用表現",
+    "抽象的な比喩"
+  ],
+  "people": [
+    {
+      "id": "f-scott-fitzgerald",
+      "name": "F. Scott Fitzgerald",
+      "ja": "F・スコット・フィッツジェラルド"
+    }
+  ],
+  "topics": [
+    {
+      "id": "gatsby-class-and-privilege",
+      "name": "階級と特権"
+    },
+    {
+      "id": "gatsby-narrative-voice",
+      "name": "語り手の視点"
+    }
+  ],
+  "provenance": {
+    "coverage": "excerpt",
+    "transcript": "not-applicable",
+    "translation": "unverified",
+    "rights": "public-domain",
+    "basis": "1925年英語原著。全9章の独自要約と重要英文9箇所。原文の選択箇所はProject Gutenberg #64317との機械照合済み（CI 49890869761、49893242046の照合ステップ）。日米の原著保護期間満了を確認した範囲で制作。現代の翻訳・注釈・表紙は転載しない。日米以外の個別法・独立翻訳校閲は未確認。",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+  },
+  "bookSource": {
+    "workId": "fitzgerald-great-gatsby",
+    "edition": "1925 English original, Project Gutenberg #64317 HTML update 2025-01-26",
+    "checkedAt": "2026-12-17",
+    "territory": "JP, US; other jurisdictions not individually checked",
+    "rightsBasis": "US public domain (1925 publication); JP original author died 1940, old 50-year term plus 3794-day wartime extension expired before 2018 extension, no revival; no modern translation or images.",
+    "rightsUrls": [
+      "https://www.gutenberg.org/ebooks/64317",
+      "https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html",
+      "https://fscottfitzgeraldsociety.org/about-us-2/biography/"
+    ],
+    "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/gatsby.json",
+    "dossierBlob": "ad040faf07704bc0dc537655018b60709c8b6eed",
+    "scope": "Whole-work summary and nine selected excerpts, independently matched to Project Gutenberg #64317 (CI 49890869761 and 49893242046 collation step). Not continuous text or full translation.",
+    "sourceChapterCount": 9,
+    "sourceParagraphCount": 9,
+    "sourceSha256": "0abc759fee4e7cbc884e8b86b31ffe7b00d6112d483a8be363c2d773c916f8c2",
+    "sourceLocator": "Project Gutenberg #64317, Chapters I–IX; per-excerpt chapter locator and literal passage; no claim of continuous coverage.",
+    "completedChapterIds": [],
+    "mode": "summary-excerpts"
+  },
+  "bookGuide": {
+    "workId": "fitzgerald-great-gatsby",
+    "dossierBlob": "ad040faf07704bc0dc537655018b60709c8b6eed",
+    "question": "ギャツビーはなぜ、富を手に入れても望んだ人生を手に入れられないのか。",
+    "thesis": "富による自己形成の可能性と、家柄・他者の自由・時間の不可逆性の限界が交差する小説。出来事を語るニック自身の階級的位置と判断を考えると、単なる恋愛悲劇や成功神話の否定に収まらない。",
+    "people": [
+      {
+        "id": "gatsby",
+        "name": "ジェイ・ギャツビー",
+        "label": "自己を作り直す者",
+        "refs": [
+          "ch6",
+          "ch8"
+        ]
+      },
+      {
+        "id": "nick",
+        "name": "ニック・キャラウェイ",
+        "label": "物語を選び直す語り手",
+        "refs": [
+          "ch1",
+          "ch9",
+          "mccann"
+        ]
+      },
+      {
+        "id": "daisy",
+        "name": "デイジー・ブキャナン",
+        "label": "人間であると同時に階級の象徴にされる",
+        "refs": [
+          "ch1",
+          "ch7",
+          "ch8"
+        ]
+      },
+      {
+        "id": "tom",
+        "name": "トム・ブキャナン",
+        "label": "継承された特権を守る者",
+        "refs": [
+          "ch1",
+          "ch9"
+        ]
+      }
+    ],
+    "themes": [
+      {
+        "id": "narrator",
+        "heading": "ニックは信用できる語り手なのか",
+        "body": "冒頭でニックは他人を簡単に裁かない人物として自分を紹介するが、結末では明確にトム夫妻を批判する。この矛盾は単に嘘つきだという意味ではない。彼は人々に惹かれながら距離を取り、その経験を後から選別して語る。読者は出来事とニックの評価を切り分けて読む必要がある。",
+        "refs": [
+          "ch1",
+          "ch2",
+          "ch9",
+          "mccann"
+        ]
+      },
+      {
+        "id": "class",
+        "heading": "新しい富と古い富はなぜ違うのか",
+        "body": "ギャツビーとトムはどちらも富裕だが、前者の邸宅は獲得した成功を可視化し、後者の生活には家柄の保証がある。ギャツビーがデイジーの声を富と結びつけるとき、彼女への愛は承認への欲望と重なる。単純な金持ち対貧乏人では説明できない対立である。",
+        "refs": [
+          "ch1",
+          "ch7",
+          "cain"
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch1",
+        "title": "語り手と二つの地区",
+        "note": "1922年、債券業を学ぶニックはニューヨーク郊外のウェスト・エッグに移住する。湾の向こうには裕福な従姉デイジーと夫トムが住む。トムには愛人がいる。隣人ギャツビーは夜、湾の向こうの緑の灯へ腕を伸ばしている。まだその目的は分からない。",
+        "refs": [
+          "ch1"
+        ]
+      },
+      {
+        "id": "ch2",
+        "title": "灰の谷と別の生活への欲望",
+        "note": "富裕な郊外とマンハッタンの間には灰に覆われた荒地がある。トムは自動車修理工ジョージ・ウィルソンの妻マートルと関係を持ち、ニックを街の宴会に連れていく。マートルは上流の生活に憧れるが、トムの暴力で宴会は崩壊する。富と貧困が隣り合う社会の非対称性が見える。",
+        "refs": [
+          "ch2"
+        ]
+      },
+      {
+        "id": "ch3",
+        "title": "パーティと責任",
+        "note": "ギャツビーの大宴会に招待されたニックは、主人についての噂を聞く。本人は意外にも礼儀正しく、来客とは距離を置いている。書斎の本は本物だが未裁断で、読まれていないらしい。宴会後には事故が起きる。ニックはジョーダンの不誠実さを知りながら惹かれ、自分は誠実だと語る。",
+        "refs": [
+          "ch3"
+        ]
+      },
+      {
+        "id": "ch4",
+        "title": "過去の開示と再会の依頼",
+        "note": "ギャツビーはニックに名家出身・オックスフォード教育・軍歴を語り、勲章と写真を示す。ニックは賭博師ウルフシャイムとも会う。ジョーダンは、ギャツビーとデイジーが戦前に愛し合っていたと明かす。ギャツビーの屋敷も宴会も彼女との再会のためだった。ニックは自宅にデイジーを招くよう頼まれる。",
+        "refs": [
+          "ch4"
+        ]
+      },
+      {
+        "id": "ch5",
+        "title": "再会と象徴の変化",
+        "note": "ニックの家でデイジーとギャツビーが再会する。最初は互いにぎこちないが、やがて親密さが戻り、ギャツビーは彼女に屋敷と衣服を見せる。デイジーは美しいシャツを前に涙を流す。夢だった再会が実現したことで、遠くの緑の灯は特別な意味を失い始める。",
+        "refs": [
+          "ch5"
+        ]
+      },
+      {
+        "id": "ch6",
+        "title": "改名と過去の再現",
+        "note": "ギャツビーの本名はジェイムズ・ギャッツで、貧しい出身から自分を作り替えたことが明かされる。デイジーは彼の宴会を楽しめず、ギャツビーは失望する。彼が望むのは単なる再会ではなく、デイジーがトムを愛した過去まで消して、五年前の状態を取り戻すことだった。",
+        "refs": [
+          "ch6"
+        ]
+      },
+      {
+        "id": "ch7",
+        "title": "階級の衝突と事故",
+        "note": "猛暑の日、トムはギャツビーとデイジーの関係を知り、ホテルで二人を追及する。デイジーはトムを愛したことがないとは言えない。トムはギャツビーの事業の疑惑を暴く。帰途、デイジーの運転するギャツビーの車がマートルをはね、ギャツビーは責任を引き受けようとする。デイジーとトムは再び寄り添う。",
+        "refs": [
+          "ch7"
+        ]
+      },
+      {
+        "id": "ch8",
+        "title": "希望の残存と誤認",
+        "note": "ギャツビーはデイジーの連絡を待ち続ける。ニックは彼の行動を批判しながらも、トムたちより価値があると伝える。妻を失ったジョージは、ギャツビーが事故の運転者だと思い込み、彼を殺して自らも命を絶つ。デイジーからの電話は来なかった。",
+        "refs": [
+          "ch8"
+        ]
+      },
+      {
+        "id": "ch9",
+        "title": "葬儀と語りの結末",
+        "note": "あれほど大勢を集めたギャツビーの葬儀には、ほとんど誰も来ない。ニックはトムとデイジーが富に守られて責任を免れたと考え、東部を離れる。最後にギャツビーの緑の灯を思い返し、未来を求めながら過去へ押し戻される人間の姿へと物語を広げる。",
+        "refs": [
+          "ch9"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "edition",
+        "title": "村上春樹翻訳ライブラリー グレート・ギャツビー",
+        "url": "https://www.chuko.co.jp/tanko/2006/11/403504.html"
+      },
+      {
+        "id": "original",
+        "title": "The Great Gatsby, ebook #64317",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "cain",
+        "title": "American Dreaming: Really Reading The Great Gatsby",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7467143/"
+      },
+      {
+        "id": "mccann",
+        "title": "Careful People: Nick Carraway on Class and Authority—Then and Now",
+        "url": "https://academic.oup.com/alh/article-abstract/37/4/1008/8482964"
+      },
+      {
+        "id": "catalog",
+        "title": "グレート・ギャツビー",
+        "url": "https://ci.nii.ac.jp/ncid/BA79155591"
+      },
+      {
+        "id": "ch1",
+        "title": "The Great Gatsby — Chapter 1",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "ch2",
+        "title": "The Great Gatsby — Chapter 2",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "ch3",
+        "title": "The Great Gatsby — Chapter 3",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "ch4",
+        "title": "The Great Gatsby — Chapter 4",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "ch5",
+        "title": "The Great Gatsby — Chapter 5",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "ch6",
+        "title": "The Great Gatsby — Chapter 6",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "ch7",
+        "title": "The Great Gatsby — Chapter 7",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "ch8",
+        "title": "The Great Gatsby — Chapter 8",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "ch9",
+        "title": "The Great Gatsby — Chapter 9",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "loc",
+        "title": "The Great Gatsby: Establishing the Historical Context with Primary Sources",
+        "url": "https://blogs.loc.gov/teachers/2015/03/the-great-gatsby-establishing-the-historical-context-with-primary-sources/"
+      },
+      {
+        "id": "berman",
+        "title": "The Great Gatsby and the twenties",
+        "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-f-scott-fitzgerald/great-gatsby-and-the-twenties/B398DA1FFC373F5EB45B9048979F02F7"
+      }
+    ],
+    "overview": "第一次世界大戦後のアメリカ。ニック・キャラウェイがニューヨーク郊外へ移住すると、隣には毎週のように豪華なパーティーを開く富豪ギャツビーが住んでいた。彼は生まれながらの上流階級ではなく、貧しい青年が自分を作り替えた存在だった。富を得た最大の理由は、かつて愛したデイジーと再会すること。デイジーはすでに名家のトムと結婚していた。\nニックの仲介で二人は再会するが、ギャツビーは現在のデイジーだけでなく、五年前の恋愛そのものを取り戻そうとする。彼女はトムを一度も愛したことがないとは言えず、ギャツビーの夢は崩れ始める。帰り道の事故でトムの愛人マートルが死ぬ。ギャツビーは運転していたデイジーをかばい、誤解したマートルの夫に殺される。宴会に集まった客の大半は葬儀に来ず、トム夫妻は責任から逃れる。\nこの小説は恋愛悲劇であると同時に、努力によって富を得ても家柄・他人の意思・過去を自由にできるわけではないという物語だ。ニックはギャツビーの欺瞞を見抜きながら、希望を抱き続ける彼に共感する。緑の灯は最初はデイジーへの憧れを表し、最後には私たちが追いかけ続ける未来そのものへと広がる。"
+  }
+}

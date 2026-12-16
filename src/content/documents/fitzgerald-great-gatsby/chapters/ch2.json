@@ -1,0 +1,46 @@
+{
+  "id": "ch2",
+  "title": "2. 灰の谷とトムの愛人",
+  "timeRange": "章の要約・重要英文1箇所",
+  "summary": "富裕な郊外とマンハッタンの間には灰に覆われた荒地がある。トムは自動車修理工ジョージ・ウィルソンの妻マートルと関係を持ち、ニックを街の宴会に連れていく。マートルは上流の生活に憧れるが、トムの暴力で宴会は崩壊する。富と貧困が隣り合う社会の非対称性が見える。",
+  "genres": [
+    "literature"
+  ],
+  "topics": [
+    {
+      "id": "gatsby-class-and-privilege",
+      "name": "階級と特権"
+    },
+    {
+      "id": "gatsby-narrative-voice",
+      "name": "語り手の視点"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch2-line-1",
+      "speaker": {
+        "name": "原著・第2章",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 2,
+      "sourceLocator": "Project Gutenberg #64317, Chapter 2; exact selected passage",
+      "english": "This is a valley of ashes—a fantastic farm where ashes grow like wheat",
+      "japanese": "ここは灰の谷——灰が小麦のように育つ奇怪な農場だ。",
+      "annotations": [
+        {
+          "id": "ch2-line-1-note-1",
+          "phrase": "a valley of ashes",
+          "kind": "context",
+          "explanation": "豪華な屋敷の背後にある産業廃棄物の荒地。消費社会の繁栄が誰にでも及ぶわけではないことを可視化する。"
+        },
+        {
+          "id": "ch2-line-1-note-2",
+          "phrase": "where ashes grow like wheat",
+          "kind": "language",
+          "explanation": "where は farm を説明する関係副詞。実際には作物ではない灰を小麦にたとえ、豊かさのイメージを反転する。"
+        }
+      ]
+    }
+  ]
+}

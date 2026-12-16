@@ -1,0 +1,46 @@
+{
+  "id": "ch5",
+  "title": "5. 雨の日の再会",
+  "timeRange": "章の要約・重要英文1箇所",
+  "summary": "ニックの家でデイジーとギャツビーが再会する。最初は互いにぎこちないが、やがて親密さが戻り、ギャツビーは彼女に屋敷と衣服を見せる。デイジーは美しいシャツを前に涙を流す。夢だった再会が実現したことで、遠くの緑の灯は特別な意味を失い始める。",
+  "genres": [
+    "literature"
+  ],
+  "topics": [
+    {
+      "id": "gatsby-class-and-privilege",
+      "name": "階級と特権"
+    },
+    {
+      "id": "gatsby-narrative-voice",
+      "name": "語り手の視点"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch5-line-1",
+      "speaker": {
+        "name": "原著・第5章",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 5,
+      "sourceLocator": "Project Gutenberg #64317, Chapter 5; exact selected passage",
+      "english": "There must have been moments even that afternoon when Daisy tumbled short of his dreams",
+      "japanese": "あの午後でさえ、デイジーが彼の夢に届かなかった瞬間があったに違いない。",
+      "annotations": [
+        {
+          "id": "ch5-line-1-note-1",
+          "phrase": "must have been",
+          "kind": "language",
+          "explanation": "must have＋過去分詞は過去への強い推量。ニックの解釈であって、デイジーの心の直接的な記録ではない。"
+        },
+        {
+          "id": "ch5-line-1-note-2",
+          "phrase": "tumbled short of his dreams",
+          "kind": "language",
+          "explanation": "fall short of に近い比喩。期待に届かないことを tumble という動きのある語で表す。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "title": "R.U.R. — ロボット｜全幕の要約と作品解説",
+  "heroMeta": "Karel Čapek · 1920年刊 · チェコ語原著・1923年英語上演版参照",
+  "description": "人間を労働から自由にするはずの人工労働者は、なぜ人間を滅ぼすに至ったのか。全幕の要約と、自由・労働・生命の論点から理解する。",
+  "facts": [
+    {
+      "label": "著者",
+      "value": "Karel Čapek（カレル・チャペック）"
+    },
+    {
+      "label": "初版",
+      "value": "1920年・チェコ語原著"
+    },
+    {
+      "label": "収録範囲",
+      "value": "全幕の独自要約4区分・英文の転載なし"
+    },
+    {
+      "label": "英語版",
+      "value": "1923年英語上演版（Project Gutenberg）",
+      "url": "https://www.gutenberg.org/cache/epub/59112/pg59112-images.html"
+    },
+    {
+      "label": "作品全体の調査",
+      "value": "MY-64 書籍解説",
+      "url": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/capek-rur.json"
+    }
+  ],
+  "toc": {
+    "title": "4つの幕で理解する",
+    "description": "工場訪問から終幕までを追い、人工労働者をめぐる立場の違いを理解します。"
+  },
+  "sources": {
+    "title": "参考文献・確認範囲",
+    "items": [
+      {
+        "before": "英語版：",
+        "url": "https://www.gutenberg.org/cache/epub/59112/pg59112-images.html",
+        "label": "R.U.R. (1923 English acting version)",
+        "after": " — チェコ語原著の英語上演版。英語原著ではない。本文転載なし。"
+      },
+      {
+        "before": "チェコ語原著：",
+        "url": "https://cs.wikisource.org/wiki/R.U.R./P%C5%99edehra",
+        "label": "R.U.R. — Předehra",
+        "after": " — 原著の序幕と幕構成への入口。"
+      },
+      {
+        "before": "MY-64：",
+        "url": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/capek-rur.json",
+        "label": "Book Discovery dossier (blob a4c89c39303a139d6d66b0e9c34e35b27b8c376b)",
+        "after": " — 原著・上演版の主要場面を照合した調査。両版の全文同一性・既存邦訳全文は未確認。"
+      }
+    ]
+  },
+  "chapterOrder": [
+    "ch1",
+    "ch2",
+    "ch3",
+    "ch4"
+  ],
+  "genre": "literature",
+  "format": "洋書",
+  "difficulty": "B2",
+  "englishFeatures": [],
+  "people": [
+    {
+      "id": "karel-capek",
+      "name": "Karel Čapek",
+      "ja": "カレル・チャペック"
+    }
+  ],
+  "topics": [
+    {
+      "id": "rur-automation-and-labor",
+      "name": "自動化と労働"
+    },
+    {
+      "id": "rur-personhood",
+      "name": "人工生命と主体性"
+    }
+  ],
+  "provenance": {
+    "coverage": "summary",
+    "transcript": "not-applicable",
+    "translation": "unverified",
+    "rights": "original",
+    "basis": "チェコ語原著と1923年英語上演版は幕構成・台詞に異同がある。既存MY-64調査に基づく独自要約・分析のみを掲載。英語版翻訳の権利を個別確認していないため原文・英訳・邦訳・表紙を転載しない。",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/59112/pg59112-images.html"
+  },
+  "bookSource": {
+    "mode": "summary-only",
+    "workId": "capek-rur",
+    "edition": "1920 Czech original (prelude and three acts); 1923 English acting version (three acts and epilogue)",
+    "checkedAt": "2026-12-17",
+    "territory": "English adaptation rights not cleared for republication; original editorial summary only.",
+    "rightsBasis": "No reproduction of Czech original, English adaptation, modern translations or cover; independent commentary.",
+    "rightsUrls": [
+      "https://www.gutenberg.org/cache/epub/59112/pg59112-images.html",
+      "https://laws.e-gov.go.jp/law/345AC0000000048"
+    ],
+    "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/capek-rur.json",
+    "dossierBlob": "a4c89c39303a139d6d66b0e9c34e35b27b8c376b",
+    "scope": "Whole-play overview across four dramatic divisions; no quotations or translation.",
+    "sourceChapterCount": 4,
+    "summarySectionCount": 4,
+    "sourceParagraphCount": 0,
+    "sourceSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "completedChapterIds": [],
+    "sourceLocator": "MY-64 dossier: Czech prelude and Acts I–III; English acting version Acts I–III and epilogue."
+  },
+  "bookGuide": {
+    "workId": "capek-rur",
+    "dossierBlob": "a4c89c39303a139d6d66b0e9c34e35b27b8c376b",
+    "question": "人間が労働から解放されれば、本当に自由になったといえるのか。",
+    "thesis": "他者を道具にすることで成立する自由は、支配する側が入れ替わっても自由を保証しない。",
+    "overview": "孤島にある工場で、人間に似た人工生命が大量生産されている。経営者ドミンは、人間が働かなくても暮らせる世界を夢見る。一方、工場を訪れたヘレナは、ロボットを単なる製品として扱うことに異議を唱える。彼らの身体や能力を変える研究も進められる。\n十年後、人工労働者は世界中に広まったが、人間の出生は途絶え、ロボットは人間に従うことを拒み始める。人間社会は崩壊し、工場に残ったアルクイストは製法を復元するよう求められる。彼はその方法を見つけられないものの、互いを守ろうとする二人のロボットに、新しい生命の可能性を見る。\n本作は単純な技術批判ではない。苦しい労働から人間を解放する理想と、そのために別の存在を従属させる制度が衝突する。さらに、生命を何によって認めるかという問いが、人工生命の製造から他者との関係へと移っていく。",
+    "people": [
+      {
+        "id": "domin",
+        "name": "ドミン",
+        "label": "人間を労働から解放したい経営者",
+        "refs": [
+          "act1",
+          "act3",
+          "cz-pre",
+          "cz-two"
+        ]
+      },
+      {
+        "id": "helena",
+        "name": "人間のヘレナ",
+        "label": "ロボットの待遇に異議を唱える人",
+        "refs": [
+          "act1",
+          "act2",
+          "cz-one",
+          "cz-two"
+        ]
+      },
+      {
+        "id": "gall",
+        "name": "ガル博士",
+        "label": "生理研究を担う技術者",
+        "refs": [
+          "act1",
+          "act2",
+          "cz-pre",
+          "cz-one"
+        ]
+      },
+      {
+        "id": "alquist",
+        "name": "アルクイスト",
+        "label": "労働の意味を問い直す建築士",
+        "refs": [
+          "act2",
+          "act3",
+          "cz-two",
+          "cz-three"
+        ]
+      },
+      {
+        "id": "radius",
+        "name": "ラディウス",
+        "label": "命令する側とされる側の逆転",
+        "refs": [
+          "act2",
+          "cz-one",
+          "cz-two",
+          "cz-three"
+        ]
+      },
+      {
+        "id": "primus",
+        "name": "プリムス",
+        "label": "相手を代替不能な存在とみなす",
+        "refs": [
+          "finale",
+          "cz-three"
+        ]
+      },
+      {
+        "id": "robot-helena",
+        "name": "ロボットのヘレナ",
+        "label": "互いへの配慮を示すもう一人",
+        "refs": [
+          "cz-three",
+          "finale"
+        ]
+      }
+    ],
+    "themes": [
+      {
+        "id": "freedom",
+        "heading": "自動化で得られる自由は誰のものか",
+        "body": "ドミンは貧困からの解放を目指すが、その仕組みは人工労働者の従属に依存する。ラディウスは逆に自分たちの能力を支配の根拠にする。労働の自動化と、支配関係の解消は別問題である。英語で表すなら automation（自動化）と autonomy（自律）の違いが手掛かりになる。これらは学習用語であり、台詞からの引用ではない。",
+        "refs": [
+          "act2",
+          "act3",
+          "cz-two"
+        ]
+      },
+      {
+        "id": "personhood",
+        "heading": "生命を製品と区別するものは何か",
+        "body": "終幕で問題になるのは、人間に似た外見や作業能力だけではなく、相手を代わりのきかない存在として扱うことだ。personhood（人格・人としての地位）という英語の概念を手掛かりに、主体性と製品の機能を区別して考えられる。",
+        "refs": [
+          "finale",
+          "cz-three"
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch1",
+        "title": "人工労働者の工場",
+        "note": "人道的な活動に関わるヘレナが人工労働者を生産する会社を訪れる。経営者ドミンは、人間を労働の苦しみから解放するという事業の理想を説明する。ヘレナは、人間に似た存在を商品として扱うことに疑問を持つ。",
+        "refs": [
+          "act1",
+          "cz-pre"
+        ]
+      },
+      {
+        "id": "ch2",
+        "title": "十年後の変化",
+        "note": "人工労働者が世界に広まり、人間の暮らしは変化した。だが人間の出生は途絶え、ロボットのラディウスは服従を拒絶する。ヘレナは製法の記録を焼く。人間の解放を目指した仕組みは、支配する側とされる側の対立を生み出す。",
+        "refs": [
+          "act2",
+          "cz-one"
+        ]
+      },
+      {
+        "id": "ch3",
+        "title": "企業の理想の崩壊",
+        "note": "反乱が工場に迫り、経営陣は生産拡大や研究の責任をめぐって対立する。金銭や交渉による解決も失敗し、人間たちは追い詰められる。働く人間として認められたアルクイストだけが生き残る。",
+        "refs": [
+          "act3",
+          "cz-two"
+        ]
+      },
+      {
+        "id": "ch4",
+        "title": "生命を認める基準",
+        "note": "ロボットは自分たちを再生産する製法を失い、アルクイストに研究を求める。しかし彼は製法を再現できない。プリムスとロボットのヘレナが互いを守ろうとする姿を見て、製造能力とは異なる生命の可能性を見いだす。",
+        "refs": [
+          "finale",
+          "cz-three"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "catalog",
+        "title": "ロボット : R.U.R. 岩波文庫",
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001984291"
+      },
+      {
+        "id": "act1",
+        "title": "RUR 第一幕",
+        "url": "https://www.aozora.gr.jp/cards/001236/files/46345_23174.html"
+      },
+      {
+        "id": "act2",
+        "title": "RUR 第二幕",
+        "url": "https://www.aozora.gr.jp/cards/001236/files/46345_23174.html"
+      },
+      {
+        "id": "act3",
+        "title": "RUR 第三幕",
+        "url": "https://www.aozora.gr.jp/cards/001236/files/46345_23174.html"
+      },
+      {
+        "id": "finale",
+        "title": "RUR 終幕",
+        "url": "https://www.aozora.gr.jp/cards/001236/files/46345_23174.html"
+      },
+      {
+        "id": "english",
+        "title": "R.U.R. (1923 English acting version)",
+        "url": "https://www.gutenberg.org/cache/epub/59112/pg59112-images.html"
+      },
+      {
+        "id": "cz-pre",
+        "title": "R.U.R. — Předehra",
+        "url": "https://cs.wikisource.org/wiki/R.U.R./P%C5%99edehra"
+      },
+      {
+        "id": "cz-one",
+        "title": "R.U.R. — Dějství první",
+        "url": "https://cs.wikisource.org/wiki/R.U.R./D%C4%9Bjstv%C3%AD_prvn%C3%AD"
+      },
+      {
+        "id": "cz-two",
+        "title": "R.U.R. — Dějství druhé",
+        "url": "https://cs.wikisource.org/wiki/R.U.R./D%C4%9Bjstv%C3%AD_druh%C3%A9"
+      },
+      {
+        "id": "cz-three",
+        "title": "R.U.R. — Dějství třetí",
+        "url": "https://cs.wikisource.org/wiki/R.U.R./D%C4%9Bjstv%C3%AD_t%C5%99et%C3%AD"
+      },
+      {
+        "id": "ellrod",
+        "title": "The soul of soulless conditions: utopian aspirations and the dangers of messianism in Rossum's Universal Robots",
+        "url": "https://academic.oup.com/litthe/advance-article-abstract/doi/10.1093/litthe/frag006/8663070"
+      },
+      {
+        "id": "tdr",
+        "title": "Performing the Post-Anthropocene: AI: When a Robot Writes a Play",
+        "url": "https://www.cambridge.org/core/journals/the-drama-review/article/performing-the-postanthropocene/B9DE2559209DA4FFED282EED03E73620"
+      },
+      {
+        "id": "premiere",
+        "title": "The Czech word ROBOT celebrates its 100th anniversary this year",
+        "url": "https://mzv.gov.cz/copenhagen/en/culture_education/cultural_events/literature_1/the_czech_word_robot_celebrates_its.html"
+      },
+      {
+        "id": "reception",
+        "title": "The Brothers Čapek at the Gate: R.U.R. and The Insect Play",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-030-57562-5_6"
+      }
+    ]
+  }
+}

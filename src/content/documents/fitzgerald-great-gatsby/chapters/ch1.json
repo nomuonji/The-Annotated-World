@@ -1,0 +1,52 @@
+{
+  "id": "ch1",
+  "title": "1. 語り手と緑の灯",
+  "timeRange": "章の要約・重要英文1箇所",
+  "summary": "1922年、債券業を学ぶニックはニューヨーク郊外のウェスト・エッグに移住する。湾の向こうには裕福な従姉デイジーと夫トムが住む。トムには愛人がいる。隣人ギャツビーは夜、湾の向こうの緑の灯へ腕を伸ばしている。まだその目的は分からない。",
+  "genres": [
+    "literature"
+  ],
+  "topics": [
+    {
+      "id": "gatsby-class-and-privilege",
+      "name": "階級と特権"
+    },
+    {
+      "id": "gatsby-narrative-voice",
+      "name": "語り手の視点"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch1-line-1",
+      "speaker": {
+        "name": "原著・第1章",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 1,
+      "sourceLocator": "Project Gutenberg #64317, Chapter 1; exact selected passage",
+      "english": "a single green light, minute and far away, that might have been the end of a dock",
+      "japanese": "小さく遠くにある、桟橋の先端かもしれない一つの緑の灯。",
+      "annotations": [
+        {
+          "id": "ch1-line-1-note-1",
+          "phrase": "minute and far away",
+          "kind": "language",
+          "explanation": "minute はここでは形容詞で「ごく小さい」。時間の minute と発音も異なる。"
+        },
+        {
+          "id": "ch1-line-1-note-2",
+          "phrase": "might have been",
+          "kind": "language",
+          "explanation": "might have＋過去分詞は過去の可能性。語り手には灯の正体がまだ分からない。"
+        },
+        {
+          "id": "ch1-line-1-note-3",
+          "phrase": "a single green light",
+          "kind": "context",
+          "explanation": "対岸のデイジーへの距離と、まだ手の届かない希望を象徴する。第5章と第9章で意味が変わる。"
+        }
+      ]
+    }
+  ]
+}

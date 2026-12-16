@@ -17,6 +17,12 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: node --test scripts/verify-youtube-caption-capture.test.mjs
       - run: npm run content:check
+      - name: Test independent book collation
+        if: ${{ hashFiles('scripts/audit-gatsby-source.test.mjs') != '' }}
+        run: node --test scripts/audit-gatsby-source.test.mjs
+      - name: Collate Gatsby against independent Gutenberg source
+        if: ${{ startsWith(github.head_ref, 'feature/annotated-books') || github.event_name == 'workflow_dispatch' }}
+        run: node scripts/audit-gatsby-source.mjs
       - run: npm run check
       - name: Ensure retired image paths have no runtime references
         run: |

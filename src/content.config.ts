@@ -10,7 +10,7 @@ const slug=z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
 const genreId=z.enum(['philosophy','literature','film-culture','society','technology','internet']);
 const topic=z.object({id:slug,name:z.string().trim().min(1)});
 const person=z.object({id:slug,name:z.string().trim().min(1),ja:z.string().default('')});
-const provenance=z.object({coverage:z.enum(['full','excerpt','unverified']),transcript:z.enum(['verified','unverified','not-applicable']),translation:z.enum(['verified','unverified']),rights:z.enum(['original','licensed','public-domain','unverified']),basis:z.string().trim().min(1),sourceUrl:z.url().refine(s=>s.startsWith('https://'),'HTTPS source required')});
+const provenance=z.object({coverage:z.enum(['full','excerpt','summary','unverified']),transcript:z.enum(['verified','unverified','not-applicable']),translation:z.enum(['verified','unverified']),rights:z.enum(['original','licensed','public-domain','unverified']),basis:z.string().trim().min(1),sourceUrl:z.url().refine(s=>s.startsWith('https://'),'HTTPS source required')});
 const metadata=z.object({provenance:provenance.optional(),genre:genreId.optional(),format:z.string().optional(),difficulty:z.enum(['B1','B2','C1','C2']).optional(),englishFeatures:z.array(z.string().trim().min(1)).default([]),series:z.string().trim().min(1).optional(),people:z.array(person).default([]),topics:z.array(topic).default([]),chapterMetadata:z.record(z.string(),z.object({genres:z.array(genreId).default([]),topics:z.array(topic).default([])})).default({})});
 function youtubeId(url:string){try{const u=new URL(url);const host=u.hostname.toLowerCase();const value=host==='youtu.be'?u.pathname.split('/')[1]:['www.youtube.com','youtube.com','m.youtube.com'].includes(host)?(u.pathname==='/watch'?u.searchParams.get('v'):u.pathname.match(/^\/(?:shorts|live|embed)\/([^/]+)/)?.[1]):null;return value&&/^[A-Za-z0-9_-]{11}$/.test(value)?value:'';}catch{return '';}}
 const documents=defineCollection({
@@ -42,7 +42,7 @@ const documents=defineCollection({
    const date=document.heroMeta.match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);
    return {
     id,title:document.title.split(' — ')[0],headline:document.title,description:document.description,
-    meta:document.heroMeta,author:facts.get('話者')||'',duration:facts.get('収録時間')||'',
+    meta:document.heroMeta,author:facts.get('著者')||facts.get('話者')||'',duration:facts.get('収録時間')||'',
     date:date?date[1]+'-'+date[2].padStart(2,'0')+'-'+date[3].padStart(2,'0'):'',
     provenance:extra.provenance||null,category:extra.format||'資料',genre:extra.genre||null,difficulty:extra.difficulty||null,
     englishFeatures:extra.englishFeatures,series:extra.series||null,people:extra.people,topics:extra.topics,
@@ -51,6 +51,6 @@ const documents=defineCollection({
    };
   });
  },
- schema:z.object({title:z.string().min(1),headline:z.string().min(1),description:z.string(),meta:z.string(),author:z.string(),duration:z.string(),date:z.string(),provenance:provenance.nullable(),category:z.string(),genre:genreId.nullable(),difficulty:z.enum(['B1','B2','C1','C2']).nullable(),englishFeatures:z.array(z.string()),series:z.string().nullable(),people:z.array(person),topics:z.array(topic),chapterIndex:z.array(z.object({anchor:z.string(),title:z.string(),time:z.string(),seconds:z.number().nullable(),description:z.string(),genres:z.array(genreId),topics:z.array(topic),order:z.number()})),videoId:z.string(),source:z.string(),chapterCount:z.number().int().positive(),utteranceCount:z.number().int().positive(),bodyHtml:z.string().min(1)})
+ schema:z.object({title:z.string().min(1),headline:z.string().min(1),description:z.string(),meta:z.string(),author:z.string(),duration:z.string(),date:z.string(),provenance:provenance.nullable(),category:z.string(),genre:genreId.nullable(),difficulty:z.enum(['B1','B2','C1','C2']).nullable(),englishFeatures:z.array(z.string()),series:z.string().nullable(),people:z.array(person),topics:z.array(topic),chapterIndex:z.array(z.object({anchor:z.string(),title:z.string(),time:z.string(),seconds:z.number().nullable(),description:z.string(),genres:z.array(genreId),topics:z.array(topic),order:z.number()})),videoId:z.string(),source:z.string(),chapterCount:z.number().int().positive(),utteranceCount:z.number().int().nonnegative(),bodyHtml:z.string().min(1)})
 });
 export const collections={documents};

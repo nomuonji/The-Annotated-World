@@ -1,0 +1,46 @@
+{
+  "id": "ch4",
+  "title": "4. 過去の恋と再会の計画",
+  "timeRange": "章の要約・重要英文1箇所",
+  "summary": "ギャツビーはニックに名家出身・オックスフォード教育・軍歴を語り、勲章と写真を示す。ニックは賭博師ウルフシャイムとも会う。ジョーダンは、ギャツビーとデイジーが戦前に愛し合っていたと明かす。ギャツビーの屋敷も宴会も彼女との再会のためだった。ニックは自宅にデイジーを招くよう頼まれる。",
+  "genres": [
+    "literature"
+  ],
+  "topics": [
+    {
+      "id": "gatsby-class-and-privilege",
+      "name": "階級と特権"
+    },
+    {
+      "id": "gatsby-narrative-voice",
+      "name": "語り手の視点"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch4-line-1",
+      "speaker": {
+        "name": "原著・第4章",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 4,
+      "sourceLocator": "Project Gutenberg #64317, Chapter 4; exact selected passage",
+      "english": "Gatsby bought that house so that Daisy would be just across the bay.",
+      "japanese": "デイジーがちょうど湾の向こうにいるように、ギャツビーはあの屋敷を買った。",
+      "annotations": [
+        {
+          "id": "ch4-line-1-note-1",
+          "phrase": "so that Daisy would be",
+          "kind": "language",
+          "explanation": "so that＋節は目的を示す。would は bought に対応する過去から見た未来。"
+        },
+        {
+          "id": "ch4-line-1-note-2",
+          "phrase": "just across the bay",
+          "kind": "context",
+          "explanation": "地理的には近いのに家柄・結婚・時間が二人を隔てる。豪邸が目的ではなく再会の手段だったと分かる。"
+        }
+      ]
+    }
+  ]
+}

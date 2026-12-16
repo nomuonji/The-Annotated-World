@@ -1,0 +1,20 @@
+{
+  "id": "ch4",
+  "title": "4. 通信の回復",
+  "timeRange": "第7〜11章（編集上の区分）",
+  "summary": "ワトニーは古い探査機を探し出して、地球との連絡を復活させる。自分の問題を報告でき、地球側の専門家から助言を受けられるようになる。孤独な生存の物語が協働の物語に変わる。",
+  "genres": [
+    "literature"
+  ],
+  "topics": [
+    {
+      "id": "martian-problem-solving",
+      "name": "問題解決と科学"
+    },
+    {
+      "id": "martian-cooperation",
+      "name": "孤独と協力"
+    }
+  ],
+  "utterances": []
+}
