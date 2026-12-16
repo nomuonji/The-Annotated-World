@@ -13,7 +13,7 @@
     },
     {
       "label": "収録範囲",
-      "value": "全9章中、第1〜3章全文（原典照合済み）、第4章冒頭100読解単位"
+      "value": "全9章中、第1〜3章全文（原典照合済み）、第4章冒頭131読解単位"
     },
     {
       "label": "原典",
@@ -37,7 +37,7 @@
         "before": "原文：",
         "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
         "label": "Project Gutenberg #64317, Chapters I–IV",
-        "after": " — 第1〜3章全文と第4章冒頭61読解単位は独立原典照合済み（CI 49887190143）。今回追加範囲は照合待ち。独自訳、既存邦訳不使用。"
+        "after": " — 第1〜3章全文と第4章冒頭100読解単位は独立原典照合済み（CI 49887715339、原典照合ステップ成功）。今回追加範囲は照合待ち。独自訳、既存邦訳不使用。"
       },
       {
         "before": "作品解説：",
@@ -123,11 +123,11 @@
     ],
     "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/gatsby.json",
     "dossierBlob": "ad040faf07704bc0dc537655018b60709c8b6eed",
-    "scope": "Chapters I–III complete and independently collated; Chapter IV opening 100 reading units, first 61 collated, extension pending; Chapters V–IX not included",
+    "scope": "Chapters I–III complete and independently collated; Chapter IV opening 131 reading units, first 100 collated, extension pending; Chapters V–IX not included",
     "sourceChapterCount": 9,
-    "sourceParagraphCount": 617,
-    "sourceSha256": "e6a7ad97d201903220a7b3cb44bc973d50128d4de4a78b6bb24c2663bebef27e",
-    "sourceLocator": "Project Gutenberg #64317, Chapters I–III complete (CI 49885818358); Chapter IV through Wolfshiem's remarks on Oxford (HTML chapter IV, web lines 846–1009). First 61 independently collated in CI 49887190143; extension pending.",
+    "sourceParagraphCount": 648,
+    "sourceSha256": "afd03c7dc6d4db79beb85987fb4628232829af3f60aaa15a8433c5596890347e",
+    "sourceLocator": "Project Gutenberg #64317, Chapters I–III complete (CI 49885818358); Chapter IV through Gatsby's disappearance after meeting Tom (HTML lines 846–1063); first 100 collated in CI 49887715339; extension pending.",
     "completedChapterIds": [
       "ch1",
       "ch2",
