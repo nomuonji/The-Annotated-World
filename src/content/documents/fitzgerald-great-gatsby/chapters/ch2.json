@@ -1,8 +1,8 @@
 {
   "id": "ch2",
   "title": "2. 灰の谷と広告の目",
-  "timeRange": "第2章冒頭・55読解単位",
-  "summary": "灰の谷、ウィルソン夫妻、ニューヨークへの移動と買い物。マートルの消費と階級的な自己演出を読む。",
+  "timeRange": "第2章冒頭・81読解単位",
+  "summary": "灰の谷、ウィルソン夫妻、ニューヨークでの買い物とアパートの来客。マートルの階級的自己演出とニックの酔った語りを読む。",
   "genres": [
     "literature"
   ],
@@ -1316,6 +1316,684 @@
           "phrase": "I got to call up my sister",
           "kind": "language",
           "explanation": "I've got to の have が省略された口語。call up は電話する。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-56",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 232,
+      "english": "The apartment was on the top floor—a small living-room, a small dining-room, a small bedroom, and a bath. The living-room was crowded to the doors with a set of tapestried furniture entirely too large for it, so that to move about was to stumble continually over scenes of ladies swinging in the gardens of Versailles. The only picture was an over-enlarged photograph, apparently a hen sitting on a blurred rock.",
+      "japanese": "アパートは最上階にあった。小さな居間、小さな食堂、小さな寝室、それに浴室。居間は部屋に不釣り合いなほど大きなタペストリー張りの家具一式で戸口まで埋まり、動き回ればヴェルサイユの庭園でぶらんこに乗る婦人たちの絵柄につまずいてばかりだった。唯一の絵は引き伸ばしすぎた写真で、ぼやけた岩に雌鶏が座っているように見えた。",
+      "annotations": [
+        {
+          "id": "ch2-line-56-note-1",
+          "phrase": "crowded to the doors",
+          "kind": "language",
+          "explanation": "戸口まで物でいっぱいになっている。"
+        },
+        {
+          "id": "ch2-line-56-note-2",
+          "phrase": "entirely too large for it",
+          "kind": "language",
+          "explanation": "entirely は程度を強調し、too large for it はその部屋には大きすぎるという意味。"
+        },
+        {
+          "id": "ch2-line-56-note-3",
+          "phrase": "scenes of ladies swinging in the gardens of Versailles",
+          "kind": "context",
+          "explanation": "ヴェルサイユの庭園を描く家具の布地。宮廷風の装飾が狭い部屋を圧迫し、豪華さへの憧れと実際の生活空間のずれを示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-57",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 233,
+      "english": "Looked at from a distance, however, the hen resolved itself into a bonnet, and the countenance of a stout old lady beamed down into the room. Several old copies of Town Tattle lay on the table together with a copy of Simon Called Peter, and some of the small scandal magazines of Broadway. Mrs. Wilson was first concerned with the dog.",
+      "japanese": "しかし遠くから見ると、雌鶏は婦人帽だと分かり、恰幅のよい老婦人の顔が部屋を見下ろしてにこやかに輝いていた。テーブルには古い『タウン・タトル』数冊と『サイモン・コールド・ピーター』一冊、それにブロードウェイの小さなゴシップ雑誌がいくつか置かれていた。ウィルソン夫人がまず気にかけたのは犬だった。",
+      "annotations": [
+        {
+          "id": "ch2-line-57-note-1",
+          "phrase": "Looked at from a distance",
+          "kind": "language",
+          "explanation": "過去分詞で始まる分詞構文。遠くから見られると、つまり見る距離を変えると。"
+        },
+        {
+          "id": "ch2-line-57-note-2",
+          "phrase": "resolved itself into a bonnet",
+          "kind": "language",
+          "explanation": "resolve itself into は、曖昧な形が識別できるものになる。bonnet は婦人帽。"
+        },
+        {
+          "id": "ch2-line-57-note-3",
+          "phrase": "Simon Called Peter",
+          "kind": "context",
+          "explanation": "ロバート・キーブルによる1921年の小説。ここでは部屋に置かれた読み物の一つで、後にニックが読む。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-58",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 234,
+      "english": "A reluctant elevator boy went for a box full of straw and some milk, to which he added on his own initiative a tin of large, hard dog biscuits—one of which decomposed apathetically in the saucer of milk all afternoon. Meanwhile Tom brought out a bottle of whisky from a locked bureau door.",
+      "japanese": "気乗りしないエレベーター係の少年が、わらを詰めた箱と牛乳を取りに行った。自分の判断で大きく硬い犬用ビスケットの缶も添えた。その一枚は午後いっぱい、牛乳を入れた受け皿の中で、やる気もなさそうに崩れていった。その間にトムは鍵のかかった整理箪笥の扉を開け、ウイスキーの瓶を取り出した。",
+      "annotations": [
+        {
+          "id": "ch2-line-58-note-1",
+          "phrase": "on his own initiative",
+          "kind": "language",
+          "explanation": "自分の判断で、自発的に。"
+        },
+        {
+          "id": "ch2-line-58-note-2",
+          "phrase": "decomposed apathetically",
+          "kind": "language",
+          "explanation": "decompose は分解する、崩れる。apathetically（無気力に）でビスケットを擬人化する。"
+        },
+        {
+          "id": "ch2-line-58-note-3",
+          "phrase": "a locked bureau door",
+          "kind": "context",
+          "explanation": "bureau はここでは収納家具。物語の舞台は禁酒法時代で、酒が鍵のかかった場所から出される。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-59",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 235,
+      "english": "I have been drunk just twice in my life, and the second time was that afternoon; so everything that happened has a dim, hazy cast over it, although until after eight o’clock the apartment was full of cheerful sun. Sitting on Tom’s lap Mrs. Wilson called up several people on the telephone; then there were no cigarettes, and I went out to buy some at the drugstore on the corner.",
+      "japanese": "私は人生でたった二度しか酔ったことがなく、二度目がその午後だった。だから起きたことすべてにぼんやり霞がかかっている。八時を過ぎるまでアパートは明るい日差しに満ちていたというのに。ウィルソン夫人はトムの膝に座って何人かに電話をかけた。やがて煙草がなくなり、私は角のドラッグストアへ買いに出た。",
+      "annotations": [
+        {
+          "id": "ch2-line-59-note-1",
+          "phrase": "a dim, hazy cast over it",
+          "kind": "language",
+          "explanation": "cast はここでは色調や印象。hazy は霞んだ、記憶が曖昧な。"
+        },
+        {
+          "id": "ch2-line-59-note-2",
+          "phrase": "although until after eight o’clock",
+          "kind": "context",
+          "explanation": "室内は明るかったのに記憶は霞んでいる。ニックの酔いが叙述の正確さに制約を加える。"
+        },
+        {
+          "id": "ch2-line-59-note-3",
+          "phrase": "Sitting on Tom’s lap",
+          "kind": "language",
+          "explanation": "主語のウィルソン夫人が電話をかけるときの姿勢を表す分詞構文。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-60",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 236,
+      "english": "When I came back they had both disappeared, so I sat down discreetly in the living-room and read a chapter of Simon Called Peter—either it was terrible stuff or the whisky distorted things, because it didn’t make any sense to me.",
+      "japanese": "戻ると二人とも姿を消していたので、私は余計な詮索をせず居間に座り、『サイモン・コールド・ピーター』を一章読んだ。ひどい本だったのか、それともウイスキーで物の見え方がおかしくなったのか、私にはさっぱり意味が分からなかった。",
+      "annotations": [
+        {
+          "id": "ch2-line-60-note-1",
+          "phrase": "sat down discreetly",
+          "kind": "language",
+          "explanation": "discreetly は周囲に配慮して、慎重に。二人の不在を詮索しない。"
+        },
+        {
+          "id": "ch2-line-60-note-2",
+          "phrase": "either it was terrible stuff or the whisky distorted things",
+          "kind": "language",
+          "explanation": "either A or B は二者択一。語り手は本の質と自分の酔いのどちらが原因か決められない。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-61",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 237,
+      "english": "Just as Tom and Myrtle (after the first drink Mrs. Wilson and I called each other by our first names) reappeared, company commenced to arrive at the apartment door.",
+      "japanese": "トムとマートルが再び現れるのとちょうど同時に、アパートの戸口に客がやって来始めた（一杯目を飲んだ後、ウィルソン夫人と私は名前で呼び合うようになっていた）。",
+      "annotations": [
+        {
+          "id": "ch2-line-61-note-1",
+          "phrase": "called each other by our first names",
+          "kind": "language",
+          "explanation": "call A by B はAをBという名で呼ぶ。姓と敬称から名前への移行が親しさを示す。"
+        },
+        {
+          "id": "ch2-line-61-note-2",
+          "phrase": "company commenced to arrive",
+          "kind": "language",
+          "explanation": "company は会社ではなく来客。commence は begin より形式的な語。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-62",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 238,
+      "english": "The sister, Catherine, was a slender, worldly girl of about thirty, with a solid, sticky bob of red hair, and a complexion powdered milky white. Her eyebrows had been plucked and then drawn on again at a more rakish angle, but the efforts of nature toward the restoration of the old alignment gave a blurred air to her face. When she moved about there was an incessant clicking as innumerable pottery bracelets jingled up and down upon her arms.",
+      "japanese": "妹のキャサリンは三十歳ほどの、ほっそりした世慣れた女性だった。赤い髪はべったり固めたボブで、顔は粉をはたいて乳白色になっていた。眉は抜いてからもっと粋な角度で描き直してあったが、自然が元の配置を取り戻そうとしたため、顔はどこかぼやけた印象になっていた。彼女が動くと、数え切れないほどの陶器の腕輪が腕を上下して、絶えずカチカチと音を立てた。",
+      "annotations": [
+        {
+          "id": "ch2-line-62-note-1",
+          "phrase": "a slender, worldly girl",
+          "kind": "language",
+          "explanation": "worldly は世慣れた、世俗的な。"
+        },
+        {
+          "id": "ch2-line-62-note-2",
+          "phrase": "at a more rakish angle",
+          "kind": "language",
+          "explanation": "rakish は粋で少し大胆な。眉の角度を形容する。"
+        },
+        {
+          "id": "ch2-line-62-note-3",
+          "phrase": "the efforts of nature toward the restoration of the old alignment",
+          "kind": "context",
+          "explanation": "抜いた眉が生えてくる現象を、自然が元の配置を回復しようとする努力として大げさに描く。"
+        },
+        {
+          "id": "ch2-line-62-note-4",
+          "phrase": "incessant clicking",
+          "kind": "language",
+          "explanation": "incessant は絶え間ない。腕輪の音を表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-63",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 239,
+      "english": "She came in with such a proprietary haste, and looked around so possessively at the furniture that I wondered if she lived here. But when I asked her she laughed immoderately, repeated my question aloud, and told me she lived with a girl friend at a hotel.",
+      "japanese": "彼女はまるで自分の家へ急いで入るようにやって来て、家具をあまりにも自分の持ち物のように見回したので、ここに住んでいるのかと思った。しかし尋ねると、彼女はひどく笑い、私の質問を大声で繰り返して、女友達とホテルで暮らしているのだと答えた。",
+      "annotations": [
+        {
+          "id": "ch2-line-63-note-1",
+          "phrase": "such a proprietary haste",
+          "kind": "language",
+          "explanation": "proprietary は所有者らしい、持ち主としての。such ... that の結果構文につながる。"
+        },
+        {
+          "id": "ch2-line-63-note-2",
+          "phrase": "looked around so possessively",
+          "kind": "language",
+          "explanation": "possessively は所有意識を示すように。"
+        },
+        {
+          "id": "ch2-line-63-note-3",
+          "phrase": "laughed immoderately",
+          "kind": "language",
+          "explanation": "immoderately は度を越して、節度なく。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-64",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 240,
+      "english": "Mr. McKee was a pale, feminine man from the flat below. He had just shaved, for there was a white spot of lather on his cheekbone, and he was most respectful in his greeting to everyone in the room. He informed me that he was in the “artistic game,” and I gathered later that he was a photographer and had made the dim enlargement of Mrs. Wilson’s mother which hovered like an ectoplasm on the wall. His wife was shrill, languid, handsome, and horrible.",
+      "japanese": "マッキー氏は階下の住戸に住む、色白で女性的な男性だった。頬骨のところに白い泡が残っていたので、髭を剃ったばかりなのだろう。部屋にいる誰に対しても非常に丁寧に挨拶した。自分は「芸術関係の仕事」をしていると言い、後で彼が写真家で、壁に霊体のように浮かんでいたウィルソン夫人の母親のぼやけた拡大写真を作ったのだと分かった。妻は声が甲高く、気だるく、美人で、ぞっとするような人だった。",
+      "annotations": [
+        {
+          "id": "ch2-line-64-note-1",
+          "phrase": "a white spot of lather",
+          "kind": "language",
+          "explanation": "lather は石鹸などの泡。髭剃りの泡が残っている。"
+        },
+        {
+          "id": "ch2-line-64-note-2",
+          "phrase": "in the “artistic game,”",
+          "kind": "language",
+          "explanation": "game はここでは仕事・業界。引用符は本人の自己紹介の言い方を示す。"
+        },
+        {
+          "id": "ch2-line-64-note-3",
+          "phrase": "hovered like an ectoplasm on the wall",
+          "kind": "context",
+          "explanation": "ectoplasm は心霊現象で霊媒から現れるとされた物質。ぼやけた写真を幽霊のように描く。"
+        },
+        {
+          "id": "ch2-line-64-note-4",
+          "phrase": "shrill, languid, handsome, and horrible",
+          "kind": "language",
+          "explanation": "対照的な形容詞を並列し、語り手の好悪が混在する第一印象を示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-65",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 241,
+      "english": "She told me with pride that her husband had photographed her a hundred and twenty-seven times since they had been married.",
+      "japanese": "彼女は結婚して以来、夫に百二十七回も写真を撮ってもらったのだと誇らしげに話した。",
+      "annotations": [
+        {
+          "id": "ch2-line-65-note-1",
+          "phrase": "a hundred and twenty-seven times",
+          "kind": "context",
+          "explanation": "異様に具体的な回数が、写真を撮られることへの彼女の誇りを滑稽に強調する。"
+        },
+        {
+          "id": "ch2-line-65-note-2",
+          "phrase": "since they had been married",
+          "kind": "language",
+          "explanation": "since は起点を示す。語りの過去時点までの期間を過去完了で表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-66",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 242,
+      "english": "Mrs. Wilson had changed her costume some time before, and was now attired in an elaborate afternoon dress of cream-coloured chiffon, which gave out a continual rustle as she swept about the room. With the influence of the dress her personality had also undergone a change. The intense vitality that had been so remarkable in the garage was converted into impressive hauteur.",
+      "japanese": "ウィルソン夫人は少し前に服を着替え、今は凝ったクリーム色のシフォンの午後用ドレスをまとっていた。部屋を大きな身振りで動き回るたびに、絶えず衣擦れの音がした。ドレスの影響で彼女の人格まで変化していた。修理店であれほど際立っていた強烈な生命力が、堂々たる尊大さへと変わっていた。",
+      "annotations": [
+        {
+          "id": "ch2-line-66-note-1",
+          "phrase": "was now attired in",
+          "kind": "language",
+          "explanation": "be attired in は〜を身にまとっている。dress より形式的な表現。"
+        },
+        {
+          "id": "ch2-line-66-note-2",
+          "phrase": "gave out a continual rustle",
+          "kind": "language",
+          "explanation": "give out は音などを発する。rustle は衣擦れや葉のかさかさという音。"
+        },
+        {
+          "id": "ch2-line-66-note-3",
+          "phrase": "had also undergone a change",
+          "kind": "language",
+          "explanation": "undergo は変化や処置などを経験する。"
+        },
+        {
+          "id": "ch2-line-66-note-4",
+          "phrase": "converted into impressive hauteur",
+          "kind": "context",
+          "explanation": "hauteur は傲慢さ、気位の高さ。衣服が階級的な振る舞いを生み出すという描写。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-67",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 243,
+      "english": "Her laughter, her gestures, her assertions became more violently affected moment by moment, and as she expanded the room grew smaller around her, until she seemed to be revolving on a noisy, creaking pivot through the smoky air.",
+      "japanese": "彼女の笑い声も身振りも断言する口調も、刻一刻と大げさな気取りを増していった。彼女が膨らむにつれ周りの部屋は狭くなり、ついには煙たい空気の中で、うるさくきしむ軸を中心に回転しているように見えた。",
+      "annotations": [
+        {
+          "id": "ch2-line-67-note-1",
+          "phrase": "more violently affected moment by moment",
+          "kind": "language",
+          "explanation": "affected はここでは不自然に気取った。moment by moment は刻一刻と。"
+        },
+        {
+          "id": "ch2-line-67-note-2",
+          "phrase": "as she expanded the room grew smaller around her",
+          "kind": "context",
+          "explanation": "実際の部屋の寸法ではなく、彼女の自己演出が空間を占めていくという比喩。"
+        },
+        {
+          "id": "ch2-line-67-note-3",
+          "phrase": "revolving on a noisy, creaking pivot",
+          "kind": "language",
+          "explanation": "pivot は回転の軸。身振りや声が機械的に反復する印象を与える。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-68",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 244,
+      "english": "“My dear,” she told her sister in a high, mincing shout, “most of these fellas will cheat you every time. All they think of is money. I had a woman up here last week to look at my feet, and when she gave me the bill you’d of thought she had my appendicitis out.”",
+      "japanese": "「ねえ」と、彼女は甲高く気取った声を張り上げて妹に言った。「こういう連中はいつだってぼったくるのよ。頭にあるのはお金だけ。先週ここに足の手入れに女の人を呼んだんだけど、請求書を見たら、盲腸の手術でもしてもらったのかと思うほどだったわ」",
+      "annotations": [
+        {
+          "id": "ch2-line-68-note-1",
+          "phrase": "a high, mincing shout",
+          "kind": "language",
+          "explanation": "mincing は上品ぶって気取った様子。shout との組み合わせが不自然な社交口調を示す。"
+        },
+        {
+          "id": "ch2-line-68-note-2",
+          "phrase": "most of these fellas",
+          "kind": "language",
+          "explanation": "fella は fellow の口語形。連中、男たちなどを指す。"
+        },
+        {
+          "id": "ch2-line-68-note-3",
+          "phrase": "you’d of thought",
+          "kind": "language",
+          "explanation": "you'd have thought の非標準的表記。would have の音が of に聞こえる口語を再現している。"
+        },
+        {
+          "id": "ch2-line-68-note-4",
+          "phrase": "she had my appendicitis out",
+          "kind": "context",
+          "explanation": "虫垂炎の手術にたとえる大げさな言い方。足の手入れの料金が高かったという不満。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-69",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 245,
+      "english": "“What was the name of the woman?” asked Mrs. McKee.",
+      "japanese": "「その女の人、何という名前だったの？」マッキー夫人が尋ねた。",
+      "annotations": [
+        {
+          "id": "ch2-line-69-note-1",
+          "phrase": "the name of the woman",
+          "kind": "language",
+          "explanation": "直前に言及された特定の女性なので定冠詞 the を使う。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-70",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 246,
+      "english": "“Mrs. Eberhardt. She goes around looking at people’s feet in their own homes.”",
+      "japanese": "「エバーハート夫人。人の家を回って足の手入れをしてるのよ」",
+      "annotations": [
+        {
+          "id": "ch2-line-70-note-1",
+          "phrase": "goes around looking at people’s feet",
+          "kind": "language",
+          "explanation": "go around doing は各所を回りながら〜する。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-71",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 247,
+      "english": "“I like your dress,” remarked Mrs. McKee, “I think it’s adorable.”",
+      "japanese": "「そのドレス、いいわね」とマッキー夫人が言った。「とっても素敵だと思うわ」",
+      "annotations": [
+        {
+          "id": "ch2-line-71-note-1",
+          "phrase": "I think it’s adorable",
+          "kind": "language",
+          "explanation": "adorable は愛らしい、とても素敵な。服装への褒め言葉にも用いる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-72",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 248,
+      "english": "Mrs. Wilson rejected the compliment by raising her eyebrow in disdain.",
+      "japanese": "ウィルソン夫人は見下すように片眉を上げ、その褒め言葉を退けた。",
+      "annotations": [
+        {
+          "id": "ch2-line-72-note-1",
+          "phrase": "in disdain",
+          "kind": "language",
+          "explanation": "disdain は軽蔑、見下す気持ち。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-73",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 249,
+      "english": "“It’s just a crazy old thing,” she said. “I just slip it on sometimes when I don’t care what I look like.”",
+      "japanese": "「ただの変な古着よ」と彼女は言った。「見た目なんてどうでもいいときに、たまにさっと着るだけ」",
+      "annotations": [
+        {
+          "id": "ch2-line-73-note-1",
+          "phrase": "slip it on",
+          "kind": "language",
+          "explanation": "slip on は服などをさっと身につける。"
+        },
+        {
+          "id": "ch2-line-73-note-2",
+          "phrase": "when I don’t care what I look like",
+          "kind": "context",
+          "explanation": "凝ったドレスをわざと取るに足りないものとして扱う。着飾る余裕があるという自己演出にもなる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-74",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 250,
+      "english": "“But it looks wonderful on you, if you know what I mean,” pursued Mrs. McKee. “If Chester could only get you in that pose I think he could make something of it.”",
+      "japanese": "「でもあなたが着ると本当に素敵なの、分かるでしょ」とマッキー夫人は続けた。「チェスターがそのポーズであなたを撮れたら、いい作品ができると思うわ」",
+      "annotations": [
+        {
+          "id": "ch2-line-74-note-1",
+          "phrase": "it looks wonderful on you",
+          "kind": "language",
+          "explanation": "服が人によく似合うことを表す定型表現。"
+        },
+        {
+          "id": "ch2-line-74-note-2",
+          "phrase": "could make something of it",
+          "kind": "language",
+          "explanation": "make something of は素材や機会を生かして価値あるものにする。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-75",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 251,
+      "english": "We all looked in silence at Mrs. Wilson, who removed a strand of hair from over her eyes and looked back at us with a brilliant smile. Mr. McKee regarded her intently with his head on one side, and then moved his hand back and forth slowly in front of his face.",
+      "japanese": "私たちはみな黙ってウィルソン夫人を見た。彼女は目にかかっていた髪を一房よけ、輝く笑顔でこちらを見返した。マッキー氏は首を傾けてじっと彼女を眺め、それから顔の前で手をゆっくり前後に動かした。",
+      "annotations": [
+        {
+          "id": "ch2-line-75-note-1",
+          "phrase": "a strand of hair",
+          "kind": "language",
+          "explanation": "strand は髪や糸などの一筋・一房。"
+        },
+        {
+          "id": "ch2-line-75-note-2",
+          "phrase": "regarded her intently",
+          "kind": "language",
+          "explanation": "regard はここでは眺める。intently は集中して。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-76",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 252,
+      "english": "“I should change the light,” he said after a moment. “I’d like to bring out the modelling of the features. And I’d try to get hold of all the back hair.”",
+      "japanese": "「光の当て方を変えたいですね」と彼は少しして言った。「顔立ちの立体感を出したい。それから後ろの髪も全部写るようにしたいですね」",
+      "annotations": [
+        {
+          "id": "ch2-line-76-note-1",
+          "phrase": "bring out the modelling of the features",
+          "kind": "language",
+          "explanation": "bring out は特徴を際立たせる。modelling はここでは光と陰影による立体感。"
+        },
+        {
+          "id": "ch2-line-76-note-2",
+          "phrase": "get hold of all the back hair",
+          "kind": "context",
+          "explanation": "写真家として髪の後ろ側まで画面に取り込もうとする構図上の発言。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-77",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 253,
+      "english": "“I wouldn’t think of changing the light,” cried Mrs. McKee. “I think it’s—”",
+      "japanese": "「光を変えるなんて私なら考えもしないわ」とマッキー夫人が叫んだ。「私は——」",
+      "annotations": [
+        {
+          "id": "ch2-line-77-note-1",
+          "phrase": "I wouldn’t think of changing",
+          "kind": "language",
+          "explanation": "wouldn't think of doing は〜しようとは思わない、考えもしない。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-78",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 254,
+      "english": "Her husband said “Sh!” and we all looked at the subject again, whereupon Tom Buchanan yawned audibly and got to his feet.",
+      "japanese": "夫が「シッ！」と言い、私たちは再び被写体に目を向けた。するとトム・ブキャナンは聞こえるほど大きなあくびをして立ち上がった。",
+      "annotations": [
+        {
+          "id": "ch2-line-78-note-1",
+          "phrase": "the subject",
+          "kind": "language",
+          "explanation": "写真や絵画の被写体。ここではマートル。"
+        },
+        {
+          "id": "ch2-line-78-note-2",
+          "phrase": "whereupon Tom Buchanan yawned audibly",
+          "kind": "language",
+          "explanation": "whereupon はすると、直後に。audibly は聞き取れるほどに。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-79",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 255,
+      "english": "“You McKees have something to drink,” he said. “Get some more ice and mineral water, Myrtle, before everybody goes to sleep.”",
+      "japanese": "「マッキー夫妻も何か飲め」と彼は言った。「マートル、みんな眠っちまう前に氷とミネラルウォーターをもっと持ってこい」",
+      "annotations": [
+        {
+          "id": "ch2-line-79-note-1",
+          "phrase": "have something to drink",
+          "kind": "language",
+          "explanation": "something to drink は何か飲むもの。不定詞が something を後ろから修飾する。"
+        },
+        {
+          "id": "ch2-line-79-note-2",
+          "phrase": "before everybody goes to sleep",
+          "kind": "context",
+          "explanation": "写真談義に退屈したトムが酒の話へ切り替える。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-80",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 256,
+      "english": "“I told that boy about the ice.” Myrtle raised her eyebrows in despair at the shiftlessness of the lower orders. “These people! You have to keep after them all the time.”",
+      "japanese": "「あの子に氷のことは言っておいたのよ」マートルは下層の者たちの怠慢に絶望したように眉を上げた。「まったく、ああいう人たちって！ いつも口うるさく言ってやらなくちゃならないの」",
+      "annotations": [
+        {
+          "id": "ch2-line-80-note-1",
+          "phrase": "the shiftlessness of the lower orders",
+          "kind": "context",
+          "explanation": "shiftlessness は怠惰、無気力。lower orders は下層階級を見下す表現。マートル自身の生活との対照が皮肉を生む。"
+        },
+        {
+          "id": "ch2-line-80-note-2",
+          "phrase": "keep after them all the time",
+          "kind": "language",
+          "explanation": "keep after someone は相手に繰り返し注意する、せき立てる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-81",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 257,
+      "english": "She looked at me and laughed pointlessly. Then she flounced over to the dog, kissed it with ecstasy, and swept into the kitchen, implying that a dozen chefs awaited her orders there.",
+      "japanese": "彼女は私を見て意味もなく笑った。それから大げさな足取りで犬のところへ行き、夢中になって口づけし、十二人もの料理人が指示を待っているかのような様子で台所へさっと入っていった。",
+      "annotations": [
+        {
+          "id": "ch2-line-81-note-1",
+          "phrase": "flounced over to the dog",
+          "kind": "language",
+          "explanation": "flounce は大げさに、気取った足取りで動く。"
+        },
+        {
+          "id": "ch2-line-81-note-2",
+          "phrase": "implying that a dozen chefs awaited her orders there",
+          "kind": "context",
+          "explanation": "実際に料理人がいるとは書かれていない。身のこなしが豪邸の女主人のようだというニックの皮肉。"
         }
       ]
     }
