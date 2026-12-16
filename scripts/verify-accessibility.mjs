@@ -25,10 +25,13 @@ try{
  const c=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'});
  await c.route('**/*',r=>r.request().resourceType()==='image'||!r.request().url().startsWith(base)?r.abort():r.continue());
  const p=await c.newPage();
- await p.goto(base+'/library/');await p.locator('.aw-cover-failed').first().waitFor();
- assert.equal(await p.locator('.aw-cover-failed .cover-fallback:visible').count(),2);
+ await p.goto(base+'/library/');
+ // Failed image events arrive independently; wait for both fallbacks, not just the first.
+ const libraryFallbacks=p.locator('.aw-cover-failed .cover-fallback:visible');
+ await libraryFallbacks.nth(1).waitFor({state:'visible',timeout:10000});
+ assert.equal(await libraryFallbacks.count(),2);
  await p.locator('#find').fill('zizek');report.fallbacks.push({path:'/library/',condition:'all images and external resources blocked',pass:true});
- await p.goto(base+'/');assert.equal(await p.locator('#video-shelf .cover-fallback:visible').count(),2);report.fallbacks.push({path:'/',condition:'source thumbnails and scene art blocked',pass:true});
+ await p.goto(base+'/');const homeFallbacks=p.locator('#video-shelf .cover-fallback:visible');await homeFallbacks.nth(1).waitFor({state:'visible',timeout:10000});assert.equal(await homeFallbacks.count(),2);report.fallbacks.push({path:'/',condition:'source thumbnails and scene art blocked',pass:true});
  for(const id of ['slavoj-zizek-how-to-become-free','slavoj-zizek-signs-from-the-future']){
   await p.goto(base+'/read/'+id+'/?chapter=ch1');
   assert.ok(await p.locator('.study-original .sec.chapter-selected .en').first().isVisible());
