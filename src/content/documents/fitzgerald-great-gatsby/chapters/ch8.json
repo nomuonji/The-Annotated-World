@@ -1,0 +1,46 @@
+{
+  "id": "ch8",
+  "title": "8. 希望の果てとギャツビーの死",
+  "timeRange": "章の要約・重要英文1箇所",
+  "summary": "ギャツビーはデイジーの連絡を待ち続ける。ニックは彼の行動を批判しながらも、トムたちより価値があると伝える。妻を失ったジョージは、ギャツビーが事故の運転者だと思い込み、彼を殺して自らも命を絶つ。デイジーからの電話は来なかった。",
+  "genres": [
+    "literature"
+  ],
+  "topics": [
+    {
+      "id": "gatsby-class-and-privilege",
+      "name": "階級と特権"
+    },
+    {
+      "id": "gatsby-narrative-voice",
+      "name": "語り手の視点"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch8-line-1",
+      "speaker": {
+        "name": "原著・第8章",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 8,
+      "sourceLocator": "Project Gutenberg #64317, Chapter 8; exact selected passage",
+      "english": "You’re worth the whole damn bunch put together.",
+      "japanese": "君はあいつら全員を合わせたより価値がある。",
+      "annotations": [
+        {
+          "id": "ch8-line-1-note-1",
+          "phrase": "worth the whole damn bunch",
+          "kind": "language",
+          "explanation": "be worth は〜の価値がある。damn は強い感情を示すくだけた強調。bunch は集団。"
+        },
+        {
+          "id": "ch8-line-1-note-2",
+          "phrase": "put together",
+          "kind": "context",
+          "explanation": "全員を合計しても、という比較。ニックはギャツビーの行動を全面肯定しているのではなく、他の富裕層との対比で評価する。"
+        }
+      ]
+    }
+  ]
+}
