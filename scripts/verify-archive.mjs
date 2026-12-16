@@ -42,8 +42,14 @@ for(const {id,document,chapters,bodyHtml} of sources){
    assert.ok(targets.length,note.id+': source English is not highlighted');
    if(note.anchor)assert.ok(sourceText.toLowerCase().includes(note.anchor.toLowerCase()),
     note.id+': explicit source anchor missing from English');
-   assert.ok(!gloss.text().includes('語学')&&!gloss.text().includes('背景'),
-    note.id+': redundant annotation-kind text leaked into note');
+   // Legitimate explanations may discuss a physical or historical 背景.
+   // Reject only extra label occurrences introduced by the rendering layer.
+   const authored=(note.phrase||'')+' '+note.explanation;
+   for(const label of ['語学','背景']){
+    const count=value=>value.split(label).length-1;
+    assert.ok(count(gloss.text())<=count(authored),
+     note.id+': redundant annotation-kind text leaked into note');
+   }
    const group=gloss.parent('.annotation-group');
    assert.equal(group.length,1,note.id+': note no longer follows a shared annotation group');
    const previous=group.prev();
