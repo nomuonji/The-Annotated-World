@@ -1,7 +1,7 @@
 {
-  "title": "The Great Gatsby — グレート・ギャツビー（第1章）",
-  "heroMeta": "F. Scott Fitzgerald · 1925年刊 · 第1章の注釈付き読解",
-  "description": "貧しい出自から富を築いたギャツビーは、かつて愛したデイジーを取り戻そうとする。しかし金銭では家柄、相手の意思、過ぎた時間を自由にはできない。第1章では語り手ニックの自己像、東西エッグの階級差、トム夫妻の不和、ギャツビーと緑の灯を読む。第1章の末尾まで収録した試読版（全9章のうち第1章、原典との全段落再照合前）。",
+  "title": "The Great Gatsby — グレート・ギャツビー（第1章・第2章冒頭）",
+  "heroMeta": "F. Scott Fitzgerald · 1925年刊 · 第1章全文・第2章冒頭の注釈付き読解",
+  "description": "貧しい出自から富を築いたギャツビーは、かつて愛したデイジーを取り戻そうとする。語り手ニックの視点、東西エッグの階級差、夫婦の不和、緑の灯から、都市の繁栄の裏側にある灰の谷へ。第1章全文と第2章冒頭を独自和訳・注釈付きで読む。",
   "facts": [
     {
       "label": "著者",
@@ -13,7 +13,7 @@
     },
     {
       "label": "収録範囲",
-      "value": "全9章中、第1章末尾まで（176収録単位・再照合前）"
+      "value": "全9章中、第1章全文（原典照合済み）・第2章冒頭6読解単位"
     },
     {
       "label": "原典",
@@ -28,7 +28,7 @@
   ],
   "toc": {
     "title": "読解する箇所",
-    "description": "第1章の末尾まで収録。第2〜9章は未収録。作品全体の読解案内と原典へのリンクも参照できます。"
+    "description": "第1章全文と第2章冒頭を収録。作品全体の読解案内と原典リンクも参照できます。"
   },
   "sources": {
     "title": "底本・出典・権利",
@@ -36,8 +36,8 @@
       {
         "before": "原文：",
         "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
-        "label": "Project Gutenberg #64317, Chapter I",
-        "after": " — 2025-01-26更新版の第1章末尾まで。独自日本語訳。既存邦訳不使用。全段落の独立再照合は未実施。"
+        "label": "Project Gutenberg #64317, Chapters I–II",
+        "after": " — 第1章全文の機械照合成功（CI 49870051860、原典152段落・教材176単位、本文と場面転換一致）。第2章冒頭は照合待ち。独自訳、既存邦訳不使用。"
       },
       {
         "before": "作品解説：",
@@ -72,7 +72,8 @@
     ]
   },
   "chapterOrder": [
-    "ch1"
+    "ch1",
+    "ch2"
   ],
   "genre": "literature",
   "format": "洋書",
@@ -104,7 +105,7 @@
     "transcript": "not-applicable",
     "translation": "unverified",
     "rights": "public-domain",
-    "basis": "1925年英語原著。著者1940年没、米国PDと日本の旧法＋戦時加算を確認。原文は第1章全176段落のみ。第三者の邦訳・現代版注釈・表紙を転載しない。日本・米国以外の個別法は未確認。独自翻訳は独立校閲未実施。",
+    "basis": "1925年英語原著。米国PD、日本の旧法＋戦時加算の満了を確認。第1章の原文照合済み、第2章冒頭を増補。第三者の邦訳・現代版注釈・表紙を転載しない。日米以外の個別法未確認。独自翻訳は独立校閲未実施。",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
   },
   "bookSource": {
@@ -120,11 +121,11 @@
     ],
     "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/gatsby.json",
     "dossierBlob": "ad040faf07704bc0dc537655018b60709c8b6eed",
-    "scope": "Chapter I through final paragraph (176 prose units); Chapters II–IX not included; independent full-chapter collation pending",
+    "scope": "Chapter I complete and independently collated; Chapter II opening 6 reading units, collation pending; Chapters III–IX not included",
     "sourceChapterCount": 9,
-    "sourceParagraphCount": 176,
-    "sourceSha256": "53263632ee575b1a9ff367faf4a3fd4b2043eb970c344b4d32b26cdf6530ccd2",
-    "sourceLocator": "Project Gutenberg #64317, Chapter I, 176 prose units through chapter end, lines 45–310; section breaks before paragraphs 11 and 142. Chapter I boundary checked; full independent source collation pending."
+    "sourceParagraphCount": 182,
+    "sourceSha256": "ca2f4e39cd611eef88868575ebf5cd55106bdf5b561d4a0912a442873e87195e",
+    "sourceLocator": "Project Gutenberg #64317, Chapter I complete (152 source paragraphs / 176 reading units, CI 49870051860, normalized text SHA256 cfdeea4877eba64b6b361052d70fa9c2b449d25f5402a921a2f43598e5f75e1b); Chapter II opening six reading units, web lines 312–317, independently collating in CI."
   },
   "bookGuide": {
     "workId": "fitzgerald-great-gatsby",
