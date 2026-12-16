@@ -1,8 +1,8 @@
 {
   "id": "ch1",
   "title": "1. ニックの判断と特権",
-  "timeRange": "第1章冒頭・第1〜32段落",
-  "summary": "ニックの価値観と東部への移住、東西エッグの階級差、ギャツビーの邸宅とトム夫妻の富。似た地形と異なる社会的地位を読む。",
+  "timeRange": "第1章冒頭・第1〜52段落",
+  "summary": "ニックの価値観と東部への移住、東西エッグの階級差、トム邸でのデイジーとベイカー嬢との出会い。外見・声・身振りに表れる人物像を読む。",
   "genres": [
     "literature"
   ],
@@ -981,6 +981,540 @@
           "phrase": "the dramatic turbulence of some irrecoverable football game",
           "kind": "context",
           "explanation": "turbulence は激動、irrecoverable は取り戻せない。トムも過去の栄光を追い求めており、後のギャツビーの過去への執着と比較できる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-33",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 33,
+      "english": "And so it happened that on a warm windy evening I drove over to East Egg to see two old friends whom I scarcely knew at all. Their house was even more elaborate than I expected, a cheerful red-and-white Georgian Colonial mansion, overlooking the bay. The lawn started at the beach and ran towards the front door for a quarter of a mile, jumping over sundials and brick walks and burning gardens—finally when it reached the house drifting up the side in bright vines as though from the momentum of its run.",
+      "japanese": "こうして風の吹く暖かな晩、私はイースト・エッグへ車を走らせ、昔からの知り合いでありながら実はほとんど知らない二人に会いに行った。家は予想以上に凝った造りで、湾を見下ろす明るい赤と白のジョージアン・コロニアル様式の邸宅だった。芝生は浜辺から玄関へ四分の一マイルも駆け上がり、日時計や煉瓦の小道、燃えるような花壇を飛び越え、ようやく家に達すると、走ってきた勢いのまま鮮やかな蔓となって壁をはい上がっていた。",
+      "annotations": [
+        {
+          "id": "ch1-line-33-note-1",
+          "phrase": "two old friends whom I scarcely knew at all",
+          "kind": "context",
+          "explanation": "昔からの友人なのにほとんど知らないという逆説。社交的な近さと心理的な距離が同時に存在する。"
+        },
+        {
+          "id": "ch1-line-33-note-2",
+          "phrase": "Georgian Colonial mansion",
+          "kind": "context",
+          "explanation": "英国ジョージ王朝期の建築を源流とする様式。対称性や古典的意匠を特徴とし、トムの邸宅の伝統的な外観を示す。"
+        },
+        {
+          "id": "ch1-line-33-note-3",
+          "phrase": "as though from the momentum of its run",
+          "kind": "language",
+          "explanation": "momentum は運動の勢い。芝生が走り、蔓が壁を登るという擬人化を一続きにする。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-34",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 34,
+      "english": "The front was broken by a line of French windows, glowing now with reflected gold and wide open to the warm windy afternoon, and Tom Buchanan in riding clothes was standing with his legs apart on the front porch.",
+      "japanese": "正面にはフレンチ・ウィンドウが一列に並び、今は金色の光を反射して輝き、風のある暖かな午後に向けて大きく開け放たれていた。乗馬服姿のトム・ブキャナンが、正面のポーチに両脚を広げて立っていた。",
+      "annotations": [
+        {
+          "id": "ch1-line-34-note-1",
+          "phrase": "a line of French windows",
+          "kind": "language",
+          "explanation": "French window は床近くまで届き、扉のように開く窓。a line of は一列の。"
+        },
+        {
+          "id": "ch1-line-34-note-2",
+          "phrase": "standing with his legs apart",
+          "kind": "context",
+          "explanation": "脚を広げた立ち姿で、屋敷の主人としての存在感をまず身体的に示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-35",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 35,
+      "english": "He had changed since his New Haven years. Now he was a sturdy straw-haired man of thirty, with a rather hard mouth and a supercilious manner. Two shining arrogant eyes had established dominance over his face and gave him the appearance of always leaning aggressively forward.",
+      "japanese": "ニュー・ヘイヴンで過ごした時代から彼は変わっていた。今では頑丈な体つきの麦わら色の髪をした30歳の男で、口元はいささか険しく、態度は尊大だった。輝く傲慢な両眼が顔全体を支配し、いつも攻撃的に身を乗り出しているように見せていた。",
+      "annotations": [
+        {
+          "id": "ch1-line-35-note-1",
+          "phrase": "a supercilious manner",
+          "kind": "language",
+          "explanation": "supercilious は相手を見下すような尊大さを表す形容詞。"
+        },
+        {
+          "id": "ch1-line-35-note-2",
+          "phrase": "established dominance over his face",
+          "kind": "language",
+          "explanation": "dominance は支配・優位。目の印象が他の顔立ちを圧倒している。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-36",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 36,
+      "english": "Not even the effeminate swank of his riding clothes could hide the enormous power of that body—he seemed to fill those glistening boots until he strained the top lacing, and you could see a great pack of muscle shifting when his shoulder moved under his thin coat. It was a body capable of enormous leverage—a cruel body.",
+      "japanese": "乗馬服の女性的な気取りでさえ、その肉体の途方もない力を隠せなかった。光る長靴は足でいっぱいになり、上部の編みひもが張り詰めるほどに見えた。薄い上着の下で肩が動けば、大きな筋肉の塊が移動するのが分かった。それは巨大な力を発揮できる肉体、残酷な肉体だった。",
+      "annotations": [
+        {
+          "id": "ch1-line-36-note-1",
+          "phrase": "the effeminate swank",
+          "kind": "language",
+          "explanation": "swank は気取った華美さ。effeminate は女性的だと男性を評する、当時の性別規範を反映した語。"
+        },
+        {
+          "id": "ch1-line-36-note-2",
+          "phrase": "capable of enormous leverage",
+          "kind": "language",
+          "explanation": "leverage はてこの力・力を効かせること。ここでは肉体が発揮する強大な力。"
+        },
+        {
+          "id": "ch1-line-36-note-3",
+          "phrase": "a cruel body",
+          "kind": "context",
+          "explanation": "身体そのものを残酷だと形容することで、力の大きさと他者を威圧する性格を重ねる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-37",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 37,
+      "english": "His speaking voice, a gruff husky tenor, added to the impression of fractiousness he conveyed. There was a touch of paternal contempt in it, even toward people he liked—and there were men at New Haven who had hated his guts.",
+      "japanese": "しゃがれた荒いテノールの声は、彼が与える気難しさの印象をいっそう強めていた。その声には、好意を持つ相手に対してさえ、父親めいた侮りが少し混じっていた。ニュー・ヘイヴンには彼を心底嫌っていた男たちもいた。",
+      "annotations": [
+        {
+          "id": "ch1-line-37-note-1",
+          "phrase": "a gruff husky tenor",
+          "kind": "language",
+          "explanation": "gruff はぶっきらぼうな・荒い、husky はかすれた声、tenor は男性の比較的高い声域。"
+        },
+        {
+          "id": "ch1-line-37-note-2",
+          "phrase": "the impression of fractiousness",
+          "kind": "language",
+          "explanation": "fractiousness は不機嫌で扱いにくい性質。"
+        },
+        {
+          "id": "ch1-line-37-note-3",
+          "phrase": "hated his guts",
+          "kind": "language",
+          "explanation": "hate someone's guts はその人を心底嫌うという口語表現。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-38",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 38,
+      "english": "“Now, don’t think my opinion on these matters is final,” he seemed to say, “just because I’m stronger and more of a man than you are.” We were in the same senior society, and while we were never intimate I always had the impression that he approved of me and wanted me to like him with some harsh, defiant wistfulness of his own.",
+      "japanese": "「いいか、俺の方がお前より強くて男らしいからといって、俺の意見が最終的なものだと思うなよ」とでも言いたげだった。私たちは同じ上級学年の学生結社に属していた。親密だったことはないが、彼は私を認めており、どこか荒々しく反抗的な切なさをもって私にも好かれたいのだという印象を、いつも抱いていた。",
+      "annotations": [
+        {
+          "id": "ch1-line-38-note-1",
+          "phrase": "he seemed to say",
+          "kind": "context",
+          "explanation": "トムが実際に口にした台詞ではなく、ニックが態度から読み取った言葉。原文の引用符だけで実際の発言と判断しない。"
+        },
+        {
+          "id": "ch1-line-38-note-2",
+          "phrase": "the same senior society",
+          "kind": "context",
+          "explanation": "大学の上級学年の学生が参加する結社。両者の社会的なつながりを示す。"
+        },
+        {
+          "id": "ch1-line-38-note-3",
+          "phrase": "harsh, defiant wistfulness",
+          "kind": "language",
+          "explanation": "wistfulness は物欲しげな切なさ。harsh（荒々しい）と defiant（挑むような）が組み合わさるため、承認されたい気持ちと強がりが同時に表れる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-39",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 39,
+      "english": "We talked for a few minutes on the sunny porch.",
+      "japanese": "私たちは日差しのあるポーチで数分間話した。",
+      "annotations": [
+        {
+          "id": "ch1-line-39-note-1",
+          "phrase": "for a few minutes",
+          "kind": "language",
+          "explanation": "for は継続時間を示し、a few は少しだが何分かあることを表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-40",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 40,
+      "english": "“I’ve got a nice place here,” he said, his eyes flashing about restlessly.",
+      "japanese": "「いい所を手に入れただろう」と彼は言った。目は落ち着かず、きょろきょろと輝いていた。",
+      "annotations": [
+        {
+          "id": "ch1-line-40-note-1",
+          "phrase": "his eyes flashing about restlessly",
+          "kind": "language",
+          "explanation": "独立分詞構文で主節と同時の状態を示す。彼の自慢には落ち着きのなさが伴う。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-41",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 41,
+      "english": "Turning me around by one arm, he moved a broad flat hand along the front vista, including in its sweep a sunken Italian garden, a half acre of deep, pungent roses, and a snub-nosed motorboat that bumped the tide offshore.",
+      "japanese": "私の腕を取って向きを変えさせると、彼は広い平たい手で正面の眺めをなぞった。その手の動きには、低く掘り下げられたイタリア式庭園、濃い色で強い香りを放つ半エーカーの薔薇、そして沖で潮に揺られる船首の短いモーターボートまで含まれていた。",
+      "annotations": [
+        {
+          "id": "ch1-line-41-note-1",
+          "phrase": "Turning me around by one arm",
+          "kind": "language",
+          "explanation": "turn someone around は人の向きを変える。自分が回るのではなく、ニックの腕を取って回している。"
+        },
+        {
+          "id": "ch1-line-41-note-2",
+          "phrase": "including in its sweep",
+          "kind": "language",
+          "explanation": "sweep は手を大きく動かす動作。手で示した範囲に何が含まれるかを後から列挙する。"
+        },
+        {
+          "id": "ch1-line-41-note-3",
+          "phrase": "a sunken Italian garden",
+          "kind": "context",
+          "explanation": "周囲の地面より低く設けたイタリア式庭園。邸宅の庭の凝った造作を伝える。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-42",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 42,
+      "english": "“It belonged to Demaine, the oil man.” He turned me around again, politely and abruptly. “We’ll go inside.”",
+      "japanese": "「石油屋のデメインが持っていた家だ」彼は礼儀正しくも唐突に、私の向きをまた変えた。「中へ入ろう」",
+      "annotations": [
+        {
+          "id": "ch1-line-42-note-1",
+          "phrase": "politely and abruptly",
+          "kind": "context",
+          "explanation": "礼儀正しさと唐突さの対照。社交上の作法を備えながら、相手の身体や行動を自分で動かそうとする。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-43",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 43,
+      "english": "We walked through a high hallway into a bright rosy-coloured space, fragilely bound into the house by French windows at either end. The windows were ajar and gleaming white against the fresh grass outside that seemed to grow a little way into the house. A breeze blew through the room, blew curtains in at one end and out the other like pale flags, twisting them up toward the frosted wedding-cake of the ceiling, and then rippled over the wine-coloured rug, making a shadow on it as wind does on the sea.",
+      "japanese": "天井の高い廊下を通り、両端のフレンチ・ウィンドウによってかろうじて家につなぎ留められたような、明るい薔薇色の空間に入った。窓は半開きで、家の中にまで伸びてきそうな外の新緑を背に白く輝いていた。そよ風が部屋を吹き抜け、淡い旗のようにカーテンを一方から吹き込み、他方へ吹き出し、砂糖衣をかけたウェディングケーキのような天井へと巻き上げた。それからワイン色の絨毯の上を波立つように通り、海を渡る風のようにそこへ影を落とした。",
+      "annotations": [
+        {
+          "id": "ch1-line-43-note-1",
+          "phrase": "fragilely bound into the house",
+          "kind": "language",
+          "explanation": "fragilely は壊れやすいほど頼りなく。部屋が屋敷にかろうじて接続されたように見えるという比喩。"
+        },
+        {
+          "id": "ch1-line-43-note-2",
+          "phrase": "The windows were ajar",
+          "kind": "language",
+          "explanation": "ajar は扉や窓が少し開いている状態を表す。"
+        },
+        {
+          "id": "ch1-line-43-note-3",
+          "phrase": "the frosted wedding-cake of the ceiling",
+          "kind": "language",
+          "explanation": "frosted は砂糖衣をかけた。天井の白い装飾を華やかなケーキにたとえる。"
+        },
+        {
+          "id": "ch1-line-43-note-4",
+          "phrase": "as wind does on the sea",
+          "kind": "context",
+          "explanation": "絨毯に映る影を海の風の動きに重ねる。静止した室内を海や空のように描く連続した比喩。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-44",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 44,
+      "english": "The only completely stationary object in the room was an enormous couch on which two young women were buoyed up as though upon an anchored balloon. They were both in white, and their dresses were rippling and fluttering as if they had just been blown back in after a short flight around the house. I must have stood for a few moments listening to the whip and snap of the curtains and the groan of a picture on the wall.",
+      "japanese": "部屋で完全に静止していた唯一のものは巨大な長椅子で、その上に二人の若い女性が、係留された気球に乗っているかのように浮かんでいた。二人とも白い服を着ており、屋敷の周りをひと飛びして、風で戻されたばかりのようにドレスが波打ち、はためいていた。私はしばらく立ち尽くし、カーテンがしなってはじける音と、壁の絵がきしむ音を聞いていたに違いない。",
+      "annotations": [
+        {
+          "id": "ch1-line-44-note-1",
+          "phrase": "were buoyed up as though upon an anchored balloon",
+          "kind": "language",
+          "explanation": "buoy up は浮かせる、支える。anchored balloon は固定された気球。女性たちを空中に浮く存在のように描く。"
+        },
+        {
+          "id": "ch1-line-44-note-2",
+          "phrase": "I must have stood for a few moments",
+          "kind": "language",
+          "explanation": "must have＋過去分詞は過去の事実についての強い推量。ここでは記憶を振り返る語り。"
+        },
+        {
+          "id": "ch1-line-44-note-3",
+          "phrase": "the whip and snap of the curtains",
+          "kind": "language",
+          "explanation": "whip と snap はここではしなったり、ぱしっと鳴ったりする音を表す名詞。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-45",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 45,
+      "english": "Then there was a boom as Tom Buchanan shut the rear windows and the caught wind died out about the room, and the curtains and the rugs and the two young women ballooned slowly to the floor.",
+      "japanese": "そのときトム・ブキャナンが奥の窓を閉めて、どんという音がした。部屋に閉じ込められた風は次第に消え、カーテンも絨毯も二人の若い女性も、気球のようにゆっくり床へ降りてきた。",
+      "annotations": [
+        {
+          "id": "ch1-line-45-note-1",
+          "phrase": "the caught wind died out",
+          "kind": "language",
+          "explanation": "die out は次第に消える。窓が閉じられ、吹き抜けていた風が収まる。"
+        },
+        {
+          "id": "ch1-line-45-note-2",
+          "phrase": "the two young women ballooned slowly to the floor",
+          "kind": "context",
+          "explanation": "気球の比喩を動詞 balloon に引き継ぐ。トムが窓を閉じる行動で軽やかな場の雰囲気が一変する。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-46",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 46,
+      "english": "The younger of the two was a stranger to me. She was extended full length at her end of the divan, completely motionless, and with her chin raised a little, as if she were balancing something on it which was quite likely to fall. If she saw me out of the corner of her eyes she gave no hint of it—indeed, I was almost surprised into murmuring an apology for having disturbed her by coming in.",
+      "japanese": "二人のうち若い方は知らない女性だった。彼女は長椅子の自分の側に全身を伸ばして、まったく動かず、今にも落ちそうな何かを顎の上で支えているかのように少し顎を上げていた。目の端で私を見ていたとしても、そんなそぶりは一切見せなかった。むしろ私は、入ってきて邪魔をしたことを思わず小声で詫びそうになったほどだ。",
+      "annotations": [
+        {
+          "id": "ch1-line-46-note-1",
+          "phrase": "at her end of the divan",
+          "kind": "language",
+          "explanation": "divan は長椅子・ソファ。her end は二人のうち彼女が占める端を指す。"
+        },
+        {
+          "id": "ch1-line-46-note-2",
+          "phrase": "out of the corner of her eyes",
+          "kind": "language",
+          "explanation": "視線を正面から外さず、横目で見ること。"
+        },
+        {
+          "id": "ch1-line-46-note-3",
+          "phrase": "surprised into murmuring an apology",
+          "kind": "language",
+          "explanation": "surprise someone into doing は不意をついて思わず何かをさせる。女性の堂々とした態度がニックに謝罪したい気分を起こさせる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-47",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 47,
+      "english": "The other girl, Daisy, made an attempt to rise—she leaned slightly forward with a conscientious expression—then she laughed, an absurd, charming little laugh, and I laughed too and came forward into the room.",
+      "japanese": "もう一人の女性、デイジーは起き上がろうとした。律儀な表情で少し体を前に傾けたが、それから、ばかばかしくも魅力的な小さな笑い声を立てた。私も笑いながら部屋の中へ進んだ。",
+      "annotations": [
+        {
+          "id": "ch1-line-47-note-1",
+          "phrase": "made an attempt to rise",
+          "kind": "language",
+          "explanation": "make an attempt to は〜しようと試みる。実際に立ち上がったかどうかとは別。"
+        },
+        {
+          "id": "ch1-line-47-note-2",
+          "phrase": "an absurd, charming little laugh",
+          "kind": "context",
+          "explanation": "ばかばかしさと魅力を同時に認める語り。ニックの評価は一面的でない。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-48",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 48,
+      "english": "“I’m p-paralysed with happiness.”",
+      "japanese": "「し、幸せで体が動かないわ」",
+      "annotations": [
+        {
+          "id": "ch1-line-48-note-1",
+          "phrase": "p-paralysed with happiness",
+          "kind": "language",
+          "explanation": "paralysed with は強い感情で身動きできないという誇張。p- は言葉のつかえを表記している。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-49",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 49,
+      "english": "She laughed again, as if she said something very witty, and held my hand for a moment, looking up into my face, promising that there was no one in the world she so much wanted to see. That was a way she had. She hinted in a murmur that the surname of the balancing girl was Baker. (I’ve heard it said that Daisy’s murmur was only to make people lean toward her; an irrelevant criticism that made it no less charming.)",
+      "japanese": "とても気の利いたことを言ったかのように彼女はまた笑い、私の手をしばらく握って顔を見上げ、世界中で私ほど会いたかった人はいないと請け合うのだった。彼女にはそういうところがあった。例の何かを顎で支えているような女性の姓はベイカーだと、小声でほのめかした。（デイジーがささやくのは人を自分の方へ身を乗り出させるためにすぎない、と聞いたことがある。的外れな批判で、その魅力を少しも損ねはしなかった。）",
+      "annotations": [
+        {
+          "id": "ch1-line-49-note-1",
+          "phrase": "That was a way she had",
+          "kind": "language",
+          "explanation": "way はここでは癖・人との接し方。彼女がいつも取る振る舞いを指す。"
+        },
+        {
+          "id": "ch1-line-49-note-2",
+          "phrase": "She hinted in a murmur",
+          "kind": "language",
+          "explanation": "hint はそれとなく知らせる。murmur は小声・ささやき。"
+        },
+        {
+          "id": "ch1-line-49-note-3",
+          "phrase": "made it no less charming",
+          "kind": "language",
+          "explanation": "no less は少しも減らないという比較表現。批判を知っても魅力を感じる度合いは変わらない。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-50",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 50,
+      "english": "At any rate, Miss Baker’s lips fluttered, she nodded at me almost imperceptibly, and then quickly tipped her head back again—the object she was balancing had obviously tottered a little and given her something of a fright. Again a sort of apology arose to my lips. Almost any exhibition of complete self-sufficiency draws a stunned tribute from me.",
+      "japanese": "ともかくベイカー嬢は唇をかすかに動かし、ほとんど分からないほど小さく私にうなずいて、すぐ頭を後ろへ傾け直した。支えていたものが少しぐらつき、彼女をいくらか驚かせたらしい。また私は何か詫び言を口にしかけた。完全に他人を必要としない様子を見ると、ほとんどいつも私は圧倒され、思わず敬意を払ってしまう。",
+      "annotations": [
+        {
+          "id": "ch1-line-50-note-1",
+          "phrase": "almost imperceptibly",
+          "kind": "language",
+          "explanation": "imperceptible は知覚できないほど微かな。副詞形でうなずきの小ささを表す。"
+        },
+        {
+          "id": "ch1-line-50-note-2",
+          "phrase": "something of a fright",
+          "kind": "language",
+          "explanation": "something of a はいくらかの、ちょっとした。fright は驚き・恐怖。"
+        },
+        {
+          "id": "ch1-line-50-note-3",
+          "phrase": "complete self-sufficiency draws a stunned tribute from me",
+          "kind": "context",
+          "explanation": "self-sufficiency は他人に頼らない自足性。ニックはベイカー嬢の無関心とも見える態度に圧倒され、敬意を感じる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-51",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 51,
+      "english": "I looked back at my cousin, who began to ask me questions in her low, thrilling voice. It was the kind of voice that the ear follows up and down, as if each speech is an arrangement of notes that will never be played again.",
+      "japanese": "いとこの方へ目を戻すと、彼女は低く胸をときめかせる声で私に質問をし始めた。それは耳が音の高低を追わずにはいられないような声だった。一つ一つの発言が、二度と演奏されることのない音符の連なりであるかのように。",
+      "annotations": [
+        {
+          "id": "ch1-line-51-note-1",
+          "phrase": "her low, thrilling voice",
+          "kind": "language",
+          "explanation": "thrilling は強い興奮や感動を起こさせる。音量ではなく、聞き手への効果を形容する。"
+        },
+        {
+          "id": "ch1-line-51-note-2",
+          "phrase": "an arrangement of notes that will never be played again",
+          "kind": "context",
+          "explanation": "声を一度きりの音楽にたとえる。デイジーの発言内容以上に、声そのものがニックを引きつけている。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-52",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 52,
+      "english": "Her face was sad and lovely with bright things in it, bright eyes and a bright passionate mouth, but there was an excitement in her voice that men who had cared for her found difficult to forget: a singing compulsion, a whispered “Listen,” a promise that she had done gay, exciting things just a while since and that there were gay, exciting things hovering in the next hour.",
+      "japanese": "彼女の顔は悲しげで美しく、そこには明るく輝くものがあった。輝く目と、情熱的に輝く口元だ。しかし彼女の声には、かつて彼女を想った男たちがなかなか忘れられない高揚感があった。歌うように人を引きつける力、ささやくような「聞いて」、つい先ほどまで楽しく心躍ることをしていて、これからの一時間にも楽しく心躍ることが待っているという約束だった。",
+      "annotations": [
+        {
+          "id": "ch1-line-52-note-1",
+          "phrase": "men who had cared for her found difficult to forget",
+          "kind": "language",
+          "explanation": "that 以下の関係節では men が主語、found が動詞、difficult to forget が補語。忘れ難かった対象は声の excitement。"
+        },
+        {
+          "id": "ch1-line-52-note-2",
+          "phrase": "a singing compulsion",
+          "kind": "language",
+          "explanation": "compulsion は強く駆り立てる力。singing と結びつき、音楽的な声に抗いがたい魅力があることを表す。"
+        },
+        {
+          "id": "ch1-line-52-note-3",
+          "phrase": "gay, exciting things",
+          "kind": "language",
+          "explanation": "1925年のこの文脈で gay は陽気な、華やかなという意味。"
+        },
+        {
+          "id": "ch1-line-52-note-4",
+          "phrase": "hovering in the next hour",
+          "kind": "context",
+          "explanation": "hover は空中に漂う。次の一時間にも楽しい出来事が控えているという期待を声が生む。"
         }
       ]
     }
