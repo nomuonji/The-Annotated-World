@@ -1,0 +1,591 @@
+{
+  "id": "ch3",
+  "title": "3. ギャツビーのパーティーと匿名の社交",
+  "timeRange": "第3章冒頭・18読解単位",
+  "summary": "ギャツビー邸の豪華な宴会と、その準備・後始末をする使用人。招かれない客、商売の機会を求める人々、主人を探すニック。",
+  "genres": [
+    "literature"
+  ],
+  "topics": [
+    {
+      "id": "gatsby-class-and-privilege",
+      "name": "階級と特権"
+    },
+    {
+      "id": "gatsby-narrative-voice",
+      "name": "語り手の視点"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch3-line-1",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 328,
+      "english": "There was music from my neighbour’s house through the summer nights. In his blue gardens men and girls came and went like moths among the whisperings and the champagne and the stars. At high tide in the afternoon I watched his guests diving from the tower of his raft, or taking the sun on the hot sand of his beach while his two motorboats slit the waters of the Sound, drawing aquaplanes over cataracts of foam.",
+      "japanese": "夏の夜じゅう、隣の家から音楽が聞こえてきた。青い庭では男たちと若い女性たちが、ささやきとシャンパンと星の間を蛾のように行き来していた。午後の満潮時には、いかだの飛び込み台から水に飛び込む客や、浜の熱い砂の上で日光浴をする客を眺めた。その間、二隻のモーターボートが海峡の水面を切り裂き、滝のような泡の上で水上滑走板を引いていた。",
+      "annotations": [
+        {
+          "id": "ch3-line-1-note-1",
+          "phrase": "came and went like moths",
+          "kind": "context",
+          "explanation": "蛾が光に集まるように客が邸宅へ集まっては去る。華やかさと関係のはかなさが重なる。"
+        },
+        {
+          "id": "ch3-line-1-note-2",
+          "phrase": "taking the sun",
+          "kind": "language",
+          "explanation": "日光浴をするという表現。take in the sun や sunbathe も関連表現。"
+        },
+        {
+          "id": "ch3-line-1-note-3",
+          "phrase": "slit the waters of the Sound",
+          "kind": "language",
+          "explanation": "slit は切り裂く。Sound はここではロングアイランド海峡。"
+        },
+        {
+          "id": "ch3-line-1-note-4",
+          "phrase": "drawing aquaplanes over cataracts of foam",
+          "kind": "language",
+          "explanation": "aquaplane はボートに引かれて水上を滑る板。cataract は大滝。泡を滝にたとえる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-2",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 329,
+      "english": "On weekends his Rolls-Royce became an omnibus, bearing parties to and from the city between nine in the morning and long past midnight, while his station wagon scampered like a brisk yellow bug to meet all trains. And on Mondays eight servants, including an extra gardener, toiled all day with mops and scrubbing-brushes and hammers and garden-shears, repairing the ravages of the night before.",
+      "japanese": "週末には彼のロールス・ロイスが乗合バスになり、朝九時から真夜中をとうに過ぎるまで、客の一団を街との間で運んだ。ステーションワゴンは黄色い虫のようにすばしこく走り回り、到着する列車をすべて迎えに行った。月曜日になると、臨時の庭師を含む八人の使用人が、モップやたわし、金槌や庭ばさみを手に一日じゅう働き、前夜の荒れようを元に戻した。",
+      "annotations": [
+        {
+          "id": "ch3-line-2-note-1",
+          "phrase": "became an omnibus",
+          "kind": "language",
+          "explanation": "omnibus は乗合バス。高級車を多数の客の送迎に使う誇張。"
+        },
+        {
+          "id": "ch3-line-2-note-2",
+          "phrase": "scampered like a brisk yellow bug",
+          "kind": "language",
+          "explanation": "scamper はすばしこく走る。車を小さな虫にたとえる。"
+        },
+        {
+          "id": "ch3-line-2-note-3",
+          "phrase": "repairing the ravages of the night before",
+          "kind": "context",
+          "explanation": "ravages は破壊・甚大な損傷。宴会を成立させる労働と後始末が明示される。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-3",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 330,
+      "english": "Every Friday five crates of oranges and lemons arrived from a fruiterer in New York—every Monday these same oranges and lemons left his back door in a pyramid of pulpless halves. There was a machine in the kitchen which could extract the juice of two hundred oranges in half an hour if a little button was pressed two hundred times by a butler’s thumb.",
+      "japanese": "毎週金曜、ニューヨークの果物屋からオレンジとレモンが五箱届いた。毎週月曜には、その果物が果肉を失った半分ずつの皮の山となり、裏口から出ていった。台所には三十分で二百個のオレンジを搾れる機械があった。ただし執事が親指で小さなボタンを二百回押せば、の話だった。",
+      "annotations": [
+        {
+          "id": "ch3-line-3-note-1",
+          "phrase": "a fruiterer in New York",
+          "kind": "language",
+          "explanation": "fruiterer は果物商。crate は運搬用の箱。"
+        },
+        {
+          "id": "ch3-line-3-note-2",
+          "phrase": "a pyramid of pulpless halves",
+          "kind": "language",
+          "explanation": "pulp は果肉。-less は〜のない。半分に切られた皮が山をなす。"
+        },
+        {
+          "id": "ch3-line-3-note-3",
+          "phrase": "if a little button was pressed two hundred times",
+          "kind": "context",
+          "explanation": "機械の効率を語った直後に、人が同じ回数ボタンを押す必要があると付け加える皮肉。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-4",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 331,
+      "english": "At least once a fortnight a corps of caterers came down with several hundred feet of canvas and enough coloured lights to make a Christmas tree of Gatsby’s enormous garden. On buffet tables, garnished with glistening hors-d’oeuvre, spiced baked hams crowded against salads of harlequin designs and pastry pigs and turkeys bewitched to a dark gold.",
+      "japanese": "少なくとも二週間に一度、仕出し業者の一団が数百フィートの帆布と、広大な庭をクリスマスツリーに変えられるほどの色とりどりの照明を持ってやって来た。つややかな前菜で飾られたビュッフェのテーブルには、香辛料をきかせて焼いたハムが、道化師の衣装のような色柄のサラダ、パイ生地で作った豚、魔法にかけられたように濃い金色になった七面鳥とひしめき合っていた。",
+      "annotations": [
+        {
+          "id": "ch3-line-4-note-1",
+          "phrase": "once a fortnight",
+          "kind": "language",
+          "explanation": "fortnight は二週間。once a fortnight は二週間に一度。"
+        },
+        {
+          "id": "ch3-line-4-note-2",
+          "phrase": "a corps of caterers",
+          "kind": "language",
+          "explanation": "corps は一団。caterer は宴会などの料理・配膳を請け負う業者。"
+        },
+        {
+          "id": "ch3-line-4-note-3",
+          "phrase": "make a Christmas tree of Gatsby’s enormous garden",
+          "kind": "language",
+          "explanation": "make A of B はBをAにする。庭全体が照明で飾られる。"
+        },
+        {
+          "id": "ch3-line-4-note-4",
+          "phrase": "salads of harlequin designs",
+          "kind": "context",
+          "explanation": "harlequin は多色の衣装を着た道化役。料理まで舞台装飾のように演出されている。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-5",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 332,
+      "english": "In the main hall a bar with a real brass rail was set up, and stocked with gins and liquors and with cordials so long forgotten that most of his female guests were too young to know one from another.",
+      "japanese": "大広間には本物の真鍮の手すりがついたバーが設けられ、各種のジンや蒸留酒、甘いリキュールが揃えられた。その中には長く忘れられていたため、女性客の大半が若すぎて種類の区別すらつかないものもあった。",
+      "annotations": [
+        {
+          "id": "ch3-line-5-note-1",
+          "phrase": "was set up, and stocked with",
+          "kind": "language",
+          "explanation": "set up は設置する。stock with は品物を備える。二つの受動態が並ぶ。"
+        },
+        {
+          "id": "ch3-line-5-note-2",
+          "phrase": "too young to know one from another",
+          "kind": "language",
+          "explanation": "too ... to ... は〜すぎて…できない。know one from another は互いを見分ける。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-6",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 333,
+      "english": "By seven o’clock the orchestra has arrived, no thin five-piece affair, but a whole pitful of oboes and trombones and saxophones and viols and cornets and piccolos, and low and high drums. The last swimmers have come in from the beach now and are dressing upstairs; the cars from New York are parked five deep in the drive, and already the halls and salons and verandas are gaudy with primary colours, and hair bobbed in strange new ways, and shawls beyond the dreams of Castile.",
+      "japanese": "七時までには楽団が到着している。貧弱な五人編成などではなく、オーボエ、トロンボーン、サクソフォン、ヴィオール、コルネット、ピッコロ、高低さまざまな太鼓でオーケストラ席が埋まるほどだ。最後の泳ぎ手たちも浜から戻り、二階で着替えている。ニューヨークから来た車は車寄せに五重に駐車され、広間や客間、ベランダはすでに原色に彩られ、珍しい形のボブヘアや、カスティーリャの夢を超えるほど華やかなショールであふれている。",
+      "annotations": [
+        {
+          "id": "ch3-line-6-note-1",
+          "phrase": "the orchestra has arrived",
+          "kind": "language",
+          "explanation": "ここで過去の回想から現在完了・現在時制へ切り替わり、宴会が目の前で始まるような臨場感を生む。"
+        },
+        {
+          "id": "ch3-line-6-note-2",
+          "phrase": "no thin five-piece affair",
+          "kind": "language",
+          "explanation": "affair はここでは編成・催し。thin は人数が少なく貧弱な。"
+        },
+        {
+          "id": "ch3-line-6-note-3",
+          "phrase": "parked five deep",
+          "kind": "language",
+          "explanation": "five deep は列が五重になっている状態。"
+        },
+        {
+          "id": "ch3-line-6-note-4",
+          "phrase": "shawls beyond the dreams of Castile",
+          "kind": "context",
+          "explanation": "Castile はスペインの歴史的地域。華やかなショールを誇張する異国的な比喩。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-7",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 334,
+      "english": "The bar is in full swing, and floating rounds of cocktails permeate the garden outside, until the air is alive with chatter and laughter, and casual innuendo and introductions forgotten on the spot, and enthusiastic meetings between women who never knew each other’s names.",
+      "japanese": "バーはすっかり活気づき、次々と運ばれるカクテルが外の庭じゅうに行き渡る。空気はおしゃべりと笑い声、何気ない含みのある言葉、その場で忘れられる自己紹介、互いの名前すら知らない女性たちの熱烈な挨拶で満ちていく。",
+      "annotations": [
+        {
+          "id": "ch3-line-7-note-1",
+          "phrase": "in full swing",
+          "kind": "language",
+          "explanation": "最高潮にある、盛んに行われている。"
+        },
+        {
+          "id": "ch3-line-7-note-2",
+          "phrase": "floating rounds of cocktails permeate",
+          "kind": "language",
+          "explanation": "round は一巡分の飲み物。permeate は隅々に行き渡る。飲み物が自ら漂うように描く。"
+        },
+        {
+          "id": "ch3-line-7-note-3",
+          "phrase": "introductions forgotten on the spot",
+          "kind": "context",
+          "explanation": "on the spot はその場で。交流の量と関係の薄さを対照させる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-8",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 335,
+      "english": "The lights grow brighter as the earth lurches away from the sun, and now the orchestra is playing yellow cocktail music, and the opera of voices pitches a key higher. Laughter is easier minute by minute, spilled with prodigality, tipped out at a cheerful word.",
+      "japanese": "地球が太陽からよろめきながら遠ざかるにつれ、照明は明るさを増す。楽団は黄色いカクテルのような音楽を奏で、声のオペラは調子を一段高める。笑いは刻々と起こりやすくなり、惜しげもなくこぼれ、陽気な一言であふれ出す。",
+      "annotations": [
+        {
+          "id": "ch3-line-8-note-1",
+          "phrase": "as the earth lurches away from the sun",
+          "kind": "language",
+          "explanation": "lurch は急によろめく、がくっと動く。日没を地球の動きとして表現する。"
+        },
+        {
+          "id": "ch3-line-8-note-2",
+          "phrase": "yellow cocktail music",
+          "kind": "context",
+          "explanation": "音楽に色と飲み物の感覚を重ねる共感覚的表現。"
+        },
+        {
+          "id": "ch3-line-8-note-3",
+          "phrase": "spilled with prodigality",
+          "kind": "language",
+          "explanation": "prodigality は惜しげもない浪費。笑いを飲み物のようにこぼす比喩。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-9",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 336,
+      "english": "The groups change more swiftly, swell with new arrivals, dissolve and form in the same breath; already there are wanderers, confident girls who weave here and there among the stouter and more stable, become for a sharp, joyous moment the centre of a group, and then, excited with triumph, glide on through the sea-change of faces and voices and colour under the constantly changing light.",
+      "japanese": "人々の輪はますます速く変わり、新しい客を迎えて膨らみ、一息のうちに解けてはまたできる。すでに渡り歩く者たちもいる。自信に満ちた若い女性たちは、体格もよく腰の落ち着いた人々の間を縫い、きらめく喜びの一瞬だけ輪の中心となる。そして勝利の興奮を抱いて、絶えず変わる光のもと、顔と声と色が大きく移ろう中を滑るように進む。",
+      "annotations": [
+        {
+          "id": "ch3-line-9-note-1",
+          "phrase": "dissolve and form in the same breath",
+          "kind": "language",
+          "explanation": "in the same breath はほぼ同時に。集団が解散と形成を繰り返す。"
+        },
+        {
+          "id": "ch3-line-9-note-2",
+          "phrase": "weave here and there",
+          "kind": "language",
+          "explanation": "weave は縫うように進む。"
+        },
+        {
+          "id": "ch3-line-9-note-3",
+          "phrase": "the sea-change of faces and voices and colour",
+          "kind": "language",
+          "explanation": "sea-change は大きな変化。流動的な社交の場を描く。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-10",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 337,
+      "english": "Suddenly one of these gypsies, in trembling opal, seizes a cocktail out of the air, dumps it down for courage and, moving her hands like Frisco, dances out alone on the canvas platform. A momentary hush; the orchestra leader varies his rhythm obligingly for her, and there is a burst of chatter as the erroneous news goes around that she is Gilda Gray’s understudy from the Follies. The party has begun.",
+      "japanese": "突然、この渡り歩く女性の一人が、揺れるオパール色の装いで、空中からカクテルをつかみ取るように受け取り、勇気づけに一気に飲み干す。そしてフリスコのように手を動かしながら、帆布を張った舞台に一人で踊り出る。一瞬の静寂。楽団の指揮者は愛想よく彼女に合わせてリズムを変え、彼女がフォリーズのギルダ・グレイの代役だという誤った情報が広まると、一斉におしゃべりが起こる。パーティーが始まったのだ。",
+      "annotations": [
+        {
+          "id": "ch3-line-10-note-1",
+          "phrase": "one of these gypsies",
+          "kind": "context",
+          "explanation": "ここでは集団を渡り歩く女性の比喩。Gypsy はロマの人々に対する侮蔑的な呼称にもなり得るため、現代の使用には注意。"
+        },
+        {
+          "id": "ch3-line-10-note-2",
+          "phrase": "dumps it down for courage",
+          "kind": "language",
+          "explanation": "勢いよく飲み下すことを表す口語的描写。for courage は勇気を出すために。"
+        },
+        {
+          "id": "ch3-line-10-note-3",
+          "phrase": "the erroneous news goes around",
+          "kind": "language",
+          "explanation": "erroneous は誤った。go around は噂などが広まる。"
+        },
+        {
+          "id": "ch3-line-10-note-4",
+          "phrase": "Gilda Gray’s understudy from the Follies",
+          "kind": "context",
+          "explanation": "understudy は舞台の代役。Follies は華やかな舞台レビューを指す。客が本人の素性を確かめずに噂する。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-11",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 338,
+      "english": "I believe that on the first night I went to Gatsby’s house I was one of the few guests who had actually been invited. People were not invited—they went there. They got into automobiles which bore them out to Long Island, and somehow they ended up at Gatsby’s door. Once there they were introduced by somebody who knew Gatsby, and after that they conducted themselves according to the rules of behaviour associated with an amusement park.",
+      "japanese": "私が初めてギャツビーの家に行った夜、実際に招待されていた数少ない客の一人が私だったと思う。人々は招かれたのではない。そこへ行ったのだ。車に乗ってロングアイランドまで運ばれ、どういうわけかギャツビーの玄関先に着く。到着すればギャツビーを知っている誰かに紹介してもらい、あとは遊園地での行動規範に従うように振る舞うのだった。",
+      "annotations": [
+        {
+          "id": "ch3-line-11-note-1",
+          "phrase": "one of the few guests who had actually been invited",
+          "kind": "language",
+          "explanation": "one of the few は数少ない〜の一つ。過去完了の受動態が訪問前の招待を示す。"
+        },
+        {
+          "id": "ch3-line-11-note-2",
+          "phrase": "somehow they ended up at Gatsby’s door",
+          "kind": "language",
+          "explanation": "end up at は結局〜に行き着く。"
+        },
+        {
+          "id": "ch3-line-11-note-3",
+          "phrase": "conducted themselves according to the rules of behaviour",
+          "kind": "language",
+          "explanation": "conduct oneself は振る舞う。according to は〜に従って。"
+        },
+        {
+          "id": "ch3-line-11-note-4",
+          "phrase": "associated with an amusement park",
+          "kind": "context",
+          "explanation": "主人の家への訪問というより、匿名性のある娯楽施設の利用のような社交だと描く。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-12",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 339,
+      "english": "Sometimes they came and went without having met Gatsby at all, came for the party with a simplicity of heart that was its own ticket of admission.",
+      "japanese": "時にはギャツビー本人に一度も会わずに来ては帰る客もいた。ただパーティーを目当てに来る。その屈託のなさ自体が入場券だった。",
+      "annotations": [
+        {
+          "id": "ch3-line-12-note-1",
+          "phrase": "without having met Gatsby at all",
+          "kind": "language",
+          "explanation": "without＋完了形の動名詞。会わないまま帰ることを表す。"
+        },
+        {
+          "id": "ch3-line-12-note-2",
+          "phrase": "its own ticket of admission",
+          "kind": "context",
+          "explanation": "客の無遠慮さ、あるいは屈託のなさそのものが参加資格となるという皮肉。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-13",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 340,
+      "english": "I had been actually invited. A chauffeur in a uniform of robin’s-egg blue crossed my lawn early that Saturday morning with a surprisingly formal note from his employer: the honour would be entirely Gatsby’s, it said, if I would attend his “little party” that night. He had seen me several times, and had intended to call on me long before, but a peculiar combination of circumstances had prevented it—signed Jay Gatsby, in a majestic hand.",
+      "japanese": "私は実際に招待されていた。その土曜の朝早く、コマツグミの卵のような青い制服を着た運転手が、雇い主からの驚くほど格式ばった手紙を持って私の芝生を横切ってきた。その夜の「ささやかなパーティー」にお越しいただければ、光栄なのはひとえにギャツビーの方だ、とあった。彼は何度か私を見かけており、ずっと前から訪問するつもりだったが、事情が重なって果たせなかったという。署名はジェイ・ギャツビー、堂々とした筆跡だった。",
+      "annotations": [
+        {
+          "id": "ch3-line-13-note-1",
+          "phrase": "a uniform of robin’s-egg blue",
+          "kind": "language",
+          "explanation": "robin's-egg blue は米国のコマツグミの卵にちなむ淡い青緑色。"
+        },
+        {
+          "id": "ch3-line-13-note-2",
+          "phrase": "the honour would be entirely Gatsby’s",
+          "kind": "language",
+          "explanation": "丁寧な招待文。「光栄に存じるのはギャツビーの方です」。"
+        },
+        {
+          "id": "ch3-line-13-note-3",
+          "phrase": "had intended to call on me long before",
+          "kind": "language",
+          "explanation": "call on 人は人を訪ねる。過去完了で招待以前の意図を表す。"
+        },
+        {
+          "id": "ch3-line-13-note-4",
+          "phrase": "in a majestic hand",
+          "kind": "context",
+          "explanation": "hand は筆跡。格式ばった文章と堂々とした署名が、まだ会っていない主人の自己演出を示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-14",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 341,
+      "english": "Dressed up in white flannels I went over to his lawn a little after seven, and wandered around rather ill at ease among swirls and eddies of people I didn’t know—though here and there was a face I had noticed on the commuting train. I was immediately struck by the number of young Englishmen dotted about; all well dressed, all looking a little hungry, and all talking in low, earnest voices to solid and prosperous Americans. I was sure that they were selling something: bonds or insurance or automobiles.",
+      "japanese": "白いフランネルの服でめかし込み、七時を少し過ぎて彼の芝生に出向いた。知らない人たちが渦巻く中を、かなり落ち着かない気分で歩き回った。ところどころ通勤列車で見かけた顔もあった。すぐに目についたのは、あちこちにいる若いイギリス人の多さだった。みな身なりがよく、少し飢えたように見え、堅実そうな裕福なアメリカ人に低い真剣な声で話しかけていた。債券か保険か自動車か、何かを売っているに違いないと思った。",
+      "annotations": [
+        {
+          "id": "ch3-line-14-note-1",
+          "phrase": "Dressed up in white flannels",
+          "kind": "language",
+          "explanation": "dressed up は着飾った状態。flannels はフランネル製の服。"
+        },
+        {
+          "id": "ch3-line-14-note-2",
+          "phrase": "rather ill at ease",
+          "kind": "language",
+          "explanation": "ill at ease は居心地が悪い、落ち着かない。"
+        },
+        {
+          "id": "ch3-line-14-note-3",
+          "phrase": "among swirls and eddies of people",
+          "kind": "language",
+          "explanation": "swirl、eddy は水や空気の渦。人の流れに水の比喩を使う。"
+        },
+        {
+          "id": "ch3-line-14-note-4",
+          "phrase": "solid and prosperous Americans",
+          "kind": "context",
+          "explanation": "solid は堅実な、prosperous は繁栄した。ニックは彼らを商売の見込み客として眺めるが、売り込みの内容は推測。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-15",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 342,
+      "english": "They were at least agonizingly aware of the easy money in the vicinity and convinced that it was theirs for a few words in the right key.",
+      "japanese": "少なくとも彼らは、周囲にたやすく手に入れられそうな金があることを痛いほど意識しており、ふさわしい調子で二、三言話せば、それが自分のものになると信じていた。",
+      "annotations": [
+        {
+          "id": "ch3-line-15-note-1",
+          "phrase": "agonizingly aware of",
+          "kind": "language",
+          "explanation": "agonizingly は苦しいほど、痛いほど。aware of は〜を意識している。"
+        },
+        {
+          "id": "ch3-line-15-note-2",
+          "phrase": "for a few words in the right key",
+          "kind": "context",
+          "explanation": "key は音楽の調。適切な口調で話せば金が手に入るという社交と商取引の結びつき。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-16",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 343,
+      "english": "As soon as I arrived I made an attempt to find my host, but the two or three people of whom I asked his whereabouts stared at me in such an amazed way, and denied so vehemently any knowledge of his movements, that I slunk off in the direction of the cocktail table—the only place in the garden where a single man could linger without looking purposeless and alone.",
+      "japanese": "着くなり主人を探そうとしたが、居場所を尋ねた二、三人はひどく驚いた様子で私を見つめ、彼の動向など何も知らないとあまりにも強く否定した。そこで私はすごすごとカクテルのテーブルへ向かった。庭の中で、一人の男が何の目的もなく孤立しているように見えず、長居できる唯一の場所だった。",
+      "annotations": [
+        {
+          "id": "ch3-line-16-note-1",
+          "phrase": "of whom I asked his whereabouts",
+          "kind": "language",
+          "explanation": "ask something of someone の関係節。whereabouts は居場所。"
+        },
+        {
+          "id": "ch3-line-16-note-2",
+          "phrase": "denied so vehemently any knowledge",
+          "kind": "language",
+          "explanation": "vehemently は激しく、強く。such/so ... that の結果構文。"
+        },
+        {
+          "id": "ch3-line-16-note-3",
+          "phrase": "I slunk off",
+          "kind": "language",
+          "explanation": "slink off は恥ずかしさなどからこっそり立ち去る。slunk は過去形。"
+        },
+        {
+          "id": "ch3-line-16-note-4",
+          "phrase": "without looking purposeless and alone",
+          "kind": "context",
+          "explanation": "飲み物を手にするという行為が、一人でいても不自然に見えない口実になる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-17",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 344,
+      "english": "I was on my way to get roaring drunk from sheer embarrassment when Jordan Baker came out of the house and stood at the head of the marble steps, leaning a little backward and looking with contemptuous interest down into the garden.",
+      "japanese": "ただただ気まずさから泥酔しようと向かっていたとき、ジョーダン・ベイカーが家から出てきて大理石の階段の上に立った。少し体を後ろに反らし、見下すような興味を浮かべて庭を見下ろしていた。",
+      "annotations": [
+        {
+          "id": "ch3-line-17-note-1",
+          "phrase": "get roaring drunk",
+          "kind": "language",
+          "explanation": "roaring drunk はひどく酔った状態。ここではこれから飲もうとするニックの誇張。"
+        },
+        {
+          "id": "ch3-line-17-note-2",
+          "phrase": "from sheer embarrassment",
+          "kind": "language",
+          "explanation": "sheer はまったくの、純然たる。from は原因を示す。"
+        },
+        {
+          "id": "ch3-line-17-note-3",
+          "phrase": "with contemptuous interest",
+          "kind": "context",
+          "explanation": "軽蔑と興味が同居する。ジョーダンの人々に対する距離感を描く。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-18",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 345,
+      "english": "Welcome or not, I found it necessary to attach myself to someone before I should begin to address cordial remarks to the passersby.",
+      "japanese": "歓迎されるかどうかはともかく、通りすがりの人に愛想のよい言葉をかけ始める前に、誰かのそばに身を寄せる必要があると思った。",
+      "annotations": [
+        {
+          "id": "ch3-line-18-note-1",
+          "phrase": "Welcome or not",
+          "kind": "language",
+          "explanation": "歓迎されようとされまいと、という譲歩の省略形。"
+        },
+        {
+          "id": "ch3-line-18-note-2",
+          "phrase": "attach myself to someone",
+          "kind": "language",
+          "explanation": "ここでは誰かのそばに付き、行動を共にする。"
+        },
+        {
+          "id": "ch3-line-18-note-3",
+          "phrase": "address cordial remarks to the passersby",
+          "kind": "language",
+          "explanation": "address remarks to は人に言葉を向ける。cordial は親しみのある。"
+        }
+      ]
+    }
+  ]
+}
