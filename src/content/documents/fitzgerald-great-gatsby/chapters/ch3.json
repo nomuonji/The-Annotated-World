@@ -1,8 +1,8 @@
 {
   "id": "ch3",
   "title": "3. ギャツビーのパーティーと匿名の社交",
-  "timeRange": "第3章冒頭・122読解単位",
-  "summary": "ギャツビー邸の宴会、匿名の社交、主人との初対面、オックスフォードをめぐる疑念、主人の孤立、ジョーダンの呼び出し、宴会終盤の不和。",
+  "timeRange": "第3章冒頭・167読解単位",
+  "summary": "ギャツビー邸の宴会、主人との初対面、匿名の社交、ジョーダンへの秘密の話、宴会後の事故と主人の孤立。",
   "genres": [
     "literature"
   ],
@@ -3026,6 +3026,948 @@
           "phrase": "we’re almost the last tonight",
           "kind": "context",
           "explanation": "いつも最初に帰らされるという妻の訴えに、今夜の状況を示して反論する。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-123",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 450,
+      "english": "In spite of the wives’ agreement that such malevolence was beyond credibility, the dispute ended in a short struggle, and both wives were lifted, kicking, into the night.",
+      "japanese": "そんな意地悪は信じられないと妻たちは意見を一致させたものの、言い争いは短いもみ合いで終わり、二人とも足をばたつかせながら夜の外へ運ばれていった。",
+      "annotations": [
+        {
+          "id": "ch3-line-123-note-1",
+          "phrase": "such malevolence was beyond credibility",
+          "kind": "language",
+          "explanation": "malevolence は悪意。beyond credibility は信じられる範囲を超えている。"
+        },
+        {
+          "id": "ch3-line-123-note-2",
+          "phrase": "were lifted, kicking, into the night",
+          "kind": "context",
+          "explanation": "礼儀正しい社交が身体的なもみ合いに終わる。kicking は運ばれる妻たちの動作。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-124",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 451,
+      "english": "As I waited for my hat in the hall the door of the library opened and Jordan Baker and Gatsby came out together. He was saying some last word to her, but the eagerness in his manner tightened abruptly into formality as several people approached him to say goodbye.",
+      "japanese": "広間で帽子を待っていると書斎の扉が開き、ジョーダン・ベイカーとギャツビーが一緒に出てきた。彼は最後に何か言い添えていたが、別れの挨拶に数人が近づいてくると、熱のこもった態度はたちまち格式ばったものに変わった。",
+      "annotations": [
+        {
+          "id": "ch3-line-124-note-1",
+          "phrase": "the eagerness in his manner tightened abruptly into formality",
+          "kind": "context",
+          "explanation": "個人的な話への熱意から、公の場の礼儀へと態度を切り替える。tighten は引き締まる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-125",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 452,
+      "english": "Jordan’s party were calling impatiently to her from the porch, but she lingered for a moment to shake hands.",
+      "japanese": "ジョーダンの仲間は玄関先から待ちきれない様子で彼女を呼んでいたが、彼女は握手するため少しその場に残った。",
+      "annotations": [
+        {
+          "id": "ch3-line-125-note-1",
+          "phrase": "lingered for a moment",
+          "kind": "language",
+          "explanation": "linger はすぐに去らず、その場にとどまる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-126",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 453,
+      "english": "“I’ve just heard the most amazing thing,” she whispered. “How long were we in there?”",
+      "japanese": "「今、ものすごく驚くことを聞いたの」と彼女はささやいた。「私たち、あそこにどれくらいいた？」",
+      "annotations": [
+        {
+          "id": "ch3-line-126-note-1",
+          "phrase": "I’ve just heard",
+          "kind": "language",
+          "explanation": "現在完了に just を添え、たった今聞いたことを表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-127",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 454,
+      "english": "“Why, about an hour.”",
+      "japanese": "「そうだな、一時間くらい」",
+      "annotations": [
+        {
+          "id": "ch3-line-127-note-1",
+          "phrase": "Why, about an hour",
+          "kind": "language",
+          "explanation": "why はここでは疑問詞でなく返事に間を添える間投詞。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-128",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 455,
+      "english": "“It was… simply amazing,” she repeated abstractedly. “But I swore I wouldn’t tell it and here I am tantalizing you.” She yawned gracefully in my face. “Please come and see me… Phone book… Under the name of Mrs. Sigourney Howard… My aunt…” She was hurrying off as she talked—her brown hand waved a jaunty salute as she melted into her party at the door.",
+      "japanese": "「本当に……驚くことなの」と彼女は上の空で繰り返した。「でも口外しないと誓ったし、こうしてあなたをじらしているわけね」私の目の前で優雅にあくびをした。「会いに来てね……電話帳……シガニー・ハワード夫人の名前で……叔母なの……」話しながら急いで去っていき、日焼けした手で軽快に挨拶し、戸口の仲間の中に溶け込んだ。",
+      "annotations": [
+        {
+          "id": "ch3-line-128-note-1",
+          "phrase": "she repeated abstractedly",
+          "kind": "language",
+          "explanation": "abstractedly は上の空で。"
+        },
+        {
+          "id": "ch3-line-128-note-2",
+          "phrase": "here I am tantalizing you",
+          "kind": "language",
+          "explanation": "tantalize は欲しいものをちらつかせてじらす。here I am doing は今の自分の行為を述べる。"
+        },
+        {
+          "id": "ch3-line-128-note-3",
+          "phrase": "waved a jaunty salute",
+          "kind": "language",
+          "explanation": "jaunty は軽快で自信に満ちた。salute は挨拶の身振り。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-129",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 456,
+      "english": "Rather ashamed that on my first appearance I had stayed so late, I joined the last of Gatsby’s guests, who were clustered around him. I wanted to explain that I’d hunted for him early in the evening and to apologize for not having known him in the garden.",
+      "japanese": "初めて訪れたのにこんなに遅くまで居残ったことを少し恥じながら、ギャツビーを取り囲む最後の客たちに加わった。夜の早いうちに彼を探し回ったことを説明し、庭で本人だと気づかなかったことを詫びたかった。",
+      "annotations": [
+        {
+          "id": "ch3-line-129-note-1",
+          "phrase": "on my first appearance",
+          "kind": "language",
+          "explanation": "appearance はここでは初めてその場に姿を現すこと。"
+        },
+        {
+          "id": "ch3-line-129-note-2",
+          "phrase": "for not having known him",
+          "kind": "language",
+          "explanation": "for＋完了形の動名詞の否定。先ほど本人だと認識できなかったことを詫びる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-130",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 457,
+      "english": "“Don’t mention it,” he enjoined me eagerly. “Don’t give it another thought, old sport.” The familiar expression held no more familiarity than the hand which reassuringly brushed my shoulder. “And don’t forget we’re going up in the hydroplane tomorrow morning, at nine o’clock.”",
+      "japanese": "「気にしないでください」と彼は熱心に言った。「もうお考えにならずに、君」その親しげな呼びかけには、安心させるように肩に軽く触れた手と同じ程度しか実際の親密さはこもっていなかった。「明日の朝九時、水上飛行機で飛ぶことも忘れないでくださいね」",
+      "annotations": [
+        {
+          "id": "ch3-line-130-note-1",
+          "phrase": "Don’t give it another thought",
+          "kind": "language",
+          "explanation": "もうそのことを考えなくてよい、気にしないで、という定型句。"
+        },
+        {
+          "id": "ch3-line-130-note-2",
+          "phrase": "held no more familiarity than",
+          "kind": "context",
+          "explanation": "親しげな言葉や接触が実際の親密さを意味するとは限らないというニックの観察。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-131",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 458,
+      "english": "Then the butler, behind his shoulder:",
+      "japanese": "そのとき、彼の肩越しに執事が言った。",
+      "annotations": [
+        {
+          "id": "ch3-line-131-note-1",
+          "phrase": "Then the butler",
+          "kind": "language",
+          "explanation": "発言動詞を省いた断片的な叙述。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-132",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 459,
+      "english": "“Philadelphia wants you on the phone, sir.”",
+      "japanese": "「フィラデルフィアからお電話です、旦那様」",
+      "annotations": [
+        {
+          "id": "ch3-line-132-note-1",
+          "phrase": "Philadelphia wants you on the phone",
+          "kind": "language",
+          "explanation": "都市名でそこからの電話の相手を指す換喩。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-133",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 460,
+      "english": "“All right, in a minute. Tell them I’ll be right there… Good night.”",
+      "japanese": "「分かった、すぐに。すぐ出ると伝えてくれ……おやすみなさい」",
+      "annotations": [
+        {
+          "id": "ch3-line-133-note-1",
+          "phrase": "I’ll be right there",
+          "kind": "language",
+          "explanation": "right はすぐに、ちょうど。相手のところへすぐ行くと伝える。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-134",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 461,
+      "english": "“Good night.”",
+      "japanese": "「おやすみなさい」",
+      "annotations": [
+        {
+          "id": "ch3-line-134-note-1",
+          "phrase": "Good night",
+          "kind": "language",
+          "explanation": "夜の別れ際の挨拶。会った時の Good evening と区別する。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-135",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 462,
+      "english": "“Good night.” He smiled—and suddenly there seemed to be a pleasant significance in having been among the last to go, as if he had desired it all the time. “Good night, old sport… Good night.”",
+      "japanese": "「おやすみなさい」彼は微笑んだ。すると突然、最後の客の一人として残ったことに何か心地よい意味があるように思えた。まるで彼がずっとそう望んでいたかのように。「おやすみなさい、君……おやすみなさい」",
+      "annotations": [
+        {
+          "id": "ch3-line-135-note-1",
+          "phrase": "in having been among the last to go",
+          "kind": "language",
+          "explanation": "having been は完了形の動名詞。すでに最後の客の一人になった事実を振り返る。"
+        },
+        {
+          "id": "ch3-line-135-note-2",
+          "phrase": "as if he had desired it all the time",
+          "kind": "context",
+          "explanation": "ニックは自分の滞在が望まれていたかのように感じる。ギャツビーの実際の意図とは区別する。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-136",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 463,
+      "english": "But as I walked down the steps I saw that the evening was not quite over. Fifty feet from the door a dozen headlights illuminated a bizarre and tumultuous scene. In the ditch beside the road, right side up, but violently shorn of one wheel, rested a new coupé which had left Gatsby’s drive not two minutes before. The sharp jut of a wall accounted for the detachment of the wheel, which was now getting considerable attention from half a dozen curious chauffeurs.",
+      "japanese": "階段を下りると、その夜はまだ終わっていないことが分かった。玄関から五十フィートのところで十数個のヘッドライトが異様で騒然とした光景を照らしていた。道脇の溝には、転覆はしていないが車輪を一つもぎ取られた新しいクーペがあった。二分も前にはギャツビーの車寄せを出たばかりだった。壁の鋭い出っ張りが車輪の外れた理由を物語り、物珍しげな運転手が六人ほど集まって見ていた。",
+      "annotations": [
+        {
+          "id": "ch3-line-136-note-1",
+          "phrase": "a bizarre and tumultuous scene",
+          "kind": "language",
+          "explanation": "bizarre は奇妙な、tumultuous は騒然とした。"
+        },
+        {
+          "id": "ch3-line-136-note-2",
+          "phrase": "right side up, but violently shorn of one wheel",
+          "kind": "language",
+          "explanation": "right side up は上下が正常な向き。shorn は shear の過去分詞。"
+        },
+        {
+          "id": "ch3-line-136-note-3",
+          "phrase": "accounted for the detachment of the wheel",
+          "kind": "language",
+          "explanation": "account for は原因を説明する。detachment は分離。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-137",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 464,
+      "english": "However, as they had left their cars blocking the road, a harsh, discordant din from those in the rear had been audible for some time, and added to the already violent confusion of the scene.",
+      "japanese": "しかし彼らが道を塞ぐように車を置いていたため、後方から耳障りで不協和な騒音がしばらく聞こえており、すでに激しい現場の混乱をさらに増していた。",
+      "annotations": [
+        {
+          "id": "ch3-line-137-note-1",
+          "phrase": "had left their cars blocking the road",
+          "kind": "language",
+          "explanation": "leave＋目的語＋現在分詞で、その状態のままにしておく。"
+        },
+        {
+          "id": "ch3-line-137-note-2",
+          "phrase": "a harsh, discordant din",
+          "kind": "language",
+          "explanation": "din は騒音。discordant は調和しない、不快な音の。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-138",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 465,
+      "english": "A man in a long duster had dismounted from the wreck and now stood in the middle of the road, looking from the car to the tyre and from the tyre to the observers in a pleasant, puzzled way.",
+      "japanese": "長いダスターコートの男が壊れた車から降り、道の真ん中に立っていた。人のよさそうな困惑した様子で、車からタイヤへ、タイヤから見物人へと目を移していた。",
+      "annotations": [
+        {
+          "id": "ch3-line-138-note-1",
+          "phrase": "A man in a long duster",
+          "kind": "language",
+          "explanation": "duster はほこりを防ぐための長い外套。"
+        },
+        {
+          "id": "ch3-line-138-note-2",
+          "phrase": "had dismounted from the wreck",
+          "kind": "language",
+          "explanation": "dismount は乗り物から降りる。wreck は事故で壊れた車。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-139",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 466,
+      "english": "“See!” he explained. “It went in the ditch.”",
+      "japanese": "「ほら！」と彼は説明した。「溝に入ったんだ」",
+      "annotations": [
+        {
+          "id": "ch3-line-139-note-1",
+          "phrase": "It went in the ditch",
+          "kind": "context",
+          "explanation": "目の前の結果を述べるだけで、事故の原因を説明していない。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-140",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 467,
+      "english": "The fact was infinitely astonishing to him, and I recognized first the unusual quality of wonder, and then the man—it was the late patron of Gatsby’s library.",
+      "japanese": "その事実は彼にとってこの上なく驚くべきものだった。私はまずその異様な驚き方に見覚えがあり、次に男自身を認識した。さっきギャツビーの書斎にいた客だった。",
+      "annotations": [
+        {
+          "id": "ch3-line-140-note-1",
+          "phrase": "infinitely astonishing",
+          "kind": "language",
+          "explanation": "infinitely はここでは非常にという誇張。"
+        },
+        {
+          "id": "ch3-line-140-note-2",
+          "phrase": "the late patron of Gatsby’s library",
+          "kind": "language",
+          "explanation": "late は先ほどまでの、以前の。patron は利用者・客。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-141",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 468,
+      "english": "“How’d it happen?”",
+      "japanese": "「どうしてそうなったんだ？」",
+      "annotations": [
+        {
+          "id": "ch3-line-141-note-1",
+          "phrase": "How’d it happen",
+          "kind": "language",
+          "explanation": "How did it happen? の短縮形。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-142",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 469,
+      "english": "He shrugged his shoulders.",
+      "japanese": "彼は肩をすくめた。",
+      "annotations": [
+        {
+          "id": "ch3-line-142-note-1",
+          "phrase": "shrugged his shoulders",
+          "kind": "language",
+          "explanation": "shrug one's shoulders は肩をすくめる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-143",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 470,
+      "english": "“I know nothing whatever about mechanics,” he said decisively.",
+      "japanese": "「機械のことはまったく分からないんだ」と彼はきっぱり言った。",
+      "annotations": [
+        {
+          "id": "ch3-line-143-note-1",
+          "phrase": "nothing whatever",
+          "kind": "language",
+          "explanation": "whatever は nothing を強調する。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-144",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 471,
+      "english": "“But how did it happen? Did you run into the wall?”",
+      "japanese": "「でもどうしてそうなったんだ？ 壁にぶつかったのか？」",
+      "annotations": [
+        {
+          "id": "ch3-line-144-note-1",
+          "phrase": "run into the wall",
+          "kind": "language",
+          "explanation": "run into はここでは衝突する。偶然出会うという別の意味もある。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-145",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 472,
+      "english": "“Don’t ask me,” said Owl Eyes, washing his hands of the whole matter. “I know very little about driving—next to nothing. It happened, and that’s all I know.”",
+      "japanese": "「私に聞かないでくれ」とフクロウ眼鏡の男は言い、一切の関与を否定した。「運転のことはほとんど知らない。まるっきり知らないに等しい。事故が起きた。それしか分からない」",
+      "annotations": [
+        {
+          "id": "ch3-line-145-note-1",
+          "phrase": "washing his hands of the whole matter",
+          "kind": "language",
+          "explanation": "wash one's hands of は関与や責任を放棄する。"
+        },
+        {
+          "id": "ch3-line-145-note-2",
+          "phrase": "next to nothing",
+          "kind": "language",
+          "explanation": "ほとんど何もない。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-146",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 473,
+      "english": "“Well, if you’re a poor driver you oughtn’t to try driving at night.”",
+      "japanese": "「運転が下手なら夜に運転しようとしない方がいい」",
+      "annotations": [
+        {
+          "id": "ch3-line-146-note-1",
+          "phrase": "you oughtn’t to try driving",
+          "kind": "language",
+          "explanation": "ought not to は〜すべきでない。try doing は試しにやってみる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-147",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 474,
+      "english": "“But I wasn’t even trying,” he explained indignantly, “I wasn’t even trying.”",
+      "japanese": "「でも運転しようとさえしていなかったんだ」と彼は憤然と説明した。「しようとさえしていなかった」",
+      "annotations": [
+        {
+          "id": "ch3-line-147-note-1",
+          "phrase": "he explained indignantly",
+          "kind": "language",
+          "explanation": "indignantly は不当に扱われたと思って憤然とする様子。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-148",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 475,
+      "english": "An awed hush fell upon the bystanders.",
+      "japanese": "見物人たちに驚きの静寂が落ちた。",
+      "annotations": [
+        {
+          "id": "ch3-line-148-note-1",
+          "phrase": "An awed hush fell upon",
+          "kind": "language",
+          "explanation": "hush は静寂。awed は圧倒されている。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-149",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 476,
+      "english": "“Do you want to commit suicide?”",
+      "japanese": "「自殺でもしたいのか？」",
+      "annotations": [
+        {
+          "id": "ch3-line-149-note-1",
+          "phrase": "Do you want to commit suicide?",
+          "kind": "context",
+          "explanation": "運転する気もなかったという発言を危険運転の意味に誤解した見物人の非難。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-150",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 477,
+      "english": "“You’re lucky it was just a wheel! A bad driver and not even trying!”",
+      "japanese": "「車輪一つで済んだのは運がよかったな！ 下手な運転手が運転しようとさえしないなんて！」",
+      "annotations": [
+        {
+          "id": "ch3-line-150-note-1",
+          "phrase": "You’re lucky it was just a wheel",
+          "kind": "language",
+          "explanation": "lucky の後に that が省略された形。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-151",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 478,
+      "english": "“You don’t understand,” explained the criminal. “I wasn’t driving. There’s another man in the car.”",
+      "japanese": "「分かってないな」と、犯罪者扱いされた男は説明した。「運転していなかったんだ。車の中にもう一人いる」",
+      "annotations": [
+        {
+          "id": "ch3-line-151-note-1",
+          "phrase": "explained the criminal",
+          "kind": "context",
+          "explanation": "criminal は見物人の非難を受けた男を皮肉に呼ぶ言葉。実際の犯罪認定ではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-152",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 479,
+      "english": "The shock that followed this declaration found voice in a sustained “Ah-h-h!” as the door of the coupé swung slowly open. The crowd—it was now a crowd—stepped back involuntarily, and when the door had opened wide there was a ghostly pause. Then, very gradually, part by part, a pale, dangling individual stepped out of the wreck, pawing tentatively at the ground with a large uncertain dancing shoe.",
+      "japanese": "この宣言に続く衝撃は、クーペの扉がゆっくり開くのとともに長い「あああ！」という声になった。群衆——今では立派な群衆になっていた——は思わず後ずさりした。扉が大きく開くと不気味な間があった。それから少しずつ、体の一部ずつ、青白く力の抜けた人物が車から出てきた。大きなダンス靴でおぼつかなげに地面を探っていた。",
+      "annotations": [
+        {
+          "id": "ch3-line-152-note-1",
+          "phrase": "found voice in a sustained",
+          "kind": "language",
+          "explanation": "find voice in は感情が声となって表れる。sustained は持続する。"
+        },
+        {
+          "id": "ch3-line-152-note-2",
+          "phrase": "stepped back involuntarily",
+          "kind": "language",
+          "explanation": "involuntarily は意図せず、思わず。"
+        },
+        {
+          "id": "ch3-line-152-note-3",
+          "phrase": "pawing tentatively at the ground",
+          "kind": "language",
+          "explanation": "paw at は動物が前足で探るような動き。tentatively はおそるおそる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-153",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 480,
+      "english": "Blinded by the glare of the headlights and confused by the incessant groaning of the horns, the apparition stood swaying for a moment before he perceived the man in the duster.",
+      "japanese": "ヘッドライトのまぶしさで目がくらみ、絶え間ないクラクションのうなりに混乱した幽霊のような人物は、ダスターコートの男に気づくまでしばらく立ったまま揺れていた。",
+      "annotations": [
+        {
+          "id": "ch3-line-153-note-1",
+          "phrase": "Blinded by the glare of the headlights",
+          "kind": "language",
+          "explanation": "過去分詞で始まる分詞構文。glare は強くまぶしい光。"
+        },
+        {
+          "id": "ch3-line-153-note-2",
+          "phrase": "the apparition stood swaying",
+          "kind": "language",
+          "explanation": "apparition は幽霊・突然現れた不気味な姿。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-154",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 481,
+      "english": "“Wha’s matter?” he inquired calmly. “Did we run outa gas?”",
+      "japanese": "「どしたんだ？」と彼は落ち着いて尋ねた。「ガス欠か？」",
+      "annotations": [
+        {
+          "id": "ch3-line-154-note-1",
+          "phrase": "Wha’s matter?",
+          "kind": "language",
+          "explanation": "What's the matter? を崩した発音表記。"
+        },
+        {
+          "id": "ch3-line-154-note-2",
+          "phrase": "run outa gas",
+          "kind": "language",
+          "explanation": "run out of gas の口語的発音。燃料が尽きる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-155",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 482,
+      "english": "“Look!”",
+      "japanese": "「見ろ！」",
+      "annotations": [
+        {
+          "id": "ch3-line-155-note-1",
+          "phrase": "Look!",
+          "kind": "language",
+          "explanation": "相手の注意を対象に向ける命令形。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-156",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 483,
+      "english": "Half a dozen fingers pointed at the amputated wheel—he stared at it for a moment, and then looked upward as though he suspected that it had dropped from the sky.",
+      "japanese": "六本ほどの指がもぎ取られた車輪を指した。彼はしばらく見つめてから、まるで空から落ちてきたとでも疑うように上を見た。",
+      "annotations": [
+        {
+          "id": "ch3-line-156-note-1",
+          "phrase": "the amputated wheel",
+          "kind": "language",
+          "explanation": "amputate は手足などを切断する。車輪の脱落に身体の語彙を用いる。"
+        },
+        {
+          "id": "ch3-line-156-note-2",
+          "phrase": "as though he suspected",
+          "kind": "language",
+          "explanation": "as though は as if と同様、まるで〜のように。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-157",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 484,
+      "english": "“It came off,” someone explained.",
+      "japanese": "「外れたんだよ」と誰かが説明した。",
+      "annotations": [
+        {
+          "id": "ch3-line-157-note-1",
+          "phrase": "It came off",
+          "kind": "language",
+          "explanation": "come off はくっついていたものが外れる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-158",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 485,
+      "english": "He nodded.",
+      "japanese": "彼はうなずいた。",
+      "annotations": [
+        {
+          "id": "ch3-line-158-note-1",
+          "phrase": "He nodded",
+          "kind": "context",
+          "explanation": "うなずくものの、後の発言から状況を理解していないことが分かる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-159",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 486,
+      "english": "“At first I din’ notice we’d stopped.”",
+      "japanese": "「最初は止まったことにも気づかなかったよ」",
+      "annotations": [
+        {
+          "id": "ch3-line-159-note-1",
+          "phrase": "I din’ notice we’d stopped",
+          "kind": "language",
+          "explanation": "din' は didn't の発音を崩した表記。we'd stopped は we had stopped の短縮。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-160",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 487,
+      "english": "A pause. Then, taking a long breath and straightening his shoulders, he remarked in a determined voice:",
+      "japanese": "間があった。それから大きく息を吸って肩を伸ばし、決然とした声で言った。",
+      "annotations": [
+        {
+          "id": "ch3-line-160-note-1",
+          "phrase": "taking a long breath and straightening his shoulders",
+          "kind": "language",
+          "explanation": "二つの現在分詞が発言に先立つ動作を示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-161",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 488,
+      "english": "“Wonder’ff tell me where there’s a gas’line station?”",
+      "japanese": "「ガソリンスタンドがどこにあるか教えてくれないかね？」",
+      "annotations": [
+        {
+          "id": "ch3-line-161-note-1",
+          "phrase": "Wonder’ff tell me",
+          "kind": "language",
+          "explanation": "I wonder if you could tell me に近い、酔って不明瞭になった発音表記。"
+        },
+        {
+          "id": "ch3-line-161-note-2",
+          "phrase": "gas’line station",
+          "kind": "language",
+          "explanation": "gasoline station の省略的な発音表記。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-162",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 489,
+      "english": "At least a dozen men, some of them a little better off than he was, explained to him that wheel and car were no longer joined by any physical bond.",
+      "japanese": "少なくとも十二人の男が、そのうち何人かは彼より少しましな状態で、車輪と車はもう物理的には何一つつながっていないのだと説明した。",
+      "annotations": [
+        {
+          "id": "ch3-line-162-note-1",
+          "phrase": "a little better off than he was",
+          "kind": "language",
+          "explanation": "better off はよりましな状態にある。ここでは酔いの程度を比較する。"
+        },
+        {
+          "id": "ch3-line-162-note-2",
+          "phrase": "no longer joined by any physical bond",
+          "kind": "context",
+          "explanation": "車輪が外れたという事実を大仰に言い換え、説明の通じなさを強調する。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-163",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 490,
+      "english": "“Back out,” he suggested after a moment. “Put her in reverse.”",
+      "japanese": "「後ろへ出せばいい」と彼は少しして提案した。「バックギアに入れるんだ」",
+      "annotations": [
+        {
+          "id": "ch3-line-163-note-1",
+          "phrase": "Put her in reverse",
+          "kind": "language",
+          "explanation": "reverse は後退ギア。her は車を指す擬人的な代名詞。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-164",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 491,
+      "english": "“But the wheel’s off!”",
+      "japanese": "「でも車輪が外れてるんだぞ！」",
+      "annotations": [
+        {
+          "id": "ch3-line-164-note-1",
+          "phrase": "the wheel’s off",
+          "kind": "language",
+          "explanation": "wheel's は wheel is の短縮。off は外れた状態。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-165",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 492,
+      "english": "He hesitated.",
+      "japanese": "彼はためらった。",
+      "annotations": [
+        {
+          "id": "ch3-line-165-note-1",
+          "phrase": "He hesitated",
+          "kind": "language",
+          "explanation": "hesitate は判断や行動を一瞬ためらう。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-166",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 493,
+      "english": "“No harm in trying,” he said.",
+      "japanese": "「試してみたって損はないだろ」と彼は言った。",
+      "annotations": [
+        {
+          "id": "ch3-line-166-note-1",
+          "phrase": "No harm in trying",
+          "kind": "context",
+          "explanation": "There's no harm in trying の省略。車輪のない車に対する無責任さの喜劇的描写。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-167",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 494,
+      "english": "The caterwauling horns had reached a crescendo and I turned away and cut across the lawn toward home. I glanced back once. A wafer of a moon was shining over Gatsby’s house, making the night fine as before, and surviving the laughter and the sound of his still glowing garden. A sudden emptiness seemed to flow now from the windows and the great doors, endowing with complete isolation the figure of the host, who stood on the porch, his hand up in a formal gesture of farewell.",
+      "japanese": "けたたましいクラクションは最高潮に達し、私は背を向けて芝生を横切り家へ向かった。一度だけ振り返った。薄いウエハースのような月がギャツビーの家の上に輝き、夜を先ほどと同じように美しく照らし、笑い声やまだ明るい庭の音よりも長く残っていた。窓と大きな扉から突然空虚さが流れ出すように思えた。その空虚さは、玄関先に立って形式的な別れの挨拶に手を上げている主人の姿を完全な孤独で包んでいた。",
+      "annotations": [
+        {
+          "id": "ch3-line-167-note-1",
+          "phrase": "The caterwauling horns had reached a crescendo",
+          "kind": "language",
+          "explanation": "caterwaul は猫のような不快な叫び声を上げる。crescendo は音の高まり。"
+        },
+        {
+          "id": "ch3-line-167-note-2",
+          "phrase": "A wafer of a moon",
+          "kind": "language",
+          "explanation": "wafer は薄い板状のもの。細く薄い月をたとえる。"
+        },
+        {
+          "id": "ch3-line-167-note-3",
+          "phrase": "endowing with complete isolation the figure of the host",
+          "kind": "language",
+          "explanation": "endow A with B はAにBを与える。長い目的語が後置されている。"
+        },
+        {
+          "id": "ch3-line-167-note-4",
+          "phrase": "a formal gesture of farewell",
+          "kind": "context",
+          "explanation": "大勢の客が帰った後も礼儀正しい姿勢を保つ主人。宴会の華やかさと孤立が対照をなす。"
         }
       ]
     }
