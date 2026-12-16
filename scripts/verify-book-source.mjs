@@ -1,0 +1,29 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {readFile} from 'node:fs/promises';
+import {verifyBookSource,loadStructuredDocuments} from '../src/lib/document-source.mjs';
+const dir='src/content/documents/fitzgerald-great-gatsby/';
+const doc=JSON.parse(await readFile(dir+'document.json','utf8'));
+const chapters=[JSON.parse(await readFile(dir+'chapters/ch1.json','utf8'))];
+test('book evidence, source order and actual paragraph digest',()=>verifyBookSource('gatsby',doc,chapters));
+test('reject unverified publication rights',()=>assert.throws(()=>verifyBookSource('gatsby',{...doc,provenance:{...doc.provenance,rights:'unverified'}},chapters),/confirmed rights/));
+test('reject deleted or reordered paragraphs',()=>{
+ const c=structuredClone(chapters);c[0].utterances.pop();
+ assert.throws(()=>verifyBookSource('gatsby',doc,c),/omitted/);
+ const d=structuredClone(chapters);d[0].utterances.reverse();
+ assert.throws(()=>verifyBookSource('gatsby',doc,d),/reordered/);
+});
+test('reject modified source despite valid order',()=>{
+ const c=structuredClone(chapters);c[0].utterances[0].english+=' altered';
+ assert.throws(()=>verifyBookSource('gatsby',doc,c),/text changed/);
+});
+test('reject incomplete book falsely marked full',()=>assert.throws(()=>verifyBookSource('gatsby',{...doc,provenance:{...doc.provenance,coverage:'full'}},chapters),/chapter coverage/));
+test('existing structured loader supports book and legacy documents',async()=>{
+ const docs=await loadStructuredDocuments();
+ const book=docs.find(d=>d.id==='fitzgerald-great-gatsby');
+ assert.ok(book);
+ assert.equal(book.chapters[0].utterances.length,5);
+ assert.ok(!book.bodyHtml.includes('00:00:00'));
+ assert.ok(docs.some(d=>d.id==='slavoj-zizek-signs-from-the-future'));
+});
