@@ -298,6 +298,19 @@ try{
   assert.equal(await bookFirst.locator('.in-situ-annotation').first().isVisible(),true);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Book reading page causes horizontal overflow');
   await page.screenshot({path:'world-audit/book-gatsby-'+viewport.width+'.png',fullPage:false});
+  // Summary-only books must expose their editorial text, not empty study widgets.
+  for(const [slug,sectionCount] of [['achebe-things-fall-apart',3],['fromm-art-of-loving',4]]){
+   await page.goto(base+'/read/'+slug+'/');
+   assert.equal(await page.locator('.study-original section.sec:visible').count(),sectionCount);
+   assert.equal(await page.locator('.utterance,#study-toolbar,#reader-tools,[data-utterance-play],#original-player').count(),0,'Summary-only must not expose original text or empty learning controls');
+   assert.equal(await page.locator('#book-guide ol li a').count(),sectionCount);
+   await page.locator('#book-guide ol li a').last().click();
+   assert.ok(page.url().endsWith('#ch'+sectionCount),'Summary outline link fails');
+   assert.ok(await page.locator('#ch'+sectionCount+' .sec-sub').isVisible(),'Summary is inaccessible');
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Summary-only causes horizontal overflow');
+   if(slug==='fromm-art-of-loving')assert.equal(await page.locator('#book-guide h3').filter({hasText:'主要概念と英語表現'}).count(),1);
+   await page.screenshot({path:'world-audit/book-'+slug+'-'+viewport.width+'.png',fullPage:false});
+  }
   console.log(viewport.width+'px: reading modes, mocked seek/rate/repeat/sync, mobile layout and chapter search passed');await page.close();
  }
 }finally{
