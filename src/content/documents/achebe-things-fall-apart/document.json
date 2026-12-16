@@ -1,0 +1,297 @@
+{
+  "title": "Things Fall Apart — 崩れゆく絆｜3部の要約と作品解説",
+  "heroMeta": "Chinua Achebe · 1958年刊 · 英語原著・3〜5分の作品理解",
+  "description": "村の英雄オコンクウォはなぜ、自分の家族や共同体から孤立したのか。植民地支配と村の内部の対立を、3部の要約と主要人物から読み解く。",
+  "facts": [
+    {
+      "label": "著者",
+      "value": "Chinua Achebe (1930–2013)"
+    },
+    {
+      "label": "初版",
+      "value": "1958年・英語原著"
+    },
+    {
+      "label": "収録範囲",
+      "value": "全3部の独自要約・主要論点（原著本文・既存訳の転載なし）"
+    },
+    {
+      "label": "原著",
+      "value": "Penguin Random House 英語版書誌",
+      "url": "https://www.penguinrandomhouse.com/books/565351/things-fall-apart-by-chinua-achebe/"
+    },
+    {
+      "label": "作品全体の調査",
+      "value": "MY-64 書籍解説",
+      "url": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/achebe-things-fall-apart.json"
+    }
+  ],
+  "toc": {
+    "title": "3部の要点",
+    "description": "物語の全体像と、家族・共同体・植民地支配の関係を把握します。"
+  },
+  "sources": {
+    "title": "参考文献・確認範囲",
+    "items": [
+      {
+        "before": "英語版元：",
+        "url": "https://www.penguinrandomhouse.com/books/565351/things-fall-apart-by-chinua-achebe/",
+        "label": "Things Fall Apart — Penguin Random House",
+        "after": " — 書誌。本文転載なし。"
+      },
+      {
+        "before": "構成・主題：",
+        "url": "https://www.penguinrandomhouse.com/books/565351/things-fall-apart-by-chinua-achebe/teachers-guide/",
+        "label": "Publisher's Teacher's Guide",
+        "after": " — 作品が3部構成であることと主要人物・論点を確認。"
+      },
+      {
+        "before": "MY-64：",
+        "url": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/achebe-things-fall-apart.json",
+        "label": "Book Discovery dossier (blob 535ccb5b17d82ca7cf14c8b407a4b6e181ad9a0e)",
+        "after": " — 第1章冒頭・研究・版元資料を用いた調査。原著全章の逐語照合は未実施。"
+      },
+      {
+        "before": "邦訳情報：",
+        "url": "https://www.kotensinyaku.jp/books/book180/",
+        "label": "光文社古典新訳文庫『崩れゆく絆』",
+        "after": " — 書誌参照のみ。翻訳本文は転載していない。"
+      }
+    ]
+  },
+  "chapterOrder": [
+    "ch1",
+    "ch2",
+    "ch3"
+  ],
+  "genre": "literature",
+  "format": "洋書",
+  "difficulty": "B2",
+  "englishFeatures": [],
+  "people": [
+    {
+      "id": "chinua-achebe",
+      "name": "Chinua Achebe",
+      "ja": "チヌア・アチェベ"
+    }
+  ],
+  "topics": [
+    {
+      "id": "achebe-colonial-power",
+      "name": "植民地支配"
+    },
+    {
+      "id": "achebe-family-and-tradition",
+      "name": "家族と伝統"
+    }
+  ],
+  "provenance": {
+    "coverage": "summary",
+    "transcript": "not-applicable",
+    "translation": "unverified",
+    "rights": "original",
+    "basis": "原著は著作権保護中の作品として取り扱う。掲載するのは編集者の独自要約・分析のみであり、原著英文・第三者の訳文・表紙画像を掲載しない。MY-64調査と版元資料を用いた要約。原著全章の逐語照合は未実施。",
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/565351/things-fall-apart-by-chinua-achebe/"
+  },
+  "bookSource": {
+    "mode": "summary-only",
+    "workId": "achebe-things-fall-apart",
+    "edition": "1958 English original; publisher's English edition ISBN 9780385474542",
+    "checkedAt": "2026-12-17",
+    "territory": "Original work rights not cleared; editorial summaries only, no source text.",
+    "rightsBasis": "No original passage, modern translation or cover reproduction. Independently authored commentary only. Original book publication rights are not cleared.",
+    "rightsUrls": [
+      "https://www.penguinrandomhouse.com/books/565351/things-fall-apart-by-chinua-achebe/",
+      "https://laws.e-gov.go.jp/law/345AC0000000048"
+    ],
+    "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/achebe-things-fall-apart.json",
+    "dossierBlob": "535ccb5b17d82ca7cf14c8b407a4b6e181ad9a0e",
+    "scope": "Editorial overview of all three parts; no quotations or translation; source full-text not collated.",
+    "sourceChapterCount": 25,
+    "summarySectionCount": 3,
+    "sourceParagraphCount": 0,
+    "sourceSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e4d11ba873c2f11161202b945",
+    "completedChapterIds": [],
+    "sourceLocator": "Publisher's teacher's guide (three parts); MY-64 dossier; no original excerpts."
+  },
+  "bookGuide": {
+    "workId": "achebe-things-fall-apart",
+    "dossierBlob": "535ccb5b17d82ca7cf14c8b407a4b6e181ad9a0e",
+    "question": "共同体を守ろうとしたオコンクウォは、なぜ家族と村の両方から孤立したのか。",
+    "thesis": "外からの植民地支配だけでなく、村の内側にあった価値観の対立も描く。主人公の強さと、その強さが守れなかったものを区別して読む。",
+    "overview": "ナイジェリアのイボ社会を舞台に、オコンクウォは貧しい父とは違う人生を築こうとする。力比べや農業で地位を得るが、弱いと思われることを何よりも恐れ、家族にも容赦がない。村の慣習に従う場面でも、彼には別の選択肢があった。やがて事故によって村から離れ、その間に宣教師や植民地政府が社会に入り込む。\n故郷に戻った彼は以前の共同体を取り戻そうとするが、村の人々は一枚岩ではない。息子はすでに別の信仰を選んでいる。抵抗が支持されないことを知ったオコンクウォは孤立し、悲劇に至る。物語の最後では、彼の人生を植民地側の行政官がどう記録するかが問題になる。\nこの作品は、植民地化による社会の変化とともに、強さを唯一の価値にしてしまった人間の限界を描く。村の生活を細部まで知ってから読む結末には、外部の権力が他者の人生を単純化することへの批判もある。",
+    "people": [
+      {
+        "id": "okonkwo",
+        "name": "オコンクウォ",
+        "label": "父のようにはなるまい",
+        "refs": [
+          "opening",
+          "column",
+          "cast"
+        ]
+      },
+      {
+        "id": "unoka",
+        "name": "ウノカ",
+        "label": "笛で人を集める父",
+        "refs": [
+          "opening",
+          "cast",
+          "flute"
+        ]
+      },
+      {
+        "id": "boy",
+        "name": "イケメフナ",
+        "label": "父と慕った人の選択",
+        "refs": [
+          "cast",
+          "guide"
+        ]
+      },
+      {
+        "id": "nwoye",
+        "name": "ンウォイェ",
+        "label": "父の望みと違うものを聞く",
+        "refs": [
+          "cast",
+          "irele",
+          "translator"
+        ]
+      },
+      {
+        "id": "obierika",
+        "name": "オビエリカ",
+        "label": "友を思いながら慣習に加わる",
+        "refs": [
+          "guide",
+          "cast",
+          "irele"
+        ]
+      },
+      {
+        "id": "speaker",
+        "name": "英国の行政官",
+        "label": "紙幅を決める側",
+        "refs": [
+          "guide",
+          "sides"
+        ]
+      }
+    ],
+    "themes": [
+      {
+        "id": "strength",
+        "heading": "強さと恐怖は同じものか",
+        "body": "父を恥じる気持ちから、オコンクウォは働くことや社会的な成功を重視する。しかし臆病に見られることへの恐怖は、親しい人を守る判断を妨げる。村全体の価値観と彼個人の選択を区別すると、悲劇の複雑さが見える。",
+        "refs": [
+          "opening",
+          "guide",
+          "flute"
+        ]
+      },
+      {
+        "id": "colonial",
+        "heading": "外部からの支配だけで説明できるか",
+        "body": "宣教師の登場は共同体を変える。だが新しい信仰に惹かれる人の存在は、従来の社会にも不満や傷つきがあったことを示す。植民地支配を正当化せず、村の内部の対立も見落とさないことが重要だ。",
+        "refs": [
+          "guide",
+          "irele",
+          "column"
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch1",
+        "title": "村の英雄と家族",
+        "note": "オコンクウォは、父の貧しさを恥じ、勤勉さと強さで村の名士となる。だが弱さを恐れるあまり、家族にも厳しく接する。父と慕っていた少年イケメフナの死に加わり、息子ンウォイェとの距離が広がる。葬儀で起きた事故によって村を追われる。",
+        "refs": [
+          "opening",
+          "cast",
+          "guide",
+          "flute"
+        ]
+      },
+      {
+        "id": "ch2",
+        "title": "追放と新しい信仰",
+        "note": "母方の村で七年間暮らす間に、キリスト教の宣教師が現れる。村の中にも従来の慣習に居場所を見いだせない人々がおり、ンウォイェは新しい信仰に引かれて父のもとを去る。外から来た宗教は、村の内部にすでにあった亀裂にも入り込む。",
+        "refs": [
+          "guide",
+          "irele",
+          "column"
+        ]
+      },
+      {
+        "id": "ch3",
+        "title": "帰郷と植民地支配",
+        "note": "帰郷したオコンクウォは、教会と植民地政府によって変わった村を見て、抵抗を望む。しかし仲間は彼と同じようには動かない。衝突の末に孤立した彼は命を絶つ。行政官はその生涯を自分の本のごく短い一部分として処理しようとする。",
+        "refs": [
+          "guide",
+          "irele",
+          "meeting",
+          "sides"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "jp",
+        "title": "崩れゆく絆　チヌア・アチェベ／粟飯原文子訳",
+        "url": "https://www.kotensinyaku.jp/books/book180/"
+      },
+      {
+        "id": "cast",
+        "title": "『崩れゆく絆』おもな登場人物しおり",
+        "url": "https://data.kotensinyaku.jp/wp/uploads/20221120195015/shiori_180.pdf"
+      },
+      {
+        "id": "opening",
+        "title": "Chinua Achebe, Things Fall Apart（第1章冒頭）",
+        "url": "https://www.theguardian.com/books/2007/jun/13/chinuaachebe1"
+      },
+      {
+        "id": "translator",
+        "title": "『崩れゆく絆』訳者・粟飯原文子さんに聞く",
+        "url": "https://www.kotensinyaku.jp/column/2014/06/006377/"
+      },
+      {
+        "id": "column",
+        "title": "渡邉裕之「新・古典座」通い vol.22『崩れゆく絆』",
+        "url": "https://www.kotensinyaku.jp/column/2014/03/006339/"
+      },
+      {
+        "id": "guide",
+        "title": "Things Fall Apart: Teacher’s Guide",
+        "url": "https://www.penguinrandomhouse.com/books/565351/things-fall-apart-by-chinua-achebe/teachers-guide/"
+      },
+      {
+        "id": "flute",
+        "title": "C. P. Sarvan, The Flute and the Matchet",
+        "url": "https://journals.lib.unb.ca/index.php/IFR/article/view/13251"
+      },
+      {
+        "id": "irele",
+        "title": "F. Abiola Irele, The Crisis of Cultural Memory in Chinua Achebe’s Things Fall Apart",
+        "url": "https://asq.africa.ufl.edu/wp-content/uploads/sites/168/ASQ-Vol-4-Issue-3-Irele.pdf"
+      },
+      {
+        "id": "sides",
+        "title": "Kirk B. Sides, Narratives of Modernity: Creolization and Early Postcolonial Style in Thomas Mofolo’s Chaka",
+        "url": "https://www.cambridge.org/core/journals/cambridge-journal-of-postcolonial-literary-inquiry/article/narratives-of-modernity-creolization-and-early-postcolonial-style-in-thomas-mofolos-chaka/0ACBC178C94ACA6045492522E6E0E935"
+      },
+      {
+        "id": "dates",
+        "title": "Nicholas Wroe, Chinua Achebe: A life in writing",
+        "url": "https://www.theguardian.com/culture/2010/dec/13/chinua-achebe-life-in-writing"
+      },
+      {
+        "id": "meeting",
+        "title": "Things Fall Apart: Part 3, Chapter 24",
+        "url": "https://www.cliffsnotes.com/literature/t/things-fall-apart/summary-and-analysis/part-3-chapter-24"
+      }
+    ]
+  }
+}
