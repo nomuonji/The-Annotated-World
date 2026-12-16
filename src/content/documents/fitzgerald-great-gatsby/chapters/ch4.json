@@ -1,8 +1,8 @@
 {
   "id": "ch4",
   "title": "4. 来客名簿とギャツビーの経歴",
-  "timeRange": "第4章冒頭・100読解単位",
-  "summary": "来客名簿、自称経歴と勲章・写真、ニューヨークの都市像、ウルフシャイムとの昼食、仕事の人脈と社会的信用。",
+  "timeRange": "第4章冒頭・131読解単位",
+  "summary": "来客名簿、自称経歴と物証、ウルフシャイムとの昼食と社会的信用、野球の八百長事件、トムとの遭遇。",
   "genres": [
     "literature"
   ],
@@ -2361,7 +2361,8 @@
           "id": "ch4-line-95-note-1",
           "phrase": "Yes",
           "kind": "language",
-          "explanation": "付加疑問への肯定的な応答。"
+          "explanation": "付加疑問への肯定的な応答。",
+          "anchor": "“Yes.”"
         }
       ]
     },
@@ -2397,7 +2398,8 @@
           "id": "ch4-line-97-note-1",
           "phrase": "Oh",
           "kind": "language",
-          "explanation": "驚きや関心を示す間投詞。"
+          "explanation": "驚きや関心を示す間投詞。",
+          "anchor": "“Oh!”"
         }
       ]
     },
@@ -2452,6 +2454,691 @@
           "phrase": "one of the most famous colleges",
           "kind": "language",
           "explanation": "one of the＋最上級＋複数名詞で、最も〜なものの一つ。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-101",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 618,
+      "english": "“Have you known Gatsby for a long time?” I inquired.",
+      "japanese": "「ギャツビーさんとは長いお付き合いですか？」と私は尋ねた。",
+      "annotations": [
+        {
+          "id": "ch4-line-101-note-1",
+          "phrase": "Have you known Gatsby for a long time",
+          "kind": "language",
+          "explanation": "現在完了の継続用法。知り合ってから現在までの期間を尋ねる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-102",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 619,
+      "english": "“Several years,” he answered in a gratified way. “I made the pleasure of his acquaintance just after the war. But I knew I had discovered a man of fine breeding after I talked with him an hour. I said to myself: ‘There’s the kind of man you’d like to take home and introduce to your mother and sister.’ ” He paused. “I see you’re looking at my cuff buttons.”",
+      "japanese": "「数年だね」と彼は満足そうに答えた。「戦争の直後に知り合う光栄に浴したんだ。一時間話して、育ちのよい男を見つけたと分かったよ。心の中でこう言った。『家に連れて帰って母親や姉妹に紹介したくなるような男だ』」彼は言葉を切った。「私のカフスボタンを見ているね」",
+      "annotations": [
+        {
+          "id": "ch4-line-102-note-1",
+          "phrase": "I made the pleasure of his acquaintance",
+          "kind": "language",
+          "explanation": "通常は had the pleasure of making his acquaintance。知り合う光栄を得た、という格式ばった表現を崩して使っている。"
+        },
+        {
+          "id": "ch4-line-102-note-2",
+          "phrase": "a man of fine breeding",
+          "kind": "language",
+          "explanation": "breeding は育ち、しつけ、洗練された作法。"
+        },
+        {
+          "id": "ch4-line-102-note-3",
+          "phrase": "introduce to your mother and sister",
+          "kind": "context",
+          "explanation": "家族に紹介できる紳士という社会的な信用を主張している。"
+        },
+        {
+          "id": "ch4-line-102-note-4",
+          "phrase": "cuff buttons",
+          "kind": "language",
+          "explanation": "シャツの袖口を留める装飾的なボタン。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-103",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 620,
+      "english": "I hadn’t been looking at them, but I did now. They were composed of oddly familiar pieces of ivory.",
+      "japanese": "見てはいなかったが、今度は見た。妙に見覚えのある象牙色の小片でできていた。",
+      "annotations": [
+        {
+          "id": "ch4-line-103-note-1",
+          "phrase": "I hadn’t been looking at them",
+          "kind": "language",
+          "explanation": "過去完了進行形の否定。指摘される前には見ていなかったことを表す。"
+        },
+        {
+          "id": "ch4-line-103-note-2",
+          "phrase": "were composed of",
+          "kind": "language",
+          "explanation": "be composed of は〜から構成される。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-104",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 621,
+      "english": "“Finest specimens of human molars,” he informed me.",
+      "japanese": "「人間の臼歯の極上の標本だよ」と彼は教えてくれた。",
+      "annotations": [
+        {
+          "id": "ch4-line-104-note-1",
+          "phrase": "Finest specimens of human molars",
+          "kind": "language",
+          "explanation": "specimen は標本、molar は臼歯。"
+        },
+        {
+          "id": "ch4-line-104-note-2",
+          "phrase": "he informed me",
+          "kind": "context",
+          "explanation": "人間の歯を装身具として扱う発言が、直前の紳士的な自己紹介と不気味な対照をなす。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-105",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 622,
+      "english": "“Well!” I inspected them. “That’s a very interesting idea.”",
+      "japanese": "「いやはや！」私はそれをよく見た。「実に面白い考えですね」",
+      "annotations": [
+        {
+          "id": "ch4-line-105-note-1",
+          "phrase": "That’s a very interesting idea",
+          "kind": "context",
+          "explanation": "相手の奇妙な装身具に対して、直接的な批判を避ける社交的な応答。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-106",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 623,
+      "english": "“Yeah.” He flipped his sleeves up under his coat. “Yeah, Gatsby’s very careful about women. He would never so much as look at a friend’s wife.”",
+      "japanese": "「そうだろう」彼は上着の下で袖をさっと直した。「そう、ギャツビーは女性に関してはとても慎重だ。友人の妻には目を向けることすらない男だよ」",
+      "annotations": [
+        {
+          "id": "ch4-line-106-note-1",
+          "phrase": "He would never so much as look",
+          "kind": "language",
+          "explanation": "not so much as は〜すらしない、という強調。"
+        },
+        {
+          "id": "ch4-line-106-note-2",
+          "phrase": "a friend’s wife",
+          "kind": "context",
+          "explanation": "この評価は後に明らかになるギャツビーの目的と皮肉な対照をなす。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-107",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 624,
+      "english": "When the subject of this instinctive trust returned to the table and sat down Mr. Wolfshiem drank his coffee with a jerk and got to his feet.",
+      "japanese": "これほど本能的な信頼を寄せられている当人がテーブルへ戻って座ると、ウルフシャイム氏は勢いよくコーヒーを飲んで立ち上がった。",
+      "annotations": [
+        {
+          "id": "ch4-line-107-note-1",
+          "phrase": "the subject of this instinctive trust",
+          "kind": "language",
+          "explanation": "subject はここでは話題・信頼の対象となっている人。"
+        },
+        {
+          "id": "ch4-line-107-note-2",
+          "phrase": "got to his feet",
+          "kind": "language",
+          "explanation": "get to one's feet は立ち上がる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-108",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 625,
+      "english": "“I have enjoyed my lunch,” he said, “and I’m going to run off from you two young men before I outstay my welcome.”",
+      "japanese": "「昼食は楽しかったよ」と彼は言った。「歓迎されなくなるほど長居する前に、若いお二人のところから失礼しよう」",
+      "annotations": [
+        {
+          "id": "ch4-line-108-note-1",
+          "phrase": "before I outstay my welcome",
+          "kind": "language",
+          "explanation": "outstay one's welcome は歓迎される時間を超えて居座ること。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-109",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 626,
+      "english": "“Don’t hurry Meyer,” said Gatsby, without enthusiasm. Mr. Wolfshiem raised his hand in a sort of benediction.",
+      "japanese": "「急がなくてもいいですよ、メイヤー」とギャツビーは気のない声で言った。ウルフシャイム氏は祝福するように手を上げた。",
+      "annotations": [
+        {
+          "id": "ch4-line-109-note-1",
+          "phrase": "without enthusiasm",
+          "kind": "language",
+          "explanation": "enthusiasm は熱意。引き止める言葉と実際の態度の違い。"
+        },
+        {
+          "id": "ch4-line-109-note-2",
+          "phrase": "in a sort of benediction",
+          "kind": "language",
+          "explanation": "benediction は祝福、祝祷。a sort of は一種の。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-110",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 627,
+      "english": "“You’re very polite, but I belong to another generation,” he announced solemnly. “You sit here and discuss your sports and your young ladies and your—” He supplied an imaginary noun with another wave of his hand. “As for me, I am fifty years old, and I won’t impose myself on you any longer.”",
+      "japanese": "「礼儀正しいね。だが私は別の世代の人間だ」と彼は厳かに宣言した。「ここでスポーツや若い女性や、その——」彼はまた手を振って、言いかけた名詞を補った。「私はもう五十歳だ。これ以上お邪魔はしないよ」",
+      "annotations": [
+        {
+          "id": "ch4-line-110-note-1",
+          "phrase": "I belong to another generation",
+          "kind": "language",
+          "explanation": "belong to は〜に属する。generation は世代。"
+        },
+        {
+          "id": "ch4-line-110-note-2",
+          "phrase": "He supplied an imaginary noun",
+          "kind": "context",
+          "explanation": "言葉の続きを手振りで済ませる。何を言おうとしたかは明示されない。"
+        },
+        {
+          "id": "ch4-line-110-note-3",
+          "phrase": "impose myself on you",
+          "kind": "language",
+          "explanation": "impose oneself on は相手の負担になるほど自分を押しつける。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-111",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 628,
+      "english": "As he shook hands and turned away his tragic nose was trembling. I wondered if I had said anything to offend him.",
+      "japanese": "握手して背を向けると、彼の悲劇的な鼻が震えていた。何か気を悪くさせるようなことを言ったのだろうかと思った。",
+      "annotations": [
+        {
+          "id": "ch4-line-111-note-1",
+          "phrase": "his tragic nose was trembling",
+          "kind": "context",
+          "explanation": "感傷的な人物の様子を鼻に集約する戯画的描写。民族的な固定観念と結びついた表現にも注意する。"
+        },
+        {
+          "id": "ch4-line-111-note-2",
+          "phrase": "anything to offend him",
+          "kind": "language",
+          "explanation": "offend は気分を害する。to offend him が anything を修飾する。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-112",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 629,
+      "english": "“He becomes very sentimental sometimes,” explained Gatsby. “This is one of his sentimental days. He’s quite a character around New York—a denizen of Broadway.”",
+      "japanese": "「時々ひどく感傷的になるんですよ」とギャツビーは説明した。「今日はそういう日です。ニューヨークではなかなかの名物男で、ブロードウェイの住人です」",
+      "annotations": [
+        {
+          "id": "ch4-line-112-note-1",
+          "phrase": "quite a character",
+          "kind": "language",
+          "explanation": "character はここでは個性的で印象に残る人物。"
+        },
+        {
+          "id": "ch4-line-112-note-2",
+          "phrase": "a denizen of Broadway",
+          "kind": "language",
+          "explanation": "denizen は住人、ある場所に常に出入りする人。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-113",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 630,
+      "english": "“Who is he, anyhow, an actor?”",
+      "japanese": "「いったい何をしている人ですか、俳優ですか？」",
+      "annotations": [
+        {
+          "id": "ch4-line-113-note-1",
+          "phrase": "Who is he, anyhow",
+          "kind": "language",
+          "explanation": "anyhow はここでは「いったい」と質問を強める。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-114",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 631,
+      "english": "“No.”",
+      "japanese": "「いいえ」",
+      "annotations": [
+        {
+          "id": "ch4-line-114-note-1",
+          "phrase": "No",
+          "anchor": "“No.”",
+          "kind": "language",
+          "explanation": "直前の俳優かという質問への否定。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-115",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 632,
+      "english": "“A dentist?”",
+      "japanese": "「歯科医ですか？」",
+      "annotations": [
+        {
+          "id": "ch4-line-115-note-1",
+          "phrase": "A dentist",
+          "kind": "context",
+          "explanation": "臼歯のカフスボタンから職業を推測するニックの冗談めいた質問。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-116",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 633,
+      "english": "“Meyer Wolfshiem? No, he’s a gambler.” Gatsby hesitated, then added, coolly: “He’s the man who fixed the World’s Series back in 1919.”",
+      "japanese": "「メイヤー・ウルフシャイムですか？ いや、賭博師です」ギャツビーはためらってから、平然と付け加えた。「一九一九年のワールドシリーズで八百長を仕組んだ男です」",
+      "annotations": [
+        {
+          "id": "ch4-line-116-note-1",
+          "phrase": "he’s a gambler",
+          "kind": "language",
+          "explanation": "gambler は賭博をする人、賭博師。"
+        },
+        {
+          "id": "ch4-line-116-note-2",
+          "phrase": "fixed the World’s Series",
+          "kind": "context",
+          "explanation": "fix はここでは試合結果を不正に操作する。一九一九年のワールドシリーズの八百長事件を下敷きにした発言。作中人物の関与と史実を区別する。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-117",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 634,
+      "english": "“Fixed the World’s Series?” I repeated.",
+      "japanese": "「ワールドシリーズの八百長を？」と私は繰り返した。",
+      "annotations": [
+        {
+          "id": "ch4-line-117-note-1",
+          "phrase": "Fixed the World’s Series",
+          "kind": "language",
+          "explanation": "直前の動詞句を繰り返して驚きを示す省略疑問。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-118",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 635,
+      "english": "The idea staggered me. I remembered, of course, that the World’s Series had been fixed in 1919, but if I had thought of it at all I would have thought of it as a thing that merely happened, the end of some inevitable chain. It never occurred to me that one man could start to play with the faith of fifty million people—with the single-mindedness of a burglar blowing a safe.",
+      "japanese": "その考えに私は圧倒された。もちろん一九一九年にワールドシリーズで八百長が行われたことは覚えていた。しかし考えたとしても、それは避けられない連鎖の末にただ起きたことだと思っただろう。一人の男が、金庫を破る泥棒のように一心不乱に、五千万人の信頼をもてあそぶことができるとは、思いもしなかった。",
+      "annotations": [
+        {
+          "id": "ch4-line-118-note-1",
+          "phrase": "The idea staggered me",
+          "kind": "language",
+          "explanation": "stagger は人をよろめかせる、比喩的に大きな衝撃を与える。"
+        },
+        {
+          "id": "ch4-line-118-note-2",
+          "phrase": "if I had thought of it at all",
+          "kind": "language",
+          "explanation": "過去の反事実を表す仮定法。at all はここでは「そもそも」。"
+        },
+        {
+          "id": "ch4-line-118-note-3",
+          "phrase": "It never occurred to me that",
+          "kind": "language",
+          "explanation": "it occurs to someone that は人の頭に考えが浮かぶ。"
+        },
+        {
+          "id": "ch4-line-118-note-4",
+          "phrase": "the faith of fifty million people",
+          "kind": "context",
+          "explanation": "faith は信頼。スポーツへの大衆の信頼が、一人の金銭的な目的のために損なわれるという衝撃。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-119",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 636,
+      "english": "“How did he happen to do that?” I asked after a minute.",
+      "japanese": "「どうしてそんなことをしたんですか？」少しして私は尋ねた。",
+      "annotations": [
+        {
+          "id": "ch4-line-119-note-1",
+          "phrase": "How did he happen to do that",
+          "kind": "language",
+          "explanation": "happen to do はたまたま〜する、どういう経緯で〜することになったか。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-120",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 637,
+      "english": "“He just saw the opportunity.”",
+      "japanese": "「機会を見つけただけです」",
+      "annotations": [
+        {
+          "id": "ch4-line-120-note-1",
+          "phrase": "He just saw the opportunity",
+          "kind": "context",
+          "explanation": "公共の信頼を損なう行為を単なる機会として語るギャツビーの価値判断が表れる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-121",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 638,
+      "english": "“Why isn’t he in jail?”",
+      "japanese": "「なぜ刑務所に入っていないんですか？」",
+      "annotations": [
+        {
+          "id": "ch4-line-121-note-1",
+          "phrase": "in jail",
+          "kind": "language",
+          "explanation": "拘禁されている状態を指す。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-122",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 639,
+      "english": "“They can’t get him, old sport. He’s a smart man.”",
+      "japanese": "「捕まえられないんですよ、君。頭の切れる男ですから」",
+      "annotations": [
+        {
+          "id": "ch4-line-122-note-1",
+          "phrase": "They can’t get him",
+          "kind": "language",
+          "explanation": "get はここでは捕まえる。they は捜査・司法当局を漠然と指す。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-123",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 640,
+      "english": "I insisted on paying the check. As the waiter brought my change I caught sight of Tom Buchanan across the crowded room.",
+      "japanese": "私は勘定を払うと言い張った。給仕が釣り銭を持ってくると、混み合った部屋の向こうにトム・ブキャナンの姿が目に入った。",
+      "annotations": [
+        {
+          "id": "ch4-line-123-note-1",
+          "phrase": "insisted on paying the check",
+          "kind": "language",
+          "explanation": "insist on doing は〜することを強く主張する。check は米国英語で飲食店の勘定書。"
+        },
+        {
+          "id": "ch4-line-123-note-2",
+          "phrase": "caught sight of",
+          "kind": "language",
+          "explanation": "catch sight of はふと目にする。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-124",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 641,
+      "english": "“Come along with me for a minute,” I said; “I’ve got to say hello to someone.”",
+      "japanese": "「ちょっと一緒に来てください」と私は言った。「挨拶しなければならない人がいるんです」",
+      "annotations": [
+        {
+          "id": "ch4-line-124-note-1",
+          "phrase": "Come along with me",
+          "kind": "language",
+          "explanation": "come along with は一緒について来る。"
+        },
+        {
+          "id": "ch4-line-124-note-2",
+          "phrase": "I’ve got to say hello",
+          "kind": "language",
+          "explanation": "have got to は〜しなければならない。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-125",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 642,
+      "english": "When he saw us Tom jumped up and took half a dozen steps in our direction.",
+      "japanese": "私たちを見るとトムは勢いよく立ち上がり、こちらへ六歩ほど進んだ。",
+      "annotations": [
+        {
+          "id": "ch4-line-125-note-1",
+          "phrase": "in our direction",
+          "kind": "language",
+          "explanation": "私たちのいる方向へ。half a dozen は六つほど。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-126",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 643,
+      "english": "“Where’ve you been?” he demanded eagerly. “Daisy’s furious because you haven’t called up.”",
+      "japanese": "「どこにいたんだ？」と彼は熱心に聞いた。「電話をくれないからデイジーがすごく怒ってるぞ」",
+      "annotations": [
+        {
+          "id": "ch4-line-126-note-1",
+          "phrase": "Where’ve you been",
+          "kind": "language",
+          "explanation": "Where have you been? の短縮。最近どこにいたかを尋ねる。"
+        },
+        {
+          "id": "ch4-line-126-note-2",
+          "phrase": "you haven’t called up",
+          "kind": "language",
+          "explanation": "call up は電話をかける。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-127",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 644,
+      "english": "“This is Mr. Gatsby, Mr. Buchanan.”",
+      "japanese": "「ブキャナンさん、こちらはギャツビーさんです」",
+      "annotations": [
+        {
+          "id": "ch4-line-127-note-1",
+          "phrase": "This is Mr. Gatsby",
+          "kind": "language",
+          "explanation": "人を紹介する定型句。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-128",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 645,
+      "english": "They shook hands briefly, and a strained, unfamiliar look of embarrassment came over Gatsby’s face.",
+      "japanese": "二人は短く握手した。ギャツビーの顔には、それまで見たことのない、こわばった困惑の表情が浮かんだ。",
+      "annotations": [
+        {
+          "id": "ch4-line-128-note-1",
+          "phrase": "a strained, unfamiliar look of embarrassment",
+          "kind": "language",
+          "explanation": "strained は緊張した、こわばった。embarrassment は困惑や気まずさ。"
+        },
+        {
+          "id": "ch4-line-128-note-2",
+          "phrase": "came over Gatsby’s face",
+          "kind": "context",
+          "explanation": "普段は周到に礼儀を保つギャツビーが、トムに出会って気まずさを示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-129",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 646,
+      "english": "“How’ve you been, anyhow?” demanded Tom of me. “How’d you happen to come up this far to eat?”",
+      "japanese": "「ところで元気だったか？」とトムは私に聞いた。「どうしてこんな遠くまで食べに来たんだ？」",
+      "annotations": [
+        {
+          "id": "ch4-line-129-note-1",
+          "phrase": "How’ve you been, anyhow",
+          "kind": "language",
+          "explanation": "How have you been? はしばらく会っていない相手の近況を尋ねる。"
+        },
+        {
+          "id": "ch4-line-129-note-2",
+          "phrase": "How’d you happen to come up this far",
+          "kind": "language",
+          "explanation": "How'd は How did。happen to はどういう経緯で、という意味。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-130",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 647,
+      "english": "“I’ve been having lunch with Mr. Gatsby.”",
+      "japanese": "「ギャツビーさんと昼食を取っていたんだ」",
+      "annotations": [
+        {
+          "id": "ch4-line-130-note-1",
+          "phrase": "I’ve been having lunch",
+          "kind": "language",
+          "explanation": "現在完了進行形で、つい先ほどまで続いていた行為を表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-131",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 648,
+      "english": "I turned toward Mr. Gatsby, but he was no longer there.",
+      "japanese": "ギャツビー氏の方を向いたが、もうそこにはいなかった。",
+      "annotations": [
+        {
+          "id": "ch4-line-131-note-1",
+          "phrase": "he was no longer there",
+          "kind": "context",
+          "explanation": "no longer はもはや〜ない。トムとの短い対面の直後にギャツビーが姿を消すが、理由はここでは明言されない。"
         }
       ]
     }
