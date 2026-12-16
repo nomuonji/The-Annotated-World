@@ -13,7 +13,7 @@
     },
     {
       "label": "収録範囲",
-      "value": "全9章中、第1・2章全文（原典照合済み）、第3章冒頭99読解単位"
+      "value": "全9章中、第1・2章全文（原典照合済み）、第3章冒頭122読解単位"
     },
     {
       "label": "原典",
@@ -37,7 +37,7 @@
         "before": "原文：",
         "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
         "label": "Project Gutenberg #64317, Chapters I–III",
-        "after": " — 第1・2章全文および第3章冒頭58読解単位まで機械照合成功（CI 49881815219、49883034147）。追加範囲は照合待ち。独自訳、既存邦訳不使用。"
+        "after": " — 第1・2章全文および第3章冒頭99読解単位まで機械照合成功（CI 49881815219、49883642232）。追加範囲は照合待ち。独自訳、既存邦訳不使用。"
       },
       {
         "before": "作品解説：",
@@ -122,11 +122,11 @@
     ],
     "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/gatsby.json",
     "dossierBlob": "ad040faf07704bc0dc537655018b60709c8b6eed",
-    "scope": "Chapters I–II complete and independently collated; Chapter III opening 99 reading units, first 58 collated, extension pending; Chapters IV–IX not included",
+    "scope": "Chapters I–II complete and independently collated; Chapter III opening 122 reading units, first 99 collated, extension pending; Chapters IV–IX not included",
     "sourceChapterCount": 9,
-    "sourceParagraphCount": 426,
-    "sourceSha256": "243f3e05d91593d0502f765756de276ae637dd1692b19193baf2624432cbef4a",
-    "sourceLocator": "Project Gutenberg #64317, Chapters I–II complete (CI 49870051860, 49881815219); Chapter III opening through Jordan's remarks on large parties (web lines 550–701). First 58 independently collated in CI 49883034147, extension pending.",
+    "sourceParagraphCount": 449,
+    "sourceSha256": "95da0423167d8d7b205517ec772b38284fe36c2c370ff24d742d100f182f1149",
+    "sourceLocator": "Project Gutenberg #64317, Chapters I–II complete (CI 49870051860, 49881815219); Chapter III opening through the quarrelling couples (web extraction lines 550–735). First 99 independently collated in CI 49883642232, extension pending.",
     "completedChapterIds": [
       "ch1",
       "ch2"
