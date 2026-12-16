@@ -158,6 +158,9 @@ function verifyChapter(id,chapter,seen,full=false,isBook=false){
    noteIds.add(a.id);
    if(a.anchor!==undefined&&(!text(a.anchor)||!sourceEnglish.includes(a.anchor.toLocaleLowerCase())))
     fail(a.id,'annotation anchor must match source English exactly');
+   // The reader requires a four-character literal range. Very short replies
+   // must carry an explicit source anchor (e.g. the complete quoted reply).
+   if(isBook&&(a.anchor??a.phrase).trim().length<4)fail(a.id,'short annotation needs an explicit literal source anchor of at least four characters');
    // The imported first article includes historic pattern-based labels. New articles quote exact English.
    if(id!=='slavoj-zizek-signs-from-the-future'&&(!a.phrase||!sourceEnglish.includes(a.phrase.toLocaleLowerCase())))fail(a.id,'annotation must match source English');
   }
