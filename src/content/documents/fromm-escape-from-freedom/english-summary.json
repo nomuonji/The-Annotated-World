@@ -1,0 +1,298 @@
+{
+  "kind": "original-english-summary",
+  "sections": [
+    {
+      "chapterId": "ch1",
+      "paragraphs": [
+        {
+          "english": "Escape from Freedom begins with a problem that a simple opposition between liberty and tyranny cannot explain. Why would people who have gained greater independence willingly support institutions that restrict it? Writing in exile in New York as fascism expanded across Europe, Fromm sought to understand the appeal of authoritarian rule rather than treating obedience solely as the result of coercion. His question is psychological, but its setting is historical: the desires and fears of individuals develop within particular social arrangements. The book therefore examines the conditions under which an offer of submission can appear more reassuring than the exercise of freedom.",
+          "japanese": "『自由からの逃走』は、自由と専制の単純な対立では説明できない問題から始まる。なぜ独立性を獲得した人々が、自らそれを制限する制度を支持するのか。ヨーロッパでファシズムが拡大する中、ニューヨークに亡命して執筆したフロムは、服従をもっぱら強制の結果として捉えるのではなく、権威主義的支配が人を惹きつける理由を理解しようとした。問いは心理学的だが、その背景は歴史的である。個人の欲望や恐れは特定の社会的仕組みの中で形成される。したがって本書は、自由を行使するよりも服従することが安心をもたらすように見える条件を検討する。",
+          "annotations": [
+            {
+              "phrase": "a simple opposition between liberty and tyranny",
+              "explanation": "自由と専制の単純な対立。opposition は二つの立場の対立、tyranny は圧制・専制を意味する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Writing in exile",
+              "explanation": "亡命先で執筆しながら。分詞構文の意味上の主語は Fromm。exile は故国を離れて暮らす状態。",
+              "kind": "language"
+            },
+            {
+              "phrase": "solely as the result of coercion",
+              "explanation": "もっぱら強制の結果として。coercion は力や脅しを用いて従わせること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the conditions under which",
+              "explanation": "～が成立する条件。under which の前置詞は under certain conditions に対応する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "as fascism expanded across Europe",
+              "explanation": "1941年刊行の背景。フロムはナチスから逃れた亡命知識人であり、特定の歴史状況における権威主義への支持を研究した。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch2",
+      "paragraphs": [
+        {
+          "english": "Fromm distinguishes the loosening of inherited bonds from the development of a person's ability to act independently. Imagine someone whose family once expected them to enter a particular occupation. Once that expectation loses its force, the person has more options, but may also lose a familiar source of identity and security. The absence of a compulsory role does not supply a meaningful purpose by itself. Conversely, choosing the family occupation after considering other possibilities need not represent a surrender of freedom. What matters is not simply whether the choice differs from tradition, but whether the person can make it their own.",
+          "japanese": "フロムは、受け継いだ拘束が緩むことと、個人が自立して行動する能力を育てることを区別する。家族がかつて特定の職業に就くことを期待していた人を想像してみよう。その期待の拘束力が失われれば選択肢は増えるが、慣れ親しんだ自己認識や安心の源も失うかもしれない。強制された役割がなくなるだけでは、意味のある目的は生まれない。逆に、他の可能性を考えたうえで家業を選ぶことは、必ずしも自由を放棄したことにはならない。重要なのは選択が伝統と異なるかだけでなく、本人が自分の選択として引き受けられるかどうかだ。",
+          "annotations": [
+            {
+              "phrase": "the loosening of inherited bonds",
+              "explanation": "受け継いだ拘束が緩むこと。bond は絆と拘束の両義を持つ。",
+              "kind": "language"
+            },
+            {
+              "phrase": "loses its force",
+              "explanation": "拘束力を失う。force は物理的な力に限らず、規則や期待の効力も表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "need not represent a surrender of freedom",
+              "explanation": "自由の放棄を意味する必要はない。need not は必要性の否定で、禁止の must not と異なる。",
+              "kind": "language"
+            },
+            {
+              "phrase": "whether the person can make it their own",
+              "explanation": "本人がそれを自分自身のものにできるか。単数の person を性別に依存しない their で受ける。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Imagine someone whose family",
+              "explanation": "家業の例は編集上の説明。拘束からの自由と、個人の能力を生かす自由の違いを具体化するもので、原著の逸話ではない。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch3",
+      "paragraphs": [
+        {
+          "english": "The historical discussion of the Reformation illustrates why emancipation from one institution does not necessarily end dependence. In Fromm's interpretation of Luther, the individual is released from the mediation of the Church but confronts divine authority in a new and intensely personal way. An emphasis on human powerlessness can make submission to God a source of psychological security. Fromm is interested in the coexistence of independence in one respect and dependence in another. His interpretation should not be mistaken for a comprehensive account of religious history, nor does it establish that every believer is motivated by a fear of personal freedom.",
+          "japanese": "宗教改革をめぐる歴史的議論は、ある制度から解放されても依存が必ずしも終わらない理由を示す。フロムのルター解釈では、個人は教会の仲介から解放される一方、神の権威と新たな、強く個人的な形で向き合う。人間の無力さが強調されると、神への服従が心理的な安心の源になりうる。フロムが関心を持つのは、ある点での独立と別の点での依存の共存である。この解釈を宗教史の包括的な説明と取り違えてはならないし、すべての信徒が個人の自由への恐れによって動機づけられていると確定するものでもない。",
+          "annotations": [
+            {
+              "phrase": "emancipation from one institution",
+              "explanation": "一つの制度からの解放。emancipation は社会的・法的・心理的な束縛から解放されること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the mediation of the Church",
+              "explanation": "教会の仲介。mediation は二者の間に入って関係を取り持つこと。",
+              "kind": "language"
+            },
+            {
+              "phrase": "in one respect and dependence in another",
+              "explanation": "ある点で独立し、別の点では依存する。in this respect はこの点において。",
+              "kind": "language"
+            },
+            {
+              "phrase": "nor does it establish that",
+              "explanation": "また～という事実も確定しない。否定語 nor を文頭に置くため助動詞と主語が倒置される。",
+              "kind": "language"
+            },
+            {
+              "phrase": "In Fromm's interpretation of Luther",
+              "explanation": "Funkの研究書が参照する原著の議論に基づく。ルター本人の全著作や宗教改革史を検証した結果ではなく、フロムの心理学的解釈として読む。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch4",
+      "paragraphs": [
+        {
+          "english": "Modern economic life intensifies the ambivalence of individual freedom. A person who is no longer bound to a hereditary occupation may gain room for initiative, yet success can depend on market conditions beyond that person's control. Fromm asks what becomes of the self when social recognition depends heavily on competitive achievement. Formal independence and a sense of personal power are not identical. Someone can be legally free to pursue many occupations while feeling that none of the available choices offers a secure place in society. The point is not to idealize earlier restrictions, but to identify a new problem that emancipation alone cannot resolve.",
+          "japanese": "近代の経済生活は個人の自由が持つ両面性を強める。世襲の職業に縛られなくなった人は自ら行動する余地を得るが、成功は本人の制御を越えた市場の条件に左右されることもある。フロムは社会的な承認が競争上の成果に強く依存するとき、自己がどうなるかを問う。形式的な独立と、自分に力があるという感覚は同じではない。法的には多くの職業を追求する自由があっても、どの選択肢にも社会の中の安定した居場所がないと感じることはありうる。要点は以前の拘束を理想化することではなく、解放だけでは解決できない新しい問題を特定することだ。",
+          "annotations": [
+            {
+              "phrase": "the ambivalence of individual freedom",
+              "explanation": "個人の自由の両面性。ambivalence は相反する感情・性質が同時に存在すること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "a hereditary occupation",
+              "explanation": "世襲の職業。hereditary は親から子に伝わること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "room for initiative",
+              "explanation": "主体的に動く余地。room は部屋だけでなく余地・可能性、initiative は自ら始める力。",
+              "kind": "language"
+            },
+            {
+              "phrase": "depends heavily on competitive achievement",
+              "explanation": "競争上の成果に強く依存する。depend on は必要条件となることも表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Formal independence",
+              "explanation": "第4章の近代社会の自由の二面性を整理したもの。制度上の選択権と、社会の中で主体性を感じられることを区別する。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch5",
+      "paragraphs": [
+        {
+          "english": "Chapter five distinguishes three ways of escaping the burden of independence. Authoritarianism seeks relief through unequal relationships: submitting to a powerful person or acquiring power over someone else. The two tendencies may coexist, since the person who needs others to obey may also depend on their obedience for a sense of strength. Destructiveness takes a different route, attempting to remove what is experienced as a threat rather than maintaining a relationship of domination. Automaton conformity, by contrast, reduces the conflict between self and society by adopting socially expected attitudes as one's own. These are analytical distinctions, not successive stages through which everyone must pass.",
+          "japanese": "第5章は独立の重荷から逃れる三つの方法を区別する。権威主義は不平等な関係を通して安心を求める。強い人物に服従するか、他者を支配する力を得るのである。この二つの傾向は共存しうる。人を従わせたい人物も、自分が強いという感覚を得るために他者の服従に依存しているかもしれないからだ。破壊性は別の経路を取る。支配関係を維持するのではなく、脅威と感じる対象を取り除こうとする。対して機械的画一性は、社会的に期待される態度を自分自身のものとして受け入れ、自己と社会の対立を減らす。これらは分析上の区別であり、すべての人が順に通る段階ではない。",
+          "annotations": [
+            {
+              "phrase": "escaping the burden of independence",
+              "explanation": "独立の重荷から逃れる。burden は負担や重荷を表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "depend on their obedience",
+              "explanation": "彼らの服従に依存する。obedience は obey の名詞形で、命令に従うこと。",
+              "kind": "language"
+            },
+            {
+              "phrase": "what is experienced as a threat",
+              "explanation": "脅威として経験されるもの。what は先行詞を含む関係代名詞。",
+              "kind": "language"
+            },
+            {
+              "phrase": "successive stages through which",
+              "explanation": "順に通る段階。successive は連続する、through which は通過する段階を修飾する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Authoritarianism",
+              "explanation": "支配と服従を別々の性格とだけ考えない点が重要。権威を尊重したり専門家の助言を受けたりすること自体を一律に権威主義とはみなさない。",
+              "kind": "context"
+            },
+            {
+              "phrase": "Automaton conformity",
+              "explanation": "機械的画一性。単に他者と同じ行動を取るだけでなく、周囲の期待を自分の希望として受け入れている点に注目する。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch6",
+      "paragraphs": [
+        {
+          "english": "Fromm applies his account of authoritarian tendencies to the appeal of Nazism, paying particular attention to Germany's lower middle class. His analysis links insecurity and a desire for submission to the attraction of power over weaker groups. Yet explaining why an ideology might appeal to a person is not equivalent to explaining how a political movement gains power. Historical research on the Nazi constituency also examines support among workers, unemployment, generational differences and political culture. These factors cannot be reduced to a single psychological motive. Fromm's contribution is best understood as one level of explanation, which must be considered alongside evidence about institutions, economic circumstances and political action.",
+          "japanese": "フロムは権威主義的傾向の説明をナチズムの訴求力に適用し、特にドイツの下層中産階級に注目する。その分析は不安と服従への欲求を、より弱い集団に対する支配力の魅力に結びつける。しかし思想がある人物を惹きつける理由の説明と、政治運動が権力を得る仕組みの説明は同じではない。ナチスの支持基盤に関する歴史研究は、労働者層の支持、失業、世代差、政治文化にも目を向ける。これらの要因は一つの心理的動機には還元できない。フロムの貢献は、制度、経済事情、政治的行動の証拠と併せて考える必要のある一つの説明水準として理解するのがよい。",
+          "annotations": [
+            {
+              "phrase": "paying particular attention to",
+              "explanation": "特に～に注目しながら。分詞句で分析の重点を示す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "is not equivalent to",
+              "explanation": "～と同等ではない。equivalent は意味・機能・価値が等しいこと。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the Nazi constituency",
+              "explanation": "ナチスの支持基盤。constituency は選挙区だけでなく政治的な支持層も意味する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "cannot be reduced to",
+              "explanation": "～に還元することはできない。reduce A to B は複雑なAを限られたBだけで説明する意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Germany's lower middle class",
+              "explanation": "フロムが着目した層と、実際の支持者全体の構成を区別する。Fischerの歴史研究の公開要旨は労働者層への支持の広がりも扱う。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch7",
+      "paragraphs": [
+        {
+          "english": "The alternative to escape is not isolation in the name of independence. Fromm associates positive freedom with spontaneous activity, including love and creative work. Consider two people who read the same novel and arrive at different interpretations. Each can explain a response without simply borrowing the other's opinion, yet each can learn from the other's attention to details. Their connection depends on preserving, rather than eliminating, their distinct perspectives. Conversely, agreement need not indicate conformity if both have reached the same view through their own experience. Freedom in this sense involves a way of participating in the world without abandoning one's individuality.",
+          "japanese": "逃避に代わるものは、独立の名のもとに孤立することではない。フロムは積極的自由を、愛や創造的な仕事を含む自発的な活動と結びつける。同じ小説を読んで異なる解釈に至った二人を考えてみよう。それぞれが相手の意見を単に借りることなく自分の反応を説明でき、同時に相手が注目した細部から学ぶことができる。二人のつながりは異なる視点を消すことではなく、保つことに依存する。逆に、それぞれが自分の経験を通して同じ見解に至ったなら、一致は必ずしも同調を示さない。この意味での自由は個人性を放棄せず世界に参加するあり方を含む。",
+          "annotations": [
+            {
+              "phrase": "in the name of independence",
+              "explanation": "独立の名のもとに。in the name of はある理念を掲げて行うことを表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "arrive at different interpretations",
+              "explanation": "異なる解釈に至る。arrive at は物理的な到着だけでなく判断・結論への到達を表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "preserving, rather than eliminating",
+              "explanation": "消すのではなく保つこと。rather than で対照を示し、二つの動名詞を並べる。",
+              "kind": "language"
+            },
+            {
+              "phrase": "need not indicate conformity",
+              "explanation": "同調を意味する必要はない。行動の一致とその動機を区別する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "spontaneous activity",
+              "explanation": "自発的な活動。フロムの積極的自由は単なる衝動や他者への無関心ではない。読書会の例は個性と他者との関係を両立させる編集上の例。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch8",
+      "paragraphs": [
+        {
+          "english": "The appendix's concept of social character helps connect the individual mechanisms to the larger argument. A society can encourage shared dispositions by rewarding certain forms of behavior, and those dispositions can in turn help sustain its institutions. Imagine a reading group in which only fashionable books receive attention. Participants may initially select them to gain approval, but over time the desire for approval may shape what they genuinely find interesting. The pattern is illustrative, not an empirical finding about reading groups. Fromm's central challenge is to ask how desires are formed, rather than assuming that every choice made without an explicit command is necessarily an expression of independence.",
+          "japanese": "付録の社会的性格という概念は、個人の逃避の仕組みをより大きな議論へ結びつける。社会は特定の行動を評価することで共通の傾向を促し、その傾向は逆に社会の制度を維持する助けにもなりうる。流行の本だけが注目される読書会を考えてみよう。参加者は当初、承認を得るためにそれらを選ぶかもしれないが、やがて承認への欲求が実際に何を面白いと感じるかを形作ることもある。この例は説明のためのもので、読書会についての実証的な研究結果ではない。フロムが中心的に問うのは欲求がどう形成されるかであり、明示的な命令がない選択がすべて必ず独立性の表現であると想定することではない。",
+          "annotations": [
+            {
+              "phrase": "shared dispositions",
+              "explanation": "共通の傾向。disposition はある状況で特定の反応をしやすい性向を表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "can in turn help sustain",
+              "explanation": "逆に～の維持を助けうる。in turn は順番だけでなく、因果関係が折り返すことも示す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "over time",
+              "explanation": "時間の経過とともに。徐々に起こる変化を示す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "an empirical finding",
+              "explanation": "実証的な研究結果。empirical は観察・経験・データに基づくという意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "social character",
+              "explanation": "社会的性格。類似した社会条件の下で育つ共通の性向を指し、集団の全員が同じ性格だという意味ではない。1941年版付録の公開抜粋を根拠にする。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
