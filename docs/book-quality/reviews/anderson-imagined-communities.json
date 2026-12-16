@@ -1,0 +1,180 @@
+{
+  "policy": "AWB-Q1",
+  "fingerprint": "29316c3ac50931f66f6f66c4c16d08b4e9e021721fb12e7eda7d95a8d93299c9",
+  "dossierBlob": "06771286129a5746a983c4ba9ae55166064eaac3",
+  "reviewedAt": "2026-12-17",
+  "reviewer": "ChatGPT (editorial self-review)",
+  "method": "self-review",
+  "blockingIssues": [],
+  "limitations": [
+    "MY-64の原著公開第1・3章、その他の章の主要箇所の記録、書誌とチャタジーの研究を再利用。全編・既存邦訳・2006年版巻末増補は未照合。書誌ページに本文が掲載されていない出典はその旨を明示。",
+    "第8章は歌の同時性に限定し、人種主義の全論証は未確認。人口調査・博物館の事例も実際の受容の実証ではない。",
+    "原著・既存訳・表紙の転載なし。独立校閲と学習者評価は未実施。"
+  ],
+  "axes": {
+    "understanding": {
+      "score": 26,
+      "rationale": "全11章の主要論点を、国民の定義、新聞、出版資本主義、植民地の官吏と学校、王朝、制度の継承、分類、記憶、後の批判へ接続した。第8章人種主義論の全容、巻末増補、宗教共同体・小説などの詳細を省いたため4点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "Calling this relationship imagined does not make it fraudulent",
+          "observation": "想像を虚偽と区別",
+          "sourceIds": [
+            "intro"
+          ]
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "without determining the eventual borders of a nation",
+          "observation": "印刷言語の範囲と政治的境界を区別",
+          "sourceIds": [
+            "print"
+          ]
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "Administrative careers created another boundary",
+          "observation": "新聞と官吏の移動範囲を比較",
+          "sourceIds": [
+            "book"
+          ]
+        },
+        {
+          "chapterId": "ch6",
+          "excerpt": "the preservation of an existing imperial order",
+          "observation": "王朝の対応として公定ナショナリズムを説明",
+          "sourceIds": [
+            "book"
+          ]
+        },
+        {
+          "chapterId": "ch10",
+          "excerpt": "a reproducible emblem",
+          "observation": "人口・領土・遺産を表す道具を区別",
+          "sourceIds": [
+            "census"
+          ]
+        },
+        {
+          "chapterId": "ch11",
+          "excerpt": "Partha Chatterjee's criticism",
+          "observation": "後の研究者の批判を原著と区別",
+          "sourceIds": [
+            "reply",
+            "memory"
+          ]
+        }
+      ]
+    },
+    "english": {
+      "score": 22,
+      "rationale": "1115語の独立した英文で、関係節、分詞句、譲歩、比較、必要性の否定、具体例と抽象的論旨を接続。社会科学の抽象名詞が続く箇所に読みやすさ改善の余地があり3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch2",
+          "excerpt": "a world unfolding simultaneously",
+          "observation": "新聞の同時性を自然な分詞修飾で説明",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "whereas locally born people of European descent",
+          "observation": "異なる行政上の経歴を対照",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch11",
+          "excerpt": "may not have been obvious at the time",
+          "observation": "過去の不確実性を推量表現で示す",
+          "sourceIds": []
+        }
+      ]
+    },
+    "annotations": {
+      "score": 22,
+      "rationale": "語学45件・背景13件。語義、関係詞、動名詞、語法、歴史的背景と資料の限界を扱った。学習者による表示密度と難易度の評価は未実施で3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "as entitled to govern itself",
+          "observation": "権利を表す語法",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch9",
+          "excerpt": "instruments through which",
+          "observation": "前置詞付き関係詞の説明",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch10",
+          "excerpt": "stripped of geographical detail",
+          "observation": "strip A of B の構文",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch11",
+          "excerpt": "Partha Chatterjee's criticism",
+          "observation": "後の批判と原著の区別",
+          "sourceIds": []
+        }
+      ]
+    },
+    "translation": {
+      "score": 9,
+      "rationale": "11段落で英日を対照し、否定、推量、因果、比較、著者の解釈と編集上の例を保持した。独立した訳文校閲がないため1点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "despite actual inequalities",
+          "observation": "現実の格差にもかかわらずという譲歩",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch8",
+          "excerpt": "It does not establish that every participant sings voluntarily",
+          "observation": "参加者の自発性について断定しない",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch9",
+          "excerpt": "does not necessarily mean endorsing",
+          "observation": "制度の継承と理念への支持を分ける",
+          "sourceIds": []
+        }
+      ]
+    },
+    "accuracyRights": {
+      "score": 8,
+      "rationale": "MY-64の20主張と11資料を参照し、書誌と直接公開本文の範囲、原著と後の批判、独自の新聞例を区別。原著・既存訳転載なし。全原著・巻末増補・既存邦訳の再照合不足により2点減。",
+      "evidence": [
+        {
+          "chapterId": "ch2",
+          "excerpt": "Consider the front page of a newspaper",
+          "observation": "見出しは編集上の例として明示",
+          "sourceIds": [
+            "book"
+          ]
+        },
+        {
+          "chapterId": "ch8",
+          "excerpt": "it is not a complete explanation of the relationship between nationalism and racism",
+          "observation": "章の人種主義論の未確認範囲を明示",
+          "sourceIds": [
+            "book"
+          ]
+        },
+        {
+          "chapterId": "ch11",
+          "excerpt": "A further question comes from Partha Chatterjee's criticism",
+          "observation": "原著と後世の批判を区別",
+          "sourceIds": [
+            "reply",
+            "memory"
+          ]
+        }
+      ]
+    }
+  }
+}
