@@ -1,8 +1,8 @@
 {
   "id": "ch1",
   "title": "1. ニックの判断と特権",
-  "timeRange": "第1章冒頭・第1〜14段落",
-  "summary": "父の忠告からギャツビーへの評価、家系と戦後の移住まで。ニックの特権意識が具体的な生活の背景と結びつく。",
+  "timeRange": "第1章冒頭・第1〜22段落",
+  "summary": "父の忠告、ギャツビーへの評価、家系と戦争、東部への移住、金融業と教養への期待。ニックの自己像を読む。",
   "genres": [
     "literature"
   ],
@@ -465,6 +465,222 @@
           "phrase": "permanently, I thought",
           "kind": "context",
           "explanation": "I thought を挟むことで当時の予測と語り手の現在を区別する。永住するつもりだったという過去の確信に留保を付ける。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-15",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 15,
+      "english": "The practical thing was to find rooms in the city, but it was a warm season, and I had just left a country of wide lawns and friendly trees, so when a young man at the office suggested that we take a house together in a commuting town, it sounded like a great idea. He found the house, a weather-beaten cardboard bungalow at eighty a month, but at the last minute the firm ordered him to Washington, and I went out to the country alone.",
+      "japanese": "現実的には市内に部屋を借りるべきだった。だが暖かな季節で、広々とした芝生と親しみのある木々が広がる土地を離れたばかりだったので、職場の若い男が通勤圏の町に一緒に家を借りようと提案したときは、すばらしい案だと思えた。彼は月80ドルで、風雨にさらされた段ボールのような平屋を見つけた。ところが直前になって会社からワシントンへの転勤を命じられ、私は一人で郊外へ引っ越した。",
+      "annotations": [
+        {
+          "id": "ch1-line-15-note-1",
+          "phrase": "commuting town",
+          "kind": "language",
+          "explanation": "都市に通勤する人々の住む町。住む場所と働く場所が分かれる生活を表す。"
+        },
+        {
+          "id": "ch1-line-15-note-2",
+          "phrase": "weather-beaten cardboard bungalow",
+          "kind": "language",
+          "explanation": "weather-beaten は風雨で傷んだ、bungalow は平屋。cardboard は建物の安っぽさを誇張する形容。"
+        },
+        {
+          "id": "ch1-line-15-note-3",
+          "phrase": "at eighty a month",
+          "kind": "language",
+          "explanation": "家賃が月80ドルという意味。dollars が省略されている。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-16",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 16,
+      "english": "I had a dog—at least I had him for a few days until he ran away—and an old Dodge and a Finnish woman, who made my bed and cooked breakfast and muttered Finnish wisdom to herself over the electric stove.",
+      "japanese": "犬が一匹いた。少なくとも逃げ出すまでの数日間は。それに古いダッジの車とフィンランド人の女性がいた。彼女はベッドを整え、朝食を作り、電気コンロに向かってフィンランド流の知恵の言葉を独り言のようにつぶやいていた。",
+      "annotations": [
+        {
+          "id": "ch1-line-16-note-1",
+          "phrase": "at least I had him for a few days",
+          "kind": "language",
+          "explanation": "at least は先に述べたことを控えめに訂正する。飼い犬についてのささやかな失敗をユーモラスに語る。"
+        },
+        {
+          "id": "ch1-line-16-note-2",
+          "phrase": "an old Dodge",
+          "kind": "context",
+          "explanation": "Dodge は米国の自動車ブランド。ニックは古い車を持ち、家事を手伝う人も雇っている。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-17",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 17,
+      "english": "It was lonely for a day or so until one morning some man, more recently arrived than I, stopped me on the road.",
+      "japanese": "一日かそこらは寂しかったが、ある朝、私より後に引っ越してきたらしい男に道で呼び止められた。",
+      "annotations": [
+        {
+          "id": "ch1-line-17-note-1",
+          "phrase": "for a day or so",
+          "kind": "language",
+          "explanation": "or so は概数を表し「一日ほど」。"
+        },
+        {
+          "id": "ch1-line-17-note-2",
+          "phrase": "more recently arrived than I",
+          "kind": "language",
+          "explanation": "arrived は到着済みの状態を表す分詞。than I は than I had arrived に相当し、男性の移住がより最近だったことを示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-18",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 18,
+      "english": "“How do you get to West Egg village?” he asked helplessly.",
+      "japanese": "「ウェスト・エッグの村へはどう行けばいいですか」と、彼は途方に暮れた様子で尋ねた。",
+      "annotations": [
+        {
+          "id": "ch1-line-18-note-1",
+          "phrase": "How do you get to West Egg village?",
+          "kind": "language",
+          "explanation": "How do you get to ...? は目的地までの行き方を尋ねる自然な表現。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-19",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 19,
+      "english": "I told him. And as I walked on I was lonely no longer. I was a guide, a pathfinder, an original settler. He had casually conferred on me the freedom of the neighbourhood.",
+      "japanese": "道を教えてやった。そして歩き続けるうちに、もう寂しくはなくなっていた。私は案内人であり、先駆者であり、最初の入植者だった。彼は何げなく私に、この界隈の住民としての自由と資格を授けてくれたのだ。",
+      "annotations": [
+        {
+          "id": "ch1-line-19-note-1",
+          "phrase": "lonely no longer",
+          "kind": "language",
+          "explanation": "no longer は「もはや〜ない」。ここでは lonely の後ろに置いて変化を強調する。"
+        },
+        {
+          "id": "ch1-line-19-note-2",
+          "phrase": "a guide, a pathfinder, an original settler",
+          "kind": "context",
+          "explanation": "道案内を一度しただけで先駆者や入植者になった気分になる。大げさな自己像が、土地への帰属を欲するニックの心理を表す。"
+        },
+        {
+          "id": "ch1-line-19-note-3",
+          "phrase": "conferred on me the freedom of the neighbourhood",
+          "kind": "language",
+          "explanation": "confer on A B はAにBを授ける。都市の名誉市民権を授けるような大仰な言い回しで、近所に受け入れられた感覚を表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-20",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 20,
+      "english": "And so with the sunshine and the great bursts of leaves growing on the trees, just as things grow in fast movies, I had that familiar conviction that life was beginning over again with the summer.",
+      "japanese": "こうして日差しを浴び、早回しの映画のように木々の葉が勢いよく茂るのを見ていると、夏とともに人生がまた始まろうとしているのだという、あのなじみ深い確信が湧いてきた。",
+      "annotations": [
+        {
+          "id": "ch1-line-20-note-1",
+          "phrase": "fast movies",
+          "kind": "context",
+          "explanation": "早回しの映像のような成長の比喩。映画という近代的な視覚経験を、季節の生命力の描写に用いている。"
+        },
+        {
+          "id": "ch1-line-20-note-2",
+          "phrase": "life was beginning over again",
+          "kind": "language",
+          "explanation": "begin over again はもう一度始める。東部で生活を再出発する期待を描く。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-21",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 21,
+      "english": "There was so much to read, for one thing, and so much fine health to be pulled down out of the young breath-giving air. I bought a dozen volumes on banking and credit and investment securities, and they stood on my shelf in red and gold like new money from the mint, promising to unfold the shining secrets that only Midas and Morgan and Maecenas knew. And I had the high intention of reading many other books besides.",
+      "japanese": "まず、読むものがたくさんあり、生命の息吹を運ぶ若々しい空気からは、健やかさをいくらでも吸い取れそうだった。銀行業、信用取引、投資証券に関する本を12冊ほど買った。赤と金の装丁で棚に並ぶさまは造幣所から出たばかりの貨幣のようで、ミダスとモーガンとマエケナスだけが知っていた輝かしい秘密を明かしてくれそうだった。それ以外にも多くの本を読むつもりでいた。",
+      "annotations": [
+        {
+          "id": "ch1-line-21-note-1",
+          "phrase": "for one thing",
+          "kind": "language",
+          "explanation": "理由や具体例の一つを導入する。「まず一つには」。"
+        },
+        {
+          "id": "ch1-line-21-note-2",
+          "phrase": "like new money from the mint",
+          "kind": "language",
+          "explanation": "mint はここでは造幣所。金融の本そのものを新しい貨幣にたとえている。"
+        },
+        {
+          "id": "ch1-line-21-note-3",
+          "phrase": "Midas and Morgan and Maecenas",
+          "kind": "context",
+          "explanation": "触れる物を金に変えた神話のミダス王、金融界のJ・P・モーガン、古代ローマの文芸庇護者マエケナス。富・金融・文化の権威を重ねる。"
+        },
+        {
+          "id": "ch1-line-21-note-4",
+          "phrase": "the high intention",
+          "kind": "language",
+          "explanation": "高い志や意気込み。実際に読破したとは述べず、計画の段階である点に注意。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-22",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 22,
+      "english": "I was rather literary in college—one year I wrote a series of very solemn and obvious editorials for the Yale News—and now I was going to bring back all such things into my life and become again that most limited of all specialists, the “well-rounded man.” This isn’t just an epigram—life is much more successfully looked at from a single window, after all.",
+      "japanese": "大学時代はどちらかといえば文学青年だった。ある年にはイェール・ニューズに、ひどく真面目で当たり前のことばかり書いた社説を何本も寄稿した。今こそそうしたことを生活に取り戻し、あらゆる専門家の中で最も視野が狭い、あの「幅広い教養人」に戻るつもりだった。これはただの警句ではない。結局、人生は一つの窓から眺めた方がずっとうまく見えるものなのだ。",
+      "annotations": [
+        {
+          "id": "ch1-line-22-note-1",
+          "phrase": "very solemn and obvious editorials",
+          "kind": "language",
+          "explanation": "solemn は厳粛な、obvious は当たり前の。かつての自分の文章を皮肉交じりに評価する。"
+        },
+        {
+          "id": "ch1-line-22-note-2",
+          "phrase": "the “well-rounded man.”",
+          "kind": "context",
+          "explanation": "幅広い教養や能力を備えた人物を指す。ニックはそれを最も限定的な専門家と呼び、万能さへの志向を逆説的に疑う。"
+        },
+        {
+          "id": "ch1-line-22-note-3",
+          "phrase": "life is much more successfully looked at from a single window",
+          "kind": "context",
+          "explanation": "一つの窓から見るという比喩は、視点の限定を認める語り手の姿勢につながる。全知の視点から描く物語ではない。"
         }
       ]
     }
