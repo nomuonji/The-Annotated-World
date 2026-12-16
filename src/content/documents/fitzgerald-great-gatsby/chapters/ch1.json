@@ -1,8 +1,8 @@
 {
   "id": "ch1",
   "title": "1. ニックの判断と特権",
-  "timeRange": "第1章冒頭・第1〜5段落",
-  "summary": "父の忠告が語り手の自己理解を形作る。特権を意識することと、他者を評価しないことは同じなのか。ニックの皮肉も含めて読む。",
+  "timeRange": "第1章冒頭・第1〜10段落",
+  "summary": "父の忠告から、寛容さの限界、ギャツビーだけを例外視する理由まで。語り手の階級意識と希望への評価を読む。",
   "genres": [
     "literature"
   ],
@@ -176,6 +176,174 @@
           "phrase": "Reserving judgements is a matter of infinite hope",
           "kind": "context",
           "explanation": "判断を保留するのは相手の別の可能性を期待する態度でもある。直前まで告白を嫌がっていたニックの言葉として、理想と実感の緊張を読む。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-6",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 6,
+      "english": "I am still a little afraid of missing something if I forget that, as my father snobbishly suggested, and I snobbishly repeat, a sense of the fundamental decencies is parcelled out unequally at birth.",
+      "japanese": "父が気取ってほのめかし、私も気取って繰り返すように、人間として最低限守るべき道義への感覚は、生まれながらに不均等に配られている。このことを忘れると何かを見落としてしまうのではないかと、今も少し恐れている。",
+      "annotations": [
+        {
+          "id": "ch1-line-6-note-1",
+          "phrase": "snobbishly",
+          "kind": "language",
+          "explanation": "snobbish は階級や地位を気にして人を見下す態度。父だけでなく自分にも同じ語を使っている。"
+        },
+        {
+          "id": "ch1-line-6-note-2",
+          "phrase": "is parcelled out unequally at birth",
+          "kind": "language",
+          "explanation": "parcel out は分配する。道義心が生得的に不均等に割り当てられるという比喩。"
+        },
+        {
+          "id": "ch1-line-6-note-3",
+          "phrase": "fundamental decencies",
+          "kind": "context",
+          "explanation": "父の助言は恵まれない人を理解せよというものだったが、ここでは道義心まで生まれつきの差と見なす。語り手の階級意識がにじむ。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-7",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 7,
+      "english": "And, after boasting this way of my tolerance, I come to the admission that it has a limit. Conduct may be founded on the hard rock or the wet marshes, but after a certain point I don’t care what it’s founded on. When I came back from the East last autumn I felt that I wanted the world to be in uniform and at a sort of moral attention forever; I wanted no more riotous excursions with privileged glimpses into the human heart.",
+      "japanese": "こうして自分の寛容さを自慢した末に、それにも限界があると認めることになる。人の行いは堅い岩盤を土台としているかもしれないし、湿地を土台としているかもしれない。しかしある一線を越えれば、何を土台にしているかなどどうでもよくなる。昨秋、東部から戻ったとき、私は世界中が制服を着て、一種の道徳的な気をつけの姿勢を永遠に保ってくれればよいと思った。人の心の奥底を特別にのぞき見るような、羽目を外した旅はもうごめんだった。",
+      "annotations": [
+        {
+          "id": "ch1-line-7-note-1",
+          "phrase": "boasting this way of my tolerance",
+          "kind": "language",
+          "explanation": "boast of は〜を誇る。tolerance を自慢と呼ぶことで自嘲的な響きを作る。"
+        },
+        {
+          "id": "ch1-line-7-note-2",
+          "phrase": "the hard rock or the wet marshes",
+          "kind": "context",
+          "explanation": "岩盤と湿地は行為を支える道徳的・心理的基盤の対比。理由を理解することにも限度があるという話。"
+        },
+        {
+          "id": "ch1-line-7-note-3",
+          "phrase": "at a sort of moral attention",
+          "kind": "language",
+          "explanation": "軍隊での at attention（気をつけの姿勢）を道徳に転用。乱れた人間関係への反動として秩序を求める。"
+        },
+        {
+          "id": "ch1-line-7-note-4",
+          "phrase": "riotous excursions",
+          "kind": "language",
+          "explanation": "riotous は騒々しい、放埒な。excursion は小旅行だが、ここでは他人の内面に踏み込む経験を指す。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-8",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 8,
+      "english": "Only Gatsby, the man who gives his name to this book, was exempt from my reaction—Gatsby, who represented everything for which I have an unaffected scorn. If personality is an unbroken series of successful gestures, then there was something gorgeous about him, some heightened sensitivity to the promises of life, as if he were related to one of those intricate machines that register earthquakes ten thousand miles away.",
+      "japanese": "この本に名を与えた男、ギャツビーだけは、私のこの反応の例外だった。私が心から軽蔑するものすべてを体現していた、あのギャツビーだ。人格とは成功した身振りの絶え間ない連なりだとするなら、彼には何か華麗なところがあった。人生が約束する可能性への、研ぎ澄まされた感受性とでもいうべきものだ。まるで一万マイル先の地震を記録する精巧な機械と同類であるかのようだった。",
+      "annotations": [
+        {
+          "id": "ch1-line-8-note-1",
+          "phrase": "was exempt from my reaction",
+          "kind": "language",
+          "explanation": "be exempt from は〜の適用を免れる、例外となる。"
+        },
+        {
+          "id": "ch1-line-8-note-2",
+          "phrase": "unaffected scorn",
+          "kind": "language",
+          "explanation": "unaffected は飾り気のない、偽りでない。scorn は強い軽蔑。"
+        },
+        {
+          "id": "ch1-line-8-note-3",
+          "phrase": "an unbroken series of successful gestures",
+          "kind": "context",
+          "explanation": "人格を身振りの連続として捉える仮定は、自己演出によって自らを作り直したギャツビーを読む手掛かり。"
+        },
+        {
+          "id": "ch1-line-8-note-4",
+          "phrase": "register earthquakes ten thousand miles away",
+          "kind": "language",
+          "explanation": "register はここでは感知し記録する。地震計にたとえて並外れた感受性を示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-9",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 9,
+      "english": "This responsiveness had nothing to do with that flabby impressionability which is dignified under the name of the “creative temperament”—it was an extraordinary gift for hope, a romantic readiness such as I have never found in any other person and which it is not likely I shall ever find again.",
+      "japanese": "この反応の鋭さは、「創造的気質」という立派な名前を与えられているあの軟弱な感化されやすさとは何の関係もなかった。それは希望を抱く並外れた才能、ロマンを受け入れる心の構えだった。私はほかの誰にもそれを見いだしたことがなく、今後もおそらく見いださないだろう。",
+      "annotations": [
+        {
+          "id": "ch1-line-9-note-1",
+          "phrase": "flabby impressionability",
+          "kind": "language",
+          "explanation": "flabby は締まりのない、軟弱な。impressionability は外からの印象に影響されやすい性質。"
+        },
+        {
+          "id": "ch1-line-9-note-2",
+          "phrase": "is dignified under the name of",
+          "kind": "language",
+          "explanation": "立派な名称で呼ぶことで価値を高く見せるという皮肉。"
+        },
+        {
+          "id": "ch1-line-9-note-3",
+          "phrase": "an extraordinary gift for hope",
+          "kind": "context",
+          "explanation": "ギャツビーを評価する中心は富ではなく希望を抱く能力。後の過去再現への執着と結びつく。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-10",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 10,
+      "english": "No—Gatsby turned out all right at the end; it is what preyed on Gatsby, what foul dust floated in the wake of his dreams that temporarily closed out my interest in the abortive sorrows and short-winded elations of men.",
+      "japanese": "いや、結局ギャツビーには立派なところがあった。私が人々の実を結ばない悲しみや長続きしない歓喜に一時的に関心を失ったのは、彼を食い物にしたもの、彼の夢が通り過ぎた跡に漂っていた汚らわしい塵のためだった。",
+      "annotations": [
+        {
+          "id": "ch1-line-10-note-1",
+          "phrase": "turned out all right",
+          "kind": "language",
+          "explanation": "turn out は結果的に〜であると分かる。ここでいう all right は彼の運命が無事だったという意味ではなく、語り手の評価。"
+        },
+        {
+          "id": "ch1-line-10-note-2",
+          "phrase": "preyed on Gatsby",
+          "kind": "language",
+          "explanation": "prey on は捕食する、食い物にする。"
+        },
+        {
+          "id": "ch1-line-10-note-3",
+          "phrase": "in the wake of his dreams",
+          "kind": "language",
+          "explanation": "in the wake of は船の航跡のように〜の後に残るもの、〜の結果。"
+        },
+        {
+          "id": "ch1-line-10-note-4",
+          "phrase": "abortive sorrows and short-winded elations",
+          "kind": "language",
+          "explanation": "abortive は実を結ばない、short-winded は息が短いという原義から長続きしない、elation は高揚・歓喜。"
         }
       ]
     }
