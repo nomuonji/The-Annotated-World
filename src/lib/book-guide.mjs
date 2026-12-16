@@ -20,7 +20,7 @@ export function verifyBookGuide(g,b){
  if(!g||g.workId!==b.workId||g.dossierBlob!==b.dossierBlob||!/^[a-f0-9]{40}$/.test(g.dossierBlob||''))throw Error('book guide identity/blob mismatch');
  if(!nonempty(g.question)||!nonempty(g.thesis))throw Error('book guide missing overview');
  for(const k of ['people','themes','chapters','sources'])if(!Array.isArray(g[k])||!unique(g[k].map(x=>x.id)))throw Error('book guide missing or duplicate '+k);
- if(g.chapters.length!==b.sourceChapterCount||g.chapters.some((x,i)=>x.id!=='ch'+(i+1)))throw Error('book guide chapter outline mismatch');
+ if(g.chapters.length!==(b.mode==='summary-only'?b.summarySectionCount:b.sourceChapterCount)||g.chapters.some((x,i)=>x.id!=='ch'+(i+1)))throw Error('book guide chapter outline mismatch');
  if(g.sources.some(x=>!nonempty(x.id)||!nonempty(x.title)||!validUrl(x.url)))throw Error('book guide source invalid');
  const ids=new Set(g.sources.map(x=>x.id));
  for(const [rows,fields] of [[g.people,['name','label']],[g.themes,['heading','body']],[g.chapters,['title','note']]]){
