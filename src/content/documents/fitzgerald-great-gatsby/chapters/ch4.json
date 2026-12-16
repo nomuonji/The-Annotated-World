@@ -1,8 +1,8 @@
 {
   "id": "ch4",
   "title": "4. 来客名簿とギャツビーの経歴",
-  "timeRange": "第4章冒頭・61読解単位",
-  "summary": "来客名簿と東西エッグの階級差、ギャツビーの自称経歴と物証、ニックの判断、ジョーダンへの仲介依頼、警官との人脈、ニューヨークの都市像。",
+  "timeRange": "第4章冒頭・100読解単位",
+  "summary": "来客名簿、自称経歴と勲章・写真、ニューヨークの都市像、ウルフシャイムとの昼食、仕事の人脈と社会的信用。",
   "genres": [
     "literature"
   ],
@@ -1629,6 +1629,829 @@
           "phrase": "without any particular wonder",
           "kind": "language",
           "explanation": "wonder は驚き・不思議に思うこと。特に驚くこともなく。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-62",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 579,
+      "breakBefore": true,
+      "english": "Roaring noon. In a well-fanned Forty-second Street cellar I met Gatsby for lunch. Blinking away the brightness of the street outside, my eyes picked him out obscurely in the anteroom, talking to another man.",
+      "japanese": "騒音に満ちた正午。四十二丁目の扇風機のよく利いた地下の店で、私はギャツビーと昼食を取ることになっていた。外の通りのまぶしさをまばたきで追い払い、前室で別の男と話す彼の姿をぼんやりと見分けた。",
+      "annotations": [
+        {
+          "id": "ch4-line-62-note-1",
+          "phrase": "Roaring noon",
+          "kind": "language",
+          "explanation": "roaring は轟音を立てる。主語と動詞のない短い一節で街の騒々しさを伝える。"
+        },
+        {
+          "id": "ch4-line-62-note-2",
+          "phrase": "a well-fanned Forty-second Street cellar",
+          "kind": "language",
+          "explanation": "well-fanned は扇風機などで十分に風が送られた。cellar は地下室。"
+        },
+        {
+          "id": "ch4-line-62-note-3",
+          "phrase": "my eyes picked him out obscurely",
+          "kind": "language",
+          "explanation": "pick out は多数の中から見分ける。obscurely は不明瞭に。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-63",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 580,
+      "english": "“Mr. Carraway, this is my friend Mr. Wolfshiem.”",
+      "japanese": "「キャラウェイさん、こちらは友人のウルフシャイムさんです」",
+      "annotations": [
+        {
+          "id": "ch4-line-63-note-1",
+          "phrase": "this is my friend",
+          "kind": "language",
+          "explanation": "人を紹介する基本表現。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-64",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 581,
+      "english": "A small, flat-nosed Jew raised his large head and regarded me with two fine growths of hair which luxuriated in either nostril. After a moment I discovered his tiny eyes in the half-darkness.",
+      "japanese": "小柄で鼻の低いユダヤ人の男が大きな頭を上げ、両方の鼻孔に豊かに茂った鼻毛で私を見るような仕草をした。しばらくして薄暗がりの中に小さな目が見えた。",
+      "annotations": [
+        {
+          "id": "ch4-line-64-note-1",
+          "phrase": "regarded me with two fine growths of hair",
+          "kind": "context",
+          "explanation": "目ではなく鼻毛で相手を見たかのように描く戯画。民族的な属性と身体的特徴を結びつける反ユダヤ的な表象に注意。"
+        },
+        {
+          "id": "ch4-line-64-note-2",
+          "phrase": "which luxuriated in either nostril",
+          "kind": "language",
+          "explanation": "luxuriate は豊かに茂る。either はここでは両方のそれぞれを指す。nostril は鼻孔。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-65",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 582,
+      "english": "“—So I took one look at him,” said Mr. Wolfshiem, shaking my hand earnestly, “and what do you think I did?”",
+      "japanese": "「——それでひと目そいつを見てね」とウルフシャイム氏は熱心に握手しながら言った。「私が何をしたと思う？」",
+      "annotations": [
+        {
+          "id": "ch4-line-65-note-1",
+          "phrase": "took one look at him",
+          "kind": "language",
+          "explanation": "take a look at は〜を見る。one look は一目。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-66",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 583,
+      "english": "“What?” I inquired politely.",
+      "japanese": "「何をですか？」と私は丁寧に尋ねた。",
+      "annotations": [
+        {
+          "id": "ch4-line-66-note-1",
+          "phrase": "What?",
+          "kind": "language",
+          "explanation": "What did you do? に相当する聞き返し。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-67",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 584,
+      "english": "But evidently he was not addressing me, for he dropped my hand and covered Gatsby with his expressive nose.",
+      "japanese": "しかし明らかに彼は私に話しかけていたのではなかった。私の手を放すと、表情豊かな鼻をギャツビーの方へ向けたからだ。",
+      "annotations": [
+        {
+          "id": "ch4-line-67-note-1",
+          "phrase": "he was not addressing me",
+          "kind": "language",
+          "explanation": "address someone は人に話しかける。"
+        },
+        {
+          "id": "ch4-line-67-note-2",
+          "phrase": "covered Gatsby with his expressive nose",
+          "kind": "context",
+          "explanation": "鼻を表情の主体とする反復的な戯画。ニックの人物描写の偏りも表れている。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-68",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 585,
+      "english": "“I handed the money to Katspaugh and I said: ‘All right, Katspaugh, don’t pay him a penny till he shuts his mouth.’ He shut it then and there.”",
+      "japanese": "「金をカッツポーに渡して言ったんだ。『いいか、カッツポー、あいつが口を閉じるまで一セントも払うな』。そいつはその場ですぐ黙ったよ」",
+      "annotations": [
+        {
+          "id": "ch4-line-68-note-1",
+          "phrase": "don’t pay him a penny",
+          "kind": "language",
+          "explanation": "not ... a penny は一銭も〜ないという強調。"
+        },
+        {
+          "id": "ch4-line-68-note-2",
+          "phrase": "then and there",
+          "kind": "language",
+          "explanation": "その場ですぐに、という定型表現。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-69",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 586,
+      "english": "Gatsby took an arm of each of us and moved forward into the restaurant, whereupon Mr. Wolfshiem swallowed a new sentence he was starting and lapsed into a somnambulatory abstraction.",
+      "japanese": "ギャツビーは私たちの腕を片方ずつ取り、店の中へ進んだ。するとウルフシャイム氏は言いかけた言葉を飲み込み、夢遊病者のようにぼんやりと考え込んだ。",
+      "annotations": [
+        {
+          "id": "ch4-line-69-note-1",
+          "phrase": "whereupon",
+          "kind": "language",
+          "explanation": "その直後に、そのことを受けて。"
+        },
+        {
+          "id": "ch4-line-69-note-2",
+          "phrase": "lapsed into a somnambulatory abstraction",
+          "kind": "language",
+          "explanation": "lapse into はある状態に陥る。somnambulatory は夢遊病のような、abstraction はここでは物思いにふける状態。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-70",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 587,
+      "english": "“Highballs?” asked the head waiter.",
+      "japanese": "「ハイボールになさいますか？」と給仕長が尋ねた。",
+      "annotations": [
+        {
+          "id": "ch4-line-70-note-1",
+          "phrase": "head waiter",
+          "kind": "language",
+          "explanation": "給仕の責任者。Highballs? は注文の希望を尋ねる省略疑問。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-71",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 588,
+      "english": "“This is a nice restaurant here,” said Mr. Wolfshiem, looking at the presbyterian nymphs on the ceiling. “But I like across the street better!”",
+      "japanese": "「ここもいい店だ」とウルフシャイム氏は天井の長老派教会風のニンフを眺めながら言った。「でも通りの向こうの店の方が好きだね！」",
+      "annotations": [
+        {
+          "id": "ch4-line-71-note-1",
+          "phrase": "the presbyterian nymphs on the ceiling",
+          "kind": "context",
+          "explanation": "厳格な宗教を連想させる presbyterian と神話上のニンフを組み合わせた皮肉な形容。"
+        },
+        {
+          "id": "ch4-line-71-note-2",
+          "phrase": "I like across the street better",
+          "kind": "language",
+          "explanation": "across the street は通りの向こう。restaurant などが省かれた口語。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-72",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 589,
+      "english": "“Yes, highballs,” agreed Gatsby, and then to Mr. Wolfshiem: “It’s too hot over there.”",
+      "japanese": "「ええ、ハイボールを」とギャツビーは答え、ウルフシャイム氏に向かって言った。「あそこは暑すぎるんですよ」",
+      "annotations": [
+        {
+          "id": "ch4-line-72-note-1",
+          "phrase": "It’s too hot over there",
+          "kind": "language",
+          "explanation": "over there は話し手から離れた場所を指す。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-73",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 590,
+      "english": "“Hot and small—yes,” said Mr. Wolfshiem, “but full of memories.”",
+      "japanese": "「暑くて狭い——そうだね」とウルフシャイム氏は言った。「でも思い出がいっぱいだ」",
+      "annotations": [
+        {
+          "id": "ch4-line-73-note-1",
+          "phrase": "full of memories",
+          "kind": "language",
+          "explanation": "full of は〜でいっぱいの。直前の形容詞と対照をなす。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-74",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 591,
+      "english": "“What place is that?” I asked.",
+      "japanese": "「どこの店ですか？」と私は尋ねた。",
+      "annotations": [
+        {
+          "id": "ch4-line-74-note-1",
+          "phrase": "What place is that?",
+          "kind": "language",
+          "explanation": "直前の会話に出た場所を具体的に尋ねる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-75",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 592,
+      "english": "“The old Metropole.”",
+      "japanese": "「昔のメトロポールだ」",
+      "annotations": [
+        {
+          "id": "ch4-line-75-note-1",
+          "phrase": "The old Metropole",
+          "kind": "context",
+          "explanation": "ニューヨークの店の名。ウルフシャイムの昔の交友と事件の回想へ移る。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-76",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 593,
+      "english": "“The old Metropole,” brooded Mr. Wolfshiem gloomily. “Filled with faces dead and gone. Filled with friends gone now forever. I can’t forget so long as I live the night they shot Rosy Rosenthal there. It was six of us at the table, and Rosy had eat and drunk a lot all evening. When it was almost morning the waiter came up to him with a funny look and says somebody wants to speak to him outside. ‘All right,’ says Rosy, and begins to get up, and I pulled him down in his chair.",
+      "japanese": "「昔のメトロポール」とウルフシャイム氏は陰気に思いを巡らせた。「亡くなった顔ぶれでいっぱいだ。もう永久にいなくなった友人たちでいっぱいだ。あそこでロージー・ローゼンタールが撃たれた夜は生きている限り忘れられない。テーブルには六人いて、ロージーは夜じゅうたっぷり食べて飲んでいた。明け方近くに給仕が妙な顔で寄ってきて、外で話したがっている人がいると言った。『分かった』と言ってロージーが立とうとするので、私は椅子に引き戻した」",
+      "annotations": [
+        {
+          "id": "ch4-line-76-note-1",
+          "phrase": "brooded Mr. Wolfshiem gloomily",
+          "kind": "language",
+          "explanation": "brood は物思いに沈む。gloomily は陰気に。"
+        },
+        {
+          "id": "ch4-line-76-note-2",
+          "phrase": "so long as I live",
+          "kind": "language",
+          "explanation": "生きている限り。so long as は〜する限り。"
+        },
+        {
+          "id": "ch4-line-76-note-3",
+          "phrase": "Rosy had eat and drunk",
+          "kind": "language",
+          "explanation": "標準形は had eaten and drunk。登場人物の非標準的な口語を写したもの。"
+        },
+        {
+          "id": "ch4-line-76-note-4",
+          "phrase": "Rosy Rosenthal",
+          "kind": "context",
+          "explanation": "実在の賭博業者ハーマン・ローゼンタールの事件を下敷きとする回想。作中の語りと歴史上の記録は区別する。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-77",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 594,
+      "english": "“ ‘Let the bastards come in here if they want you, Rosy, but don’t you, so help me, move outside this room.’",
+      "japanese": "「『用があるならあいつらをここへ来させろ、ロージー。だが頼むから、この部屋から出るな』」",
+      "annotations": [
+        {
+          "id": "ch4-line-77-note-1",
+          "phrase": "Let the bastards come in here",
+          "kind": "language",
+          "explanation": "let＋目的語＋動詞原形。bastard はここでは相手を罵る粗野な語。"
+        },
+        {
+          "id": "ch4-line-77-note-2",
+          "phrase": "so help me",
+          "kind": "language",
+          "explanation": "誓いや強い念押しに使う挿入句。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-78",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 595,
+      "english": "“It was four o’clock in the morning then, and if we’d of raised the blinds we’d of seen daylight.”",
+      "japanese": "「もう明け方だった。ブラインドを上げていたら、日の光が見えただろうね」",
+      "annotations": [
+        {
+          "id": "ch4-line-78-note-1",
+          "phrase": "if we’d of raised the blinds",
+          "kind": "language",
+          "explanation": "we'd of は we'd have の非標準的な表記。過去の反事実を表す仮定法。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-79",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 596,
+      "english": "“Did he go?” I asked innocently.",
+      "japanese": "「行ったんですか？」と私は何気なく尋ねた。",
+      "annotations": [
+        {
+          "id": "ch4-line-79-note-1",
+          "phrase": "I asked innocently",
+          "kind": "language",
+          "explanation": "innocently は悪意なく、事情を知らずに。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-80",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 597,
+      "english": "“Sure he went.” Mr. Wolfshiem’s nose flashed at me indignantly. “He turned around in the door and says: ‘Don’t let that waiter take away my coffee!’ Then he went out on the sidewalk, and they shot him three times in his full belly and drove away.”",
+      "japanese": "「もちろん行ったとも」ウルフシャイム氏は憤然と鼻を私に向けた。「戸口で振り返って『給仕にコーヒーを片づけさせるなよ！』と言った。それから外へ出て、撃たれてしまったんだ」",
+      "annotations": [
+        {
+          "id": "ch4-line-80-note-1",
+          "phrase": "nose flashed at me indignantly",
+          "kind": "context",
+          "explanation": "鼻を感情の主体のように描く誇張。indignantly は憤然と。"
+        },
+        {
+          "id": "ch4-line-80-note-2",
+          "phrase": "Don’t let that waiter take away my coffee",
+          "kind": "language",
+          "explanation": "don't let＋人＋動詞原形。人が〜するのを許すな、という形。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-81",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 598,
+      "english": "“Four of them were electrocuted,” I said, remembering.",
+      "japanese": "「犯人たちは電気椅子で処刑されましたね」と私は思い出して言った。",
+      "annotations": [
+        {
+          "id": "ch4-line-81-note-1",
+          "phrase": "were electrocuted",
+          "kind": "language",
+          "explanation": "electrocute は感電死させる。ここでは電気椅子による処刑を指す。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-82",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 599,
+      "english": "“Five, with Becker.” His nostrils turned to me in an interested way. “I understand you’re looking for a business gonnegtion.”",
+      "japanese": "「ベッカーも含めればね」彼は興味を示して私に鼻を向けた。「仕事のつながりを探していると聞いたんだが」",
+      "annotations": [
+        {
+          "id": "ch4-line-82-note-1",
+          "phrase": "a business gonnegtion",
+          "kind": "language",
+          "explanation": "gonnegtion は connection の発音を戯画化した表記。現代の標準綴りは connection。"
+        },
+        {
+          "id": "ch4-line-82-note-2",
+          "phrase": "I understand you’re looking for",
+          "kind": "language",
+          "explanation": "I understand はここでは〜と聞いている、承知している。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-83",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 600,
+      "english": "The juxtaposition of these two remarks was startling. Gatsby answered for me:",
+      "japanese": "この二つの発言が続いたことには驚かされた。ギャツビーが私に代わって答えた。",
+      "annotations": [
+        {
+          "id": "ch4-line-83-note-1",
+          "phrase": "The juxtaposition of these two remarks",
+          "kind": "language",
+          "explanation": "juxtaposition は二つのものを並べること。事件の回想から仕事の話へ急に転じる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-84",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 601,
+      "english": "“Oh, no,” he exclaimed, “this isn’t the man.”",
+      "japanese": "「いや、違います」と彼は声を上げた。「この人ではありません」",
+      "annotations": [
+        {
+          "id": "ch4-line-84-note-1",
+          "phrase": "this isn’t the man",
+          "kind": "language",
+          "explanation": "the man は話題になっていた特定の人物。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-85",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 602,
+      "english": "“No?” Mr. Wolfshiem seemed disappointed.",
+      "japanese": "「違うのか？」ウルフシャイム氏はがっかりした様子だった。",
+      "annotations": [
+        {
+          "id": "ch4-line-85-note-1",
+          "phrase": "seemed disappointed",
+          "kind": "language",
+          "explanation": "seem＋形容詞で〜のように見える。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-86",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 603,
+      "english": "“This is just a friend. I told you we’d talk about that some other time.”",
+      "japanese": "「ただの友人です。その話は別の機会にすると言ったでしょう」",
+      "annotations": [
+        {
+          "id": "ch4-line-86-note-1",
+          "phrase": "some other time",
+          "kind": "language",
+          "explanation": "別の機会に、また今度。"
+        },
+        {
+          "id": "ch4-line-86-note-2",
+          "phrase": "This is just a friend",
+          "kind": "context",
+          "explanation": "仕事上の用件とニックへの紹介を区別する。どのような仕事かは明らかにされない。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-87",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 604,
+      "english": "“I beg your pardon,” said Mr. Wolfshiem, “I had a wrong man.”",
+      "japanese": "「失礼」とウルフシャイム氏は言った。「人違いでした」",
+      "annotations": [
+        {
+          "id": "ch4-line-87-note-1",
+          "phrase": "I had a wrong man",
+          "kind": "language",
+          "explanation": "人違いをしたという意味。通常は I had the wrong man という形もよく使う。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-88",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 605,
+      "english": "A succulent hash arrived, and Mr. Wolfshiem, forgetting the more sentimental atmosphere of the old Metropole, began to eat with ferocious delicacy. His eyes, meanwhile, roved very slowly all around the room—he completed the arc by turning to inspect the people directly behind. I think that, except for my presence, he would have taken one short glance beneath our own table.",
+      "japanese": "汁気のあるハッシュ料理が運ばれてきて、ウルフシャイム氏は昔のメトロポールの感傷的な雰囲気を忘れ、猛烈なほど繊細な仕方で食べ始めた。その間、目は部屋じゅうをゆっくりと動き、真後ろにいる人々まで振り返って一周した。私がいなければ、自分たちのテーブルの下にもひと目向けたのではないかと思う。",
+      "annotations": [
+        {
+          "id": "ch4-line-88-note-1",
+          "phrase": "A succulent hash",
+          "kind": "language",
+          "explanation": "succulent は汁気が多くおいしそうな。hash は細かく刻んだ肉や野菜などを混ぜた料理。"
+        },
+        {
+          "id": "ch4-line-88-note-2",
+          "phrase": "with ferocious delicacy",
+          "kind": "language",
+          "explanation": "ferocious は猛烈な、delicacy は繊細さ。対照的な語を組み合わせた描写。"
+        },
+        {
+          "id": "ch4-line-88-note-3",
+          "phrase": "His eyes, meanwhile, roved",
+          "kind": "language",
+          "explanation": "rove はあちこちを動き回る。目について使うと視線が移動すること。"
+        },
+        {
+          "id": "ch4-line-88-note-4",
+          "phrase": "except for my presence",
+          "kind": "context",
+          "explanation": "ニックは相手の警戒心を推測するが、テーブル下を確認したという事実ではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-89",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 606,
+      "english": "“Look here, old sport,” said Gatsby, leaning toward me, “I’m afraid I made you a little angry this morning in the car.”",
+      "japanese": "「聞いてください、君」とギャツビーは身を寄せて言った。「今朝の車の中で、少し腹を立てさせてしまったようですね」",
+      "annotations": [
+        {
+          "id": "ch4-line-89-note-1",
+          "phrase": "I’m afraid I made you a little angry",
+          "kind": "language",
+          "explanation": "I'm afraid は好ましくない内容を柔らかく述べる。make＋人＋形容詞で人をその状態にする。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-90",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 607,
+      "english": "There was the smile again, but this time I held out against it.",
+      "japanese": "またあの微笑みだった。しかし今度は私はそれに屈しなかった。",
+      "annotations": [
+        {
+          "id": "ch4-line-90-note-1",
+          "phrase": "I held out against it",
+          "kind": "language",
+          "explanation": "hold out against は圧力・誘惑に屈せず抵抗する。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-91",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 608,
+      "english": "“I don’t like mysteries,” I answered, “and I don’t understand why you won’t come out frankly and tell me what you want. Why has it all got to come through Miss Baker?”",
+      "japanese": "「謎めいたことは好きじゃありません」と私は答えた。「どうして率直に打ち明けて、何が望みなのか言ってくれないのか分かりません。どうして全部ベイカーさんを通さなければならないんです？」",
+      "annotations": [
+        {
+          "id": "ch4-line-91-note-1",
+          "phrase": "come out frankly",
+          "kind": "language",
+          "explanation": "come out は隠していたことを表に出す。frankly は率直に。"
+        },
+        {
+          "id": "ch4-line-91-note-2",
+          "phrase": "Why has it all got to come through Miss Baker?",
+          "kind": "language",
+          "explanation": "have got to は〜しなければならない。come through はここでは人を仲介して伝わること。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-92",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 609,
+      "english": "“Oh, it’s nothing underhand,” he assured me. “Miss Baker’s a great sportswoman, you know, and she’d never do anything that wasn’t all right.”",
+      "japanese": "「いや、後ろ暗いことではありません」と彼は請け合った。「ベイカーさんは立派なスポーツ選手でしょう。正しくないことは決してしませんよ」",
+      "annotations": [
+        {
+          "id": "ch4-line-92-note-1",
+          "phrase": "it’s nothing underhand",
+          "kind": "language",
+          "explanation": "underhand は不正な、隠れて行う。"
+        },
+        {
+          "id": "ch4-line-92-note-2",
+          "phrase": "she’d never do anything that wasn’t all right",
+          "kind": "context",
+          "explanation": "競技者としてのジョーダンの評判を信用の根拠にする発言。第3章のニックの評価と対照的。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-93",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 610,
+      "english": "Suddenly he looked at his watch, jumped up, and hurried from the room, leaving me with Mr. Wolfshiem at the table.",
+      "japanese": "突然彼は腕時計を見て、飛び上がるように立ち、急いで部屋を出た。私はウルフシャイム氏とテーブルに残された。",
+      "annotations": [
+        {
+          "id": "ch4-line-93-note-1",
+          "phrase": "leaving me with Mr. Wolfshiem",
+          "kind": "language",
+          "explanation": "現在分詞で主節の動作の結果を補足する。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-94",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 611,
+      "english": "“He has to telephone,” said Mr. Wolfshiem, following him with his eyes. “Fine fellow, isn’t he? Handsome to look at and a perfect gentleman.”",
+      "japanese": "「電話しなきゃならないんだ」とウルフシャイム氏は目で追いながら言った。「いい男だろう？ 見た目も立派で、申し分のない紳士だ」",
+      "annotations": [
+        {
+          "id": "ch4-line-94-note-1",
+          "phrase": "Fine fellow, isn’t he?",
+          "kind": "language",
+          "explanation": "He's a fine fellow, isn't he? の省略。付加疑問で同意を求める。"
+        },
+        {
+          "id": "ch4-line-94-note-2",
+          "phrase": "a perfect gentleman",
+          "kind": "context",
+          "explanation": "紳士という評価が、ギャツビーの社会的な自己演出と人脈を通して補強される。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-95",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 612,
+      "english": "“Yes.”",
+      "japanese": "「ええ」",
+      "annotations": [
+        {
+          "id": "ch4-line-95-note-1",
+          "phrase": "Yes",
+          "kind": "language",
+          "explanation": "付加疑問への肯定的な応答。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-96",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 613,
+      "english": "“He’s an Oggsford man.”",
+      "japanese": "「オッグスフォード出身なんだよ」",
+      "annotations": [
+        {
+          "id": "ch4-line-96-note-1",
+          "phrase": "Oggsford man",
+          "kind": "language",
+          "explanation": "Oxford man の非標準的発音を写した表記。語り手による人物の戯画化に注意。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-97",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 614,
+      "english": "“Oh!”",
+      "japanese": "「ほう！」",
+      "annotations": [
+        {
+          "id": "ch4-line-97-note-1",
+          "phrase": "Oh",
+          "kind": "language",
+          "explanation": "驚きや関心を示す間投詞。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-98",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 615,
+      "english": "“He went to Oggsford College in England. You know Oggsford College?”",
+      "japanese": "「イギリスのオッグスフォード・カレッジに行ったんだ。知ってるかい、オッグスフォード・カレッジ？」",
+      "annotations": [
+        {
+          "id": "ch4-line-98-note-1",
+          "phrase": "Oggsford College",
+          "kind": "context",
+          "explanation": "オックスフォード大学は複数のカレッジからなる。ここでは話者の不正確な呼び方。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-99",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 616,
+      "english": "“I’ve heard of it.”",
+      "japanese": "「聞いたことはあります」",
+      "annotations": [
+        {
+          "id": "ch4-line-99-note-1",
+          "phrase": "I’ve heard of it",
+          "kind": "language",
+          "explanation": "hear of は名前や存在を聞いたことがある。hear about は詳細を聞くことにも使う。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-100",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 617,
+      "english": "“It’s one of the most famous colleges in the world.”",
+      "japanese": "「世界でも指折りの有名な大学だよ」",
+      "annotations": [
+        {
+          "id": "ch4-line-100-note-1",
+          "phrase": "one of the most famous colleges",
+          "kind": "language",
+          "explanation": "one of the＋最上級＋複数名詞で、最も〜なものの一つ。"
         }
       ]
     }
