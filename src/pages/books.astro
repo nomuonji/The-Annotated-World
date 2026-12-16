@@ -4,8 +4,8 @@ import DocumentCard from '../components/DocumentCard.astro';
 import {documents} from '../lib/discovery';
 const books=(await documents()).filter(d=>d.data.category==='洋書');
 ---
-<Archive title="洋書の要約・解説 — The Annotated World" description="洋書を3〜5分で理解する日本語要約、主要人物・概念、重要英文の注釈。" wide>
- <header class="book-shelf-intro"><p class="eyebrow">BOOK ARCHIVE / READ &amp; UNDERSTAND</p><h1>洋書の要約・解説</h1><p>読む前に全体像をつかむ。文学・思想の名著を、日本語のあらすじ、人物・概念、論点から理解する。</p><p>{books.length}冊 · <a href="/library/">全資料へ →</a></p></header>
+<Archive title="洋書の要約・解説 — The Annotated World" description="洋書の内容を独自の英文要約で読み、日本語訳と文中注釈で理解する。" wide>
+ <header class="book-shelf-intro"><p class="eyebrow">BOOK ARCHIVE / READ &amp; UNDERSTAND</p><h1>洋書の要約・解説</h1><p>文学・思想の名著を短い英文要約で読む。語彙・構文の日本語注釈と和訳を添え、作品の全体像を英語で理解する。</p><p>{books.length}冊 · <a href="/library/">全資料へ →</a></p></header>
  <section class="browse-section" aria-label="洋書解説一覧"><div class="document-grid">{books.map(d=><DocumentCard doc={d}/>)}</div></section>
 </Archive>
 <style>
