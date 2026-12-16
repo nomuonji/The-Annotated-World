@@ -41,18 +41,6 @@
       "chapters/ch9.json": "6467669715c83537b1bfbffacd742e2b80e3e3df",
       "document.json": "849137ecd283d528d0c3b4a3515211fcba07e242",
       "english-summary.json": "0f0a0234cf91284fcac2baf6685b31902e494c8d"
-    },
-    "weir-the-martian": {
-      "chapters/ch1.json": "ecc437ce16f062977d620714b31e59b838c3480d",
-      "chapters/ch2.json": "d0f4e782e254a9e98c9713899ef8d54a2f0e9512",
-      "chapters/ch3.json": "303ce5539dc4455419456bf83cae8ed702e6e75c",
-      "chapters/ch4.json": "79740b775d670aba31c8787bb7f053bcdf091f9d",
-      "chapters/ch5.json": "e7fd5b0f6fddf67c8bd66a5f49975a849ae9b096",
-      "chapters/ch6.json": "c70b36da8200739ff16f0342f7bbd8846934daee",
-      "chapters/ch7.json": "1df099d799967d011beb38601c8dac21a7be6d96",
-      "chapters/ch8.json": "51be5476e6183a04f397acf92a1ca3c4eefe10c4",
-      "document.json": "b31d63c0a84ca9c3e9ae4cdb28528ec65c693365",
-      "english-summary.json": "f56035664e913d678e9b58cd400da95fd31b247a"
     }
   }
 }
