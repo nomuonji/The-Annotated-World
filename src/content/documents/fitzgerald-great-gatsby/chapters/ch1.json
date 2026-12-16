@@ -1,8 +1,8 @@
 {
   "id": "ch1",
   "title": "1. ニックの判断と特権",
-  "timeRange": "第1章冒頭・第1〜10段落",
-  "summary": "父の忠告から、寛容さの限界、ギャツビーだけを例外視する理由まで。語り手の階級意識と希望への評価を読む。",
+  "timeRange": "第1章冒頭・第1〜14段落",
+  "summary": "父の忠告からギャツビーへの評価、家系と戦後の移住まで。ニックの特権意識が具体的な生活の背景と結びつく。",
   "genres": [
     "literature"
   ],
@@ -344,6 +344,127 @@
           "phrase": "abortive sorrows and short-winded elations",
           "kind": "language",
           "explanation": "abortive は実を結ばない、short-winded は息が短いという原義から長続きしない、elation は高揚・歓喜。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-11",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 11,
+      "breakBefore": true,
+      "english": "My family have been prominent, well-to-do people in this Middle Western city for three generations. The Carraways are something of a clan, and we have a tradition that we’re descended from the Dukes of Buccleuch, but the actual founder of my line was my grandfather’s brother, who came here in fifty-one, sent a substitute to the Civil War, and started the wholesale hardware business that my father carries on today.",
+      "japanese": "私の一族は三代にわたり、この中西部の都市で名の通った裕福な人々だった。キャラウェイ家はちょっとした一族集団で、バクルー公爵家の血を引くという言い伝えがある。だが、私の家系を実際に興したのは祖父の兄弟だった。彼は1851年にここへ来て、南北戦争には身代わりを送り、今も父が営んでいる金物卸売業を始めた。",
+      "annotations": [
+        {
+          "id": "ch1-line-11-note-1",
+          "phrase": "prominent, well-to-do people",
+          "kind": "language",
+          "explanation": "prominent は名の通った、well-to-do は経済的に余裕のある。社会的地位と富を並べている。"
+        },
+        {
+          "id": "ch1-line-11-note-2",
+          "phrase": "sent a substitute to the Civil War",
+          "kind": "context",
+          "explanation": "南北戦争では代人を立てて兵役に就く制度があった。家系の繁栄の歴史を語りつつ、戦争を他人に引き受けさせた事実も記す。"
+        },
+        {
+          "id": "ch1-line-11-note-3",
+          "phrase": "carries on today",
+          "kind": "language",
+          "explanation": "carry on a business は事業を営む・続ける。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-12",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 12,
+      "english": "I never saw this great-uncle, but I’m supposed to look like him—with special reference to the rather hard-boiled painting that hangs in father’s office. I graduated from New Haven in 1915, just a quarter of a century after my father, and a little later I participated in that delayed Teutonic migration known as the Great War. I enjoyed the counter-raid so thoroughly that I came back restless.",
+      "japanese": "私はこの大叔父に会ったことはないが、似ているらしい。とりわけ父の事務所に掛けられた、いかにも厳めしい肖像画と比べての話だ。1915年、父の卒業からちょうど四半世紀後に、私はニュー・ヘイヴンで大学を卒業した。その少し後、大戦と呼ばれる、遅れてやってきたゲルマン民族の大移動に私も加わった。その反撃をあまりにも満喫したため、帰国してもじっとしていられなかった。",
+      "annotations": [
+        {
+          "id": "ch1-line-12-note-1",
+          "phrase": "hard-boiled painting",
+          "kind": "language",
+          "explanation": "hard-boiled はゆで卵の硬さから、非情・強面・感傷を排したという意味に広がる。ここでは肖像画の印象。"
+        },
+        {
+          "id": "ch1-line-12-note-2",
+          "phrase": "graduated from New Haven",
+          "kind": "context",
+          "explanation": "ニュー・ヘイヴンはイェール大学の所在地。父子が同じ名門大学を卒業したことを地名で表す。"
+        },
+        {
+          "id": "ch1-line-12-note-3",
+          "phrase": "delayed Teutonic migration",
+          "kind": "context",
+          "explanation": "第一次世界大戦を古代のゲルマン民族移動になぞらえる皮肉。一般的な歴史用語ではなくニックの表現。"
+        },
+        {
+          "id": "ch1-line-12-note-4",
+          "phrase": "came back restless",
+          "kind": "language",
+          "explanation": "restless は落ち着かない、じっとしていられない。戦後の故郷への違和感に続く。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-13",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 13,
+      "english": "Instead of being the warm centre of the world, the Middle West now seemed like the ragged edge of the universe—so I decided to go East and learn the bond business. Everybody I knew was in the bond business, so I supposed it could support one more single man. All my aunts and uncles talked it over as if they were choosing a prep school for me, and finally said, “Why—ye-es,” with very grave, hesitant faces.",
+      "japanese": "中西部はもはや世界の暖かな中心ではなく、宇宙のぼろぼろの縁のように思えた。そこで東部へ行き、債券取引の仕事を覚えることにした。知り合いは皆その仕事をしていたので、独身男がもう一人くらい加わっても食べていけるだろうと思った。おじやおばたちは、まるで私の進む予備教育学校を選ぶように相談し、ついには重々しくためらいがちな顔で「ああ、まあ、いーいでしょう」と答えた。",
+      "annotations": [
+        {
+          "id": "ch1-line-13-note-1",
+          "phrase": "the ragged edge of the universe",
+          "kind": "language",
+          "explanation": "ragged は端がほつれた、ぼろぼろの。故郷の中心性が失われた感覚を空間的な比喩で示す。"
+        },
+        {
+          "id": "ch1-line-13-note-2",
+          "phrase": "bond business",
+          "kind": "context",
+          "explanation": "企業や政府などの発行する債券の取引・販売に関わる金融業。ニックが東部へ向かう職業上の理由。"
+        },
+        {
+          "id": "ch1-line-13-note-3",
+          "phrase": "as if they were choosing a prep school for me",
+          "kind": "language",
+          "explanation": "as if＋過去形は実際とは異なる状況との比較。prep school は大学進学を準備する学校。成人したニックの進路を親族が子どもの進学のように扱う。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-14",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 14,
+      "english": "Father agreed to finance me for a year, and after various delays I came East, permanently, I thought, in the spring of twenty-two.",
+      "japanese": "父は一年間、私の生活を経済的に支援すると同意してくれた。いろいろあって遅れたものの、1922年の春、私は東部へやってきた。永久にここに住むつもりだった。そのときは。",
+      "annotations": [
+        {
+          "id": "ch1-line-14-note-1",
+          "phrase": "finance me for a year",
+          "kind": "language",
+          "explanation": "finance は資金を出す。本人の就職・移住を家族の資金が支える。"
+        },
+        {
+          "id": "ch1-line-14-note-2",
+          "phrase": "permanently, I thought",
+          "kind": "context",
+          "explanation": "I thought を挟むことで当時の予測と語り手の現在を区別する。永住するつもりだったという過去の確信に留保を付ける。"
         }
       ]
     }
