@@ -298,6 +298,18 @@ try{
   assert.equal(await bookFirst.locator('.in-situ-annotation').first().isVisible(),true);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Book reading page causes horizontal overflow');
   await page.screenshot({path:'world-audit/book-gatsby-'+viewport.width+'.png',fullPage:false});
+  // Discover books from the home hero and then reach a Japanese-titled guide.
+  await page.goto(base+'/');
+  await page.locator('.aw-world-actions a[href="/books/"]').click();
+  await page.waitForURL('**/books/');
+  assert.ok(await page.locator('h1').filter({hasText:'洋書の要約・解説'}).isVisible());
+  const bookCards=page.locator('.document-entry');
+  assert.ok(await bookCards.count()>=5);
+  assert.ok(await page.locator('.document-entry h3 a').filter({hasText:'グレート・ギャツビー'}).isVisible());
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Book shelf causes horizontal overflow');
+  await page.locator('.document-entry h3 a[href="/read/fitzgerald-great-gatsby/"]').click();
+  await page.waitForURL('**/read/fitzgerald-great-gatsby/');
+  assert.ok(await page.locator('#book-guide').isVisible());
   // Summary-only books must expose their editorial text, not empty study widgets.
   for(const [slug,sectionCount] of [['achebe-things-fall-apart',3],['fromm-art-of-loving',4],['weir-the-martian',8],['capek-rur',4]]){
    await page.goto(base+'/read/'+slug+'/');
