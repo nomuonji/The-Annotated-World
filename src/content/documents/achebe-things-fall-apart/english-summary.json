@@ -20,6 +20,11 @@
           "phrase": "forces him into exile",
           "explanation": "追放生活を強いる。exile は国外だけでなく共同体からの追放も指す。",
           "kind": "language"
+        },
+        {
+          "phrase": "Igbo community",
+          "kind": "context",
+          "explanation": "イボはナイジェリア南東部を中心とする民族。本作は植民地支配以前の村の制度や生活も描く。主人公一人をイボ社会全体と同一視しない。"
         }
       ]
     },
@@ -42,6 +47,11 @@
           "phrase": "exploits tensions",
           "explanation": "既存の対立を利用する。植民地主義を正当化する意味ではない。",
           "kind": "language"
+        },
+        {
+          "phrase": "Christian missionaries",
+          "kind": "context",
+          "explanation": "宣教師の活動は村に新しい選択肢を生む一方、やがて植民地統治の拡大と結びつく。宗教の受容と政治的支配を区別する。"
         }
       ]
     },
@@ -64,6 +74,11 @@
           "phrase": "imperial power",
           "explanation": "帝国の権力。植民地支配と、歴史を記述する権力の関係が論点。",
           "kind": "language"
+        },
+        {
+          "phrase": "a brief passage in his own book",
+          "kind": "context",
+          "explanation": "行政官の視点に移る結末。読者が長く追った一人の人生が、支配者の記録ではごく短い記述に縮められるという構造。"
         }
       ]
     }
