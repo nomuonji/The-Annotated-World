@@ -1,0 +1,334 @@
+{
+  "kind": "original-english-summary",
+  "sections": [
+    {
+      "chapterId": "ch1",
+      "paragraphs": [
+        {
+          "english": "In Tower of Babylon, a miner is summoned to work at the top of an immense tower. The apparent contradiction is the key to the fictional world: heaven has a physical boundary that might be penetrated with the skills normally used underground. Chiang treats an ancient cosmology as the setting of a practical investigation, rather than simply dismissing it as an erroneous description of our universe. The workers must confront the consequences of their assumptions through their craft. The story invites readers to consider how scientific curiosity might operate in a world whose physical structure differs radically from our own.",
+          "japanese": "「バビロンの塔」では鉱夫が巨大な塔の頂上で働くよう呼び出される。一見矛盾する設定こそが架空世界を理解する鍵だ。天には物理的な境界があり、通常地下で使う技術で貫けるかもしれない。チャンは古代の宇宙観を、私たちの宇宙についての誤った説明として単に退けるのではなく、実践的な探究の舞台とする。労働者は自らの技術を通して前提の帰結と向き合う。物理的構造が私たちの世界と根本的に異なる世界で、科学的好奇心がどう働くかを考えさせる作品だ。",
+          "annotations": [
+            {
+              "phrase": "is summoned to work",
+              "explanation": "働くよう呼び出される。summon は命令や正式な要請によって呼び寄せること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "might be penetrated",
+              "explanation": "貫けるかもしれない。penetrate は壁や表面を通過して内部へ入る。",
+              "kind": "language"
+            },
+            {
+              "phrase": "an ancient cosmology",
+              "explanation": "古代の宇宙観。cosmology は宇宙の構造・起源についての体系的理解。",
+              "kind": "language"
+            },
+            {
+              "phrase": "differs radically from",
+              "explanation": "～と根本的に異なる。radically は変化や差の根本性を強調する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the skills normally used underground",
+              "explanation": "鉱夫が天へ向かう設定は書評と版元公開の巻末解説に基づく。終幕の細部までは確認していない。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch2",
+      "paragraphs": [
+        {
+          "english": "Understand explores an intellectual transformation that changes not only how much a person knows but also how information can be organized. Medical treatment gives a man extraordinary cognitive abilities. As increasingly complex relationships become apparent to him, ordinary language seems poorly suited to expressing them. A railway map offers an analogy: its spatial arrangement can reveal connections that would be cumbersome to describe by reciting station names in sequence. The protagonist imagines a symbolic language capable of representing much more at once. Greater intelligence therefore produces a problem of expression as well as a power of discovery. Knowing something and being able to communicate it remain distinct achievements.",
+          "japanese": "「理解」は、人が知っている量だけでなく、情報を整理する方法まで変える知的変容を描く。治療によって男性は並外れた認知能力を得る。ますます複雑な関係が見えるにつれ、普通の言語はそれを表すのに適さないように思われる。路線図を例にできる。駅名を順番に読み上げて説明するには手間のかかるつながりを、空間的配置なら示せる。主人公は一度にもっと多くを表現できる記号言語を構想する。知性が高まることは発見の力だけでなく、表現上の問題も生み出す。知っていることと、それを伝えられることは別の達成であり続ける。",
+          "annotations": [
+            {
+              "phrase": "poorly suited to expressing",
+              "explanation": "表現するのにあまり適していない。be suited to の to は前置詞なので動名詞が続く。",
+              "kind": "language"
+            },
+            {
+              "phrase": "would be cumbersome to describe",
+              "explanation": "説明するには手間がかかるだろう。cumbersome は扱いにくく非効率なこと。",
+              "kind": "language"
+            },
+            {
+              "phrase": "in sequence",
+              "explanation": "順番に。sequence は順序を持つ連なり。",
+              "kind": "language"
+            },
+            {
+              "phrase": "remain distinct achievements",
+              "explanation": "別々の達成であり続ける。distinct は明確に区別できること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "A railway map offers an analogy",
+              "explanation": "路線図は編集上のたとえ。作中の記号そのものを再現したものではない。表題作の文字との比較も読解上の整理。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch3",
+      "paragraphs": [
+        {
+          "english": "Division by Zero pairs a crisis in mathematics with a crisis in a marriage. A mathematician discovers an inconsistency that undermines her confidence in arithmetic. The everyday usefulness of calculation is no consolation to someone whose trust in mathematical proof has collapsed. Her husband recognizes something of that loss because his certainty about their relationship has also deteriorated. The alternating sections eventually bring their formal labels together in an equation. This structure connects two experiences without making them identical: understanding another person's pain does not ensure that admitting the resemblance will comfort them. The mathematical discovery belongs to the fiction, not to an established result about real arithmetic.",
+          "japanese": "「ゼロで割る」は数学の危機と結婚生活の危機を組み合わせる。数学者は算術への確信を揺るがす矛盾を発見する。数学的証明への信頼が崩れた人にとって、日常で計算が役立つことは慰めにならない。夫は二人の関係への確信も失いつつあるため、その喪失感の一部を理解できる。交互に進む節は最終的に形式的な記号を等式で結びつける。この構成は二つの経験を同一視せず結びつける。他者の痛みを理解しても、似ていると打ち明けることが相手の慰めになるとは限らない。数学上の発見は架空の設定であり、現実の算術について確立した結果ではない。",
+          "annotations": [
+            {
+              "phrase": "undermines her confidence",
+              "explanation": "彼女の確信を揺るがす。undermine は土台や信頼を弱める。",
+              "kind": "language"
+            },
+            {
+              "phrase": "is no consolation to",
+              "explanation": "～にとって何の慰めにもならない。consolation は失望や苦痛を和らげるもの。",
+              "kind": "language"
+            },
+            {
+              "phrase": "has also deteriorated",
+              "explanation": "同じく悪化してきた。deteriorate は状態が徐々に悪くなること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "without making them identical",
+              "explanation": "同一のものにすることなく。without＋動名詞で伴わない行為を示す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "their formal labels together in an equation",
+              "explanation": "英語掲載文の最終節では形式上の記号が等号で結ばれる。数学と夫婦の感情の対応は編集上の読解であり、現実の数学の矛盾を意味しない。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch4",
+      "paragraphs": [
+        {
+          "english": "Story of Your Life alternates between Louise's account of communicating with alien visitors and her address to a daughter who has not yet been born. The second-person narration makes the future resemble a recollection. Learning the visitors' writing system gradually changes Louise's understanding of time. Its spatial organization is independent of the linear order of spoken language: the relationship among elements requires attention to the whole utterance before its initial strokes are made. A parallel appears in Gary's explanation of refraction, which can describe a light path in relation to its endpoints. The physical example does not imply that light consciously anticipates its destination. Instead, it helps make the fictional alternative to sequential experience intelligible.",
+          "japanese": "「あなたの人生の物語」は異星人との意思疎通についてのルイーズの語りと、まだ生まれていない娘への語りかけを交互に描く。二人称の語りによって未来が回想に似たものになる。異星人の文字体系を学ぶことは、ルイーズの時間理解を次第に変える。その空間的な構成は話し言葉の直線的な順序とは独立している。要素間の関係を表すには、最初の線を引く前に発話全体へ注意を向ける必要がある。ゲーリーが説明する屈折にも対応関係が見られる。光の経路を両端の点との関係から記述できるのだ。この物理学の例は、光が意識的に目的地を予測することを意味しない。むしろ順次進む経験に代わる架空の認識を理解する助けとなる。",
+          "annotations": [
+            {
+              "phrase": "alternates between",
+              "explanation": "～の間を交互に行き来する。alternate between A and B は二つの状態を交互に示す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "makes the future resemble a recollection",
+              "explanation": "未来を回想に似たものにする。make＋目的語＋動詞原形。recollection は思い出・回想。",
+              "kind": "language"
+            },
+            {
+              "phrase": "independent of the linear order",
+              "explanation": "直線的順序から独立した。independent of は～に依存しないこと。",
+              "kind": "language"
+            },
+            {
+              "phrase": "in relation to its endpoints",
+              "explanation": "両端の点との関係から。in relation to は対象との関連を示す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "second-person narration",
+              "explanation": "娘への二人称の語りと研究の記憶が重なる。比較研究が扱う時制の構成に基づく。",
+              "kind": "context"
+            },
+            {
+              "phrase": "refraction",
+              "explanation": "屈折。作中のフェルマーの原理との対応は物理学の記述と架空の時間認識を結ぶ比喩的な読解。光に意志や予知があるという説明ではない。",
+              "kind": "context"
+            }
+          ]
+        },
+        {
+          "english": "Louise's daughter already knows the story she wants her mother to read aloud. Repetition matters because listening together is an activity, not merely a means of obtaining information. The scene offers a way to understand why the alien visitors speak even when they already know what will be said. The ending returns to the moment before Louise has a child. Her response to Gary matters precisely because the joys and losses that follow are already part of her experience. Foreknowledge does not remove grief or make affection unnecessary. The film Arrival changes the daughter's fate and gives knowledge of the future a more explicit role in international conflict; those changes should not be read back into the original story.",
+          "japanese": "ルイーズの娘は母に読み聞かせてほしい物語をすでに知っている。繰り返しが重要なのは、一緒に聞くことが単なる情報の取得手段ではなく、一つの活動だからだ。この場面は、何が語られるかをすでに知っていても異星人が話す理由を理解する手掛かりになる。結末はルイーズが子を持つ前の瞬間へ戻る。その後の喜びと喪失がすでに彼女の経験の一部だからこそ、ゲーリーへの返事には意味がある。未来を知っても悲しみが消えたり、愛情が不要になったりはしない。映画『メッセージ』は娘の運命を変え、未来の知識に国際的対立をめぐるより明確な役割を持たせる。その変更を原作へ持ち込んで読んではならない。",
+          "annotations": [
+            {
+              "phrase": "a means of obtaining information",
+              "explanation": "情報を得る手段。means は単複同形で、方法や手段を表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "precisely because",
+              "explanation": "まさに～だからこそ。原因を強調する表現。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Foreknowledge",
+              "explanation": "事前に知っていること。fore- は時間的に前であることを表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "should not be read back into",
+              "explanation": "後の変更をさかのぼって～に読み込むべきではない。解釈で時代や版を混同する場合にも使える。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Louise's daughter already knows",
+              "explanation": "読み聞かせの例はWIRED読書会と発話を行為として考える研究を参照した解釈。",
+              "kind": "context"
+            },
+            {
+              "phrase": "The film Arrival",
+              "explanation": "原作の父はゲーリーで娘は無名。映画では父はイアン、娘はハンナ。映画は娘の死因や異星人の来訪目的も変えている。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch5",
+      "paragraphs": [
+        {
+          "english": "Seventy-two Letters imagines a technology in which specially composed names animate clay figures. Stratton hopes to create automata capable of more delicate work than existing models. Such a development might relieve children of exhausting factory labor, but it threatens the craftsmen whose expertise is needed to bring the invention into existence. The same machine can therefore be a promise of liberation to one group and a threat to another. Chiang's fictional technology makes this conflict visible by assigning words a direct productive power. A judgment about technical improvement is incomplete unless it considers who benefits from the change and who loses control over their livelihood.",
+          "japanese": "「七十二文字」は特別に組み立てられた名前によって粘土の人形が動く技術を想像する。ストラットンは既存の型より繊細な仕事ができる自動人形を作ろうとする。その開発は子どもを過酷な工場労働から解放するかもしれないが、発明を実現するために必要な専門技能を持つ職人を脅かす。同じ機械が一つの集団には解放の約束となり、別の集団には脅威となりうる。チャンの架空技術は言葉に直接的な生産力を持たせることで、この対立を可視化する。技術的改良についての判断は、誰が利益を得て誰が生計を自ら管理する力を失うかを考慮しなければ不完全である。",
+          "annotations": [
+            {
+              "phrase": "animate clay figures",
+              "explanation": "粘土の人形に動きを与える。animate は生命や動きを与えるという動詞。",
+              "kind": "language"
+            },
+            {
+              "phrase": "capable of more delicate work",
+              "explanation": "より繊細な作業ができる。capable of は能力を表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "bring the invention into existence",
+              "explanation": "発明を実現する。bring A into existence は存在しないものを生み出す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "control over their livelihood",
+              "explanation": "自らの生計への支配。livelihood は生活を支える収入・仕事。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Stratton",
+              "explanation": "命名技術と器用な自動人形をめぐる労働問題は作品論と作者インタビューに基づく。後半の生殖をめぐる理論は扱っていない。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch6",
+      "paragraphs": [
+        {
+          "english": "The Evolution of Human Science adopts the form of an editorial about scientific research in a society with intelligence far beyond ordinary human capacities. Human researchers can no longer expect to contribute to the frontier on the same terms as their more advanced counterparts. Interpreting discoveries for human purposes becomes a significant task in its own right. The discussion then extends to parents whose children possess abilities they cannot fully understand. Restricting those children to familiar forms of learning may preserve communication within the family at the expense of intellectual development. The story asks what remains valuable about human understanding when access to knowledge no longer guarantees the ability to comprehend it.",
+          "japanese": "「人類科学の進化」は、通常の人間の能力をはるかに越える知性が存在する社会の科学研究についての論説という形式を取る。人間の研究者はより高度な知性を持つ者と同じ条件で最先端に貢献できるとはもはや期待できない。発見を人間の目的に合わせて解釈することは、それ自体として重要な仕事になる。議論はさらに、自分には十分理解できない能力を持つ子を育てる親へ広がる。子どもを親しみのある学習方法に限定すれば、知的成長を犠牲にして家族内の意思疎通を保つことになるかもしれない。知識へアクセスできても理解できる保証がないとき、人間による理解の何が価値を持ち続けるかを問う。",
+          "annotations": [
+            {
+              "phrase": "adopts the form of an editorial",
+              "explanation": "論説という形式を取る。adopt は方法や形式を採用する。editorial は編集部の見解を示す論説。",
+              "kind": "language"
+            },
+            {
+              "phrase": "on the same terms as",
+              "explanation": "～と同じ条件で。terms は契約や関係の条件。",
+              "kind": "language"
+            },
+            {
+              "phrase": "in its own right",
+              "explanation": "それ自体として。別のものに従属せず独自の価値があること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "at the expense of intellectual development",
+              "explanation": "知的成長を犠牲にして。at the expense of は他の価値を犠牲にする関係を示す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "The Evolution of Human Science",
+              "explanation": "Natureの初出では別の題名が付されていた。初出本文と巻末解説に依拠し、収録版との全文異同は確認していない。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch7",
+      "paragraphs": [
+        {
+          "english": "Hell Is the Absence of God separates certainty about divine existence from the capacity to love God. In this fictional setting, angelic visitations make the supernatural a matter of public experience, yet their consequences can include both extraordinary benefits and terrible losses. A man who longs to be reunited with his dead wife faces the problem of loving God for reasons that might be inseparable from his desire to see her again. Additional evidence of divine power cannot resolve that problem of motivation. The premise allows Chiang to examine faith without making disbelief the central obstacle. Knowing that someone exists is different from trusting or loving them.",
+          "japanese": "「地獄とは神の不在なり」は、神の存在についての確信と神を愛する能力を区別する。架空の設定では天使の来訪によって超自然的なものが公に経験されるが、その結果は並外れた恩恵もひどい喪失も含みうる。亡くなった妻との再会を切望する男性は、彼女にもう一度会いたいという願望と切り離せないかもしれない理由で神を愛するという問題に直面する。神の力の証拠を追加しても、その動機の問題は解決できない。この前提によってチャンは、不信を中心的な障害とせずに信仰を検討できる。誰かの存在を知ることは、その相手を信頼したり愛したりすることとは異なる。",
+          "annotations": [
+            {
+              "phrase": "divine existence",
+              "explanation": "神の存在。divine は神に関わるという意味の形容詞。",
+              "kind": "language"
+            },
+            {
+              "phrase": "longs to be reunited with",
+              "explanation": "～との再会を切望する。long to do は強く望むこと。reunite は再び一緒にする。",
+              "kind": "language"
+            },
+            {
+              "phrase": "inseparable from his desire",
+              "explanation": "彼の願望と切り離せない。inseparable は分離できないという意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the central obstacle",
+              "explanation": "中心的な障害。obstacle は目的の達成を妨げるもの。",
+              "kind": "language"
+            },
+            {
+              "phrase": "A man who longs to be reunited",
+              "explanation": "三人を追う物語のうち、妻との再会を望む男性に絞った解説。作者インタビューと書評を参照し、他の人物の生涯や終幕は詳述しない。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch8",
+      "paragraphs": [
+        {
+          "english": "Liking What You See: A Documentary imagines a procedure that removes the perception of facial attractiveness without preventing people from recognizing facial features. A proposal to make the procedure compulsory for students turns a question about prejudice into a conflict over personal autonomy. Someone may support reducing the advantages associated with beauty while resisting an institution's power to alter perception. The documentary format places different voices alongside one another instead of resolving the controversy through a single narrator. Across the collection, such changes in the conditions of knowledge expose new problems of responsibility. The ability to see, understand or predict more does not determine what a person ought to do.",
+          "japanese": "「顔の美醜について──ドキュメンタリー」は顔の特徴を認識できるまま、顔の魅力を感じ取る反応を取り除く処置を想像する。その処置を学生に義務づける提案は、偏見についての問いを個人の自律をめぐる対立へ変える。美しさに伴う有利さを減らすことには賛成しながら、制度が知覚を変える権限には抵抗する人もいるだろう。ドキュメンタリー形式は一人の語り手が論争を解決するのではなく、異なる声を並べる。短篇集全体を通して、このような知識の条件の変化は新たな責任の問題を明らかにする。より多くを見たり理解したり予測したりできることだけでは、人が何をすべきかは決まらない。",
+          "annotations": [
+            {
+              "phrase": "facial attractiveness",
+              "explanation": "顔の魅力。attractiveness は人を引きつける性質。",
+              "kind": "language"
+            },
+            {
+              "phrase": "make the procedure compulsory",
+              "explanation": "処置を義務化する。make＋目的語＋形容詞。compulsory は義務として強制されること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "personal autonomy",
+              "explanation": "個人の自律。autonomy は自らの判断に基づき行動する権限・能力。",
+              "kind": "language"
+            },
+            {
+              "phrase": "places different voices alongside one another",
+              "explanation": "異なる声を並置する。alongside は隣り合う位置や並行関係を示す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "The documentary format",
+              "explanation": "大学での処置義務化をめぐる提案を、複数の人物の証言で描く。全証言と結末は未照合。最後の短篇集全体の読みは編集上の整理。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
