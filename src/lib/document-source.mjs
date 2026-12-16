@@ -186,12 +186,18 @@ export function attachEnglishBookSummary(id,document,chapters,summary){
  if(summary.sections.length!==chapters.length||summary.sections.some((section,i)=>section.chapterId!==chapters[i].id))failSummary('one ordered English summary per chapter is required');
  const seen=new Set();
  return chapters.map((chapter,i)=>{
-  const section=summary.sections[i],uid=chapter.id+'-summary-1';
-  if(!text(section.english)||section.english.split(/\s+/).length<25||/[\u3040-\u30ff\u3400-\u9fff]/u.test(section.english)||!text(section.japanese)||!/[\u3040-\u30ff\u3400-\u9fff]/u.test(section.japanese))failSummary('English prose and Japanese translation required for '+chapter.id);
-  if(!Array.isArray(section.annotations)||section.annotations.filter(a=>a.kind==='language').length<2||!section.annotations.some(a=>a.kind==='context')||section.annotations.some(a=>!text(a.explanation)||!/[\u3040-\u30ff\u3400-\u9fff]/u.test(a.explanation)))failSummary('Japanese inline notes required for '+chapter.id);
+  const section=summary.sections[i];
   if(section.sourceParagraph!==undefined||section.sourceLocator!==undefined)failSummary('editorial English must not be attributed to the original');
-  const unit={id:uid,textKind:'editorial-summary',speaker:{name:'English summary / 編集部による英文要約',className:'speaker-author'},english:section.english,japanese:section.japanese,annotations:section.annotations.map((a,j)=>({id:uid+'-note-'+(j+1),phrase:a.phrase,kind:a.kind,explanation:a.explanation}))};
-  const combined={...chapter,utterances:[unit,...chapter.utterances.map(u=>({...u,textKind:'source-excerpt'}))]};
+  if(section.paragraphs!==undefined&&(!Array.isArray(section.paragraphs)||!section.paragraphs.length||section.english!==undefined||section.japanese!==undefined||section.annotations!==undefined))failSummary('use either a single summary or an ordered paragraph array');
+  const paragraphs=section.paragraphs??[section];
+  const units=paragraphs.map((p,j)=>{
+   const uid=chapter.id+'-summary-'+(j+1);
+   if(!text(p.english)||p.english.split(/\s+/).length<25||/[\u3040-\u30ff\u3400-\u9fff]/u.test(p.english)||!text(p.japanese)||!/[\u3040-\u30ff\u3400-\u9fff]/u.test(p.japanese))failSummary('English prose and Japanese translation required for '+uid);
+   if(!Array.isArray(p.annotations)||p.annotations.filter(a=>a.kind==='language').length<2||!p.annotations.some(a=>a.kind==='context')||p.annotations.some(a=>!text(a.explanation)||!/[\u3040-\u30ff\u3400-\u9fff]/u.test(a.explanation)))failSummary('Japanese inline notes required for '+uid);
+   if(p.sourceParagraph!==undefined||p.sourceLocator!==undefined)failSummary('editorial English must not be attributed to the original');
+   return {id:uid,textKind:'editorial-summary',speaker:{name:'English summary / 編集部による英文要約',className:'speaker-author'},english:p.english,japanese:p.japanese,annotations:p.annotations.map((a,k)=>({id:uid+'-note-'+(k+1),phrase:a.phrase,kind:a.kind,explanation:a.explanation}))};
+  });
+  const combined={...chapter,utterances:[...units,...chapter.utterances.map(u=>({...u,textKind:'source-excerpt'}))]};
   verifyChapter(id,combined,seen,false,true,false);
   return combined;
  });
