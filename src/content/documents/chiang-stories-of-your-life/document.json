@@ -1,0 +1,468 @@
+{
+  "title": "Stories of Your Life and Others — あなたの人生の物語｜英文要約と日本語注釈",
+  "heroMeta": "Ted Chiang · 2002年英語短篇集 · 独自英文解説",
+  "description": "全8篇の主要な設定と論点を984語の独自英文で読み解く。表題作の時間認識、言葉、家族、知性と責任を日本語注釈で理解する。",
+  "facts": [
+    {
+      "label": "著者",
+      "value": "Ted Chiang（テッド・チャン）"
+    },
+    {
+      "label": "初版",
+      "value": "2002年・英語短篇集"
+    },
+    {
+      "label": "収録範囲",
+      "value": "全8篇の主要論点、独自英文9段落・注釈47件。原著本文転載なし。表題作以外の全結末は未照合。"
+    },
+    {
+      "label": "日本語版",
+      "value": "早川書房『あなたの人生の物語』",
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0000011458/"
+    },
+    {
+      "label": "作品全体の調査",
+      "value": "MY-64 書籍解説",
+      "url": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/chiang-stories-of-your-life.json"
+    }
+  ],
+  "toc": {
+    "title": "全8篇の読解案内",
+    "description": "表題作を2段落、他の7篇を各1段落で解説。邦訳書の収録順に従う。"
+  },
+  "sources": {
+    "title": "参考文献・確認範囲",
+    "items": [
+      {
+        "before": "",
+        "label": "あなたの人生の物語（ハヤカワ文庫SF）",
+        "url": "https://www.hayakawa-online.co.jp/shop/g/g0000011458/",
+        "after": " — ISBN、刊行日、著者と四人の訳者、全八篇と表題作の設定を確認。"
+      },
+      {
+        "before": "",
+        "label": "山岸真「天才テッド・チャンとは何者なのか？」『あなたの人生の物語』巻末解説",
+        "url": "https://www.hayakawabooks.com/n/n01355e427def",
+        "after": " — 英題と邦題、初出、超人的な知性を描く二篇の視点の違い、名前と数学、科学的方法と宗教という読み方を確認。小説の本文とは区別した。"
+      },
+      {
+        "before": "",
+        "label": "あなたの人生の物語（CiNii Research書誌、20刷）",
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000136-I1970586434795964189",
+        "after": " — 同じISBNで2017年5月の活字の大きな版の記録もある。掲載ページが同じとは限らないため、以下の参照位置には篇名を用いた。"
+      },
+      {
+        "before": "",
+        "label": "Rani Graffによるテッド・チャンへのインタビュー",
+        "url": "https://fantasticmetropolis.com/i/chiang/",
+        "after": " — 表題作を悲劇とみる質問への返答、「七十二文字」の発想、神の存在に疑いのない世界を書く狙いを参照。"
+      },
+      {
+        "before": "",
+        "label": "David Lucking, Enacting Chronology: Language and Time in Chiang’s “Story of Your Life” and Villeneuve’s Arrival",
+        "url": "https://ese-journals.unisalento.it/index.php/linguelinguaggi/article/download/16906/15035",
+        "after": " — pp.130–132で家族の時間順、結末を置く位置、映画との違い、pp.136–137で表記と物理の対応、pp.141–142で発話が行為になるという議論を確認。"
+      },
+      {
+        "before": "",
+        "label": "Gregory Brophy・Shawn Malley, “There is no Time”: Parsing the Future Perfect",
+        "url": "https://lfq.salisbury.edu/_issues/51_1/there_is_no_time_parsing_the_future_perfect_in_ted_chiang_the_story_of_your_life.html",
+        "after": " — 図1前後の光の屈折、二人称と時制、十三歳の娘と買い物に向かう車内についての分析を参照。"
+      },
+      {
+        "before": "",
+        "label": "Bran Nicol, Humanities Fiction: Translation and ‘Transplanetarity’",
+        "url": "https://reference-global.com/download/article/10.2478/abcsj-2019-0008.pdf",
+        "after": " — pp.115–116の原文末尾の引用と解釈。答える前の位置に戻る構成を他の論考と照合。"
+      },
+      {
+        "before": "",
+        "label": "WIRED Book Club：母と娘、知っている物語を読み直すこと",
+        "url": "https://www.wired.com/2017/02/wired-book-club-story-of-your-life/",
+        "after": " — クマの物語を繰り返す場面と、同じ言葉が二度響く場面を挙げた議論。読書会参加者の解釈は著者談ではない。"
+      },
+      {
+        "before": "",
+        "label": "Shepherding Arrival to the Screen",
+        "url": "https://www.creativescreenwriting.com/cswcms/arrival/",
+        "after": " — 原作からの変更点を聞く終盤で、ルイーズが選ぶ場面を強めた意図と、決定論についての留保を確認。"
+      },
+      {
+        "before": "",
+        "label": "「あなたの人生の物語」書評　言語と思考があやなすＳＦ",
+        "url": "https://book.asahi.com/article/11583566",
+        "after": " — 映画化の対象、表題作の語りと文字の解読、「バビロンの塔」「七十二文字」「地獄とは神の不在なり」の視点を参照。"
+      },
+      {
+        "before": "",
+        "label": "Michelle West, Musing on Books: Stories of Your Life and Others",
+        "url": "https://fandsf.com/2002/msw0212.htm",
+        "after": " — 本書を取り上げた段落から、塔をのぼる鉱夫、治療を受ける人物、末尾のドキュメンタリー形式などを確認。"
+      },
+      {
+        "before": "",
+        "label": "Ted Chiang, Division by Zero",
+        "url": "https://fantasticmetropolis.com/i/division/",
+        "after": " — 冒頭の節、数学に矛盾を見いだした後の対話と、二つの記号が等号でつながる最終節を参照。邦訳の表現は未確認。"
+      },
+      {
+        "before": "",
+        "label": "Greg Beatty, The Bridge Between Truth/Death and Power/Knowledge: Ted Chiang’s “Seventy-two Letters”",
+        "url": "https://strangehorizons.com/non-fiction/articles/the-bridge-between-truthdeath-and-powerknowledge-ted-chiangs-seventy-two-letters/",
+        "after": " — 名前の仕組み、粘土の自動人形の手、ストラットンの産業改革に対する職人の反応を扱う箇所を参照。"
+      },
+      {
+        "before": "",
+        "label": "Ted Chiang, Catching crumbs from the table",
+        "url": "https://www.nature.com/articles/35014679",
+        "after": " — 2000年6月1日号の本文で、科学者の仕事の変化、子を育てる親の問題、論説の結びを確認。短篇集では改題。リンク先の全文閲覧には利用条件がある。"
+      },
+      {
+        "before": "",
+        "label": "Danny Yee, Stories of Your Life and Others",
+        "url": "https://dannyreviews.com/h/Your_Life_Others.html",
+        "after": " — 「地獄とは神の不在なり」で妻との再会を望む人物の動機と、ほかの各篇の設定を確認。結末の解釈を著者に帰さない。"
+      },
+      {
+        "before": "",
+        "label": "Should We Do More to Fight Lookism?",
+        "url": "https://www.newyorker.com/culture/open-questions/should-we-do-more-to-fight-lookism",
+        "after": " — 顔の特徴と美醜の区別、大学での義務化の提案、加工された映像をめぐる賛否についての箇所を参照。"
+      },
+      {
+        "before": "MY-64：",
+        "label": "調査資料",
+        "url": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/chiang-stories-of-your-life.json",
+        "after": " — 公開掲載文・部分引用のある研究・著者談・書評を区別。全篇全文未照合。"
+      }
+    ]
+  },
+  "chapterOrder": [
+    "ch1",
+    "ch2",
+    "ch3",
+    "ch4",
+    "ch5",
+    "ch6",
+    "ch7",
+    "ch8"
+  ],
+  "genre": "literature",
+  "format": "洋書",
+  "difficulty": "B2",
+  "englishFeatures": [],
+  "people": [
+    {
+      "id": "ted-chiang",
+      "name": "Ted Chiang",
+      "ja": "テッド・チャン"
+    }
+  ],
+  "topics": [
+    {
+      "id": "language-and-time",
+      "name": "言語と時間認識"
+    },
+    {
+      "id": "knowledge-and-ethics",
+      "name": "知識と責任"
+    }
+  ],
+  "provenance": {
+    "coverage": "summary",
+    "transcript": "not-applicable",
+    "translation": "unverified",
+    "rights": "original",
+    "basis": "著作権保護中の短篇集。独立した解説英文とその和訳・注釈のみ。原著・既存邦訳・表紙転載なし。MY-64の資料を参照。全篇原文・邦訳全編未照合。",
+    "sourceUrl": "https://www.hayakawa-online.co.jp/shop/g/g0000011458/"
+  },
+  "bookSource": {
+    "mode": "summary-only",
+    "workId": "chiang-stories-of-your-life",
+    "edition": "2002 English collection; Hayakawa Japanese edition order; Nature first publication consulted in dossier for The Evolution of Human Science",
+    "checkedAt": "2026-12-17",
+    "territory": "Original rights not cleared; editorial summaries only, no source text.",
+    "rightsBasis": "Independently authored critical commentary only. No original passages, existing translation or cover reproduction.",
+    "rightsUrls": [
+      "https://www.hayakawa-online.co.jp/shop/g/g0000011458/",
+      "https://laws.e-gov.go.jp/law/345AC0000000048"
+    ],
+    "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/chiang-stories-of-your-life.json",
+    "dossierBlob": "2a923bb867dabf42631e4e929f8d1596caedcfad",
+    "scope": "Partial guide to eight stories. Title story is discussed in more detail; endings of other stories not fully collated. Film changes explicitly separated.",
+    "sourceChapterCount": 8,
+    "summarySectionCount": 8,
+    "sourceParagraphCount": 0,
+    "sourceSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "completedChapterIds": [],
+    "sourceLocator": "MY-64 dossier: published fiction extracts, interviews, bibliography and criticism; no original quotations."
+  },
+  "bookGuide": {
+    "workId": "chiang-stories-of-your-life",
+    "dossierBlob": "2a923bb867dabf42631e4e929f8d1596caedcfad",
+    "question": "知る能力が変わっても、何をすべきかまで自動的に決まるのか。",
+    "thesis": "8篇は認識の条件を変え、知識・表現・責任・他者との関係を問い直す。",
+    "overview": "表題作では異星人の文字の学習が時間認識を変え、研究の記憶に未来の娘への語りが重なる。光の経路を全体から記述する物理学の考え方と文字の構成には対応がある。ただし光に意識があるという意味ではない。\n短篇集の他の作品でも、知性が高まること、数学への確信、名前による技術、科学の発展、神の実在、顔の美醜の認識が、他者との関係や選択の問題を引き起こす。より多くを知っても、その知識をどう使うかは別の問いとして残る。\n映画『メッセージ』の脚色は原作と分ける。全篇の結末や既存邦訳の全文を照合した案内ではない。",
+    "people": [
+      {
+        "id": "louise",
+        "name": "ルイーズ",
+        "label": "地球に来た異星人との対話を任された言語学者。文字を読む練習が、時間を感じる仕方まで変えていく。",
+        "refs": [
+          "jp",
+          "time"
+        ]
+      },
+      {
+        "id": "you",
+        "name": "娘",
+        "label": "母の語りの聞き手。英語の小説では名前が出ない。未来の親子のやりとりが、母の記憶として語られる。",
+        "refs": [
+          "time",
+          "club"
+        ]
+      },
+      {
+        "id": "gary",
+        "name": "ゲーリー",
+        "label": "異星人と人間に共通の考え方を探る共同研究者。光の進む道を、終点からも考えられると説明する。",
+        "refs": [
+          "time",
+          "light"
+        ]
+      },
+      {
+        "id": "visitors",
+        "name": "ヘプタポッド",
+        "label": "七本の腕をもつ異星人。起きることを順に経験する人間と違い、時間の全体を一度にとらえる。",
+        "refs": [
+          "order",
+          "time"
+        ]
+      },
+      {
+        "id": "scientist",
+        "name": "「ゼロで割る」の妻",
+        "label": "数学者。数学を頼ってきた自分を、数学を駆使した発見が追い詰める。",
+        "refs": [
+          "math",
+          "order"
+        ]
+      },
+      {
+        "id": "husband",
+        "name": "「ゼロで割る」の夫",
+        "label": "妻の不安を取り除こうとしながら、二人の関係への確信を失っている。",
+        "refs": [
+          "math",
+          "order"
+        ]
+      },
+      {
+        "id": "researchers",
+        "name": "人間の科学者たち",
+        "label": "「人類科学の進化」で、発見の意味を人間の言葉に直す仕事に取り組む。",
+        "refs": [
+          "science"
+        ]
+      },
+      {
+        "id": "advanced",
+        "name": "人間を超える知性をもつ子ら",
+        "label": "親にわからない方法で仲間と情報を交わすことができる。",
+        "refs": [
+          "science"
+        ]
+      },
+      {
+        "id": "family",
+        "name": "子を見守る親たち",
+        "label": "親が理解できることと、子どもに必要なことが重ならない。",
+        "refs": [
+          "science"
+        ]
+      }
+    ],
+    "themes": [
+      {
+        "id": "language",
+        "heading": "知ることと伝えること",
+        "body": "「理解」と表題作では、情報を順番に伝える言語と一度に関係を捉える認識の差が重要になる。",
+        "refs": [
+          "time",
+          "order"
+        ]
+      },
+      {
+        "id": "ethics",
+        "heading": "技術が変える利益と責任",
+        "body": "「七十二文字」と「顔の美醜について」では、技術がある集団に利益をもたらしても、他者の生計や自律が問題になる。",
+        "refs": [
+          "letters",
+          "looks"
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch1",
+        "title": "バビロンの塔",
+        "note": "古代宇宙観を物理的な世界として扱い、鉱夫の仕事から探究のあり方を考える。",
+        "refs": [
+          "west",
+          "order"
+        ]
+      },
+      {
+        "id": "ch2",
+        "title": "理解",
+        "note": "知性の変化によって、知識を表現する言語の限界が見える。",
+        "refs": [
+          "west",
+          "order",
+          "time"
+        ]
+      },
+      {
+        "id": "ch3",
+        "title": "ゼロで割る",
+        "note": "数学の確信と夫婦の関係への確信が崩れる二つの経験を、作品の形式が結びつける。",
+        "refs": [
+          "math",
+          "order"
+        ]
+      },
+      {
+        "id": "ch4",
+        "title": "あなたの人生の物語",
+        "note": "異星人の文字、光の経路、未来の娘への語りを結び、知っていることと行為の意味を区別する。",
+        "refs": [
+          "time",
+          "light",
+          "club",
+          "end",
+          "film"
+        ]
+      },
+      {
+        "id": "ch5",
+        "title": "七十二文字",
+        "note": "命名技術による労働の改善と、職人の生計への影響を考える。",
+        "refs": [
+          "letters",
+          "author"
+        ]
+      },
+      {
+        "id": "ch6",
+        "title": "人類科学の進化",
+        "note": "知性の隔たりが、科学者の仕事と親子の意思疎通に新しい課題を生む。",
+        "refs": [
+          "science",
+          "order"
+        ]
+      },
+      {
+        "id": "ch7",
+        "title": "地獄とは神の不在なり",
+        "note": "神の存在を知ることと、神を愛することを区別する。",
+        "refs": [
+          "author",
+          "all"
+        ]
+      },
+      {
+        "id": "ch8",
+        "title": "顔の美醜について──ドキュメンタリー",
+        "note": "顔の美醜への反応を変える技術が、公平性と自律の対立を引き起こす。",
+        "refs": [
+          "looks",
+          "west"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "jp",
+        "title": "あなたの人生の物語（ハヤカワ文庫SF）",
+        "url": "https://www.hayakawa-online.co.jp/shop/g/g0000011458/"
+      },
+      {
+        "id": "order",
+        "title": "山岸真「天才テッド・チャンとは何者なのか？」『あなたの人生の物語』巻末解説",
+        "url": "https://www.hayakawabooks.com/n/n01355e427def"
+      },
+      {
+        "id": "print",
+        "title": "あなたの人生の物語（CiNii Research書誌、20刷）",
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000136-I1970586434795964189"
+      },
+      {
+        "id": "author",
+        "title": "Rani Graffによるテッド・チャンへのインタビュー",
+        "url": "https://fantasticmetropolis.com/i/chiang/"
+      },
+      {
+        "id": "time",
+        "title": "David Lucking, Enacting Chronology: Language and Time in Chiang’s “Story of Your Life” and Villeneuve’s Arrival",
+        "url": "https://ese-journals.unisalento.it/index.php/linguelinguaggi/article/download/16906/15035"
+      },
+      {
+        "id": "light",
+        "title": "Gregory Brophy・Shawn Malley, “There is no Time”: Parsing the Future Perfect",
+        "url": "https://lfq.salisbury.edu/_issues/51_1/there_is_no_time_parsing_the_future_perfect_in_ted_chiang_the_story_of_your_life.html"
+      },
+      {
+        "id": "end",
+        "title": "Bran Nicol, Humanities Fiction: Translation and ‘Transplanetarity’",
+        "url": "https://reference-global.com/download/article/10.2478/abcsj-2019-0008.pdf"
+      },
+      {
+        "id": "club",
+        "title": "WIRED Book Club：母と娘、知っている物語を読み直すこと",
+        "url": "https://www.wired.com/2017/02/wired-book-club-story-of-your-life/"
+      },
+      {
+        "id": "film",
+        "title": "Shepherding Arrival to the Screen",
+        "url": "https://www.creativescreenwriting.com/cswcms/arrival/"
+      },
+      {
+        "id": "review",
+        "title": "「あなたの人生の物語」書評　言語と思考があやなすＳＦ",
+        "url": "https://book.asahi.com/article/11583566"
+      },
+      {
+        "id": "west",
+        "title": "Michelle West, Musing on Books: Stories of Your Life and Others",
+        "url": "https://fandsf.com/2002/msw0212.htm"
+      },
+      {
+        "id": "math",
+        "title": "Ted Chiang, Division by Zero",
+        "url": "https://fantasticmetropolis.com/i/division/"
+      },
+      {
+        "id": "letters",
+        "title": "Greg Beatty, The Bridge Between Truth/Death and Power/Knowledge: Ted Chiang’s “Seventy-two Letters”",
+        "url": "https://strangehorizons.com/non-fiction/articles/the-bridge-between-truthdeath-and-powerknowledge-ted-chiangs-seventy-two-letters/"
+      },
+      {
+        "id": "science",
+        "title": "Ted Chiang, Catching crumbs from the table",
+        "url": "https://www.nature.com/articles/35014679"
+      },
+      {
+        "id": "all",
+        "title": "Danny Yee, Stories of Your Life and Others",
+        "url": "https://dannyreviews.com/h/Your_Life_Others.html"
+      },
+      {
+        "id": "looks",
+        "title": "Should We Do More to Fight Lookism?",
+        "url": "https://www.newyorker.com/culture/open-questions/should-we-do-more-to-fight-lookism"
+      }
+    ],
+    "peopleHeading": "人物と主要概念"
+  }
+}
