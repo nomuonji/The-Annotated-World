@@ -21,8 +21,8 @@ function renderDocument(document,chapters){
  const isBook=document.format==='洋書';
  const facts=document.facts.map(f=>'<div class="meta-item"><dt>'+escape(f.label)+'</dt><dd>'+(f.url?'<a href="'+escape(f.url)+'" target="_blank" rel="noopener noreferrer">'+escape(f.value)+'</a>':escape(f.value))+'</dd></div>').join('\n');
  const guide=document.bookGuide;
- const summaryMode=document.bookSource?.mode==='summary-excerpts';
- const bookOutline=guide?'<div class="toc book-guide" id="book-guide"><h2>作品を理解する</h2><p><strong>'+escape(guide.question)+'</strong></p><p>'+escape(guide.thesis)+'</p>'+(guide.overview?'<h3>3〜5分で分かるあらすじ</h3>'+guide.overview.split('\n').map(p=>'<p>'+escape(p)+'</p>').join(''):'')+'<h3>主要人物</h3><ul>'+guide.people.map(x=>'<li><strong>'+escape(x.name)+'</strong> — '+escape(x.label)+'</li>').join('')+'</ul><h3>重要な論点</h3>'+guide.themes.map(x=>'<h4>'+escape(x.heading)+'</h4><p>'+escape(x.body)+'</p>').join('')+'<h3>全章の要点</h3><ol>'+guide.chapters.map(x=>'<li><strong>'+escape(x.title)+'</strong> — '+escape(x.note)+'</li>').join('')+'</ol><p><a href="'+escape(document.bookSource.dossierUrl)+'" target="_blank" rel="noopener noreferrer">作品全体の調査・出典（Book Discovery）</a></p></div>':'';
+ const summaryMode=['summary-excerpts','summary-only'].includes(document.bookSource?.mode);
+ const bookOutline=guide?'<div class="toc book-guide" id="book-guide"><h2>作品を理解する</h2><p><strong>'+escape(guide.question)+'</strong></p><p>'+escape(guide.thesis)+'</p>'+(guide.overview?'<h3>3〜5分で分かるあらすじ</h3>'+guide.overview.split('\n').map(p=>'<p>'+escape(p)+'</p>').join(''):'')+'<h3>主要人物</h3><ul>'+guide.people.map(x=>'<li><strong>'+escape(x.name)+'</strong> — '+escape(x.label)+'</li>').join('')+'</ul><h3>重要な論点</h3>'+guide.themes.map(x=>'<h4>'+escape(x.heading)+'</h4><p>'+escape(x.body)+'</p>').join('')+'<h3>全章の要点</h3><ol>'+guide.chapters.map(x=>'<li>'+(summaryMode?'<a href="#'+escape(x.id)+'">'+escape(x.title)+'</a>':'<strong>'+escape(x.title)+'</strong> — '+escape(x.note))+'</li>').join('')+'</ol><p><a href="'+escape(document.bookSource.dossierUrl)+'" target="_blank" rel="noopener noreferrer">作品全体の調査・出典（Book Discovery）</a></p></div>':'';
  const toc=chapters.map((c,i)=>'<li><a href="#'+escape(c.id)+'"><span class="toc-time">'+escape(c.timeRange.match(/\d{1,3}:\d{2}:\d{2}/)?.[0]||'')+'</span>'+(i+1)+'. '+escape(c.title.replace(/^\d+[.．]\s*/,''))+'</a></li>').join('\n');
  const body=chapters.map(c=>'<section class="sec" id="'+escape(c.id)+'">'+
  '<div class="sec-header"><p class="sec-time">'+escape(c.timeRange)+'</p><h2>'+escape(c.title)+'</h2><p class="sec-sub">'+escape(c.summary)+'</p></div>'+
@@ -91,13 +91,19 @@ function verifyDirectYoutubeCapture(id,document){
 export function verifyBookSource(id,document,chapters){
  const b=document.bookSource;
  if(document.format!=='洋書'){if(b)fail(id,'bookSource requires book format');return;}
- if(!b||!['public-domain','licensed'].includes(document.provenance.rights)||document.provenance.transcript!=='not-applicable'||!['excerpt','full'].includes(document.provenance.coverage))
+ const summaryOnly=b?.mode==='summary-only';
+ if(!b||document.provenance.transcript!=='not-applicable'||(summaryOnly?document.provenance.rights!=='original'||document.provenance.coverage!=='summary':!['public-domain','licensed'].includes(document.provenance.rights)||!['excerpt','full'].includes(document.provenance.coverage)))
   fail(id,'book source requires confirmed rights and explicit coverage');
  if(!text(b.edition)||!text(b.workId)||!text(b.checkedAt)||!text(b.rightsBasis)||!Array.isArray(b.rightsUrls)||!b.rightsUrls.length||b.rightsUrls.some(u=>!urlOk(u))||!urlOk(b.dossierUrl)||!text(b.dossierBlob)||!text(b.scope)||!text(b.territory))
   fail(id,'book edition, rights evidence, territory, dossier and scope required');
  if(document.youtubeCapture||document.facts.some(f=>f.label==='元動画'))fail(id,'printed source must not masquerade as video');
- if(!Number.isSafeInteger(b.sourceParagraphCount)||b.sourceParagraphCount<1||!Number.isSafeInteger(b.sourceChapterCount)||b.sourceChapterCount<1||!/^[0-9a-f]{64}$/.test(b.sourceSha256||''))fail(id,'book source count and digest required');
+ if(!Number.isSafeInteger(b.sourceParagraphCount)||b.sourceParagraphCount<(summaryOnly?0:1)||!Number.isSafeInteger(b.sourceChapterCount)||b.sourceChapterCount<1||!/^[0-9a-f]{64}$/.test(b.sourceSha256||''))fail(id,'book source count and digest required');
  if(document.bookGuide)verifyBookGuide(document.bookGuide,b);
+ if(summaryOnly){
+  if(!text(document.bookGuide?.overview)||!Number.isSafeInteger(b.summarySectionCount)||b.summarySectionCount<1||b.sourceParagraphCount!==0||b.completedChapterIds?.length)fail(id,'summary-only requires editorial overview and zero original excerpts');
+  if(document.chapterOrder.length!==b.summarySectionCount)fail(id,'summary-only section coverage mismatch');
+  if(chapters&&(chapters.length!==b.summarySectionCount||chapters.some(c=>!text(c.summary)||!Array.isArray(c.utterances)||c.utterances.length!==0)))fail(id,'summary-only must not contain original excerpts');
+ }
  if(b.mode==='summary-excerpts'){
   if(document.provenance.coverage!=='excerpt'||!text(document.bookGuide?.overview))fail(id,'summary book chapter coverage must be excerpt with overview');
   if(b.completedChapterIds?.length)fail(id,'summary mode cannot claim continuous chapters');
@@ -121,7 +127,7 @@ function verifyDocument(id,document){
  for(const item of document.sources.items)if(typeof item.before!=='string'||typeof item.after!=='string'||!text(item.label)||!urlOk(item.url))fail(id,'invalid source item');
  if(!genreSet.has(document.genre)||!text(document.format))fail(id,'genre and format are mandatory');
  if(!document.provenance||!urlOk(document.provenance.sourceUrl)||!text(document.provenance.basis))fail(id,'provenance required');
- if(!['full','excerpt','unverified'].includes(document.provenance.coverage)||
+ if(!['full','excerpt','summary','unverified'].includes(document.provenance.coverage)||
   !['verified','unverified','not-applicable'].includes(document.provenance.transcript)||
   !['verified','unverified'].includes(document.provenance.translation)||
   !['original','licensed','public-domain','unverified'].includes(document.provenance.rights))fail(id,'invalid provenance status');
@@ -131,13 +137,13 @@ function verifyDocument(id,document){
  verifyBookSource(id,document);
  for(const key of ['status','draft','published','retired','chapterMetadata'])if(Object.hasOwn(document,key))fail(id,'unsupported legacy field '+key);
 }
-function verifyChapter(id,chapter,seen,full=false,isBook=false){
+function verifyChapter(id,chapter,seen,full=false,isBook=false,summaryOnly=false){
  const at=id+'/'+chapter?.id;
  if(!chapter||!chapterId.test(chapter.id))fail(id,'chapter id invalid');
  for(const field of ['title','timeRange','summary'])if(!text(chapter[field]))fail(at,'missing '+field);
  if(!Array.isArray(chapter.genres)||!chapter.genres.length||chapter.genres.some(g=>!genreSet.has(g)))fail(at,'invalid genres');
  if(!Array.isArray(chapter.topics)||!chapter.topics.length||chapter.topics.some(t=>!slug.test(t.id)||!text(t.name)))fail(at,'missing/invalid topics');
- if(!Array.isArray(chapter.utterances)||!chapter.utterances.length)fail(at,'missing utterances');
+ if(!Array.isArray(chapter.utterances)||(!summaryOnly&&!chapter.utterances.length))fail(at,'missing utterances');
  let last=-1;const noteIds=new Set();
  for(const u of chapter.utterances){
   if(!utteranceId.test(u.id)||!u.id.startsWith(chapter.id+'-')||seen.has(u.id))fail(at,'duplicate/invalid fixed utterance id '+u.id);
@@ -192,7 +198,7 @@ export async function loadStructuredDocuments(){
    if(!chapterId.test(anchor))fail(id,'invalid chapter id '+anchor);
    const chapter=JSON.parse(await readFile(join(base,'chapters',anchor+'.json'),'utf8'));
    if(chapter.id!==anchor)fail(id,'chapter filename and id mismatch: '+anchor);
-   verifyChapter(id,chapter,seen,document.provenance.coverage==='full'&&document.format!=='洋書',document.format==='洋書');
+   verifyChapter(id,chapter,seen,document.provenance.coverage==='full'&&document.format!=='洋書',document.format==='洋書',document.bookSource?.mode==='summary-only');
    chapters.push(chapter);
   }
   verifyBookSource(id,document,chapters);
