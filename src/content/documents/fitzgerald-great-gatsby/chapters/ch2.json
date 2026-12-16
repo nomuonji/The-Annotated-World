@@ -1,8 +1,8 @@
 {
   "id": "ch2",
   "title": "2. 灰の谷と広告の目",
-  "timeRange": "第2章冒頭・117読解単位",
-  "summary": "灰の谷、ウィルソン夫妻、ニューヨークでの買い物とアパートの来客。マートルの階級的自己演出、ギャツビーの噂、離婚をめぐる虚偽を読む。",
+  "timeRange": "第2章末尾まで・151読解単位",
+  "summary": "灰の谷からニューヨークへ。ウィルソン夫妻、マートルの階級的自己演出、ギャツビーの噂、結婚観と暴力、酔ったニックの断片的な語り。",
   "genres": [
     "literature"
   ],
@@ -2756,6 +2756,804 @@
           "phrase": "called me back into the room",
           "kind": "language",
           "explanation": "物理的に外出したわけではなく、空想から目の前の会話へ意識を戻されること。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-118",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 294,
+      "english": "“I almost made a mistake, too,” she declared vigorously. “I almost married a little kike who’d been after me for years. I knew he was below me. Everybody kept saying to me: ‘Lucille, that man’s way below you!’ But if I hadn’t met Chester, he’d of got me sure.”",
+      "japanese": "「私も危うく間違いを犯すところだったのよ」と彼女は勢いよく言った。「何年も私を追いかけていたちっぽけなユダヤ人の男と結婚しかけたの。私より格下だって分かってたわ。みんな『ルシール、あの男はあなたよりずっと格下よ！』って言っていた。でもチェスターに出会わなかったら、きっとあの男に捕まっていたわね」",
+      "annotations": [
+        {
+          "id": "ch2-line-118-note-1",
+          "phrase": "a little kike",
+          "kind": "context",
+          "explanation": "kike はユダヤ人に対する強い侮蔑語。ここでは人物の反ユダヤ的偏見を表す原文であり、現代の使用は避ける。和訳では侮蔑の調子を周囲の表現で示した。"
+        },
+        {
+          "id": "ch2-line-118-note-2",
+          "phrase": "who’d been after me for years",
+          "kind": "language",
+          "explanation": "be after someone は相手を追い求める。who'd been は who had been。"
+        },
+        {
+          "id": "ch2-line-118-note-3",
+          "phrase": "he’d of got me sure",
+          "kind": "language",
+          "explanation": "he'd have got me の非標準的な表記。sure はここでは確実に、という副詞的な用法。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-119",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 295,
+      "english": "“Yes, but listen,” said Myrtle Wilson, nodding her head up and down, “at least you didn’t marry him.”",
+      "japanese": "「ええ、でも聞いて」とマートル・ウィルソンは何度もうなずいて言った。「少なくともあなたは彼と結婚しなかったでしょ」",
+      "annotations": [
+        {
+          "id": "ch2-line-119-note-1",
+          "phrase": "at least you didn’t marry him",
+          "kind": "language",
+          "explanation": "at least は少なくとも。相手の話と自分の境遇の違いを強調する。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-120",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 296,
+      "english": "“I know I didn’t.”",
+      "japanese": "「ええ、しなかったわよ」",
+      "annotations": [
+        {
+          "id": "ch2-line-120-note-1",
+          "phrase": "I know I didn’t",
+          "kind": "language",
+          "explanation": "didn't の後ろに marry him が省略されている。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-121",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 297,
+      "english": "“Well, I married him,” said Myrtle, ambiguously. “And that’s the difference between your case and mine.”",
+      "japanese": "「でも私は結婚したの」とマートルは曖昧な言い方をした。「そこがあなたの場合と私の場合の違いよ」",
+      "annotations": [
+        {
+          "id": "ch2-line-121-note-1",
+          "phrase": "said Myrtle, ambiguously",
+          "kind": "context",
+          "explanation": "直前の男ではなく自分の夫を指しているが、同じ him を用いるため曖昧に響く。"
+        },
+        {
+          "id": "ch2-line-121-note-2",
+          "phrase": "the difference between your case and mine",
+          "kind": "language",
+          "explanation": "mine は my case の代わりとなる所有代名詞。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-122",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 298,
+      "english": "“Why did you, Myrtle?” demanded Catherine. “Nobody forced you to.”",
+      "japanese": "「どうして結婚したの、マートル？」とキャサリンは問いただした。「誰にも強制されてないでしょう」",
+      "annotations": [
+        {
+          "id": "ch2-line-122-note-1",
+          "phrase": "Nobody forced you to",
+          "kind": "language",
+          "explanation": "force someone to do は人に〜を強制する。do に当たる marry him が省略される。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-123",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 299,
+      "english": "Myrtle considered.",
+      "japanese": "マートルは少し考えた。",
+      "annotations": [
+        {
+          "id": "ch2-line-123-note-1",
+          "phrase": "Myrtle considered",
+          "kind": "language",
+          "explanation": "consider はここでは目的語なしで、考えを巡らせる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-124",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 300,
+      "english": "“I married him because I thought he was a gentleman,” she said finally. “I thought he knew something about breeding, but he wasn’t fit to lick my shoe.”",
+      "japanese": "「紳士だと思ったから結婚したの」と彼女はようやく言った。「育ちのよさというものを少しは分かってると思った。でも私の靴をなめる値打ちもない男だったわ」",
+      "annotations": [
+        {
+          "id": "ch2-line-124-note-1",
+          "phrase": "he knew something about breeding",
+          "kind": "language",
+          "explanation": "breeding はここでは育ち・しつけ・洗練。"
+        },
+        {
+          "id": "ch2-line-124-note-2",
+          "phrase": "he wasn’t fit to lick my shoe",
+          "kind": "context",
+          "explanation": "be fit to do は〜する資格・適性がある。極端な侮蔑によって夫への失望と階級意識を表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-125",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 301,
+      "english": "“You were crazy about him for a while,” said Catherine.",
+      "japanese": "「しばらくはあの人に夢中だったじゃない」とキャサリンは言った。",
+      "annotations": [
+        {
+          "id": "ch2-line-125-note-1",
+          "phrase": "crazy about him",
+          "kind": "language",
+          "explanation": "be crazy about someone は人に夢中である。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-126",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 302,
+      "english": "“Crazy about him!” cried Myrtle incredulously. “Who said I was crazy about him? I never was any more crazy about him than I was about that man there.”",
+      "japanese": "「あの男に夢中ですって！」とマートルは信じられないという様子で叫んだ。「誰がそんなこと言ったの？ あそこにいる男に夢中になったことがないのと同じくらい、あの人にも夢中になんかなったことないわ」",
+      "annotations": [
+        {
+          "id": "ch2-line-126-note-1",
+          "phrase": "cried Myrtle incredulously",
+          "kind": "language",
+          "explanation": "incredulously は信じられない様子で。"
+        },
+        {
+          "id": "ch2-line-126-note-2",
+          "phrase": "never was any more crazy about him than",
+          "kind": "language",
+          "explanation": "not any more A than B はBがそうでないのと同じくAでもないという比較。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-127",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 303,
+      "english": "She pointed suddenly at me, and everyone looked at me accusingly. I tried to show by my expression that I expected no affection.",
+      "japanese": "彼女は突然私を指さし、みんなが私を責めるように見た。私は好意など期待していないことを表情で示そうとした。",
+      "annotations": [
+        {
+          "id": "ch2-line-127-note-1",
+          "phrase": "looked at me accusingly",
+          "kind": "language",
+          "explanation": "accusingly は責めるように。"
+        },
+        {
+          "id": "ch2-line-127-note-2",
+          "phrase": "I expected no affection",
+          "kind": "context",
+          "explanation": "突然比較対象にされたニックの困惑を、乾いたユーモアで表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-128",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 304,
+      "english": "“The only crazy I was was when I married him. I knew right away I made a mistake. He borrowed somebody’s best suit to get married in, and never even told me about it, and the man came after it one day when he was out: ‘Oh, is that your suit?’ I said. ‘This is the first I ever heard about it.’ But I gave it to him and then I lay down and cried to beat the band all afternoon.”",
+      "japanese": "「私がどうかしていたのは、あの人と結婚したときだけよ。間違いだったってすぐに分かった。結婚式に着る一張羅を人から借りていたのに、私には何も言わなかったの。ある日あの人が留守のときに持ち主が取りに来たわ。『まあ、あなたの服だったんですか？』って私、言ったの。『今初めて聞きました』って。返してあげた後、横になって午後いっぱい、これでもかってほど泣いたわ」",
+      "annotations": [
+        {
+          "id": "ch2-line-128-note-1",
+          "phrase": "The only crazy I was was when I married him",
+          "kind": "language",
+          "explanation": "crazy about him への反論として crazy を「正気でなかった」に転じた非標準的な言い回し。"
+        },
+        {
+          "id": "ch2-line-128-note-2",
+          "phrase": "somebody’s best suit to get married in",
+          "kind": "language",
+          "explanation": "in は結婚式でその服を着るという意味。to get married in が suit を修飾。"
+        },
+        {
+          "id": "ch2-line-128-note-3",
+          "phrase": "cried to beat the band",
+          "kind": "language",
+          "explanation": "to beat the band は非常に激しく、盛大に、という米国の口語表現。"
+        },
+        {
+          "id": "ch2-line-128-note-4",
+          "phrase": "never even told me about it",
+          "kind": "context",
+          "explanation": "借り物の礼服がマートルの期待した社会的地位と実際の経済事情の隔たりを象徴する。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-129",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 305,
+      "english": "“She really ought to get away from him,” resumed Catherine to me. “They’ve been living over that garage for eleven years. And Tom’s the first sweetie she ever had.”",
+      "japanese": "「本当にあの人から離れた方がいいわ」とキャサリンは私に話を戻した。「あの修理店の上に十一年も住んでいるのよ。それにトムは彼女にとって初めての恋人なの」",
+      "annotations": [
+        {
+          "id": "ch2-line-129-note-1",
+          "phrase": "ought to get away from him",
+          "kind": "language",
+          "explanation": "ought to は〜すべき。get away from は人や場所から離れる。"
+        },
+        {
+          "id": "ch2-line-129-note-2",
+          "phrase": "the first sweetie she ever had",
+          "kind": "language",
+          "explanation": "sweetie は親しい相手・恋人。ここでは結婚後の愛人を指すキャサリンの説明。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-130",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 306,
+      "english": "The bottle of whisky—a second one—was now in constant demand by all present, excepting Catherine, who “felt just as good on nothing at all.” Tom rang for the janitor and sent him for some celebrated sandwiches, which were a complete supper in themselves. I wanted to get out and walk eastward toward the park through the soft twilight, but each time I tried to go I became entangled in some wild, strident argument which pulled me back, as if with ropes, into my chair.",
+      "japanese": "ウイスキーの瓶——二本目だった——は、何も飲まなくても同じくらい気分がいいというキャサリンを除き、その場の全員からひっきりなしに求められていた。トムは管理人を呼び、有名なサンドイッチを買いに行かせた。それだけで夕食になるような品だった。私は外へ出て、柔らかな夕暮れの中を東の公園へ向かって歩きたかった。しかし帰ろうとするたびに、荒々しく甲高い言い争いに巻き込まれ、まるで縄で引かれるように椅子へ戻されてしまった。",
+      "annotations": [
+        {
+          "id": "ch2-line-130-note-1",
+          "phrase": "in constant demand by all present",
+          "kind": "language",
+          "explanation": "in demand は求められている。all present はその場にいる全員。"
+        },
+        {
+          "id": "ch2-line-130-note-2",
+          "phrase": "a complete supper in themselves",
+          "kind": "language",
+          "explanation": "in themselves はそれ自体で。他の料理なしでも夕食として成立する。"
+        },
+        {
+          "id": "ch2-line-130-note-3",
+          "phrase": "became entangled in some wild, strident argument",
+          "kind": "language",
+          "explanation": "become entangled in は〜に巻き込まれる。strident は甲高く耳障りな。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-131",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 307,
+      "english": "Yet high over the city our line of yellow windows must have contributed their share of human secrecy to the casual watcher in the darkening streets, and I saw him too, looking up and wondering. I was within and without, simultaneously enchanted and repelled by the inexhaustible variety of life.",
+      "japanese": "それでも街の高いところに並ぶ私たちの黄色い窓は、暗くなりゆく通りをたまたま見上げる人に、人間の秘密の一端を想像させていたに違いない。私にはその人の姿も見えた。見上げて不思議に思っている姿が。私は内側にも外側にもいて、尽きることのない人生の多様さに、同時に魅了され、嫌悪していた。",
+      "annotations": [
+        {
+          "id": "ch2-line-131-note-1",
+          "phrase": "must have contributed their share of human secrecy",
+          "kind": "language",
+          "explanation": "must have＋過去分詞は過去の事態についての強い推量。their share はその分け前・一端。"
+        },
+        {
+          "id": "ch2-line-131-note-2",
+          "phrase": "I was within and without",
+          "kind": "context",
+          "explanation": "宴会の参加者でありながら外から眺める観察者でもあるというニックの二重の位置。"
+        },
+        {
+          "id": "ch2-line-131-note-3",
+          "phrase": "simultaneously enchanted and repelled",
+          "kind": "language",
+          "explanation": "simultaneously は同時に。enchanted と repelled の対立が語り手の両価的な感情を表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-132",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 308,
+      "english": "Myrtle pulled her chair close to mine, and suddenly her warm breath poured over me the story of her first meeting with Tom.",
+      "japanese": "マートルは椅子を私の椅子のそばへ引き寄せ、突然、温かい息とともにトムとの最初の出会いの話を私に浴びせかけた。",
+      "annotations": [
+        {
+          "id": "ch2-line-132-note-1",
+          "phrase": "her warm breath poured over me the story",
+          "kind": "language",
+          "explanation": "pour over は液体が流れかかる動き。息と話が聞き手に押し寄せるという比喩。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-133",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 309,
+      "english": "“It was on the two little seats facing each other that are always the last ones left on the train. I was going up to New York to see my sister and spend the night. He had on a dress suit and patent leather shoes, and I couldn’t keep my eyes off him, but every time he looked at me I had to pretend to be looking at the advertisement over his head.",
+      "japanese": "「列車でいつも最後まで空いている、向かい合わせの小さな二つの席だったわ。妹に会って一晩泊まるためにニューヨークへ向かっていたの。あの人は礼服にエナメル革の靴を履いていて、目が離せなかった。でも私を見るたびに、頭の上の広告を見ているふりをしなくちゃならなかったの。",
+      "annotations": [
+        {
+          "id": "ch2-line-133-note-1",
+          "phrase": "the last ones left on the train",
+          "kind": "language",
+          "explanation": "ones は seats を代用し、left は残っているという過去分詞。"
+        },
+        {
+          "id": "ch2-line-133-note-2",
+          "phrase": "a dress suit and patent leather shoes",
+          "kind": "context",
+          "explanation": "礼服と光沢のある革靴。夫の借り物の礼服の話と対照をなす、マートルが重視する服装の記号。"
+        },
+        {
+          "id": "ch2-line-133-note-3",
+          "phrase": "couldn’t keep my eyes off him",
+          "kind": "language",
+          "explanation": "keep one's eyes off は〜から目をそらしておく。否定で目が離せない。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-134",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 310,
+      "english": "When we came into the station he was next to me, and his white shirtfront pressed against my arm, and so I told him I’d have to call a policeman, but he knew I lied. I was so excited that when I got into a taxi with him I didn’t hardly know I wasn’t getting into a subway train. All I kept thinking about, over and over, was ‘You can’t live forever; you can’t live forever.’ ”",
+      "japanese": "駅に着くと彼が隣に来て、白いシャツの胸元が私の腕に押しつけられた。それで警官を呼ぶわよって言ったけど、彼は私の言葉が本気でないと分かっていたの。あまりにも興奮していたから、一緒にタクシーに乗ったときも、地下鉄じゃないことさえほとんど分からなかった。何度も何度も、『永遠に生きられるわけじゃない、永遠に生きられるわけじゃない』って考えてばかりいたわ」",
+      "annotations": [
+        {
+          "id": "ch2-line-134-note-1",
+          "phrase": "I didn’t hardly know",
+          "kind": "language",
+          "explanation": "否定の didn't と hardly を重ねた非標準的な口語。標準的には I hardly knew。"
+        },
+        {
+          "id": "ch2-line-134-note-2",
+          "phrase": "All I kept thinking about",
+          "kind": "language",
+          "explanation": "All (that) I kept thinking about was ... は考えていたことのすべてが〜だったという強調。"
+        },
+        {
+          "id": "ch2-line-134-note-3",
+          "phrase": "You can’t live forever",
+          "kind": "context",
+          "explanation": "マートルが出会いを振り返る際の自己正当化とも読める。彼女自身の語りであり、トムの行動についての独立した証言ではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-135",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 311,
+      "english": "She turned to Mrs. McKee and the room rang full of her artificial laughter.",
+      "japanese": "彼女はマッキー夫人の方を向き、部屋中に作り笑いが鳴り響いた。",
+      "annotations": [
+        {
+          "id": "ch2-line-135-note-1",
+          "phrase": "rang full of her artificial laughter",
+          "kind": "language",
+          "explanation": "ring は音が響く。artificial は作られた、不自然な。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-136",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 312,
+      "english": "“My dear,” she cried, “I’m going to give you this dress as soon as I’m through with it. I’ve got to get another one tomorrow. I’m going to make a list of all the things I’ve got to get. A massage and a wave, and a collar for the dog, and one of those cute little ashtrays where you touch a spring, and a wreath with a black silk bow for mother’s grave that’ll last all summer. I got to write down a list so I won’t forget all the things I got to do.”",
+      "japanese": "「ねえ」と彼女は叫んだ。「このドレス、着なくなったらあなたにあげるわ。明日には別のを買わなきゃ。買わなきゃいけないものを全部リストにするわ。マッサージと髪のウェーブ、犬の首輪、それからばねを押す仕掛けのかわいい小さな灰皿、母のお墓には黒い絹のリボンが付いた夏じゅうもつ花輪。やることを忘れないようにリストを書かなくちゃ」",
+      "annotations": [
+        {
+          "id": "ch2-line-136-note-1",
+          "phrase": "as soon as I’m through with it",
+          "kind": "language",
+          "explanation": "be through with は〜を使い終える、関係を終える。"
+        },
+        {
+          "id": "ch2-line-136-note-2",
+          "phrase": "A massage and a wave",
+          "kind": "language",
+          "explanation": "wave はここでは髪にウェーブをつける美容施術。"
+        },
+        {
+          "id": "ch2-line-136-note-3",
+          "phrase": "a wreath with a black silk bow",
+          "kind": "context",
+          "explanation": "美容、犬用品、家庭用品、墓の花輪が同じ買い物リストに並ぶ。消費が社交的自己演出と日常の義務の両方に結びつく。"
+        },
+        {
+          "id": "ch2-line-136-note-4",
+          "phrase": "I got to write down a list",
+          "kind": "language",
+          "explanation": "I've got to の have が省略された口語。write down は書き留める。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-137",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 313,
+      "english": "It was nine o’clock—almost immediately afterward I looked at my watch and found it was ten. Mr. McKee was asleep on a chair with his fists clenched in his lap, like a photograph of a man of action. Taking out my handkerchief I wiped from his cheek the spot of dried lather that had worried me all the afternoon.",
+      "japanese": "九時だった。ほとんどすぐ後で腕時計を見ると十時になっていた。マッキー氏は膝の上で拳を握りしめたまま椅子で眠っていた。まるで行動的な男の写真のようだった。私はハンカチを取り出し、午後じゅう気になっていた乾いた石鹸の泡を彼の頬から拭き取った。",
+      "annotations": [
+        {
+          "id": "ch2-line-137-note-1",
+          "phrase": "almost immediately afterward",
+          "kind": "context",
+          "explanation": "時計の一時間が瞬時に過ぎたように語られ、酔ったニックの時間感覚の不確かさを示す。"
+        },
+        {
+          "id": "ch2-line-137-note-2",
+          "phrase": "with his fists clenched in his lap",
+          "kind": "language",
+          "explanation": "with＋名詞＋過去分詞で付帯状況を示す。"
+        },
+        {
+          "id": "ch2-line-137-note-3",
+          "phrase": "like a photograph of a man of action",
+          "kind": "context",
+          "explanation": "眠っている写真家を行動的な男の写真にたとえる逆説的な比喩。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-138",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 314,
+      "english": "The little dog was sitting on the table looking with blind eyes through the smoke, and from time to time groaning faintly. People disappeared, reappeared, made plans to go somewhere, and then lost each other, searched for each other, found each other a few feet away. Some time toward midnight Tom Buchanan and Mrs. Wilson stood face to face discussing, in impassioned voices, whether Mrs. Wilson had any right to mention Daisy’s name.",
+      "japanese": "小さな犬はテーブルに座り、煙の向こうを何も見えないような目で見つめ、時折かすかにうなっていた。人々は姿を消しては現れ、どこかへ行く計画を立てては互いを見失い、探し回り、数フィート先で見つけ合った。真夜中近くのある時、トム・ブキャナンとウィルソン夫人は向かい合って、彼女にデイジーの名を口にする権利があるのかを激しい声で言い争っていた。",
+      "annotations": [
+        {
+          "id": "ch2-line-138-note-1",
+          "phrase": "from time to time groaning faintly",
+          "kind": "language",
+          "explanation": "from time to time は時折。faintly はかすかに。"
+        },
+        {
+          "id": "ch2-line-138-note-2",
+          "phrase": "found each other a few feet away",
+          "kind": "context",
+          "explanation": "狭い部屋で人々が互いを見失う反復が、宴会の混乱と酔いを表す。"
+        },
+        {
+          "id": "ch2-line-138-note-3",
+          "phrase": "whether Mrs. Wilson had any right to mention Daisy’s name",
+          "kind": "context",
+          "explanation": "愛人と妻を区別するトムの支配的態度が、名前を口にする権利の争いとして表れる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-139",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 315,
+      "english": "“Daisy! Daisy! Daisy!” shouted Mrs. Wilson. “I’ll say it whenever I want to! Daisy! Dai—”",
+      "japanese": "「デイジー！ デイジー！ デイジー！」ウィルソン夫人は叫んだ。「言いたいときにいつでも言ってやるわ！ デイジー！ デイ——」",
+      "annotations": [
+        {
+          "id": "ch2-line-139-note-1",
+          "phrase": "whenever I want to",
+          "kind": "language",
+          "explanation": "whenever は〜したいときはいつでも。want to の後に say it が省略されている。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-140",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 316,
+      "english": "Making a short deft movement, Tom Buchanan broke her nose with his open hand.",
+      "japanese": "トム・ブキャナンは素早く手を動かし、平手で彼女の鼻を折った。",
+      "annotations": [
+        {
+          "id": "ch2-line-140-note-1",
+          "phrase": "a short deft movement",
+          "kind": "language",
+          "explanation": "deft は手際のよい、器用な。ここでは暴力が一瞬の動作として記述される。"
+        },
+        {
+          "id": "ch2-line-140-note-2",
+          "phrase": "broke her nose",
+          "kind": "context",
+          "explanation": "トムがマートルに加えた身体的暴力。前章の威圧的な振る舞いが明確な加害として現れる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-141",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 317,
+      "english": "Then there were bloody towels upon the bathroom floor, and women’s voices scolding, and high over the confusion a long broken wail of pain. Mr. McKee awoke from his doze and started in a daze toward the door.",
+      "japanese": "それから浴室の床には血のついたタオルがあり、女たちの叱る声がして、混乱の上に苦痛に満ちた長く途切れがちな泣き声が響いた。マッキー氏はうたた寝から目覚め、ぼうっとしたまま戸口へ向かった。",
+      "annotations": [
+        {
+          "id": "ch2-line-141-note-1",
+          "phrase": "a long broken wail of pain",
+          "kind": "language",
+          "explanation": "wail は悲痛な泣き声。broken は途中で途切れるような。"
+        },
+        {
+          "id": "ch2-line-141-note-2",
+          "phrase": "awoke from his doze",
+          "kind": "language",
+          "explanation": "doze は浅い眠り、うたた寝。in a daze はぼんやりした状態で。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-142",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 318,
+      "english": "When he had gone halfway he turned around and stared at the scene—his wife and Catherine scolding and consoling as they stumbled here and there among the crowded furniture with articles of aid, and the despairing figure on the couch, bleeding fluently, and trying to spread a copy of Town Tattle over the tapestry scenes of Versailles. Then Mr. McKee turned and continued on out the door. Taking my hat from the chandelier, I followed.",
+      "japanese": "半ばまで行くと振り返り、その光景をじっと見た。妻とキャサリンは叱ったり慰めたりしながら、手当ての道具を持ってぎっしり詰まった家具の間をあちこちよろめき、ソファには絶望した人影があって、血を流しながらヴェルサイユの風景を織り込んだ布の上に『タウン・タトル』を広げようとしていた。やがてマッキー氏は向き直って戸口から出ていった。私はシャンデリアから帽子を取り、後に続いた。",
+      "annotations": [
+        {
+          "id": "ch2-line-142-note-1",
+          "phrase": "scolding and consoling",
+          "kind": "language",
+          "explanation": "scold は叱る、console は慰める。対照的な行動を並べる。"
+        },
+        {
+          "id": "ch2-line-142-note-2",
+          "phrase": "articles of aid",
+          "kind": "language",
+          "explanation": "article は物品、道具。ここでは手当てに使う物。"
+        },
+        {
+          "id": "ch2-line-142-note-3",
+          "phrase": "over the tapestry scenes of Versailles",
+          "kind": "context",
+          "explanation": "豪華さを演出していた家具の布地を雑誌で覆おうとする。宴会の虚飾と暴力の結果が同じ場面で重なる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-143",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 319,
+      "english": "“Come to lunch some day,” he suggested, as we groaned down in the elevator.",
+      "japanese": "「いつか昼食にいらっしゃい」と、エレベーターがうなりながら降りる間に彼は誘った。",
+      "annotations": [
+        {
+          "id": "ch2-line-143-note-1",
+          "phrase": "as we groaned down in the elevator",
+          "kind": "language",
+          "explanation": "groan はうなる。乗っている人々にエレベーターの機械音を重ねた表現。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-144",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 320,
+      "english": "“Where?”",
+      "japanese": "「どこへ？」",
+      "annotations": [
+        {
+          "id": "ch2-line-144-note-1",
+          "phrase": "Where",
+          "kind": "language",
+          "explanation": "Where shall I come? などを省いた短い疑問。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-145",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 321,
+      "english": "“Anywhere.”",
+      "japanese": "「どこでも」",
+      "annotations": [
+        {
+          "id": "ch2-line-145-note-1",
+          "phrase": "Anywhere",
+          "kind": "language",
+          "explanation": "場所を特定しない返答。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-146",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 322,
+      "english": "“Keep your hands off the lever,” snapped the elevator boy.",
+      "japanese": "「レバーに手を触れないでください」とエレベーター係の少年がきつく言った。",
+      "annotations": [
+        {
+          "id": "ch2-line-146-note-1",
+          "phrase": "Keep your hands off the lever",
+          "kind": "language",
+          "explanation": "keep one's hands off は〜に手を出さない、触れない。snap は短くきつく言う。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-147",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 323,
+      "english": "“I beg your pardon,” said Mr. McKee with dignity, “I didn’t know I was touching it.”",
+      "japanese": "「失礼しました」とマッキー氏は威厳を保って言った。「触っているとは気づきませんでした」",
+      "annotations": [
+        {
+          "id": "ch2-line-147-note-1",
+          "phrase": "I beg your pardon",
+          "kind": "language",
+          "explanation": "丁寧な謝罪や聞き返しの定型句。ここでは謝罪。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-148",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 324,
+      "english": "“All right,” I agreed, “I’ll be glad to.”",
+      "japanese": "「分かりました」と私は同意した。「喜んで」",
+      "annotations": [
+        {
+          "id": "ch2-line-148-note-1",
+          "phrase": "I’ll be glad to",
+          "kind": "language",
+          "explanation": "直前の誘いを受け、come to lunch が省略されている。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-149",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 325,
+      "english": "… I was standing beside his bed and he was sitting up between the sheets, clad in his underwear, with a great portfolio in his hands.",
+      "japanese": "……私は彼のベッドのそばに立っていた。彼は下着姿でシーツの間に上半身を起こし、手に大きな作品集を持っていた。",
+      "annotations": [
+        {
+          "id": "ch2-line-149-note-1",
+          "phrase": "clad in his underwear",
+          "kind": "language",
+          "explanation": "clad in は〜を身にまとった。文語的な表現。"
+        },
+        {
+          "id": "ch2-line-149-note-2",
+          "phrase": "a great portfolio in his hands",
+          "kind": "context",
+          "explanation": "portfolio は写真や絵などをまとめた作品集。省略記号で場面が突然切り替わり、途中の出来事は語られない。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-150",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 326,
+      "english": "“Beauty and the Beast… Loneliness… Old Grocery Horse… Brook’n Bridge…”",
+      "japanese": "「美女と野獣……孤独……食料品店の老馬……ブルックリン橋……」",
+      "annotations": [
+        {
+          "id": "ch2-line-150-note-1",
+          "phrase": "Brook’n Bridge",
+          "kind": "language",
+          "explanation": "Brooklyn Bridge を短く発音したような表記。ほかの語句も写真作品の題名として断片的に並ぶ。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-151",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 327,
+      "english": "Then I was lying half asleep in the cold lower level of the Pennsylvania Station, staring at the morning Tribune, and waiting for the four o’clock train.",
+      "japanese": "それから私はペンシルヴェニア駅の寒い下層階で、半分眠りながら横になり、朝刊の『トリビューン』を眺めて四時の列車を待っていた。",
+      "annotations": [
+        {
+          "id": "ch2-line-151-note-1",
+          "phrase": "lying half asleep",
+          "kind": "language",
+          "explanation": "lie は横たわる。half asleep は半分眠った状態。"
+        },
+        {
+          "id": "ch2-line-151-note-2",
+          "phrase": "the cold lower level of the Pennsylvania Station",
+          "kind": "context",
+          "explanation": "アパートから駅への移動は語られない。華やかな消費の場面から冷たい駅での孤独へ切り替わり、断片的な叙述のまま章が終わる。"
         }
       ]
     }
