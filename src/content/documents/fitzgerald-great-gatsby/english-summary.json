@@ -252,12 +252,12 @@
       "paragraphs": [
         {
           "english": "The confrontation at the hotel makes the limits of Gatsby's dream explicit. Daisy's daughter has already made the intervening years visible, and Daisy cannot truthfully declare that she never loved Tom. Tom, meanwhile, challenges Gatsby's business dealings and social standing. The conflict is therefore not merely a contest between two men for a woman's affection; it is also a struggle over whose account of the past will prevail. After Myrtle is killed by Gatsby's car, Gatsby tells Nick that Daisy was driving and that he intends to protect her. Nick did not witness the accident, and his later observation of the Buchanans together cannot establish exactly what they agreed to do.",
-          "japanese": "ホテルでの対立はギャツビーの夢の限界を明らかにする。デイジーの娘はすでに二人が離れていた年月を目に見えるものにしており、デイジーはトムを一度も愛さなかったと真実を語ることはできない。一方、トムはギャツビーの事業上の取引と社会的地位を問題にする。したがって対立は、二人の男が女性の愛情を奪い合うだけでなく、誰の過去についての説明が優勢になるかをめぐる争いでもある。ギャツビーの車によってマートルが命を落とした後、ギャツビーは運転していたのはデイジーで、彼女を守るつもりだとニックに話す。ニックは事故を目撃していない。また後でブキャナン夫妻が一緒にいる姿を見ても、二人が正確に何をすることに合意したのかは確定できない。",
+          "japanese": "ホテルでの対立はギャツビーの夢の限界を明らかにする。デイジーの娘はすでに二人が離れていた年月を目に見えるものにしており、デイジーはトムを一度も愛したことがないとは、正直には言えない。一方、トムはギャツビーの事業上の取引と社会的地位を問題にする。したがって対立は、二人の男が女性の愛情を奪い合うだけでなく、誰の過去についての説明が優勢になるかをめぐる争いでもある。ギャツビーの車によってマートルが命を落とした後、ギャツビーは運転していたのはデイジーで、彼女を守るつもりだとニックに話す。ニックは事故を目撃していない。また後でブキャナン夫妻が一緒にいる姿を見ても、二人が正確に何をすることに合意したのかは確定できない。",
           "annotations": [
             {
-              "phrase": "makes the limits",
-              "explanation": "限界を明らかにする。make＋目的語＋形容詞で目的語の状態を変える。",
-              "kind": "language"
+              "phrase": "makes the limits of Gatsby's dream explicit",
+              "kind": "language",
+              "explanation": "ギャツビーの夢の限界を明確にする。make＋目的語（the limits of Gatsby's dream）＋形容詞（explicit）で、目的語をある状態にする。"
             },
             {
               "phrase": "cannot truthfully declare",
@@ -333,8 +333,8 @@
       "chapterId": "ch9",
       "paragraphs": [
         {
-          "english": "The funeral makes visible what Gatsby's parties concealed: the difference between people who enjoy his hospitality and people willing to assume responsibility for a relationship with him. His father arrives with a record of the young man's plans for self-improvement, restoring a part of Gatsby's ambition that precedes the romance with Daisy. Nick condemns Tom and Daisy for leaving others to bear the consequences of their actions, yet Jordan's criticism also complicates Nick's claim to honesty. In the closing reflection, the green light comes to signify a future imagined from within the hold of the past. Gatsby's greatness remains inseparable from his failure: aspiration is powerful, but it cannot undo time.",
-          "japanese": "葬儀はギャツビーの宴会が隠していた違いを可視化する。彼のもてなしを楽しむ人々と、彼との関係に責任を引き受ける意思のある人々の違いだ。父は青年期の自己改善計画の記録を持って現れ、デイジーとの恋愛以前の野心を再び読者に示す。ニックは行動の結果を他人に負わせたトムとデイジーを非難するが、ジョーダンの批判はニック自身の誠実さの主張も複雑にする。最後の省察で緑の灯は、過去の束縛の中から思い描かれる未来を意味するようになる。ギャツビーの偉大さは失敗と切り離せない。憧れは強い力を持つが、時間を元に戻すことはできない。",
+          "english": "The funeral makes visible what Gatsby's parties concealed: the difference between people who enjoy his hospitality and people willing to assume responsibility for a relationship with him. His father arrives with a record of the young man's plans for self-improvement, restoring a part of Gatsby's ambition that precedes the romance with Daisy. Tom admits to Nick that he identified Gatsby as the car's owner, but this does not establish that he knew who had been driving. Nick condemns Tom and Daisy for leaving others to bear the consequences of their actions, yet Jordan's criticism also complicates Nick's claim to honesty. In the closing reflection, the green light comes to signify a future imagined from within the hold of the past. Gatsby's greatness remains inseparable from his failure: aspiration is powerful, but it cannot undo time.",
+          "japanese": "葬儀はギャツビーの宴会が隠していた違いを可視化する。彼のもてなしを楽しむ人々と、彼との関係に責任を引き受ける意思のある人々の違いだ。父は青年期の自己改善計画の記録を持って現れ、デイジーとの恋愛以前の野心を再び読者に示す。トムは車の所有者がギャツビーだとジョージに教えたことをニックに認める。しかし、それだけではトムが誰の運転だったか知っていたことにはならない。ニックは行動の結果を他人に負わせたトムとデイジーを非難するが、ジョーダンの批判はニック自身の誠実さの主張も複雑にする。最後の省察で緑の灯は、過去の束縛の中から思い描かれる未来を意味するようになる。ギャツビーの偉大さは失敗と切り離せない。憧れは強い力を持つが、時間を元に戻すことはできない。",
           "annotations": [
             {
               "phrase": "assume responsibility for",
@@ -370,6 +370,11 @@
               "phrase": "the green light comes to signify",
               "explanation": "結末の舟の比喩は未来へ向かう努力と過去へ引き戻される力を重ねる。ここで個人的な恋愛から、より広い人間の時間経験へ象徴が移る。",
               "kind": "context"
+            },
+            {
+              "phrase": "this does not establish that",
+              "kind": "language",
+              "explanation": "これだけでは～という事実は確定しない。証言から確実に導ける範囲を限定する表現。"
             }
           ]
         }
