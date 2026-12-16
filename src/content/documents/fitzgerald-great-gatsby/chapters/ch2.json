@@ -1,8 +1,8 @@
 {
   "id": "ch2",
   "title": "2. 灰の谷と広告の目",
-  "timeRange": "第2章冒頭・25読解単位",
-  "summary": "灰の谷とエックルバーグ博士の広告、ウィルソンの修理店、マートルとの出会い。トムの経済的優位と夫婦関係を読む。",
+  "timeRange": "第2章冒頭・55読解単位",
+  "summary": "灰の谷、ウィルソン夫妻、ニューヨークへの移動と買い物。マートルの消費と階級的な自己演出を読む。",
   "genres": [
     "literature"
   ],
@@ -650,6 +650,672 @@
           "phrase": "just as George Wilson emerged",
           "kind": "language",
           "explanation": "just as はちょうど〜したとき。二つの行動の同時性を示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-26",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 202,
+      "english": "We waited for her down the road and out of sight. It was a few days before the Fourth of July, and a grey, scrawny Italian child was setting torpedoes in a row along the railroad track.",
+      "japanese": "私たちは道の先の、人目につかないところで彼女を待った。独立記念日の数日前で、灰色に汚れた痩せっぽちのイタリア系の子どもが、線路に沿って爆竹を一列に並べていた。",
+      "annotations": [
+        {
+          "id": "ch2-line-26-note-1",
+          "phrase": "out of sight",
+          "kind": "language",
+          "explanation": "視界に入らない、人目につかない。"
+        },
+        {
+          "id": "ch2-line-26-note-2",
+          "phrase": "the Fourth of July",
+          "kind": "context",
+          "explanation": "米国の独立記念日。ここで torpedoes は祝祭用の爆竹を指す。"
+        },
+        {
+          "id": "ch2-line-26-note-3",
+          "phrase": "a grey, scrawny Italian child",
+          "kind": "context",
+          "explanation": "scrawny は痩せこけた。灰色の描写がこの土地の子どもにも及んでいる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-27",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 203,
+      "english": "“Terrible place, isn’t it,” said Tom, exchanging a frown with Doctor Eckleburg.",
+      "japanese": "「ひどい場所だろう」とトムは言い、エックルバーグ博士としかめ面を交わした。",
+      "annotations": [
+        {
+          "id": "ch2-line-27-note-1",
+          "phrase": "exchanging a frown with Doctor Eckleburg",
+          "kind": "context",
+          "explanation": "広告の顔を会話相手のように扱う擬人化。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-28",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 204,
+      "english": "“Awful.”",
+      "japanese": "「ひどいね」",
+      "annotations": [
+        {
+          "id": "ch2-line-28-note-1",
+          "phrase": "Awful",
+          "kind": "language",
+          "explanation": "It's awful の主語・動詞を省いた返事。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-29",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 205,
+      "english": "“It does her good to get away.”",
+      "japanese": "「ここを離れるのはあいつのためになるんだ」",
+      "annotations": [
+        {
+          "id": "ch2-line-29-note-1",
+          "phrase": "does her good to get away",
+          "kind": "language",
+          "explanation": "do someone good は人のためになる。get away はその場や日常から離れる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-30",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 206,
+      "english": "“Doesn’t her husband object?”",
+      "japanese": "「夫は反対しないのか？」",
+      "annotations": [
+        {
+          "id": "ch2-line-30-note-1",
+          "phrase": "her husband object",
+          "kind": "language",
+          "explanation": "object は動詞で異議を唱える、反対する。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-31",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 207,
+      "english": "“Wilson? He thinks she goes to see her sister in New York. He’s so dumb he doesn’t know he’s alive.”",
+      "japanese": "「ウィルソンか？ ニューヨークにいる妹に会いに行くと思っている。自分が生きてることも分からないくらい鈍いんだ」",
+      "annotations": [
+        {
+          "id": "ch2-line-31-note-1",
+          "phrase": "so dumb he doesn’t know he’s alive",
+          "kind": "language",
+          "explanation": "so ... (that) ... の結果構文。that は省略。侮辱を誇張した発言であり、ウィルソンの能力の客観的評価ではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-32",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 208,
+      "english": "So Tom Buchanan and his girl and I went up together to New York—or not quite together, for Mrs. Wilson sat discreetly in another car. Tom deferred that much to the sensibilities of those East Eggers who might be on the train.",
+      "japanese": "こうしてトム・ブキャナンとその愛人と私はニューヨークへ向かった。もっとも完全に一緒だったわけではない。ウィルソン夫人は人目を避けて別の車両に座ったからだ。トムも列車に乗り合わせているかもしれないイースト・エッグの住人たちの感情には、その程度の配慮を示した。",
+      "annotations": [
+        {
+          "id": "ch2-line-32-note-1",
+          "phrase": "or not quite together",
+          "kind": "language",
+          "explanation": "not quite は完全には〜でない。直前の together を言い直す。"
+        },
+        {
+          "id": "ch2-line-32-note-2",
+          "phrase": "deferred that much to the sensibilities",
+          "kind": "language",
+          "explanation": "defer to は相手の意向や判断を尊重する。sensibilities は感情・繊細な感覚。"
+        },
+        {
+          "id": "ch2-line-32-note-3",
+          "phrase": "those East Eggers",
+          "kind": "context",
+          "explanation": "イースト・エッグの住民を指す造語。トムは不倫そのものより同じ階級の人々に見られることを気にする。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-33",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 209,
+      "english": "She had changed her dress to a brown figured muslin, which stretched tight over her rather wide hips as Tom helped her to the platform in New York. At the newsstand she bought a copy of Town Tattle and a moving-picture magazine, and in the station drugstore some cold cream and a small flask of perfume.",
+      "japanese": "彼女は茶色の模様入りモスリンの服に着替えていた。トムがニューヨークのホームへ降りるのを手伝うと、その布はやや幅の広い腰にぴんと張った。新聞売り場では『タウン・タトル』と映画雑誌を買い、駅のドラッグストアではコールドクリームと小瓶の香水を買った。",
+      "annotations": [
+        {
+          "id": "ch2-line-33-note-1",
+          "phrase": "a brown figured muslin",
+          "kind": "language",
+          "explanation": "figured は模様入りの、muslin は薄手の綿布などの織物。"
+        },
+        {
+          "id": "ch2-line-33-note-2",
+          "phrase": "a moving-picture magazine",
+          "kind": "context",
+          "explanation": "映画雑誌。ゴシップ誌と化粧品の購入とともに、マートルの都市生活への関心を具体的に示す。"
+        },
+        {
+          "id": "ch2-line-33-note-3",
+          "phrase": "a small flask of perfume",
+          "kind": "language",
+          "explanation": "flask は小瓶・容器。香水を持ち歩くための小さな瓶。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-34",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 210,
+      "english": "Upstairs, in the solemn echoing drive she let four taxicabs drive away before she selected a new one, lavender-coloured with grey upholstery, and in this we slid out from the mass of the station into the glowing sunshine. But immediately she turned sharply from the window and, leaning forward, tapped on the front glass.",
+      "japanese": "上階の厳かに音が響く車寄せで、彼女はタクシーを四台も見送ってから、灰色の内装を持つラベンダー色の新車を選んだ。それに乗って私たちは巨大な駅舎から輝く日差しの中へ滑り出た。だがすぐに彼女は窓からさっと向き直り、身を乗り出して前のガラスを軽くたたいた。",
+      "annotations": [
+        {
+          "id": "ch2-line-34-note-1",
+          "phrase": "let four taxicabs drive away",
+          "kind": "language",
+          "explanation": "let＋目的語＋動詞原形。四台を行かせる、つまり見送る。"
+        },
+        {
+          "id": "ch2-line-34-note-2",
+          "phrase": "lavender-coloured with grey upholstery",
+          "kind": "context",
+          "explanation": "upholstery は座席の張り地。実用的な移動手段を色や内装で選ぶ描写。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-35",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 211,
+      "english": "“I want to get one of those dogs,” she said earnestly. “I want to get one for the apartment. They’re nice to have—a dog.”",
+      "japanese": "「あの犬が一匹欲しいわ」と彼女は真剣に言った。「アパートに一匹欲しいの。いるといいものよ——犬って」",
+      "annotations": [
+        {
+          "id": "ch2-line-35-note-1",
+          "phrase": "They’re nice to have—a dog",
+          "kind": "language",
+          "explanation": "一般的な犬について複数形で話し、末尾で a dog と言い直す口語。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-36",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 212,
+      "english": "We backed up to a grey old man who bore an absurd resemblance to John D. Rockefeller. In a basket swung from his neck cowered a dozen very recent puppies of an indeterminate breed.",
+      "japanese": "私たちは車を後退させ、ジョン・D・ロックフェラーに妙なほど似た白髪の老人のところへ戻った。首から下げられた籠には、生まれて間もない犬種の分からない子犬が十数匹、身をすくめていた。",
+      "annotations": [
+        {
+          "id": "ch2-line-36-note-1",
+          "phrase": "bore an absurd resemblance to",
+          "kind": "language",
+          "explanation": "bear a resemblance to は〜に似ている。bore は bear の過去形。"
+        },
+        {
+          "id": "ch2-line-36-note-2",
+          "phrase": "John D. Rockefeller",
+          "kind": "context",
+          "explanation": "石油事業で巨富を築いた実業家。路上の犬売りが大富豪に似ているという対照が滑稽さを生む。"
+        },
+        {
+          "id": "ch2-line-36-note-3",
+          "phrase": "cowered a dozen very recent puppies",
+          "kind": "language",
+          "explanation": "場所を表す句が文頭にあり、動詞 cowered（身をすくめた）が主語に先行する倒置。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-37",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 213,
+      "english": "“What kind are they?” asked Mrs. Wilson eagerly, as he came to the taxi-window.",
+      "japanese": "「何の犬種なの？」と、老人がタクシーの窓へ近づくとウィルソン夫人は熱心に尋ねた。",
+      "annotations": [
+        {
+          "id": "ch2-line-37-note-1",
+          "phrase": "What kind are they",
+          "kind": "language",
+          "explanation": "kind は種類。犬の品種を聞いている。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-38",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 214,
+      "english": "“All kinds. What kind do you want, lady?”",
+      "japanese": "「いろいろですよ。どんなのが欲しいんです、奥さん？」",
+      "annotations": [
+        {
+          "id": "ch2-line-38-note-1",
+          "phrase": "All kinds",
+          "kind": "language",
+          "explanation": "all kinds of dogs の省略。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-39",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 215,
+      "english": "“I’d like to get one of those police dogs; I don’t suppose you got that kind?”",
+      "japanese": "「あの警察犬っていうのが欲しいんだけど、そういうのはいないかしら？」",
+      "annotations": [
+        {
+          "id": "ch2-line-39-note-1",
+          "phrase": "I don’t suppose you got that kind",
+          "kind": "language",
+          "explanation": "否定形の suppose で控えめに可能性を尋ねる。you got は口語的な所有表現。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-40",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 216,
+      "english": "The man peered doubtfully into the basket, plunged in his hand and drew one up, wriggling, by the back of the neck.",
+      "japanese": "男は疑わしげに籠をのぞき、手を突っ込んで、もがく一匹を首の後ろをつかんで引き上げた。",
+      "annotations": [
+        {
+          "id": "ch2-line-40-note-1",
+          "phrase": "peered doubtfully into the basket",
+          "kind": "language",
+          "explanation": "peer は目を凝らす、doubtfully は確信がない様子で。"
+        },
+        {
+          "id": "ch2-line-40-note-2",
+          "phrase": "drew one up, wriggling",
+          "kind": "language",
+          "explanation": "draw up は引き上げる。wriggling は身をよじる子犬の状態。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-41",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 217,
+      "english": "“That’s no police dog,” said Tom.",
+      "japanese": "「そいつは警察犬じゃないな」とトムは言った。",
+      "annotations": [
+        {
+          "id": "ch2-line-41-note-1",
+          "phrase": "That’s no police dog",
+          "kind": "language",
+          "explanation": "no＋名詞で、その種類のものではないと強く否定する。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-42",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 218,
+      "english": "“No, it’s not exactly a police dog,” said the man with disappointment in his voice. “It’s more of an Airedale.” He passed his hand over the brown washrag of a back. “Look at that coat. Some coat. That’s a dog that’ll never bother you with catching cold.”",
+      "japanese": "「ええ、正確には警察犬じゃありません」と、男は落胆した声で言った。「むしろエアデールに近いですね」茶色い雑巾のような背を手でなでた。「この毛並みを見てください。立派なもんです。風邪をひいてお客さんを困らせることなんかありませんよ」",
+      "annotations": [
+        {
+          "id": "ch2-line-42-note-1",
+          "phrase": "more of an Airedale",
+          "kind": "language",
+          "explanation": "more of a(n) ... はむしろ〜に近い。Airedale はテリア系の犬種。"
+        },
+        {
+          "id": "ch2-line-42-note-2",
+          "phrase": "the brown washrag of a back",
+          "kind": "language",
+          "explanation": "a ... of a ... の比喩的な形。背中を茶色の雑巾にたとえる。"
+        },
+        {
+          "id": "ch2-line-42-note-3",
+          "phrase": "Some coat",
+          "kind": "language",
+          "explanation": "some＋名詞の感嘆表現。立派な毛並みだと売り込んでいる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-43",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 219,
+      "english": "“I think it’s cute,” said Mrs. Wilson enthusiastically. “How much is it?”",
+      "japanese": "「かわいいと思うわ」とウィルソン夫人はうれしそうに言った。「いくら？」",
+      "annotations": [
+        {
+          "id": "ch2-line-43-note-1",
+          "phrase": "How much is it",
+          "kind": "language",
+          "explanation": "値段を尋ねる基本表現。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-44",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 220,
+      "english": "“That dog?” He looked at it admiringly. “That dog will cost you ten dollars.”",
+      "japanese": "「その犬ですか？」彼は感心したように犬を見た。「その犬なら十ドルです」",
+      "annotations": [
+        {
+          "id": "ch2-line-44-note-1",
+          "phrase": "will cost you ten dollars",
+          "kind": "language",
+          "explanation": "cost＋人＋金額で、人が負担する費用を表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-45",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 221,
+      "english": "The Airedale—undoubtedly there was an Airedale concerned in it somewhere, though its feet were startlingly white—changed hands and settled down into Mrs. Wilson’s lap, where she fondled the weatherproof coat with rapture.",
+      "japanese": "エアデール——足は驚くほど白かったが、どこかにエアデールの血が入っていることは確かだろう——は持ち主を変え、ウィルソン夫人の膝の上に落ち着いた。彼女はうっとりと、その雨風に強そうな毛並みをなでた。",
+      "annotations": [
+        {
+          "id": "ch2-line-45-note-1",
+          "phrase": "there was an Airedale concerned in it somewhere",
+          "kind": "context",
+          "explanation": "純血種かどうか怪しい犬を、語り手が皮肉交じりに描く。"
+        },
+        {
+          "id": "ch2-line-45-note-2",
+          "phrase": "changed hands",
+          "kind": "language",
+          "explanation": "change hands は所有者が変わる、売買される。"
+        },
+        {
+          "id": "ch2-line-45-note-3",
+          "phrase": "fondled the weatherproof coat with rapture",
+          "kind": "language",
+          "explanation": "fondle は優しくなでる。rapture はうっとりするほどの喜び。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-46",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 222,
+      "english": "“Is it a boy or a girl?” she asked delicately.",
+      "japanese": "「男の子？ 女の子？」と彼女は上品な調子で尋ねた。",
+      "annotations": [
+        {
+          "id": "ch2-line-46-note-1",
+          "phrase": "she asked delicately",
+          "kind": "language",
+          "explanation": "delicately は繊細に、控えめに。犬の性別を人間の子どものように尋ねる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-47",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 223,
+      "english": "“That dog? That dog’s a boy.”",
+      "japanese": "「その犬ですか？ オスですよ」",
+      "annotations": [
+        {
+          "id": "ch2-line-47-note-1",
+          "phrase": "That dog’s a boy",
+          "kind": "language",
+          "explanation": "dog's は dog is の短縮形。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-48",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 224,
+      "english": "“It’s a bitch,” said Tom decisively. “Here’s your money. Go and buy ten more dogs with it.”",
+      "japanese": "「メスだ」とトムは断言した。「金だ。これであと十匹買ってこい」",
+      "annotations": [
+        {
+          "id": "ch2-line-48-note-1",
+          "phrase": "It’s a bitch",
+          "kind": "language",
+          "explanation": "bitch はここでは雌犬を指す。本来の動物に関する語義。"
+        },
+        {
+          "id": "ch2-line-48-note-2",
+          "phrase": "Go and buy ten more dogs with it",
+          "kind": "context",
+          "explanation": "金を渡して会話を打ち切るトムの尊大な態度。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-49",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 225,
+      "english": "We drove over to Fifth Avenue, warm and soft, almost pastoral, on the summer Sunday afternoon. I wouldn’t have been surprised to see a great flock of white sheep turn the corner.",
+      "japanese": "夏の日曜日の午後、私たちは五番街へ車を走らせた。そこは暖かく穏やかで、ほとんど牧歌的だった。白い羊の大群が角を曲がって現れたとしても、私は驚かなかっただろう。",
+      "annotations": [
+        {
+          "id": "ch2-line-49-note-1",
+          "phrase": "warm and soft, almost pastoral",
+          "kind": "language",
+          "explanation": "pastoral は田園的・牧歌的な。大都市の通りに田園の語彙を重ねる。"
+        },
+        {
+          "id": "ch2-line-49-note-2",
+          "phrase": "I wouldn’t have been surprised to see",
+          "kind": "language",
+          "explanation": "would have＋過去分詞の仮定的表現。実際に羊を見たという意味ではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-50",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 226,
+      "english": "“Hold on,” I said, “I have to leave you here.”",
+      "japanese": "「待って」と私は言った。「ここで失礼しないと」",
+      "annotations": [
+        {
+          "id": "ch2-line-50-note-1",
+          "phrase": "Hold on",
+          "kind": "language",
+          "explanation": "相手を制止する「ちょっと待って」。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-51",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 227,
+      "english": "“No you don’t,” interposed Tom quickly. “Myrtle’ll be hurt if you don’t come up to the apartment. Won’t you, Myrtle?”",
+      "japanese": "「いや、その必要はない」とトムはすぐ口を挟んだ。「アパートに来てくれないとマートルが傷つくぞ。そうだろう、マートル？」",
+      "annotations": [
+        {
+          "id": "ch2-line-51-note-1",
+          "phrase": "No you don’t",
+          "kind": "language",
+          "explanation": "直前の have to leave に対する否定。do が動詞句を受ける。"
+        },
+        {
+          "id": "ch2-line-51-note-2",
+          "phrase": "Myrtle’ll be hurt",
+          "kind": "context",
+          "explanation": "Myrtle will の短縮形。彼女の気持ちを理由にニックの退席を阻む。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-52",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 228,
+      "english": "“Come on,” she urged. “I’ll telephone my sister Catherine. She’s said to be very beautiful by people who ought to know.”",
+      "japanese": "「いらっしゃいよ」と彼女は促した。「妹のキャサリンに電話するわ。よく知っているはずの人たちから、すごく美人だと言われているのよ」",
+      "annotations": [
+        {
+          "id": "ch2-line-52-note-1",
+          "phrase": "She’s said to be very beautiful",
+          "kind": "language",
+          "explanation": "be said to be は〜だと言われている。伝聞の受動表現。"
+        },
+        {
+          "id": "ch2-line-52-note-2",
+          "phrase": "people who ought to know",
+          "kind": "language",
+          "explanation": "判断する資格や知識があるはずの人々。具体的な人物は明かされない。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-53",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 229,
+      "english": "“Well, I’d like to, but—”",
+      "japanese": "「まあ、行きたいけど——」",
+      "annotations": [
+        {
+          "id": "ch2-line-53-note-1",
+          "phrase": "I’d like to, but",
+          "kind": "language",
+          "explanation": "誘いをやんわり断るときの導入。ここでは後半が途切れる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-54",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 230,
+      "english": "We went on, cutting back again over the Park toward the West Hundreds. At 158th Street the cab stopped at one slice in a long white cake of apartment-houses. Throwing a regal homecoming glance around the neighbourhood, Mrs. Wilson gathered up her dog and her other purchases, and went haughtily in.",
+      "japanese": "私たちはそのまま進み、公園を再び横切って西側の百番台の通りへ向かった。百五十八丁目でタクシーは、長い白いケーキを切り分けたようなアパート群の一棟に止まった。ウィルソン夫人は女王が帰還したかのように辺りを見渡し、犬とほかの買い物を抱えて、気位高く中へ入った。",
+      "annotations": [
+        {
+          "id": "ch2-line-54-note-1",
+          "phrase": "cutting back again over the Park",
+          "kind": "language",
+          "explanation": "cut back は来た方向へ戻る、進路を変える。Park はセントラルパーク。"
+        },
+        {
+          "id": "ch2-line-54-note-2",
+          "phrase": "one slice in a long white cake of apartment-houses",
+          "kind": "language",
+          "explanation": "白い集合住宅の並びを長いケーキに、一棟をその一切れにたとえる。"
+        },
+        {
+          "id": "ch2-line-54-note-3",
+          "phrase": "a regal homecoming glance",
+          "kind": "context",
+          "explanation": "regal は王者のような。灰の谷とは別の生活を演じるマートルの態度を示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-55",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 231,
+      "english": "“I’m going to have the McKees come up,” she announced as we rose in the elevator. “And, of course, I got to call up my sister, too.”",
+      "japanese": "「マッキー夫妻にも来てもらうわ」と、エレベーターで上がる間に彼女は宣言した。「もちろん妹にも電話しなくちゃ」",
+      "annotations": [
+        {
+          "id": "ch2-line-55-note-1",
+          "phrase": "have the McKees come up",
+          "kind": "language",
+          "explanation": "have＋人＋動詞原形で、人に〜してもらう。McKees はマッキー夫妻。"
+        },
+        {
+          "id": "ch2-line-55-note-2",
+          "phrase": "I got to call up my sister",
+          "kind": "language",
+          "explanation": "I've got to の have が省略された口語。call up は電話する。"
         }
       ]
     }
