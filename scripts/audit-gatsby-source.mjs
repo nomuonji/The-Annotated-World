@@ -102,7 +102,7 @@ async function main(){
   const local=JSON.parse(await readFile(root+'/chapters/'+id+'.json','utf8'));
   const source=chapters.find(c=>c.id===id);
   if(!source)throw Error('Unknown local chapter '+id);
-  const complete=doc.provenance.coverage==='full'||id==='ch1';
+  const complete=doc.provenance.coverage==='full'||(doc.bookSource.completedChapterIds??['ch1']).includes(id);
   results.push(compareChapter(source,local,{complete}));
  }
  const report={source:URL,sourceHtmlSha256:digest(html),checkedAt:new Date().toISOString(),chapterCounts:chapters.map(c=>({id:c.id,paragraphs:c.paragraphs.length})),results};
