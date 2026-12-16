@@ -52,3 +52,13 @@ test('summary excerpt contract rejects full-text claims or oversized passages',(
  const d=structuredClone(doc);d.bookSource.completedChapterIds=['ch1'];assert.throws(()=>verifyBookSource('gatsby',d,chapters),/continuous chapters/);
  const c=structuredClone(chapters);c[0].utterances[0].english='word '.repeat(61);assert.throws(()=>verifyBookSource('gatsby',doc,c),/excerpt budget/);
 });
+
+test('protected-work summary-only permits no source text, but rejects a single injected quote',()=>{
+ const d=structuredClone(doc);d.provenance={...d.provenance,coverage:'summary',rights:'original'};
+ d.bookSource={...d.bookSource,mode:'summary-only',summarySectionCount:chapters.length,sourceParagraphCount:0,sourceSha256:createHash('sha256').update('[]').digest('hex'),completedChapterIds:[]};
+ const c=chapters.map(ch=>({...ch,utterances:[]}));
+ verifyBookSource('summary-only',d,c);
+ const bad=structuredClone(c);bad[0].utterances.push(chapters[0].utterances[0]);
+ assert.throws(()=>verifyBookSource('summary-only',d,bad),/must not contain original excerpts/);
+ assert.throws(()=>verifyBookSource('summary-only',{...d,provenance:{...d.provenance,rights:'unverified'}},c),/confirmed rights/);
+});
