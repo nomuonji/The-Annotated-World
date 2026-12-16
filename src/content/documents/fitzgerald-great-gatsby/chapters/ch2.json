@@ -1,0 +1,213 @@
+{
+  "id": "ch2",
+  "title": "2. 灰の谷と広告の目",
+  "timeRange": "第2章冒頭・6読解単位",
+  "summary": "灰の谷の荒涼とした風景と、エックルバーグ博士の巨大な広告看板。トムの愛人との出会いに向かう。",
+  "genres": [
+    "literature"
+  ],
+  "topics": [
+    {
+      "id": "gatsby-class-and-privilege",
+      "name": "階級と特権"
+    },
+    {
+      "id": "gatsby-narrative-voice",
+      "name": "語り手の視点"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch2-line-1",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 177,
+      "english": "About halfway between West Egg and New York the motor road hastily joins the railroad and runs beside it for a quarter of a mile, so as to shrink away from a certain desolate area of land. This is a valley of ashes—a fantastic farm where ashes grow like wheat into ridges and hills and grotesque gardens; where ashes take the forms of houses and chimneys and rising smoke and, finally, with a transcendent effort, of ash-grey men, who move dimly and already crumbling through the powdery air.",
+      "japanese": "ウェスト・エッグとニューヨークのほぼ中間で、自動車道は慌てたように鉄道に合流し、ある荒涼とした土地から身を引くように、四分の一マイルほどその脇を走る。ここは灰の谷だ。灰が小麦のように育って畝や丘や異様な庭をなし、家や煙突や立ち上る煙の形を取り、ついには途方もない力を振り絞って灰色の人間の姿まで取るという、奇怪な農場である。その人々は粉塵の漂う空気の中を、ぼんやりと、すでに崩れかけながら動いている。",
+      "annotations": [
+        {
+          "id": "ch2-line-1-note-1",
+          "phrase": "so as to shrink away from",
+          "kind": "language",
+          "explanation": "so as to do は目的を示す。shrink away from は〜から身を引く。道路を人のように描く。"
+        },
+        {
+          "id": "ch2-line-1-note-2",
+          "phrase": "a fantastic farm where ashes grow like wheat",
+          "kind": "context",
+          "explanation": "農作物が育つ風景を灰の堆積に反転させる。第1章の緑豊かな邸宅とは対照的な、都市の繁栄の裏側。"
+        },
+        {
+          "id": "ch2-line-1-note-3",
+          "phrase": "with a transcendent effort",
+          "kind": "language",
+          "explanation": "transcendent は通常の限度を超えた、超越的な。灰が人の形を作るという誇張された擬人化。"
+        },
+        {
+          "id": "ch2-line-1-note-4",
+          "phrase": "already crumbling through the powdery air",
+          "kind": "context",
+          "explanation": "人々まで灰でできているような描写。労働する人間と周囲の廃棄物が見分けにくくなる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-2",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 178,
+      "english": "Occasionally a line of grey cars crawls along an invisible track, gives out a ghastly creak, and comes to rest, and immediately the ash-grey men swarm up with leaden spades and stir up an impenetrable cloud, which screens their obscure operations from your sight.",
+      "japanese": "時折、灰色の貨車の列が見えない線路をはい進み、不気味なきしみ音を立てて止まる。すぐさま灰色の男たちが鉛色の鋤を手に群がり、見通せない粉塵の雲を巻き起こす。その雲が彼らのよく分からない作業を視界から隠す。",
+      "annotations": [
+        {
+          "id": "ch2-line-2-note-1",
+          "phrase": "gives out a ghastly creak",
+          "kind": "language",
+          "explanation": "give out は音や光を発する。ghastly はぞっとするような、creak はきしみ音。"
+        },
+        {
+          "id": "ch2-line-2-note-2",
+          "phrase": "swarm up with leaden spades",
+          "kind": "language",
+          "explanation": "swarm は群がる。leaden は鉛のような色・重さを示す形容詞。spade は鋤・シャベル。"
+        },
+        {
+          "id": "ch2-line-2-note-3",
+          "phrase": "screens their obscure operations from your sight",
+          "kind": "context",
+          "explanation": "screen A from B はAをBから隠す。灰を処理する人々の労働が、通過する者には見えなくなる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-3",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 179,
+      "english": "But above the grey land and the spasms of bleak dust which drift endlessly over it, you perceive, after a moment, the eyes of Doctor T. J. Eckleburg. The eyes of Doctor T. J. Eckleburg are blue and gigantic—their retinas are one yard high. They look out of no face, but, instead, from a pair of enormous yellow spectacles which pass over a nonexistent nose.",
+      "japanese": "だが灰色の土地と、その上を絶え間なく漂う荒涼とした粉塵のうねりの向こうに、しばらくするとT・J・エックルバーグ博士の目が見えてくる。博士の目は青く巨大で、網膜だけでも高さが一ヤードある。そこには顔などなく、存在しない鼻の上を渡る巨大な黄色い眼鏡から、その目はのぞいている。",
+      "annotations": [
+        {
+          "id": "ch2-line-3-note-1",
+          "phrase": "the spasms of bleak dust",
+          "kind": "language",
+          "explanation": "spasm は痙攣・急激な動き。粉塵の不規則なうねりを身体の動きにたとえる。"
+        },
+        {
+          "id": "ch2-line-3-note-2",
+          "phrase": "you perceive, after a moment",
+          "kind": "language",
+          "explanation": "perceive は知覚する・認識する。二人称 you で読者を通過する乗客の視点に置く。"
+        },
+        {
+          "id": "ch2-line-3-note-3",
+          "phrase": "a pair of enormous yellow spectacles",
+          "kind": "context",
+          "explanation": "spectacles は眼鏡。顔のない巨大な目は広告の一部であり、実在の人物が見下ろしているわけではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-4",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 180,
+      "english": "Evidently some wild wag of an oculist set them there to fatten his practice in the borough of Queens, and then sank down himself into eternal blindness, or forgot them and moved away. But his eyes, dimmed a little by many paintless days, under sun and rain, brood on over the solemn dumping ground.",
+      "japanese": "おそらく風変わりな冗談好きの眼科医が、クイーンズ区での商売を繁盛させようとそこに設置したのだろう。そして自身は永遠の盲目の中に沈んだか、看板を忘れて引っ越したのだ。だが塗り直されず、日差しと雨にさらされた長い日々のうちに少しかすんだその目は、厳粛なごみ捨て場を、今もじっと見下ろしている。",
+      "annotations": [
+        {
+          "id": "ch2-line-4-note-1",
+          "phrase": "some wild wag of an oculist",
+          "kind": "language",
+          "explanation": "wag は冗談好きの人、oculist は眼科医を表す古めの語。of は人物の性質を示す。"
+        },
+        {
+          "id": "ch2-line-4-note-2",
+          "phrase": "to fatten his practice",
+          "kind": "language",
+          "explanation": "practice は専門職の営業・診療所。fatten は太らせる、ここでは商売を繁盛させること。"
+        },
+        {
+          "id": "ch2-line-4-note-3",
+          "phrase": "brood on over the solemn dumping ground",
+          "kind": "context",
+          "explanation": "brood は物思いに沈む、じっと見守る。商業広告の目に人間的な視線が与えられる。後の章で別の意味が重ねられる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-5",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 181,
+      "english": "The valley of ashes is bounded on one side by a small foul river, and, when the drawbridge is up to let barges through, the passengers on waiting trains can stare at the dismal scene for as long as half an hour. There is always a halt there of at least a minute, and it was because of this that I first met Tom Buchanan’s mistress.",
+      "japanese": "灰の谷の片側は小さな汚れた川で区切られている。はしけを通すために跳ね橋が上がると、停車中の列車の乗客は半時間もの間、その陰鬱な景色を眺めることになる。そこでは必ず少なくとも一分は停車するのだが、まさにそのために私はトム・ブキャナンの愛人に初めて会うことになった。",
+      "annotations": [
+        {
+          "id": "ch2-line-5-note-1",
+          "phrase": "is bounded on one side by",
+          "kind": "language",
+          "explanation": "be bounded by は〜によって境界を画される。on one side は片側に。"
+        },
+        {
+          "id": "ch2-line-5-note-2",
+          "phrase": "to let barges through",
+          "kind": "language",
+          "explanation": "let＋目的語＋副詞で通過を許す。barge は貨物運搬用の平底船。"
+        },
+        {
+          "id": "ch2-line-5-note-3",
+          "phrase": "it was because of this that",
+          "kind": "language",
+          "explanation": "It is ... that の強調構文。停車する事情が次の出会いにつながることを強調する。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-6",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 182,
+      "english": "The fact that he had one was insisted upon wherever he was known. His acquaintances resented the fact that he turned up in popular cafés with her and, leaving her at a table, sauntered about, chatting with whomsoever he knew. Though I was curious to see her, I had no desire to meet her—but I did. I went up to New York with Tom on the train one afternoon, and when we stopped by the ash-heaps he jumped to his feet and, taking hold of my elbow, literally forced me from the car.",
+      "japanese": "トムに愛人がいることは、彼を知る人々の間ではどこでも確かな事実として語られていた。知人たちは、彼が人気のカフェに彼女を連れて現れ、彼女をテーブルに残したまま、知り合いを見つけては話しながらぶらぶら歩き回ることに不快感を抱いていた。私も彼女を見たいという好奇心はあったが、会いたいとは思わなかった。それでも会うことになった。ある午後、トムと列車でニューヨークへ向かい、灰の山のそばで停車すると、彼はさっと立ち上がり、私の肘をつかんで、文字どおり車両から私を引き出した。",
+      "annotations": [
+        {
+          "id": "ch2-line-6-note-1",
+          "phrase": "was insisted upon wherever he was known",
+          "kind": "language",
+          "explanation": "insist upon は強く主張する。受動態と wherever で彼の知人の間で話が広まっていたことを示す。"
+        },
+        {
+          "id": "ch2-line-6-note-2",
+          "phrase": "sauntered about, chatting with whomsoever he knew",
+          "kind": "language",
+          "explanation": "saunter about はぶらぶら歩く。whomsoever は whoever の目的格にあたる古風な表現。"
+        },
+        {
+          "id": "ch2-line-6-note-3",
+          "phrase": "Though I was curious to see her, I had no desire to meet her",
+          "kind": "context",
+          "explanation": "見る好奇心と実際に関係を持つ意思を区別するニック。第1章から続く観察者としての自己像。"
+        },
+        {
+          "id": "ch2-line-6-note-4",
+          "phrase": "literally forced me from the car",
+          "kind": "context",
+          "explanation": "car はここでは鉄道車両。第1章でニックを駒のように動かしたトムの強引さが再び現れる。"
+        }
+      ]
+    }
+  ]
+}
