@@ -29,13 +29,6 @@
     }
   },
   "legacyRework": {
-    "achebe-things-fall-apart": {
-      "chapters/ch1.json": "ecc3fb4204f791cefa52840e94b6211cac4bd959",
-      "chapters/ch2.json": "6dd7ea9bc7f0b8058dc47b80c0457cf2da6d6111",
-      "chapters/ch3.json": "4b0b002a90f9c3d5675656ec04a32d2a80ed01b5",
-      "document.json": "a279ecf7a7b61f6ecd6455c4ef76c8fd6675d1f6",
-      "english-summary.json": "b265baededf7d4607605c8d48f2737c30de3b63e"
-    },
     "capek-rur": {
       "chapters/ch1.json": "ecad39459835c9c61841087d03b68d3fc8bfef5c",
       "chapters/ch2.json": "dc9f69d12cc665fce8e1358596551864d766af79",
