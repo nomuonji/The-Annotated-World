@@ -13,7 +13,7 @@
     },
     {
       "label": "収録範囲",
-      "value": "全9章中、第1章全文（原典照合済み）・第2章冒頭55読解単位"
+      "value": "全9章中、第1章全文（原典照合済み）・第2章冒頭81読解単位"
     },
     {
       "label": "原典",
@@ -37,7 +37,7 @@
         "before": "原文：",
         "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
         "label": "Project Gutenberg #64317, Chapters I–II",
-        "after": " — 第1章全文および第2章冒頭25読解単位まで原典照合成功（CI 49879677095）。追加範囲は照合待ち。独自訳、既存邦訳不使用。"
+        "after": " — 第1章全文および第2章冒頭55読解単位まで原典照合成功（CI 49880175616）。追加範囲は照合待ち。独自訳、既存邦訳不使用。"
       },
       {
         "before": "作品解説：",
@@ -121,11 +121,11 @@
     ],
     "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/gatsby.json",
     "dossierBlob": "ad040faf07704bc0dc537655018b60709c8b6eed",
-    "scope": "Chapter I complete and independently collated; Chapter II opening 55 reading units, first 25 collated in CI 49879677095, new extension pending; Chapters III–IX not included",
+    "scope": "Chapter I complete and independently collated; Chapter II opening 81 reading units, first 55 collated in CI 49880175616, new extension pending; Chapters III–IX not included",
     "sourceChapterCount": 9,
-    "sourceParagraphCount": 231,
-    "sourceSha256": "4c7a21f71c130c0ce6a3a26f45fa48717158fe39217ea4bd64750aa670b02beb",
-    "sourceLocator": "Project Gutenberg #64317, Chapter I complete (152 source paragraphs / 176 reading units, CI 49870051860); Chapter II first 55 reading units, web extraction lines 312–398; independent collation of first 25 passed in CI 49879677095, extension pending."
+    "sourceParagraphCount": 257,
+    "sourceSha256": "79f6c977845bba0bc1458b00cbf8071edaa450e2416cab4343e67dd39c8cfa84",
+    "sourceLocator": "Project Gutenberg #64317, Chapter I complete (152 source paragraphs / 176 reading units, CI 49870051860); Chapter II first 81 reading units, web extraction lines 312–433; independent collation of first 55 passed in CI 49880175616, extension pending."
   },
   "bookGuide": {
     "workId": "fitzgerald-great-gatsby",
