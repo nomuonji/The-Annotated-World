@@ -1,8 +1,8 @@
 {
   "id": "ch1",
   "title": "1. ニックの判断と特権",
-  "timeRange": "第1章冒頭・第1〜154段落",
-  "summary": "ニックの自己像、東西エッグの階級差、トム邸の夕食と不倫、デイジーの出産回想、ジョーダンの正体。語り手の判断と登場人物の発言を区別して読む。",
+  "timeRange": "第1章・全176段落（第2章以降未収録）",
+  "summary": "ニックの自己像、東西エッグの階級差、トム邸の夕食と夫婦の不和、帰宅後に目撃するギャツビーと緑の灯。",
   "genres": [
     "literature"
   ],
@@ -3850,6 +3850,528 @@
           "phrase": "I haven’t heard a word",
           "kind": "language",
           "explanation": "not ... a word は一言も〜ない。聞いていないふりをする社交上の返答とも読める。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-155",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 155,
+      "english": "“She’s a nice girl,” said Tom after a moment. “They oughtn’t to let her run around the country this way.”",
+      "japanese": "「いい子だな」と、少し間を置いてトムが言った。「あんなふうにあちこち出歩かせるべきじゃないな」",
+      "annotations": [
+        {
+          "id": "ch1-line-155-note-1",
+          "phrase": "oughtn’t to let her run around",
+          "kind": "language",
+          "explanation": "ought not to は〜すべきでない。let＋人＋動詞原形は人に〜させる、許す。"
+        },
+        {
+          "id": "ch1-line-155-note-2",
+          "phrase": "run around the country",
+          "kind": "context",
+          "explanation": "各地を移動して競技に出るジョーダンに対する、トムの保守的な女性観が現れる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-156",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 156,
+      "english": "“Who oughtn’t to?” inquired Daisy coldly.",
+      "japanese": "「誰が出歩かせるべきじゃないの？」デイジーが冷ややかに尋ねた。",
+      "annotations": [
+        {
+          "id": "ch1-line-156-note-1",
+          "phrase": "Who oughtn’t to",
+          "kind": "language",
+          "explanation": "直前の let her run around を省略し、誰にその責任があるのか問い返している。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-157",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 157,
+      "english": "“Her family.”",
+      "japanese": "「彼女の家族さ」",
+      "annotations": [
+        {
+          "id": "ch1-line-157-note-1",
+          "phrase": "Her family",
+          "kind": "context",
+          "explanation": "トムは成人女性の行動を家族が監督すべきだと考えている。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-158",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 158,
+      "english": "“Her family is one aunt about a thousand years old. Besides, Nick’s going to look after her, aren’t you, Nick? She’s going to spend lots of weekends out here this summer. I think the home influence will be very good for her.”",
+      "japanese": "「家族っていっても、千歳くらいのおばさんが一人いるだけよ。それにニックが面倒を見てくれるんでしょ、ニック？　この夏はこっちで何度も週末を過ごすのよ。家庭的な環境はあの子にとってとてもいいと思うわ」",
+      "annotations": [
+        {
+          "id": "ch1-line-158-note-1",
+          "phrase": "about a thousand years old",
+          "kind": "language",
+          "explanation": "文字どおり千歳という意味ではなく、非常に高齢だという誇張。"
+        },
+        {
+          "id": "ch1-line-158-note-2",
+          "phrase": "the home influence",
+          "kind": "context",
+          "explanation": "家庭の好影響という発言は、直前に露呈したブキャナン家の不和と対照をなす。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-159",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 159,
+      "english": "Daisy and Tom looked at each other for a moment in silence.",
+      "japanese": "デイジーとトムはしばらく黙って互いの顔を見た。",
+      "annotations": [
+        {
+          "id": "ch1-line-159-note-1",
+          "phrase": "in silence",
+          "kind": "context",
+          "explanation": "家庭の好影響という発言に対し、二人の沈黙が皮肉な余韻を作る。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-160",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 160,
+      "english": "“Is she from New York?” I asked quickly.",
+      "japanese": "「彼女はニューヨーク出身なの？」と私はすかさず尋ねた。",
+      "annotations": [
+        {
+          "id": "ch1-line-160-note-1",
+          "phrase": "I asked quickly",
+          "kind": "context",
+          "explanation": "気まずい沈黙の直後、ニックが出身地の話題へ切り替える。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-161",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 161,
+      "english": "“From Louisville. Our white girlhood was passed together there. Our beautiful white—”",
+      "japanese": "「ルイヴィルよ。私たちの真っ白な少女時代はそこで一緒に過ごしたの。私たちの美しい真っ白な——」",
+      "annotations": [
+        {
+          "id": "ch1-line-161-note-1",
+          "phrase": "Our white girlhood",
+          "kind": "context",
+          "explanation": "white は純真さや白い衣服を連想させる。先ほどの人種をめぐる会話との響き合いもあり、単純な色の描写に限られない。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-162",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 162,
+      "english": "“Did you give Nick a little heart to heart talk on the veranda?” demanded Tom suddenly.",
+      "japanese": "「ベランダでニックにちょっと腹を割って話したのか？」とトムが急に問いただした。",
+      "annotations": [
+        {
+          "id": "ch1-line-162-note-1",
+          "phrase": "heart to heart talk",
+          "kind": "language",
+          "explanation": "心を開いた率直な話し合い。トムは妻が自分について何を明かしたか気にしている。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-163",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 163,
+      "english": "“Did I?” She looked at me. “I can’t seem to remember, but I think we talked about the Nordic race. Yes, I’m sure we did. It sort of crept up on us and first thing you know—”",
+      "japanese": "「そうだったかしら？」彼女は私を見た。「どうも思い出せないけど、北方人種について話した気がするわ。ええ、きっとそうよ。いつの間にかそんな話になって、気がつくと——」",
+      "annotations": [
+        {
+          "id": "ch1-line-163-note-1",
+          "phrase": "I can’t seem to remember",
+          "kind": "language",
+          "explanation": "can't seem to do はどうしても〜できないようだ、という言い方。"
+        },
+        {
+          "id": "ch1-line-163-note-2",
+          "phrase": "It sort of crept up on us",
+          "kind": "language",
+          "explanation": "creep up on は気づかないうちに近づく。話題が自然に現れたかのように装う。"
+        },
+        {
+          "id": "ch1-line-163-note-3",
+          "phrase": "first thing you know",
+          "kind": "language",
+          "explanation": "気がつくと、という口語表現。直前の話を曖昧にしている。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-164",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 164,
+      "english": "“Don’t believe everything you hear, Nick,” he advised me.",
+      "japanese": "「耳にすることを何でも信じるなよ、ニック」と彼は私に忠告した。",
+      "annotations": [
+        {
+          "id": "ch1-line-164-note-1",
+          "phrase": "Don’t believe everything you hear",
+          "kind": "context",
+          "explanation": "トムは内容を明示せず、デイジーの告白の信憑性を先回りして下げようとしているとも読める。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-165",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 165,
+      "english": "I said lightly that I had heard nothing at all, and a few minutes later I got up to go home. They came to the door with me and stood side by side in a cheerful square of light. As I started my motor Daisy peremptorily called: “Wait!",
+      "japanese": "私は何も聞いていないよと軽く答え、数分後、帰ろうと立ち上がった。二人は玄関まで来て、明るい四角い光の中に並んで立った。私が車のエンジンをかけると、デイジーが有無を言わせぬ調子で呼び止めた。「待って！",
+      "annotations": [
+        {
+          "id": "ch1-line-165-note-1",
+          "phrase": "I said lightly",
+          "kind": "language",
+          "explanation": "lightly はここでは深刻さを見せず、軽い調子で。"
+        },
+        {
+          "id": "ch1-line-165-note-2",
+          "phrase": "a cheerful square of light",
+          "kind": "context",
+          "explanation": "玄関の明るさが夫婦の円満な外見を作る一方、直前の不和と対照になる。"
+        },
+        {
+          "id": "ch1-line-165-note-3",
+          "phrase": "peremptorily called",
+          "kind": "language",
+          "explanation": "peremptory は有無を言わせない、断固とした。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-166",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 166,
+      "english": "“I forgot to ask you something, and it’s important. We heard you were engaged to a girl out West.”",
+      "japanese": "「聞き忘れたことがあるの。大事なことよ。西部で女の人と婚約したって聞いたわ」",
+      "annotations": [
+        {
+          "id": "ch1-line-166-note-1",
+          "phrase": "were engaged to a girl",
+          "kind": "language",
+          "explanation": "be engaged to 人 は人と婚約している。"
+        },
+        {
+          "id": "ch1-line-166-note-2",
+          "phrase": "out West",
+          "kind": "language",
+          "explanation": "米国東部から見た西方の地域を指す口語的な表現。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-167",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 167,
+      "english": "“That’s right,” corroborated Tom kindly. “We heard that you were engaged.”",
+      "japanese": "「そうだ」とトムも親切な調子で同意した。「婚約したって聞いたよ」",
+      "annotations": [
+        {
+          "id": "ch1-line-167-note-1",
+          "phrase": "corroborated Tom kindly",
+          "kind": "language",
+          "explanation": "corroborate は他者の発言・証言を裏づける、同意して補強する。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-168",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 168,
+      "english": "“It’s a libel. I’m too poor.”",
+      "japanese": "「名誉毀損だよ。僕は金がなさすぎるからね」",
+      "annotations": [
+        {
+          "id": "ch1-line-168-note-1",
+          "phrase": "It’s a libel",
+          "kind": "language",
+          "explanation": "libel は名誉を傷つける記述・中傷。ここでは婚約の噂を大げさに否定する冗談。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-169",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 169,
+      "english": "“But we heard it,” insisted Daisy, surprising me by opening up again in a flower-like way. “We heard it from three people, so it must be true.”",
+      "japanese": "「でも聞いたのよ」とデイジーは言い張った。また花が開くように心を開いてみせるので、私は驚いた。「三人から聞いたんだから、本当に決まってるわ」",
+      "annotations": [
+        {
+          "id": "ch1-line-169-note-1",
+          "phrase": "opening up again in a flower-like way",
+          "kind": "language",
+          "explanation": "open up は打ち解ける。花が開くようにという比喩がデイジーの態度の変化を描く。"
+        },
+        {
+          "id": "ch1-line-169-note-2",
+          "phrase": "so it must be true",
+          "kind": "context",
+          "explanation": "must は強い推量。複数人の噂を根拠に真実とみなす社交界の情報の流れが見える。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-170",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 170,
+      "english": "Of course I knew what they were referring to, but I wasn’t even vaguely engaged. The fact that gossip had published the banns was one of the reasons I had come East. You can’t stop going with an old friend on account of rumours, and on the other hand I had no intention of being rumoured into marriage.",
+      "japanese": "もちろん彼らが何を指しているかは分かっていたが、私は婚約など少しもしていなかった。噂が結婚予告を出してしまったことも、私が東部へ来た理由の一つだった。噂のせいで昔からの友人との交際をやめるわけにもいかないが、一方で噂に押されて結婚するつもりもなかった。",
+      "annotations": [
+        {
+          "id": "ch1-line-170-note-1",
+          "phrase": "gossip had published the banns",
+          "kind": "context",
+          "explanation": "banns は教会で公示する結婚予告。噂話が正式な結婚手続きの代わりを果たしたという皮肉。"
+        },
+        {
+          "id": "ch1-line-170-note-2",
+          "phrase": "on account of rumours",
+          "kind": "language",
+          "explanation": "on account of は〜のために、〜を理由として。"
+        },
+        {
+          "id": "ch1-line-170-note-3",
+          "phrase": "being rumoured into marriage",
+          "kind": "language",
+          "explanation": "rumour を動詞として使い、噂によって結婚へ追い込まれるという受動表現を作っている。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-171",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 171,
+      "english": "Their interest rather touched me and made them less remotely rich—nevertheless, I was confused and a little disgusted as I drove away. It seemed to me that the thing for Daisy to do was to rush out of the house, child in arms—but apparently there were no such intentions in her head. As for Tom, the fact that he “had some woman in New York” was really less surprising than that he had been depressed by a book.",
+      "japanese": "二人が私に関心を持ってくれるのは少しうれしく、彼らが遠い世界の金持ちに思えなくなった。それでも車を走らせながら、私は混乱し、少しうんざりしていた。デイジーがすべきことは子どもを抱えて家を飛び出すことだと私には思えたが、どうやら彼女にはそんなつもりはなかった。トムについていえば、ニューヨークに女がいるという事実より、ある本を読んで落ち込んでいたことの方がずっと意外だった。",
+      "annotations": [
+        {
+          "id": "ch1-line-171-note-1",
+          "phrase": "made them less remotely rich",
+          "kind": "language",
+          "explanation": "make＋目的語＋補語。経済的距離そのものではなく、裕福な二人への心理的距離が縮まる。"
+        },
+        {
+          "id": "ch1-line-171-note-2",
+          "phrase": "child in arms",
+          "kind": "language",
+          "explanation": "子どもを腕に抱いて、という付帯状況を示す簡潔な表現。"
+        },
+        {
+          "id": "ch1-line-171-note-3",
+          "phrase": "less surprising than that he had been depressed by a book",
+          "kind": "context",
+          "explanation": "不倫よりも人種主義的な本に影響されるトムを意外に思う。ニックの価値判断や関心の偏りも読み取れる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-172",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 172,
+      "english": "Something was making him nibble at the edge of stale ideas as if his sturdy physical egotism no longer nourished his peremptory heart.",
+      "japanese": "何かが彼を、古びた思想の端をかじらせるように仕向けていた。頑丈な肉体に支えられた自己中心性だけでは、もはや彼の高圧的な心を養えないかのように。",
+      "annotations": [
+        {
+          "id": "ch1-line-172-note-1",
+          "phrase": "nibble at the edge of stale ideas",
+          "kind": "language",
+          "explanation": "nibble at は少しずつかじる。stale は新鮮さを失った、陳腐な。思想を食べ物にたとえている。"
+        },
+        {
+          "id": "ch1-line-172-note-2",
+          "phrase": "no longer nourished his peremptory heart",
+          "kind": "context",
+          "explanation": "肉体的な自信だけでは支配欲を支えきれなくなり、古い思想に頼るというニックの解釈。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-173",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 173,
+      "english": "Already it was deep summer on roadhouse roofs and in front of wayside garages, where new red petrol-pumps sat out in pools of light, and when I reached my estate at West Egg I ran the car under its shed and sat for a while on an abandoned grass roller in the yard. The wind had blown off, leaving a loud, bright night, with wings beating in the trees and a persistent organ sound as the full bellows of the earth blew the frogs full of life.",
+      "japanese": "街道沿いの店の屋根や修理工場の前には、もう真夏が来ていた。真新しい赤いガソリンポンプが光のたまりの中に置かれていた。ウェスト・エッグのわが領地に着くと、車を小屋に入れ、庭に放置された芝生用ローラーにしばらく腰かけた。風は吹き去り、明るくにぎやかな夜を残した。木々では翼が羽ばたき、地面のふくらんだふいごが蛙たちに命を吹き込むように、オルガンめいた音が絶えず響いていた。",
+      "annotations": [
+        {
+          "id": "ch1-line-173-note-1",
+          "phrase": "wayside garages",
+          "kind": "language",
+          "explanation": "wayside は道路沿いの。garage はここでは車の修理や給油を扱う施設。"
+        },
+        {
+          "id": "ch1-line-173-note-2",
+          "phrase": "my estate at West Egg",
+          "kind": "context",
+          "explanation": "ニックの家は月80ドルの小さな借家。estate と呼ぶのは周囲の大邸宅との対照を含む自嘲。"
+        },
+        {
+          "id": "ch1-line-173-note-3",
+          "phrase": "the full bellows of the earth",
+          "kind": "language",
+          "explanation": "bellows は空気を送り出すふいご。蛙の声と大地を巨大な楽器にたとえる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-174",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 174,
+      "english": "The silhouette of a moving cat wavered across the moonlight, and, turning my head to watch it, I saw that I was not alone—fifty feet away a figure had emerged from the shadow of my neighbour’s mansion and was standing with his hands in his pockets regarding the silver pepper of the stars. Something in his leisurely movements and the secure position of his feet upon the lawn suggested that it was Mr. Gatsby himself, come out to determine what share was his of our local heavens.",
+      "japanese": "猫が動く影が月明かりを横切って揺れた。それを目で追おうと顔を向けると、自分が一人ではないことに気づいた。50フィートほど先で、隣の邸宅の影から人影が現れ、両手をポケットに入れて銀色の胡椒をまいたような星々を見つめていた。ゆったりとした動きと芝生をしっかり踏む足の様子から、あれはギャツビー氏本人で、この土地の天空のどれだけが自分のものなのか見定めに出てきたのだろうと思った。",
+      "annotations": [
+        {
+          "id": "ch1-line-174-note-1",
+          "phrase": "regarding the silver pepper of the stars",
+          "kind": "language",
+          "explanation": "regard はここではじっと眺める。銀色の粒を散らした胡椒に星々をたとえる。"
+        },
+        {
+          "id": "ch1-line-174-note-2",
+          "phrase": "the secure position of his feet",
+          "kind": "context",
+          "explanation": "地面にしっかり立つ姿から、ニックはその人物を邸宅の主人だと推測する。"
+        },
+        {
+          "id": "ch1-line-174-note-3",
+          "phrase": "what share was his of our local heavens",
+          "kind": "context",
+          "explanation": "天空の一部さえ自分の取り分として見定めるかのような描写。所有と欲望という作品の論点につながる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-175",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 175,
+      "english": "I decided to call to him. Miss Baker had mentioned him at dinner, and that would do for an introduction. But I didn’t call to him, for he gave a sudden intimation that he was content to be alone—he stretched out his arms toward the dark water in a curious way, and, far as I was from him, I could have sworn he was trembling. Involuntarily I glanced seaward—and distinguished nothing except a single green light, minute and far away, that might have been the end of a dock.",
+      "japanese": "私は声をかけようと思った。夕食の席でベイカー嬢が彼の名を出したから、それをきっかけに自己紹介できるだろう。だが声はかけなかった。彼が突然、一人でいることを望んでいるようなそぶりを見せたからだ。不思議な仕方で暗い水面へ両腕を伸ばした。遠く離れていたにもかかわらず、彼は震えていたと断言できるほどだった。思わず海の方へ目をやると、はるか遠くにかすかに光る緑の灯が一つ見えるだけだった。桟橋の先端の灯だったのかもしれない。",
+      "annotations": [
+        {
+          "id": "ch1-line-175-note-1",
+          "phrase": "that would do for an introduction",
+          "kind": "language",
+          "explanation": "do for は〜の用を足す、代わりとして十分である。"
+        },
+        {
+          "id": "ch1-line-175-note-2",
+          "phrase": "far as I was from him",
+          "kind": "language",
+          "explanation": "形容詞＋as＋主語＋動詞による譲歩。彼から遠く離れていたにもかかわらず。"
+        },
+        {
+          "id": "ch1-line-175-note-3",
+          "phrase": "I could have sworn he was trembling",
+          "kind": "language",
+          "explanation": "could have sworn は確かにそうだったと言い切れるほどの確信を表すが、観察には限界がある。"
+        },
+        {
+          "id": "ch1-line-175-note-4",
+          "phrase": "a single green light, minute and far away",
+          "kind": "context",
+          "explanation": "minute はここでは非常に小さい。緑の灯は以降の希望・距離・欲望を結ぶ象徴となる。この時点でニックは灯の正確な場所を知らない。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-176",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 176,
+      "english": "When I looked once more for Gatsby he had vanished, and I was alone again in the unquiet darkness.",
+      "japanese": "もう一度ギャツビーを探したとき、彼は姿を消していて、私は落ち着かない闇の中に再び一人きりだった。",
+      "annotations": [
+        {
+          "id": "ch1-line-176-note-1",
+          "phrase": "he had vanished",
+          "kind": "language",
+          "explanation": "過去完了。ニックが再び見るより前に彼は姿を消していた。"
+        },
+        {
+          "id": "ch1-line-176-note-2",
+          "phrase": "the unquiet darkness",
+          "kind": "context",
+          "explanation": "unquiet は静まらない、落ち着かない。自然の音とニックの心理的不安が重なる章末。"
         }
       ]
     }
