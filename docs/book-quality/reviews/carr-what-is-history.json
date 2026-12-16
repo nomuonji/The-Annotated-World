@@ -1,0 +1,183 @@
+{
+  "policy": "AWB-Q1",
+  "fingerprint": "f1854c4685ac74af7f7ddf7fcc7efc15671c198aa45d783694ce0a6d3b0c6d022",
+  "dossierBlob": "248593032559f5512d6026e39d5fa4ad932de9f1",
+  "reviewedAt": "2026-12-17",
+  "reviewer": "ChatGPT (editorial self-review)",
+  "method": "self-review",
+  "blockingIssues": [],
+  "limitations": [
+    "MY-64の全6講の論点別原著参照と研究・書誌を再利用。今回の全原著・既存邦訳全文の再照合は未実施。第3講の科学論、後半の進歩論等の全容は扱わない。",
+    "祭りの事件と外相文書はカーによる事例の扱いを参照したもので、元の史料群を独自に検証した結果ではない。反実仮想、菓子売りの境遇の調査は編集上の比較・提案。",
+    "原著・既存邦訳・表紙の転載なし。独立校閲・学習者評価は未実施。"
+  ],
+  "axes": {
+    "understanding": {
+      "score": 27,
+      "rationale": "全6講の主要論点を、祭りの反例、外交記録の段階的選択、婚姻率、制度判断、交通事故、未来の目標、欧州中心の教育と具体例で接続した。科学論や進歩論の細部を省いたため3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "disregard inconvenient evidence",
+          "observation": "事実選択と反証を無視することを区別",
+          "sourceIds": [
+            "lecture"
+          ]
+        },
+        {
+          "chapterId": "ch1",
+          "excerpt": "An abridged English edition",
+          "observation": "編者・訳者・記録者による選択を区別",
+          "sourceIds": [
+            "lecture"
+          ]
+        },
+        {
+          "chapterId": "ch2",
+          "excerpt": "No participant needs to intend that collective outcome",
+          "observation": "個人の意図と集合的結果を分ける",
+          "sourceIds": [
+            "original",
+            "jensen"
+          ]
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "His ranking of causes depends on the kind of explanation he seeks",
+          "observation": "原因の順位と問いを接続",
+          "sourceIds": [
+            "original",
+            "causality"
+          ]
+        },
+        {
+          "chapterId": "ch5",
+          "excerpt": "a neutral standard",
+          "observation": "進歩の基準を再検討する",
+          "sourceIds": [
+            "original",
+            "munslow"
+          ]
+        },
+        {
+          "chapterId": "ch6",
+          "excerpt": "changing its organizing perspective",
+          "observation": "対象の追加と視点変更を区別",
+          "sourceIds": [
+            "original",
+            "lecture"
+          ]
+        }
+      ]
+    },
+    "english": {
+      "score": 22,
+      "rationale": "800語の独立した英文。具体例と抽象的論旨をつなぎ、関係節、助動詞、仮定法、語法、対照を自然に使った。抽象名詞の密度とリズムに改善余地があり3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "must be dated accurately",
+          "observation": "助動詞付き受動態を史実の正確さに結びつける",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "whether changing a condition would have changed",
+          "observation": "反実仮想を自然な構文で述べる",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch6",
+          "excerpt": "if suitable records survive",
+          "observation": "調査可能性を条件付きで表現",
+          "sourceIds": []
+        }
+      ]
+    },
+    "annotations": {
+      "score": 22,
+      "rationale": "語学29件、背景9件。語義、構文、語法、類似表現の差、原著の事例と編集上の応用を解説。学習者による難易度・密度の検証は未実施で3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "must be dated accurately",
+          "observation": "dateの動詞用法と助動詞受動態",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch2",
+          "excerpt": "attributing the decline to society",
+          "observation": "attribute A to Bを説明",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "consists primarily in",
+          "observation": "consist inとconsist ofを区別",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "His ranking of causes",
+          "observation": "カーと後代の理論の区別",
+          "sourceIds": []
+        }
+      ]
+    },
+    "translation": {
+      "score": 9,
+      "rationale": "7段落の独自英文と和訳を対照し、否定・因果・条件・推量・帰属を維持した。第三者校閲は未実施のため1点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "even if it never became a prominent item",
+          "observation": "譲歩を保持",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch2",
+          "excerpt": "No participant needs to intend",
+          "observation": "誰も意図する必要がないことを保持",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch6",
+          "excerpt": "if suitable records survive",
+          "observation": "史料の実在を断定しない訳",
+          "sourceIds": []
+        }
+      ]
+    },
+    "accuracyRights": {
+      "score": 8,
+      "rationale": "MY-64の15主張・10資料に依拠し、原著の事例と後代の理論、編集上の比較を区別。原著・既存訳転載なし。全原著・既存邦訳・個別の一次史料の再照合不足で2点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "roughly three hundred boxes",
+          "observation": "原著第1講の外交文書事例に接続",
+          "sourceIds": [
+            "lecture"
+          ]
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "A later counterfactual approach",
+          "observation": "後の理論として区別",
+          "sourceIds": [
+            "causality"
+          ]
+        },
+        {
+          "chapterId": "ch6",
+          "excerpt": "A different inquiry would investigate",
+          "observation": "編集上の調査提案と史実を区別",
+          "sourceIds": [
+            "lecture",
+            "original"
+          ]
+        }
+      ]
+    }
+  }
+}
