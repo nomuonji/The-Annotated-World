@@ -20,6 +20,11 @@
           "phrase": "moral status",
           "explanation": "道徳的地位。ある存在をどのように扱う義務があるかという問題。",
           "kind": "language"
+        },
+        {
+          "phrase": "artificial workers known as robots",
+          "kind": "context",
+          "explanation": "本作のロボットは一般的な金属製機械ではなく、人工的に生産された生物に近い存在。現代のAIと完全に同一ではない。"
         }
       ]
     },
@@ -42,13 +47,18 @@
           "phrase": "given rise to",
           "explanation": "～を生み出した。give rise to は原因から結果が生じることを表す。",
           "kind": "language"
+        },
+        {
+          "phrase": "who is entitled to rule whom",
+          "kind": "context",
+          "explanation": "人間がロボットを従属させる構造が、ロボットによる人間支配の要求へ反転する。支配者の交代と自由の実現を区別する。"
         }
       ]
     },
     {
       "chapterId": "ch3",
       "english": "As the robots' uprising reaches the factory, the managers disagree over responsibility for the crisis. Neither commercial negotiation nor technical ingenuity offers an escape. The robots overcome the humans but spare Alquist, who has been associated with manual labor. The dream of universal freedom has collapsed because it depended on the subjection of others.",
-      "japanese": "ロボットの反乱が工場に迫ると、経営陣は危機の責任をめぐって意見を違える。商取引による交渉も技術的な工夫も逃げ道を提供しない。ロボットは人間たちに勝利するが、手仕事を行ってきたアルクイストは生かしておく。万人の自由という夢は、他者の従属に依存していたため崩壊する。",
+      "japanese": "ロボットの反乱が工場に迫ると、経営陣は危機の責任をめぐって意見が対立する。商取引による交渉も技術的な工夫も逃げ道を提供しない。ロボットは人間たちに勝利するが、手仕事を行ってきたアルクイストは生かしておく。万人の自由という夢は、他者の従属に依存していたため崩壊する。",
       "annotations": [
         {
           "phrase": "uprising reaches the factory",
@@ -64,6 +74,11 @@
           "phrase": "subjection of others",
           "explanation": "他者を従属させること。subjection＝支配下に置くこと。",
           "kind": "language"
+        },
+        {
+          "phrase": "spare Alquist",
+          "kind": "context",
+          "explanation": "アルクイストは建築士で、手仕事を続ける人物。ロボットから労働する者として扱われ、生き残る点が終幕につながる。"
         }
       ]
     },
@@ -86,6 +101,11 @@
           "phrase": "shifts the question from",
           "explanation": "問いの焦点を～から移す。from A to B で変化を表す。",
           "kind": "language"
+        },
+        {
+          "phrase": "Primus and the robot Helena",
+          "kind": "context",
+          "explanation": "プリムスとロボットのヘレナ。人間のヘレナとは別の存在である。互いを守ろうとする行為が終幕の生命の認識に結びつく。"
         }
       ]
     }
