@@ -1,0 +1,658 @@
+{
+  "id": "ch4",
+  "title": "4. 来客名簿とギャツビーの経歴",
+  "timeRange": "第4章冒頭・23読解単位",
+  "summary": "イースト・エッグとウェスト・エッグの来客名簿、社交界の職業と肩書、ギャツビーの豪華な車、ニックに経歴を語ろうとする場面。",
+  "genres": [
+    "literature"
+  ],
+  "topics": [
+    {
+      "id": "gatsby-class-and-privilege",
+      "name": "階級と特権"
+    },
+    {
+      "id": "gatsby-narrative-voice",
+      "name": "語り手の視点"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch4-line-1",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 518,
+      "english": "On Sunday morning while church bells rang in the villages alongshore, the world and its mistress returned to Gatsby’s house and twinkled hilariously on his lawn.",
+      "japanese": "日曜の朝、海沿いの村々で教会の鐘が鳴る中、世間という世間が愛人を連れたようにギャツビーの屋敷へ戻り、その芝生で陽気にきらめいていた。",
+      "annotations": [
+        {
+          "id": "ch4-line-1-note-1",
+          "phrase": "the world and its mistress",
+          "kind": "context",
+          "explanation": "世間の誰もが集まるという誇張に、愛人を伴う社交の不道徳さを重ねた表現。教会の鐘との対照もある。"
+        },
+        {
+          "id": "ch4-line-1-note-2",
+          "phrase": "twinkled hilariously",
+          "kind": "language",
+          "explanation": "twinkle はきらめく。hilariously は大笑いするほど陽気に。人物の集まりを光のように描く。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-2",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 519,
+      "english": "“He’s a bootlegger,” said the young ladies, moving somewhere between his cocktails and his flowers. “One time he killed a man who had found out that he was nephew to Von Hindenburg and second cousin to the devil. Reach me a rose, honey, and pour me a last drop into that there crystal glass.”",
+      "japanese": "「あの人、密造酒の売人よ」と、カクテルと花の間を行き交う若い女性たちが言った。「昔、フォン・ヒンデンブルクの甥で悪魔のはとこだと突き止めた男を殺したんですって。ねえ、バラを一本取って。それからそこのクリスタルのグラスに最後の一滴を注いでちょうだい」",
+      "annotations": [
+        {
+          "id": "ch4-line-2-note-1",
+          "phrase": "He’s a bootlegger",
+          "kind": "language",
+          "explanation": "bootlegger は禁酒法下などで酒を違法に製造・販売する者。ここでは客の噂であり、事実確定ではない。"
+        },
+        {
+          "id": "ch4-line-2-note-2",
+          "phrase": "second cousin to the devil",
+          "kind": "context",
+          "explanation": "実在のドイツ軍人ヒンデンブルクと悪魔の血縁を並べ、噂の荒唐無稽さを強調する。"
+        },
+        {
+          "id": "ch4-line-2-note-3",
+          "phrase": "that there crystal glass",
+          "kind": "language",
+          "explanation": "that there は口語的な指示表現。標準的な that crystal glass よりもくだけた響き。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-3",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 520,
+      "english": "Once I wrote down on the empty spaces of a timetable the names of those who came to Gatsby’s house that summer. It is an old timetable now, disintegrating at its folds, and headed “This schedule in effect July 5th, 1922.” But I can still read the grey names, and they will give you a better impression than my generalities of those who accepted Gatsby’s hospitality and paid him the subtle tribute of knowing nothing whatever about him.",
+      "japanese": "あるとき私は時刻表の余白に、その夏ギャツビーの屋敷を訪れた人々の名前を書き留めた。今では古びた時刻表で、折り目から崩れかけており、表題には「一九二二年七月五日より有効」とある。それでも灰色になった名前はまだ読める。私の大まかな説明よりも、彼のもてなしを受けながら、彼について何一つ知らないという微妙な敬意を払った人々の印象を、よく伝えてくれるだろう。",
+      "annotations": [
+        {
+          "id": "ch4-line-3-note-1",
+          "phrase": "disintegrating at its folds",
+          "kind": "language",
+          "explanation": "disintegrate は崩壊する、ばらばらになる。fold は紙の折り目。"
+        },
+        {
+          "id": "ch4-line-3-note-2",
+          "phrase": "This schedule in effect July 5th, 1922",
+          "kind": "language",
+          "explanation": "in effect は有効な、適用される。is が省かれた時刻表の表記。"
+        },
+        {
+          "id": "ch4-line-3-note-3",
+          "phrase": "my generalities",
+          "kind": "language",
+          "explanation": "generality は大まかな一般論。名簿の具体性との対比。"
+        },
+        {
+          "id": "ch4-line-3-note-4",
+          "phrase": "paid him the subtle tribute of knowing nothing whatever about him",
+          "kind": "context",
+          "explanation": "pay tribute to は敬意を表すことだが、主人について何も知らないことを敬意と呼ぶ皮肉。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-4",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 521,
+      "english": "From East Egg, then, came the Chester Beckers and the Leeches, and a man named Bunsen, whom I knew at Yale, and Doctor Webster Civet, who was drowned last summer up in Maine. And the Hornbeams and the Willie Voltaires, and a whole clan named Blackbuck, who always gathered in a corner and flipped up their noses like goats at whosoever came near. And the Ismays and the Chrysties (or rather Hubert Auerbach and Mr. Chrystie’s wife), and Edgar Beaver, whose hair, they say, turned cotton-white one winter afternoon for no good reason at all.",
+      "japanese": "さてイースト・エッグから来たのは、チェスター・ベッカー夫妻、リーチ夫妻、イェールで知り合ったブンゼンという男、そして昨夏メイン州で溺死したウェブスター・シヴェット医師。ホーンビーム夫妻、ウィリー・ヴォルテール夫妻、ブラックバックという一族もいた。彼らはいつも隅に集まり、近寄る者なら誰にでも山羊のように鼻を上げて見下した。イズメイ夫妻とクリスティ夫妻（というよりヒューバート・アウアーバッハとクリスティ氏の妻）、それにエドガー・ビーヴァー。彼の髪は冬のある午後、これといった理由もなく綿のように白くなったという。",
+      "annotations": [
+        {
+          "id": "ch4-line-4-note-1",
+          "phrase": "From East Egg, then, came",
+          "kind": "language",
+          "explanation": "出身地を文頭に置き、動詞 came を主語の前に置く倒置。名簿の分類を明示する。"
+        },
+        {
+          "id": "ch4-line-4-note-2",
+          "phrase": "a whole clan named Blackbuck",
+          "kind": "language",
+          "explanation": "clan は一族、結束の強い集団。"
+        },
+        {
+          "id": "ch4-line-4-note-3",
+          "phrase": "flipped up their noses like goats",
+          "kind": "context",
+          "explanation": "鼻を持ち上げる仕草を山羊にたとえ、排他的な社交態度を戯画化する。"
+        },
+        {
+          "id": "ch4-line-4-note-4",
+          "phrase": "or rather Hubert Auerbach and Mr. Chrystie’s wife",
+          "kind": "context",
+          "explanation": "夫婦名で紹介した直後に実際の同伴者を訂正する。名簿に不倫の含みが入り込む。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-5",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 522,
+      "english": "Clarence Endive was from East Egg, as I remember. He came only once, in white knickerbockers, and had a fight with a bum named Etty in the garden. From farther out on the Island came the Cheadles and the O. R. P. Schraeders, and the Stonewall Jackson Abrams of Georgia, and the Fishguards and the Ripley Snells. Snell was there three days before he went to the penitentiary, so drunk out on the gravel drive that Mrs. Ulysses Swett’s automobile ran over his right hand. The Dancies came, too, and S. B. Whitebait, who was well over sixty, and Maurice A. Flink, and the Hammerheads, and Beluga the tobacco importer, and Beluga’s girls.",
+      "japanese": "記憶ではクラレンス・エンダイヴもイースト・エッグ出身だった。白いニッカーボッカー姿で一度だけ来て、庭でエティというならず者と喧嘩した。島のもっと遠くからはチードル夫妻、O・R・P・シュレーダー夫妻、ジョージア州のストーンウォール・ジャクソン・エイブラムズ夫妻、フィッシュガード夫妻、リプリー・スネル夫妻が来た。スネルは刑務所に入る三日前にも来ており、砂利の車道で酔いつぶれ、ユリシーズ・スウェット夫人の車が右手をひいた。ダンシー夫妻、六十をとうに過ぎたS・B・ホワイトベイト、モーリス・A・フリンク、ハマーヘッド夫妻、煙草輸入商のベルーガとその連れの女性たちも来た。",
+      "annotations": [
+        {
+          "id": "ch4-line-5-note-1",
+          "phrase": "white knickerbockers",
+          "kind": "language",
+          "explanation": "knickerbockers は膝下で絞ったゆったりした半ズボン。"
+        },
+        {
+          "id": "ch4-line-5-note-2",
+          "phrase": "went to the penitentiary",
+          "kind": "language",
+          "explanation": "penitentiary は刑務所。"
+        },
+        {
+          "id": "ch4-line-5-note-3",
+          "phrase": "so drunk out on the gravel drive that",
+          "kind": "language",
+          "explanation": "so ... that の結果構文。drive は敷地内の車道。"
+        },
+        {
+          "id": "ch4-line-5-note-4",
+          "phrase": "Beluga the tobacco importer",
+          "kind": "context",
+          "explanation": "名前だけでなく職業や事件が混じる名簿。上流社交の表面と乱れた行動が並ぶ。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-6",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 523,
+      "english": "From West Egg came the Poles and the Mulreadys and Cecil Roebuck and Cecil Schoen and Gulick the State senator and Newton Orchid, who controlled Films Par Excellence, and Eckhaust and Clyde Cohen and Don S. Schwartz (the son) and Arthur McCarty, all connected with the movies in one way or another. And the Catlips and the Bembergs and G. Earl Muldoon, brother to that Muldoon who afterward strangled his wife. Da Fontano the promoter came there, and Ed Legros and James B. (“Rot-Gut”) Ferret and the De Jongs and Ernest Lilly—they came to gamble, and when Ferret wandered into the garden it meant he was cleaned out and Associated Traction would have to fluctuate profitably next day.",
+      "japanese": "ウェスト・エッグからはポール夫妻、マルレディ夫妻、セシル・ローバック、セシル・シェーン、州議会議員のガリック、映画会社フィルムズ・パー・エクセランスを支配していたニュートン・オーキッド、エックハウスト、クライド・コーエン、ドン・S・シュウォーツ（息子）、アーサー・マッカーティが来た。いずれも何らかの形で映画界につながっていた。キャットリップ夫妻、ベンバーグ夫妻、後に妻を絞殺したあのマルドゥーンの兄弟G・アール・マルドゥーンもいた。興行師ダ・フォンターノ、エド・ルグロ、ジェームズ・B・（ロットガット）フェレット、デ・ヨング夫妻、アーネスト・リリーも来た。彼らは賭け事が目的で、フェレットが庭へ出てくれば文無しになったということだった。翌日にはアソシエイテッド・トラクションの相場が利益の出るように動かねばならないわけだ。",
+      "annotations": [
+        {
+          "id": "ch4-line-6-note-1",
+          "phrase": "all connected with the movies in one way or another",
+          "kind": "context",
+          "explanation": "in one way or another は何らかの形で。ウェスト・エッグの客には映画産業などの新興経済との結びつきが目立つ。"
+        },
+        {
+          "id": "ch4-line-6-note-2",
+          "phrase": "the promoter",
+          "kind": "language",
+          "explanation": "promoter は興行や事業の企画・推進をする人。"
+        },
+        {
+          "id": "ch4-line-6-note-3",
+          "phrase": "he was cleaned out",
+          "kind": "language",
+          "explanation": "clean someone out は金をすっかり奪う。受動態で賭博によるすっからかんの状態。"
+        },
+        {
+          "id": "ch4-line-6-note-4",
+          "phrase": "would have to fluctuate profitably next day",
+          "kind": "context",
+          "explanation": "相場の変動で賭け事の損を取り戻す必要があるという皮肉。具体的な相場操作が確認されたという叙述ではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-7",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 524,
+      "english": "A man named Klipspringer was there so often that he became known as “the boarder”—I doubt if he had any other home. Of theatrical people there were Gus Waize and Horace O’Donavan and Lester Myer and George Duckweed and Francis Bull. Also from New York were the Chromes and the Backhyssons and the Dennickers and Russel Betty and the Corrigans and the Kellehers and the Dewars and the Scullys and S. W. Belcher and the Smirkes and the young Quinns, divorced now, and Henry L. Palmetto, who killed himself by jumping in front of a subway train in Times Square.",
+      "japanese": "クリップスプリンガーという男はあまりに頻繁に来るので「下宿人」として知られるようになった。ほかに家があったのか疑わしい。演劇関係ではガス・ウェイズ、ホレス・オドナヴァン、レスター・マイヤー、ジョージ・ダックウィード、フランシス・ブルがいた。ニューヨークからはクローム夫妻、バックハイソン夫妻、デニッカー夫妻、ラッセル・ベティ、コリガン夫妻、ケレハー夫妻、デュワー夫妻、スカリー夫妻、S・W・ベルチャー、スマーク夫妻、今では離婚した若いクイン夫妻、そしてタイムズスクエアで地下鉄に飛び込み自ら命を絶ったヘンリー・L・パルメットも来た。",
+      "annotations": [
+        {
+          "id": "ch4-line-7-note-1",
+          "phrase": "he became known as “the boarder”",
+          "kind": "language",
+          "explanation": "become known as は〜として知られるようになる。boarder は下宿人。"
+        },
+        {
+          "id": "ch4-line-7-note-2",
+          "phrase": "Of theatrical people",
+          "kind": "language",
+          "explanation": "演劇関係者では、という分類を導く前置詞句。"
+        },
+        {
+          "id": "ch4-line-7-note-3",
+          "phrase": "divorced now",
+          "kind": "context",
+          "explanation": "回想時点での後日談。宴会当時の華やかさに、その後の不幸や離散が入り交じる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-8",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 525,
+      "english": "Benny McClenahan arrived always with four girls. They were never quite the same ones in physical person, but they were so identical one with another that it inevitably seemed they had been there before. I have forgotten their names—Jaqueline, I think, or else Consuela, or Gloria or Judy or June, and their last names were either the melodious names of flowers and months or the sterner ones of the great American capitalists whose cousins, if pressed, they would confess themselves to be.",
+      "japanese": "ベニー・マクレナハンはいつも四人の女性を連れて来た。実際には毎回同じ人というわけではなかったが、あまりによく似ていて、どうしても前にも来ていた人たちのように思えた。名前は忘れてしまった。たしかジャクリーヌ、それともコンスエラ、グロリア、ジュディ、あるいはジューン。姓は花や月にちなんだ響きのよい名前か、アメリカの大資本家たちのもっと厳めしい名前だった。問い詰めれば、自分はその資本家のいとこだと打ち明けるのだった。",
+      "annotations": [
+        {
+          "id": "ch4-line-8-note-1",
+          "phrase": "identical one with another",
+          "kind": "language",
+          "explanation": "identical は同一の、そっくりな。one with another は互いに。"
+        },
+        {
+          "id": "ch4-line-8-note-2",
+          "phrase": "the melodious names of flowers and months",
+          "kind": "language",
+          "explanation": "melodious は旋律のように響きがよい。姓の響きを音楽の語彙で描写する。"
+        },
+        {
+          "id": "ch4-line-8-note-3",
+          "phrase": "whose cousins, if pressed, they would confess themselves to be",
+          "kind": "language",
+          "explanation": "whose cousins は capitalists にかかる関係節。if pressed は問い詰められれば。"
+        },
+        {
+          "id": "ch4-line-8-note-4",
+          "phrase": "the great American capitalists",
+          "kind": "context",
+          "explanation": "資本家との血縁を称することが社交的な地位の演出になる。語り手による戯画的な描写。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-9",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 526,
+      "english": "In addition to all these I can remember that Faustina O’Brien came there at least once and the Baedeker girls and young Brewer, who had his nose shot off in the war, and Mr. Albrucksburger and Miss Haag, his fiancée, and Ardita Fitz-Peters and Mr. P. Jewett, once head of the American Legion, and Miss Claudia Hip, with a man reputed to be her chauffeur, and a prince of something, whom we called Duke, and whose name, if I ever knew it, I have forgotten.",
+      "japanese": "これらのほか、フォースティナ・オブライエンが少なくとも一度来たこと、ベーデカー姉妹、戦争で鼻を撃ち落とされた若いブリューワー、アルブルックスバーガー氏とその婚約者ハーグ嬢、アーディタ・フィッツピーターズ、かつて米国在郷軍人会の長だったP・ジュエット氏、運転手だと噂される男を伴ったクラウディア・ヒップ嬢、それからどこぞの王子で、私たちが公爵と呼んでいた人も来たことを覚えている。その名前は、そもそも知っていたとしても、もう忘れた。",
+      "annotations": [
+        {
+          "id": "ch4-line-9-note-1",
+          "phrase": "once head of the American Legion",
+          "kind": "context",
+          "explanation": "American Legion は米国の退役軍人組織。once はかつて。軍歴や肩書が来客の紹介に使われる。"
+        },
+        {
+          "id": "ch4-line-9-note-2",
+          "phrase": "a man reputed to be her chauffeur",
+          "kind": "language",
+          "explanation": "be reputed to be は〜と評判である、〜だといわれる。実際の関係は未確定。"
+        },
+        {
+          "id": "ch4-line-9-note-3",
+          "phrase": "whose name, if I ever knew it, I have forgotten",
+          "kind": "language",
+          "explanation": "関係節に if I ever knew it が挿入されている。名前をそもそも知っていたかも疑わしい。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-10",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 527,
+      "english": "All these people came to Gatsby’s house in the summer.",
+      "japanese": "これらの人々は皆、夏の間にギャツビーの屋敷へやって来た。",
+      "annotations": [
+        {
+          "id": "ch4-line-10-note-1",
+          "phrase": "All these people",
+          "kind": "context",
+          "explanation": "長い名簿を簡潔な一文で締めくくる。大勢が訪れた事実と、主人の実像を知らないという冒頭の皮肉が結びつく。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-11",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 528,
+      "breakBefore": true,
+      "english": "At nine o’clock, one morning late in July, Gatsby’s gorgeous car lurched up the rocky drive to my door and gave out a burst of melody from its three-noted horn.",
+      "japanese": "七月末のある朝九時、ギャツビーの豪華な車が石の多い車道を揺れながら私の玄関まで上ってきて、三音のクラクションからひとしきり旋律を鳴らした。",
+      "annotations": [
+        {
+          "id": "ch4-line-11-note-1",
+          "phrase": "lurched up the rocky drive",
+          "kind": "language",
+          "explanation": "lurch は急に揺れる、よろめく。ここでは車がでこぼこの道を走る。"
+        },
+        {
+          "id": "ch4-line-11-note-2",
+          "phrase": "gave out a burst of melody",
+          "kind": "language",
+          "explanation": "give out は音や光を発する。burst は突然のひとしきりの発生。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-12",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 529,
+      "english": "It was the first time he had called on me, though I had gone to two of his parties, mounted in his hydroplane, and, at his urgent invitation, made frequent use of his beach.",
+      "japanese": "彼が私を訪ねるのは初めてだった。私は彼のパーティーに二度行き、水上飛行機にも乗り、熱心な誘いで彼の浜辺をたびたび使わせてもらっていたのだが。",
+      "annotations": [
+        {
+          "id": "ch4-line-12-note-1",
+          "phrase": "he had called on me",
+          "kind": "language",
+          "explanation": "call on someone は人を訪問する。電話をかける call とは区別する。"
+        },
+        {
+          "id": "ch4-line-12-note-2",
+          "phrase": "at his urgent invitation",
+          "kind": "language",
+          "explanation": "at one's invitation は招きに応じて。urgent はここでは強く勧められたという意味。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-13",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 530,
+      "english": "“Good morning, old sport. You’re having lunch with me today and I thought we’d ride up together.”",
+      "japanese": "「おはよう、君。今日は私と昼食を取ることになっているので、一緒に車で行こうと思いましてね」",
+      "annotations": [
+        {
+          "id": "ch4-line-13-note-1",
+          "phrase": "You’re having lunch with me today",
+          "kind": "language",
+          "explanation": "現在進行形で確定した近い未来の予定を表す。"
+        },
+        {
+          "id": "ch4-line-13-note-2",
+          "phrase": "I thought we’d ride up together",
+          "kind": "language",
+          "explanation": "we'd は we would。thought に従った時制の一致。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-14",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 531,
+      "english": "He was balancing himself on the dashboard of his car with that resourcefulness of movement that is so peculiarly American—that comes, I suppose, with the absence of lifting work in youth and, even more, with the formless grace of our nervous, sporadic games. This quality was continually breaking through his punctilious manner in the shape of restlessness. He was never quite still; there was always a tapping foot somewhere or the impatient opening and closing of a hand.",
+      "japanese": "彼は車のダッシュボードに身を乗せ、いかにもアメリカ人らしい身のこなしの巧みさで体の均衡を保っていた。若い頃に重い物を持ち上げる仕事をしないことや、それ以上に私たちのせわしなく断続的な競技の型にはまらない優雅さから来るのだろう。この性質は彼の礼儀正しすぎる態度を、落ち着きのなさという形で絶えず突き破っていた。完全にじっとしていることはなかった。いつもどこかで足を小刻みに打ち鳴らしたり、せっかちに手を開いたり閉じたりしていた。",
+      "annotations": [
+        {
+          "id": "ch4-line-14-note-1",
+          "phrase": "resourcefulness of movement",
+          "kind": "language",
+          "explanation": "resourcefulness は状況に応じて巧みに対処する力。ここでは身のこなしの柔軟さ。"
+        },
+        {
+          "id": "ch4-line-14-note-2",
+          "phrase": "so peculiarly American",
+          "kind": "context",
+          "explanation": "peculiarly は独特に。アメリカ人の身体性についてのニックの一般化であり、客観的な事実と区別する。"
+        },
+        {
+          "id": "ch4-line-14-note-3",
+          "phrase": "his punctilious manner",
+          "kind": "language",
+          "explanation": "punctilious は細かな作法まできちんと守る。"
+        },
+        {
+          "id": "ch4-line-14-note-4",
+          "phrase": "in the shape of restlessness",
+          "kind": "language",
+          "explanation": "in the shape of は〜という形で。restlessness は落ち着きのなさ。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-15",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 532,
+      "english": "He saw me looking with admiration at his car.",
+      "japanese": "彼は私が感嘆しながら車を見ているのに気づいた。",
+      "annotations": [
+        {
+          "id": "ch4-line-15-note-1",
+          "phrase": "saw me looking with admiration",
+          "kind": "language",
+          "explanation": "see＋目的語＋現在分詞で、動作の途中を目にする。with admiration は感嘆して。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-16",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 533,
+      "english": "“It’s pretty, isn’t it, old sport?” He jumped off to give me a better view. “Haven’t you ever seen it before?”",
+      "japanese": "「きれいでしょう、君？」彼は私によく見えるよう飛び降りた。「前に見たことはありませんでしたか？」",
+      "annotations": [
+        {
+          "id": "ch4-line-16-note-1",
+          "phrase": "to give me a better view",
+          "kind": "language",
+          "explanation": "目的を表す不定詞。view はここでは見え方。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-17",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 534,
+      "english": "I’d seen it. Everybody had seen it. It was a rich cream colour, bright with nickel, swollen here and there in its monstrous length with triumphant hatboxes and supper-boxes and toolboxes, and terraced with a labyrinth of windshields that mirrored a dozen suns. Sitting down behind many layers of glass in a sort of green leather conservatory, we started to town.",
+      "japanese": "見たことはあった。誰だって見たことがあった。濃いクリーム色で、ニッケルの輝きがあり、途方もなく長い車体のあちこちには勝ち誇ったような帽子箱、食事箱、工具箱が膨らみ、迷路のように重なった風防が十二もの太陽を映していた。幾重ものガラスの後ろにある緑の革張りの温室のような車内に腰を下ろし、私たちは街へ向かった。",
+      "annotations": [
+        {
+          "id": "ch4-line-17-note-1",
+          "phrase": "its monstrous length",
+          "kind": "language",
+          "explanation": "monstrous は怪物のような、途方もない。車体の大きさを誇張する。"
+        },
+        {
+          "id": "ch4-line-17-note-2",
+          "phrase": "a labyrinth of windshields",
+          "kind": "language",
+          "explanation": "labyrinth は迷路。windshield は車の風防ガラス。"
+        },
+        {
+          "id": "ch4-line-17-note-3",
+          "phrase": "a sort of green leather conservatory",
+          "kind": "context",
+          "explanation": "conservatory は温室。豪華なガラス張りの車内を室内建築にたとえる。車が富の展示物になっている。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-18",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 535,
+      "english": "I had talked with him perhaps half a dozen times in the past month and found, to my disappointment, that he had little to say. So my first impression, that he was a person of some undefined consequence, had gradually faded and he had become simply the proprietor of an elaborate roadhouse next door.",
+      "japanese": "この一か月に彼とはおそらく六回ほど話していたが、残念ながら話すことはほとんどないと分かった。何か得体の知れない重要性を持つ人物だという第一印象は次第に薄れ、彼は単に隣の豪華なロードハウスの経営者のような存在になっていた。",
+      "annotations": [
+        {
+          "id": "ch4-line-18-note-1",
+          "phrase": "to my disappointment",
+          "kind": "language",
+          "explanation": "to one's＋感情名詞で、感情を引き起こした事態を述べる。"
+        },
+        {
+          "id": "ch4-line-18-note-2",
+          "phrase": "a person of some undefined consequence",
+          "kind": "language",
+          "explanation": "consequence はここでは重要性、社会的な重み。undefined ははっきり定まらない。"
+        },
+        {
+          "id": "ch4-line-18-note-3",
+          "phrase": "the proprietor of an elaborate roadhouse",
+          "kind": "context",
+          "explanation": "proprietor は経営者。roadhouse は街道沿いの飲食・娯楽施設。豪邸が宴会施設のような存在に見え始める。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-19",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 536,
+      "english": "And then came that disconcerting ride. We hadn’t reached West Egg village before Gatsby began leaving his elegant sentences unfinished and slapping himself indecisively on the knee of his caramel-coloured suit.",
+      "japanese": "そしてあの戸惑わされるドライブが始まった。まだウェスト・エッグの村に着かないうちに、ギャツビーは上品な文章を途中で言いさし、キャラメル色のスーツの膝をためらいがちにたたき始めた。",
+      "annotations": [
+        {
+          "id": "ch4-line-19-note-1",
+          "phrase": "that disconcerting ride",
+          "kind": "language",
+          "explanation": "disconcerting は人を戸惑わせ、平静を失わせる。"
+        },
+        {
+          "id": "ch4-line-19-note-2",
+          "phrase": "We hadn’t reached West Egg village before",
+          "kind": "language",
+          "explanation": "まだ〜に到達しないうちに…した、という出来事の早さを表す。"
+        },
+        {
+          "id": "ch4-line-19-note-3",
+          "phrase": "leaving his elegant sentences unfinished",
+          "kind": "language",
+          "explanation": "leave＋目的語＋形容詞で、その状態のままにする。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-20",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 537,
+      "english": "“Look here, old sport,” he broke out surprisingly, “what’s your opinion of me, anyhow?”",
+      "japanese": "「ちょっと聞いてください、君」と彼は意外なほど唐突に言った。「いったい私のことをどう思っていますか？」",
+      "annotations": [
+        {
+          "id": "ch4-line-20-note-1",
+          "phrase": "he broke out surprisingly",
+          "kind": "language",
+          "explanation": "break out は突然言葉や感情を発する。"
+        },
+        {
+          "id": "ch4-line-20-note-2",
+          "phrase": "what’s your opinion of me, anyhow?",
+          "kind": "language",
+          "explanation": "opinion of は〜についての評価。anyhow はここでは「とにかく」「いったい」。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-21",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 538,
+      "english": "A little overwhelmed, I began the generalized evasions which that question deserves.",
+      "japanese": "少し圧倒され、私はこういう質問にふさわしい、当たり障りのないはぐらかしを始めた。",
+      "annotations": [
+        {
+          "id": "ch4-line-21-note-1",
+          "phrase": "the generalized evasions",
+          "kind": "language",
+          "explanation": "evasion は質問への直接的な回答を避けること。generalized は一般的な、具体性を欠く。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-22",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 539,
+      "english": "“Well, I’m going to tell you something about my life,” he interrupted. “I don’t want you to get a wrong idea of me from all these stories you hear.”",
+      "japanese": "「では、私の人生について少しお話ししましょう」と彼は遮った。「耳にするいろいろな話で、私のことを誤解してほしくないのです」",
+      "annotations": [
+        {
+          "id": "ch4-line-22-note-1",
+          "phrase": "get a wrong idea of me",
+          "kind": "language",
+          "explanation": "get a wrong idea of は〜について間違った印象を持つ。"
+        },
+        {
+          "id": "ch4-line-22-note-2",
+          "phrase": "all these stories you hear",
+          "kind": "context",
+          "explanation": "前章までに客の間で流布していた噂を指す。ここからギャツビー自身による経歴の語りが始まる。"
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-23",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 540,
+      "english": "So he was aware of the bizarre accusations that flavoured conversation in his halls.",
+      "japanese": "つまり彼は、自分の屋敷での会話に味付けをしていた奇妙な非難の数々を知っていたのだ。",
+      "annotations": [
+        {
+          "id": "ch4-line-23-note-1",
+          "phrase": "was aware of the bizarre accusations",
+          "kind": "language",
+          "explanation": "be aware of は〜を認識している。accusation は非難、告発。"
+        },
+        {
+          "id": "ch4-line-23-note-2",
+          "phrase": "flavoured conversation in his halls",
+          "kind": "language",
+          "explanation": "flavour は味を付ける。噂が会話に刺激を与えるという比喩。"
+        }
+      ]
+    }
+  ]
+}
