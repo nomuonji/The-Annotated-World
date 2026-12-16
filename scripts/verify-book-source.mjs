@@ -67,7 +67,7 @@ test('protected-work summary-only permits no source text, but rejects a single i
 test('English summary layer rejects missing chapters, non-English body, missing Japanese notes and falsely attributed prose',async()=>{
  const data=JSON.parse(await readFile(dir+'english-summary.json','utf8'));
  assert.equal(attachEnglishBookSummary('gatsby',doc,chapters,data).length,9);
- for(const change of [d=>d.sections.pop(),d=>d.sections.reverse(),d=>d.sections[0].english='日本語だけの要約',d=>d.sections[0].annotations=[],d=>d.sections[0].sourceLocator='Original',d=>d.sections[0].annotations[0].phrase='not present in the text']){
+ for(const change of [d=>d.sections.pop(),d=>d.sections.reverse(),d=>d.sections[0].english='日本語だけの要約',d=>d.sections[0].annotations=[],d=>d.sections[0].annotations=d.sections[0].annotations.filter(a=>a.kind!=='context'),d=>d.sections[0].sourceLocator='Original',d=>d.sections[0].annotations[0].phrase='not present in the text']){
   const bad=structuredClone(data);change(bad);assert.throws(()=>attachEnglishBookSummary('gatsby',doc,chapters,bad));
  }
 });
