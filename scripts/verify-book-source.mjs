@@ -23,7 +23,17 @@ test('existing structured loader supports book and legacy documents',async()=>{
  const docs=await loadStructuredDocuments();
  const book=docs.find(d=>d.id==='fitzgerald-great-gatsby');
  assert.ok(book);
- assert.equal(book.chapters[0].utterances.length,5);
+ assert.equal(book.chapters[0].utterances.length,doc.bookSource.sourceParagraphCount);
+ assert.equal(book.document.bookGuide.chapters.length,9);
+ assert.ok(book.bodyHtml.includes('全章の読解案内'));
+ assert.ok(book.bodyHtml.includes('Book Discovery'));
  assert.ok(!book.bodyHtml.includes('00:00:00'));
  assert.ok(docs.some(d=>d.id==='slavoj-zizek-signs-from-the-future'));
+});
+
+test('reject mismatched or dangling MY-64 guide references',()=>{
+ const d=structuredClone(doc);d.bookGuide.dossierBlob='0'.repeat(40);
+ assert.throws(()=>verifyBookSource('gatsby',d,chapters),/identity\/blob/);
+ const e=structuredClone(doc);e.bookGuide.people[0].refs.push('unknown-source');
+ assert.throws(()=>verifyBookSource('gatsby',e,chapters),/unresolved reference/);
 });
