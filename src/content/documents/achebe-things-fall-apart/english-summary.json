@@ -1,0 +1,71 @@
+{
+  "kind": "original-english-summary",
+  "sections": [
+    {
+      "chapterId": "ch1",
+      "english": "Okonkwo earns respect in his Igbo community through physical strength and hard work, determined not to resemble his indebted father. His fear of appearing weak makes him harsh toward his family. He takes part in the killing of Ikemefuna, a boy who regards him as a father, and alienates his son Nwoye. An accidental death at a funeral forces him into exile.",
+      "japanese": "オコンクウォは借金を抱えた父のようになるまいと決意し、体力と勤勉さによってイボの共同体で尊敬を得る。弱く見られる恐れから家族に厳しく接する。自分を父と慕う少年イケメフナの殺害に加わり、息子ンウォイェとの距離を広げる。葬儀での事故死により追放される。",
+      "annotations": [
+        {
+          "phrase": "determined not to resemble",
+          "explanation": "～に似るまいと決意して。determined は主語の状態を説明。",
+          "kind": "language"
+        },
+        {
+          "phrase": "alienates his son",
+          "explanation": "alienate＝人の心を遠ざける。",
+          "kind": "language"
+        },
+        {
+          "phrase": "forces him into exile",
+          "explanation": "追放生活を強いる。exile は国外だけでなく共同体からの追放も指す。",
+          "kind": "language"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch2",
+      "english": "During seven years among his mother's people, Okonkwo learns that Christian missionaries have arrived in the region. Their religion appeals to some people who feel excluded by existing customs, including Nwoye. The conversion of his son deepens their estrangement. Achebe shows that colonial influence exploits tensions already present within the community.",
+      "japanese": "母方の人々のもとで七年を過ごす間に、オコンクウォはこの地域にキリスト教の宣教師が来たことを知る。新しい宗教は、従来の慣習から排除されていると感じる人々を惹きつける。ンウォイェもその一人だ。息子の改宗は二人の疎遠を深める。アチェベは植民地勢力の影響が共同体内部にすでに存在した対立につけ込むことを描く。",
+      "annotations": [
+        {
+          "phrase": "appeals to",
+          "explanation": "～の心を引く。appeal は魅力を感じさせるという意味。",
+          "kind": "language"
+        },
+        {
+          "phrase": "deepens their estrangement",
+          "explanation": "estrangement＝疎遠、心理的な隔たり。",
+          "kind": "language"
+        },
+        {
+          "phrase": "exploits tensions",
+          "explanation": "既存の対立を利用する。植民地主義を正当化する意味ではない。",
+          "kind": "language"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch3",
+      "english": "When Okonkwo returns home, missionary activity and colonial administration have transformed the village. He seeks collective resistance, but the community no longer shares his determination. After a violent confrontation, he takes his own life. The colonial administrator then considers reducing Okonkwo's story to a brief passage in his own book, exposing how imperial power can erase the complexity of another society.",
+      "japanese": "帰郷すると、宣教師の活動と植民地行政によって村は変わっている。オコンクウォは集団で抵抗することを求めるが、共同体はもはや彼と同じ決意を持たない。暴力的な衝突の後、彼は自ら命を絶つ。植民地行政官は彼の人生を自分の本の短い一節に縮めようと考える。帝国の権力が他社会の複雑さを消し去りうることが示される。",
+      "annotations": [
+        {
+          "phrase": "collective resistance",
+          "explanation": "集団的な抵抗。collective は個人ではなく集団の。",
+          "kind": "language"
+        },
+        {
+          "phrase": "reducing Okonkwo's story to",
+          "explanation": "reduce A to B＝AをBに縮小する。ここでは人生の単純化。",
+          "kind": "language"
+        },
+        {
+          "phrase": "imperial power",
+          "explanation": "帝国の権力。植民地支配と、歴史を記述する権力の関係が論点。",
+          "kind": "language"
+        }
+      ]
+    }
+  ]
+}
