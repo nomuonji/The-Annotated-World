@@ -10,7 +10,7 @@
     "verify:archive": "node scripts/verify-archive.mjs",
     "verify:reader": "node scripts/verify-reader.mjs",
     "content:inspect": "node scripts/content-inspect.mjs",
-    "content:check": "node scripts/content-inspect.mjs --check",
+    "content:check": "node scripts/content-inspect.mjs --check && npm run verify:books",
     "short:init": "node scripts/annotated-short.mjs init",
     "short:check": "node scripts/annotated-short.mjs validate",
     "short:plan": "node scripts/annotated-short.mjs plan",
@@ -24,7 +24,8 @@
     "short:script:prepare": "node scripts/clip-script.mjs prepare",
     "short:script:export": "node scripts/clip-script.mjs export",
     "short:script:verify": "node --test scripts/verify-clip-script.mjs",
-    "short:productions": "node scripts/production-status.mjs"
+    "short:productions": "node scripts/production-status.mjs",
+    "verify:books": "node --test scripts/verify-book-source.mjs"
   },
   "engines": {
     "node": ">=22.12.0"
