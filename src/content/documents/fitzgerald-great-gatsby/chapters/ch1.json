@@ -1,8 +1,8 @@
 {
   "id": "ch1",
   "title": "1. ニックの判断と特権",
-  "timeRange": "第1章冒頭・第1〜52段落",
-  "summary": "ニックの価値観と東部への移住、東西エッグの階級差、トム邸でのデイジーとベイカー嬢との出会い。外見・声・身振りに表れる人物像を読む。",
+  "timeRange": "第1章冒頭・第1〜81段落",
+  "summary": "ニックの価値観、東西エッグの階級差、トム邸での会話。デイジーがギャツビーの名に反応するところまで、人物の声・身振り・口語を読む。",
   "genres": [
     "literature"
   ],
@@ -1515,6 +1515,624 @@
           "phrase": "hovering in the next hour",
           "kind": "context",
           "explanation": "hover は空中に漂う。次の一時間にも楽しい出来事が控えているという期待を声が生む。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-53",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 53,
+      "english": "I told her how I had stopped off in Chicago for a day on my way East, and how a dozen people had sent their love through me.",
+      "japanese": "東部へ向かう途中でシカゴに一日立ち寄ったことや、十数人から彼女へのよろしくという伝言を預かったことを話した。",
+      "annotations": [
+        {
+          "id": "ch1-line-53-note-1",
+          "phrase": "stopped off in Chicago",
+          "kind": "language",
+          "explanation": "stop off は目的地への途中で一時的に立ち寄る。"
+        },
+        {
+          "id": "ch1-line-53-note-2",
+          "phrase": "sent their love through me",
+          "kind": "language",
+          "explanation": "send one's love は親愛の気持ちを込めた挨拶を託すこと。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-54",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 54,
+      "english": "“Do they miss me?” she cried ecstatically.",
+      "japanese": "「みんな私がいなくて寂しがってる？」と彼女は有頂天になって叫んだ。",
+      "annotations": [
+        {
+          "id": "ch1-line-54-note-1",
+          "phrase": "ecstatically",
+          "kind": "language",
+          "explanation": "ecstatic は歓喜に満ちた。ここでは自分が恋しがられているという期待への反応。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-55",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 55,
+      "english": "“The whole town is desolate. All the cars have the left rear wheel painted black as a mourning wreath, and there’s a persistent wail all night along the north shore.”",
+      "japanese": "「町中が悲しみに沈んでいるよ。車はみんな左の後輪を弔いの花輪みたいに黒く塗ってあるし、北岸では一晩中、泣き声が絶えないんだ」",
+      "annotations": [
+        {
+          "id": "ch1-line-55-note-1",
+          "phrase": "desolate",
+          "kind": "language",
+          "explanation": "人のいない寂しい状態や、悲しみで打ちひしがれた状態を表す。"
+        },
+        {
+          "id": "ch1-line-55-note-2",
+          "phrase": "have the left rear wheel painted black",
+          "kind": "language",
+          "explanation": "have＋目的語＋過去分詞で、何かをある状態にしてもらう、またはそうした状態にあることを表す。"
+        },
+        {
+          "id": "ch1-line-55-note-3",
+          "phrase": "a mourning wreath",
+          "kind": "context",
+          "explanation": "弔いの花輪。町全体が喪に服しているかのようなニックの冗談。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-56",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 56,
+      "english": "“How gorgeous! Let’s go back, Tom. Tomorrow!” Then she added irrelevantly: “You ought to see the baby.”",
+      "japanese": "「なんて素敵！　トム、帰りましょうよ。明日！」それから彼女は脈絡もなく付け加えた。「赤ちゃんに会ってちょうだい」",
+      "annotations": [
+        {
+          "id": "ch1-line-56-note-1",
+          "phrase": "How gorgeous",
+          "kind": "language",
+          "explanation": "How＋形容詞の感嘆文。美しさだけでなく、素晴らしいという喜びの表現にもなる。"
+        },
+        {
+          "id": "ch1-line-56-note-2",
+          "phrase": "added irrelevantly",
+          "kind": "context",
+          "explanation": "irrelevantly は話題と無関係に。故郷の話から娘の話へ唐突に切り替わる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-57",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 57,
+      "english": "“I’d like to.”",
+      "japanese": "「ぜひ会いたいね」",
+      "annotations": [
+        {
+          "id": "ch1-line-57-note-1",
+          "phrase": "I’d like to",
+          "kind": "language",
+          "explanation": "I'd like to see her の see her を省略した返事。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-58",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 58,
+      "english": "“She’s asleep. She’s three years old. Haven’t you ever seen her?”",
+      "japanese": "「眠ってるの。三歳よ。今まで一度も会ったことがないの？」",
+      "annotations": [
+        {
+          "id": "ch1-line-58-note-1",
+          "phrase": "Haven’t you ever seen her",
+          "kind": "language",
+          "explanation": "現在完了の否定疑問文。これまで一度も会っていないのかという驚きを含む。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-59",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 59,
+      "english": "“Never.”",
+      "japanese": "「一度も」",
+      "annotations": [
+        {
+          "id": "ch1-line-59-note-1",
+          "phrase": "Never",
+          "kind": "language",
+          "explanation": "I've never seen her の省略。直前の経験を尋ねる質問に対応する。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-60",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 60,
+      "english": "“Well, you ought to see her. She’s—”",
+      "japanese": "「じゃあ会わなくちゃ。あの子はね——」",
+      "annotations": [
+        {
+          "id": "ch1-line-60-note-1",
+          "phrase": "you ought to see her",
+          "kind": "language",
+          "explanation": "ought to はここでは強い勧め。末尾のダッシュは話が途中で遮られることを表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-61",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 61,
+      "english": "Tom Buchanan, who had been hovering restlessly about the room, stopped and rested his hand on my shoulder.",
+      "japanese": "部屋の中を落ち着かずにうろついていたトム・ブキャナンが足を止め、私の肩に手を置いた。",
+      "annotations": [
+        {
+          "id": "ch1-line-61-note-1",
+          "phrase": "had been hovering restlessly",
+          "kind": "language",
+          "explanation": "過去完了進行形で、足を止めるまで落ち着かず動いていた状態を示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-62",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 62,
+      "english": "“What you doing, Nick?”",
+      "japanese": "「ニック、何の仕事をしてるんだ？」",
+      "annotations": [
+        {
+          "id": "ch1-line-62-note-1",
+          "phrase": "What you doing",
+          "kind": "language",
+          "explanation": "What are you doing? の are を省いた口語。ここでは現在の職業を尋ねている。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-63",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 63,
+      "english": "“I’m a bond man.”",
+      "japanese": "「債券を扱っているよ」",
+      "annotations": [
+        {
+          "id": "ch1-line-63-note-1",
+          "phrase": "bond man",
+          "kind": "context",
+          "explanation": "債券の販売・取引に携わる人。ニックが東部へ来た理由として先に説明した金融業。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-64",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 64,
+      "english": "“Who with?”",
+      "japanese": "「どこの会社だ？」",
+      "annotations": [
+        {
+          "id": "ch1-line-64-note-1",
+          "phrase": "Who with",
+          "kind": "language",
+          "explanation": "Who are you working with? を短くした口語。勤め先を尋ねる流れ。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-65",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 65,
+      "english": "I told him.",
+      "japanese": "会社名を教えた。",
+      "annotations": [
+        {
+          "id": "ch1-line-65-note-1",
+          "phrase": "I told him",
+          "kind": "context",
+          "explanation": "会社名そのものはここでは書かれない。ニックは会話の必要な部分だけを再現している。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-66",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 66,
+      "english": "“Never heard of them,” he remarked decisively.",
+      "japanese": "「聞いたこともないな」と彼はきっぱり言った。",
+      "annotations": [
+        {
+          "id": "ch1-line-66-note-1",
+          "phrase": "Never heard of them",
+          "kind": "language",
+          "explanation": "I've never heard of them の主語と助動詞を省略。hear of は存在を耳にすること。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-67",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 67,
+      "english": "This annoyed me.",
+      "japanese": "私はむっとした。",
+      "annotations": [
+        {
+          "id": "ch1-line-67-note-1",
+          "phrase": "annoyed me",
+          "kind": "context",
+          "explanation": "ニックは勤め先を軽んじられたことに反発する。トムとの階級差が会話に現れる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-68",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 68,
+      "english": "“You will,” I answered shortly. “You will if you stay in the East.”",
+      "japanese": "「そのうち聞くさ」と私はそっけなく答えた。「東部にいるならね」",
+      "annotations": [
+        {
+          "id": "ch1-line-68-note-1",
+          "phrase": "You will",
+          "kind": "language",
+          "explanation": "You will hear of them の省略。先の否定を受け、将来は知ることになると切り返す。"
+        },
+        {
+          "id": "ch1-line-68-note-2",
+          "phrase": "answered shortly",
+          "kind": "language",
+          "explanation": "shortly はここでは間もなくではなく、ぶっきらぼうに。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-69",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 69,
+      "english": "“Oh, I’ll stay in the East, don’t you worry,” he said, glancing at Daisy and then back at me, as if he were alert for something more. “I’d be a God damned fool to live anywhere else.”",
+      "japanese": "「ああ、東部にいるさ、心配するな」と彼は言った。デイジーをちらりと見て私に目を戻し、何か別のことにも気を配っているようだった。「ほかの所に住むなんて、よほどの大馬鹿者だ」",
+      "annotations": [
+        {
+          "id": "ch1-line-69-note-1",
+          "phrase": "as if he were alert for something more",
+          "kind": "language",
+          "explanation": "as if＋仮定法の were。ニックがトムの視線から推測した様子。"
+        },
+        {
+          "id": "ch1-line-69-note-2",
+          "phrase": "I’d be a God damned fool",
+          "kind": "language",
+          "explanation": "I would be で、もしほかの所に住めば大馬鹿者だという仮定。God damned は罵りによる強調。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-70",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 70,
+      "english": "At this point Miss Baker said: “Absolutely!” with such suddenness that I started—it was the first word she had uttered since I came into the room. Evidently it surprised her as much as it did me, for she yawned and with a series of rapid, deft movements stood up into the room.",
+      "japanese": "ここでベイカー嬢が「まったくそのとおり！」とあまりに突然言ったので、私はびくっとした。部屋に入って以来、彼女が発した最初の言葉だった。どうやら彼女自身も私と同じくらい驚いたらしく、あくびをすると、素早く器用に体を動かして立ち上がった。",
+      "annotations": [
+        {
+          "id": "ch1-line-70-note-1",
+          "phrase": "with such suddenness that I started",
+          "kind": "language",
+          "explanation": "such ... that ... は程度と結果。start はここではびくっとすること。"
+        },
+        {
+          "id": "ch1-line-70-note-2",
+          "phrase": "a series of rapid, deft movements",
+          "kind": "language",
+          "explanation": "deft は手際がよく器用な。素早い身体の動きを描く。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-71",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 71,
+      "english": "“I’m stiff,” she complained, “I’ve been lying on that sofa for as long as I can remember.”",
+      "japanese": "「体がこっちゃった」と彼女はこぼした。「物心ついた頃からずっと、あのソファに寝そべってた気がするわ」",
+      "annotations": [
+        {
+          "id": "ch1-line-71-note-1",
+          "phrase": "I’ve been lying on that sofa",
+          "kind": "language",
+          "explanation": "現在完了進行形。lying は lie（横になる）の現在分詞。"
+        },
+        {
+          "id": "ch1-line-71-note-2",
+          "phrase": "for as long as I can remember",
+          "kind": "language",
+          "explanation": "記憶にある限りずっと。ここでは長く寝そべっていたことを誇張する。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-72",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 72,
+      "english": "“Don’t look at me,” Daisy retorted, “I’ve been trying to get you to New York all afternoon.”",
+      "japanese": "「私のせいにしないで」とデイジーは言い返した。「午後ずっと、あなたをニューヨークに連れ出そうとしてたのよ」",
+      "annotations": [
+        {
+          "id": "ch1-line-72-note-1",
+          "phrase": "Don’t look at me",
+          "kind": "language",
+          "explanation": "責任を問われそうなときの口語で、私のせいではないという意味。"
+        },
+        {
+          "id": "ch1-line-72-note-2",
+          "phrase": "get you to New York",
+          "kind": "language",
+          "explanation": "get＋人＋場所で、人を目的地まで連れて行く。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-73",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 73,
+      "english": "“No, thanks,” said Miss Baker to the four cocktails just in from the pantry. “I’m absolutely in training.”",
+      "japanese": "「いいえ、結構」とベイカー嬢は配膳室から運ばれてきた四杯のカクテルに向かって言った。「今はちゃんとトレーニング中なの」",
+      "annotations": [
+        {
+          "id": "ch1-line-73-note-1",
+          "phrase": "just in from the pantry",
+          "kind": "language",
+          "explanation": "just in は到着したばかり。pantry は食品や食器を置く配膳・収納用の部屋。"
+        },
+        {
+          "id": "ch1-line-73-note-2",
+          "phrase": "in training",
+          "kind": "context",
+          "explanation": "競技のための練習・体調管理中。ジョーダンがスポーツ選手であることへの伏線。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-74",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 74,
+      "english": "Her host looked at her incredulously.",
+      "japanese": "主人であるトムは、信じられないという顔で彼女を見た。",
+      "annotations": [
+        {
+          "id": "ch1-line-74-note-1",
+          "phrase": "incredulously",
+          "kind": "language",
+          "explanation": "incredulous は信じられないという態度。incredible（信じ難い物事）と区別する。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-75",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 75,
+      "english": "“You are!” He took down his drink as if it were a drop in the bottom of a glass. “How you ever get anything done is beyond me.”",
+      "japanese": "「そうなのか！」彼はグラスの底の一滴でも飲むように酒を一気に飲んだ。「君がいったいどうやって何かをやり遂げるのか、俺にはさっぱり分からんよ」",
+      "annotations": [
+        {
+          "id": "ch1-line-75-note-1",
+          "phrase": "took down his drink",
+          "kind": "language",
+          "explanation": "take down はここでは飲み下す。"
+        },
+        {
+          "id": "ch1-line-75-note-2",
+          "phrase": "How you ever get anything done is beyond me",
+          "kind": "language",
+          "explanation": "How で始まる名詞節が主語。be beyond me は自分の理解を超えている、さっぱり分からない。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-76",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 76,
+      "english": "I looked at Miss Baker, wondering what it was she “got done.” I enjoyed looking at her. She was a slender, small-breasted girl, with an erect carriage, which she accentuated by throwing her body backward at the shoulders like a young cadet. Her grey sun-strained eyes looked back at me with polite reciprocal curiosity out of a wan, charming, discontented face. It occurred to me now that I had seen her, or a picture of her, somewhere before.",
+      "japanese": "ベイカー嬢を見ながら、彼女はいったい何を「やり遂げる」のだろうと思った。彼女を眺めるのは楽しかった。ほっそりとして胸の小さな女性で、姿勢はまっすぐだった。若い士官候補生のように肩を後ろへ反らせ、いっそうそれを強調していた。日差しにさらされた灰色の目が、青白く魅力的だが不満げな顔から、礼儀正しくこちらにも好奇心を向けていた。彼女自身か、その写真をどこかで見たことがあると思い当たった。",
+      "annotations": [
+        {
+          "id": "ch1-line-76-note-1",
+          "phrase": "an erect carriage",
+          "kind": "language",
+          "explanation": "carriage はここでは体の持ち方・姿勢。erect は直立した。"
+        },
+        {
+          "id": "ch1-line-76-note-2",
+          "phrase": "like a young cadet",
+          "kind": "context",
+          "explanation": "cadet は士官候補生。姿勢と身のこなしに規律や運動選手らしさを見せる。"
+        },
+        {
+          "id": "ch1-line-76-note-3",
+          "phrase": "polite reciprocal curiosity",
+          "kind": "language",
+          "explanation": "reciprocal は相互の。ニックの好奇の視線に彼女も好奇心を返している。"
+        },
+        {
+          "id": "ch1-line-76-note-4",
+          "phrase": "It occurred to me now that",
+          "kind": "language",
+          "explanation": "it occurs to someone that ... はふと思い当たる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-77",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 77,
+      "english": "“You live in West Egg,” she remarked contemptuously. “I know somebody there.”",
+      "japanese": "「ウェスト・エッグに住んでらっしゃるのね」と彼女は軽蔑をにじませて言った。「あそこに知り合いがいるわ」",
+      "annotations": [
+        {
+          "id": "ch1-line-77-note-1",
+          "phrase": "contemptuously",
+          "kind": "context",
+          "explanation": "軽蔑を込めて。イースト・エッグ側の人物がウェスト・エッグをどう評価するかが、語り手の描写から分かる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-78",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 78,
+      "english": "“I don’t know a single—”",
+      "japanese": "「僕は一人も知り合いが——」",
+      "annotations": [
+        {
+          "id": "ch1-line-78-note-1",
+          "phrase": "I don’t know a single",
+          "kind": "language",
+          "explanation": "a single person の person が発言の中断によって省かれている。not a single はただの一人も〜ない。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-79",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 79,
+      "english": "“You must know Gatsby.”",
+      "japanese": "「ギャツビーをご存じのはずよ」",
+      "annotations": [
+        {
+          "id": "ch1-line-79-note-1",
+          "phrase": "must know Gatsby",
+          "kind": "language",
+          "explanation": "must はここでは義務ではなく確信を伴う推量。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-80",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 80,
+      "english": "“Gatsby?” demanded Daisy. “What Gatsby?”",
+      "japanese": "「ギャツビー？」とデイジーは詰め寄るように聞いた。「どのギャツビー？」",
+      "annotations": [
+        {
+          "id": "ch1-line-80-note-1",
+          "phrase": "demanded Daisy",
+          "kind": "language",
+          "explanation": "demand はここでは答えを強く求めて尋ねる。"
+        },
+        {
+          "id": "ch1-line-80-note-2",
+          "phrase": "What Gatsby",
+          "kind": "context",
+          "explanation": "デイジーが名前に即座に反応する。後に明かされる二人の過去への伏線。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-81",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 81,
+      "english": "Before I could reply that he was my neighbour dinner was announced; wedging his tense arm imperatively under mine, Tom Buchanan compelled me from the room as though he were moving a checker to another square.",
+      "japanese": "隣人だと答える暇もなく、夕食の支度が整ったと告げられた。トム・ブキャナンは強引に、こわばった腕を私の腕の下へ押し込み、チェッカーの駒を別のマスへ動かすかのように、私を部屋から連れ出した。",
+      "annotations": [
+        {
+          "id": "ch1-line-81-note-1",
+          "phrase": "wedging his tense arm imperatively under mine",
+          "kind": "language",
+          "explanation": "wedge は隙間に押し込む。mine は my arm の代用。"
+        },
+        {
+          "id": "ch1-line-81-note-2",
+          "phrase": "as though he were moving a checker to another square",
+          "kind": "context",
+          "explanation": "checker は盤上ゲームの駒。ニックを自分の意のままに動かすトムの支配性が比喩に表れる。"
         }
       ]
     }
