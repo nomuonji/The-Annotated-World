@@ -282,6 +282,22 @@ try{
   assert.equal(await page.locator('.in-situ-annotation').first().isVisible(),true,'Restored ON preference did not show annotations');
   await page.locator('#site-theme-toggle').click();
   assert.equal(await page.locator('html').getAttribute('data-theme'),'light');
+  // Printed-source reading must work without video controls, and book context must not bury the original.
+  await page.goto(base+'/read/fitzgerald-great-gatsby/');
+  assert.equal(await page.locator('#original-player,[data-video-seek],[data-utterance-play]').count(),0,'Book must not invent video controls');
+  const bookFirst=page.locator('#ch1-line-1');
+  assert.ok(await bookFirst.locator('.en').isVisible());
+  assert.ok(await bookFirst.locator('.in-situ-annotation').first().isVisible());
+  assert.equal(await page.locator('#book-guide ol li').count(),9,'Full book outline must be distinct from the printed excerpt');
+  assert.ok(await page.evaluate(()=>document.querySelector('#ch1').compareDocumentPosition(document.querySelector('#book-guide'))&Node.DOCUMENT_POSITION_FOLLOWING),'Guide must follow reading passage');
+  await page.locator('.toc a[href="#book-guide"]').click();
+  assert.ok(page.url().endsWith('#book-guide'));
+  await page.locator('#reader-annotations').click();
+  assert.equal(await bookFirst.locator('.in-situ-annotation').first().isVisible(),false);
+  await page.locator('#reader-annotations').click();
+  assert.equal(await bookFirst.locator('.in-situ-annotation').first().isVisible(),true);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Book reading page causes horizontal overflow');
+  await page.screenshot({path:'world-audit/book-gatsby-'+viewport.width+'.png',fullPage:false});
   console.log(viewport.width+'px: reading modes, mocked seek/rate/repeat/sync, mobile layout and chapter search passed');await page.close();
  }
 }finally{
