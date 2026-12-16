@@ -5,8 +5,8 @@
       "chapterId": "ch1",
       "paragraphs": [
         {
-          "english": "Carr asks readers to distinguish an event in the past from a fact that matters to a historical explanation. He mentions a gingerbread seller who was killed during a disturbance at a fair in Stalybridge. A witness recorded the incident, and a historian later brought it into a lecture. Whether it will become a familiar part of historical writing depends partly on the questions that subsequent historians ask. Yet this does not give historians permission to disregard inconvenient evidence. Anyone claiming that Victorian society was uniformly peaceful would have to account for the incident, even if it never became a prominent item in a general history.",
-          "japanese": "カーは過去に起きた出来事と、歴史的な説明にとって重要な事実を区別するよう促す。ステイリブリッジの祭りで騒動の際に殺された生姜菓子売りの事件を取り上げる。目撃者は事件を記録し、後に歴史家が講義で言及した。その出来事が歴史記述のなじみ深い一部となるかどうかは、その後の歴史家がどのような問いを立てるかにも左右される。しかし歴史家が都合の悪い証拠を無視してよいわけではない。ヴィクトリア朝社会が一様に平穏だったと主張する人は、この事件が通史の主要項目にならなかったとしても、考慮しなければならない。",
+          "english": "Carr asks readers to distinguish an event in the past from a fact that matters to a historical explanation. He mentions a gingerbread seller who was killed during a disturbance at a fair in Stalybridge. A witness recorded the incident, and a historian later brought it into a lecture. Whether it will become a familiar part of historical writing depends partly on the questions that subsequent historians ask. The Battle of Hastings must be dated accurately, but accurate dating does not determine which events belong in a historical account. Yet this does not give historians permission to disregard inconvenient evidence. Anyone claiming that Victorian society was uniformly peaceful would have to account for the incident, even if it never became a prominent item in a general history.",
+          "japanese": "カーは過去に起きた出来事と、歴史的な説明にとって重要な事実を区別するよう促す。ステイリブリッジの祭りで騒動の際に殺された生姜菓子売りの事件を取り上げる。目撃者は事件を記録し、後に歴史家が講義で言及した。その出来事が歴史記述のなじみ深い一部となるかどうかは、その後の歴史家がどのような問いを立てるかにも左右される。ヘイスティングズの戦いの年は正確に記さなければならないが、日付の正確さだけではどの出来事を歴史記述に含めるかは決まらない。しかし歴史家が都合の悪い証拠を無視してよいわけではない。ヴィクトリア朝社会が一様に平穏だったと主張する人は、この事件が通史の主要項目にならなかったとしても、考慮しなければならない。",
           "annotations": [
             {
               "phrase": "a disturbance at a fair",
@@ -32,6 +32,16 @@
               "phrase": "a gingerbread seller",
               "explanation": "第1講の同じ事件は二度登場する。歴史記述に定着するかという問いと、特定の主張に反する証拠を考慮する義務は別である。",
               "kind": "context"
+            },
+            {
+              "phrase": "must be dated accurately",
+              "kind": "language",
+              "explanation": "正確な年代を記さなければならない。date は動詞として出来事の日時を特定すること。must be dated は助動詞を伴う受動態。"
+            },
+            {
+              "phrase": "The Battle of Hastings",
+              "kind": "context",
+              "explanation": "1066年のヘイスティングズの戦い。カーは第1講で正確さを歴史家の当然の義務とし、どの事実に歴史的意義があるかという問題から区別する。"
             }
           ]
         },
