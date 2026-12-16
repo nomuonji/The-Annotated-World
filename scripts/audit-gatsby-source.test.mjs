@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {extractGatsby,compareChapter} from './audit-gatsby-source.mjs';
+const headings=['I','II','III','IV','V','VI','VII','VIII','IX'];
+const fixture='<h2>Table of Contents</h2><p>Not the story.</p>'+headings.map((h,i)=>'<h2>'+h+'</h2><p>First '+(i+1)+'.</p><hr><p>Second '+(i+1)+'.</p>').join('')+'<h2>License</h2><p>Not the story either.</p>';
+const chapters=extractGatsby(fixture);
+const source=chapters[0];
+const local={utterances:[{english:'First 1.'},{english:'Second 1.',breakBefore:true}]};
+test('isolates nine chapters and scene breaks from front/back matter',()=>{assert.equal(chapters.length,9);assert.deepEqual(source.paragraphs,['First 1.','Second 1.']);assert.deepEqual(source.breaks,[2]);assert.equal(compareChapter(source,local,{complete:true}).passed,true)});
+test('detects omission even at the end of a completed chapter',()=>assert.equal(compareChapter(source,{utterances:local.utterances.slice(0,1)},{complete:true}).passed,false));
+test('detects wording changes, swapped paragraphs and missing scene breaks',()=>{for(const utterances of [[{english:'First 2.'},local.utterances[1]],[...local.utterances].reverse(),[{english:'First 1.'},{english:'Second 1.'}]])assert.equal(compareChapter(source,{utterances},{complete:true}).passed,false)});
+test('allows only honest prefix coverage and whitespace normalization',()=>{assert.equal(compareChapter(source,{utterances:[{english:'First\u00a0 1.'}]},{complete:false}).passed,true);assert.equal(compareChapter(source,{utterances:[{english:'First 1!'}]},{complete:false}).passed,false)});
+test('rejects wrong or incomplete source structure',()=>assert.throws(()=>extractGatsby(fixture.replace('<h2>II</h2>','<h2>III</h2>')),/Unexpected chapter heading/));
