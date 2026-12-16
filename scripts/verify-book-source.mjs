@@ -10,7 +10,7 @@ test('book evidence, source order and actual paragraph digest',()=>verifyBookSou
 test('reject unverified publication rights',()=>assert.throws(()=>verifyBookSource('gatsby',{...doc,provenance:{...doc.provenance,rights:'unverified'}},chapters),/confirmed rights/));
 test('reject deleted or reordered paragraphs',()=>{
  const c=structuredClone(chapters);c[0].utterances.pop();
- assert.throws(()=>verifyBookSource('gatsby',doc,c),/omitted/);
+ assert.throws(()=>verifyBookSource('gatsby',doc,c),/omitted|coverage/);
  const d=structuredClone(chapters);d[0].utterances.reverse();
  assert.throws(()=>verifyBookSource('gatsby',doc,d),/reordered/);
 });
@@ -26,7 +26,7 @@ test('existing structured loader supports book and legacy documents',async()=>{
  assert.deepEqual(book.chapters.map(c=>c.id),doc.chapterOrder);
  assert.equal(book.chapters.flatMap(c=>c.utterances).length,doc.bookSource.sourceParagraphCount);
  assert.equal(book.document.bookGuide.chapters.length,9);
- assert.ok(book.bodyHtml.includes('全章の読解案内'));
+ assert.ok(book.bodyHtml.includes('全章の要点'));
  assert.ok(book.bodyHtml.includes('Book Discovery'));
  assert.ok(!book.bodyHtml.includes('00:00:00'));
  assert.ok(docs.some(d=>d.id==='slavoj-zizek-signs-from-the-future'));
@@ -41,8 +41,14 @@ test('reject mismatched or dangling MY-64 guide references',()=>{
 
 test('reject missing or reordered chapters when multiple chapters are included',()=>{
  if(chapters.length<2)return;
- assert.throws(()=>verifyBookSource('gatsby',doc,chapters.slice(0,-1)),/omitted/);
+ assert.throws(()=>verifyBookSource('gatsby',doc,chapters.slice(0,-1)),/omitted|coverage/);
  assert.throws(()=>verifyBookSource('gatsby',doc,[...chapters].reverse()),/reordered/);
  const changed=structuredClone(chapters);changed.at(-1).utterances[0].english+=' altered';
  assert.throws(()=>verifyBookSource('gatsby',doc,changed),/text changed/);
+});
+
+test('summary excerpt contract rejects full-text claims or oversized passages',()=>{
+ if(doc.bookSource.mode!=='summary-excerpts')return;
+ const d=structuredClone(doc);d.bookSource.completedChapterIds=['ch1'];assert.throws(()=>verifyBookSource('gatsby',d,chapters),/continuous chapters/);
+ const c=structuredClone(chapters);c[0].utterances[0].english='word '.repeat(61);assert.throws(()=>verifyBookSource('gatsby',doc,c),/excerpt budget/);
 });
