@@ -95,6 +95,14 @@ for(const {id,document,chapters,bodyHtml} of sources){
 
 const index=load(await readFile('dist/index.html','utf8'));
 assert.equal(index('.genre-tile').length,6);
+const books=sources.filter(s=>s.document.format==='洋書');
+const shelf=load(await readFile('dist/books/index.html','utf8'));
+assert.equal(shelf('.document-entry').length,books.length,'Book shelf must list every book exactly once');
+assert.ok(index('.aw-world-actions a[href="/books/"]').length,'Home hero must link to book shelf');
+assert.ok(index('.platform-header a[href="/books/"]').length,'Global nav must link to book shelf');
+assert.ok(home('a[href="/books/"]').length,'Library must link to book shelf');
+for(const {id} of books){const href='/read/'+id+'/';const card=shelf('.document-entry').filter((_,e)=>shelf(e).find('h3 a[href="'+href+'"]').length>0);assert.equal(card.length,1);assert.match(card.find('.aw-reading-label').text(),/要約・解説を読む/);assert.doesNotMatch(card.find('.document-facts').text(),/発話/);assert.equal(index('#video-shelf a[href="'+href+'"]').length,0);}
+assert.equal(index('#book-shelf .document-entry').length,Math.min(6,books.length));
 const examId='tokyo-2026-addison-pleasures-of-imagination';
 const examUrl='/read/'+examId+'/';
 assert.equal(index('#entrance-exam .document-entry h3 a[href="'+examUrl+'"]').length,1,'Exam source must be discoverable from home');
