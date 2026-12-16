@@ -20,6 +20,11 @@
           "phrase": "the capacity to love",
           "explanation": "愛する能力。capacity は可能性や能力を指す。",
           "kind": "language"
+        },
+        {
+          "phrase": "an art that requires knowledge and practice",
+          "kind": "context",
+          "explanation": "art は絵画などの芸術だけでなく習得する技術。愛を偶然の出会いではなく能力として捉えるという本書の出発点。"
         }
       ]
     },
@@ -42,6 +47,11 @@
           "phrase": "respect for individuality",
           "explanation": "個人性の尊重。individuality＝その人固有のあり方。",
           "kind": "language"
+        },
+        {
+          "phrase": "Care, responsibility, respect and knowledge",
+          "kind": "context",
+          "explanation": "本書の愛の理論の中心となる四要素。責任は相手の人生を支配することではなく、必要に応じることと捉える。"
         }
       ]
     },
@@ -64,6 +74,11 @@
           "phrase": "social conditions that shape",
           "explanation": "～を形作る社会的条件。shape は動詞として形成する。",
           "kind": "language"
+        },
+        {
+          "phrase": "competition and exchange",
+          "kind": "context",
+          "explanation": "フロムは社会心理学・精神分析の視点から市場社会を批判する。これは彼の理論的診断であり、すべての恋愛を説明する実証法則ではない。"
         }
       ]
     },
@@ -86,6 +101,11 @@
           "phrase": "remain intact",
           "explanation": "損なわれずに残る。intact＝無傷の、完全な。",
           "kind": "language"
+        },
+        {
+          "phrase": "Listening attentively",
+          "kind": "context",
+          "explanation": "注意深く聞くという行動は編集部による日常的な応用例。著者の原文を引用したものではない。"
         }
       ]
     }
