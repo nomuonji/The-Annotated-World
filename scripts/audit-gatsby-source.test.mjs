@@ -11,3 +11,20 @@ test('detects omission even at the end of a completed chapter',()=>assert.equal(
 test('detects wording changes, swapped paragraphs and missing scene breaks',()=>{for(const utterances of [[{english:'First 2.'},local.utterances[1]],[...local.utterances].reverse(),[{english:'First 1.'},{english:'Second 1.'}]])assert.equal(compareChapter(source,{utterances},{complete:true}).passed,false)});
 test('allows only honest prefix coverage and whitespace normalization',()=>{assert.equal(compareChapter(source,{utterances:[{english:'First\u00a0 1.'}]},{complete:false}).passed,true);assert.equal(compareChapter(source,{utterances:[{english:'First 1!'}]},{complete:false}).passed,false)});
 test('rejects wrong or incomplete source structure',()=>assert.throws(()=>extractGatsby(fixture.replace('<h2>II</h2>','<h2>III</h2>')),/Unexpected chapter heading/));
+
+test('permits subdivisions without dropping source paragraph boundaries',()=>{
+ const source={id:'ch1',paragraphs:['One two three four.','Five six.'],breaks:[2]};
+ const local={utterances:[{english:'One two'},{english:'three four.'},{english:'Five six.',breakBefore:true}]};
+ assert.equal(compareChapter(source,local,{complete:true}).passed,true);
+ const merged={utterances:[{english:'One two three four. Five six.'}]};
+ assert.equal(compareChapter(source,merged,{complete:true}).passed,false);
+});
+test('does not disguise omissions, duplicate text or punctuation changes as segmentation',()=>{
+ const source={id:'ch1',paragraphs:['One two three four.','Five six.'],breaks:[2]};
+ for(const english of ['One three four.','One two two three four.','One two three four!']){
+  const result=compareChapter(source,{utterances:[{english},{english:'Five six.',breakBefore:true}]},{complete:true});
+  assert.equal(result.textMatches,false);
+  assert.equal(result.passed,false);
+  assert.ok(result.mismatchCount>0);
+ }
+});
