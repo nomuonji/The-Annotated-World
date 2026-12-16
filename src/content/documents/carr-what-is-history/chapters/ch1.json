@@ -1,0 +1,20 @@
+{
+  "id": "ch1",
+  "title": "1. 歴史家と事実",
+  "timeRange": "第1講の要点（編集上の見出し）",
+  "summary": "事実が起きたことと、歴史的説明に重要であることを区別し、史料の選択と執筆の相互作用を考える。",
+  "genres": [
+    "society"
+  ],
+  "topics": [
+    {
+      "id": "historical-evidence",
+      "name": "歴史的事実と史料"
+    },
+    {
+      "id": "historical-causation",
+      "name": "歴史の因果関係"
+    }
+  ],
+  "utterances": []
+}
