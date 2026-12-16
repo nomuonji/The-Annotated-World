@@ -1,8 +1,8 @@
 {
   "id": "ch3",
   "title": "3. ギャツビーのパーティーと匿名の社交",
-  "timeRange": "第3章冒頭・58読解単位",
-  "summary": "ギャツビー邸の宴会、招待と匿名の社交、ジョーダンとの合流、主人の噂と旧来の富の一団、書斎の本物の蔵書と未裁断のページ。",
+  "timeRange": "第3章冒頭・99読解単位",
+  "summary": "ギャツビー邸の宴会、匿名の社交、主人の噂、書斎の未裁断の蔵書、ニックとギャツビーの初対面と微笑み、オックスフォードをめぐる疑念。",
   "genres": [
     "literature"
   ],
@@ -1496,6 +1496,942 @@
           "phrase": "if one brick was removed",
           "kind": "context",
           "explanation": "蔵書を建物の煉瓦に見立てる。書斎が崩れるという発言は誇張であり、演出された外観の脆さとも読める。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-59",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 386,
+      "english": "“Who brought you?” he demanded. “Or did you just come? I was brought. Most people were brought.”",
+      "japanese": "「誰に連れてきてもらったんだ？」と彼は問いかけた。「それとも勝手に来たのか？ 私は連れてきてもらった。大抵の人はそうだ」",
+      "annotations": [
+        {
+          "id": "ch3-line-59-note-1",
+          "phrase": "Or did you just come?",
+          "kind": "language",
+          "explanation": "just はここでは特に手続きや誘いなしに、という意味。"
+        },
+        {
+          "id": "ch3-line-59-note-2",
+          "phrase": "Most people were brought.",
+          "kind": "context",
+          "explanation": "客の多くが主人から直接招かれたわけではないことを、書斎の男も示唆する。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-60",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 387,
+      "english": "Jordan looked at him alertly, cheerfully, without answering.",
+      "japanese": "ジョーダンは答えず、注意深く、陽気な表情で彼を見た。",
+      "annotations": [
+        {
+          "id": "ch3-line-60-note-1",
+          "phrase": "alertly, cheerfully",
+          "kind": "language",
+          "explanation": "alertly は注意を払って、cheerfully は明るく。二つの副詞で表情の複合的な印象を描く。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-61",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 388,
+      "english": "“I was brought by a woman named Roosevelt,” he continued. “Mrs. Claud Roosevelt. Do you know her? I met her somewhere last night. I’ve been drunk for about a week now, and I thought it might sober me up to sit in a library.”",
+      "japanese": "「ルーズヴェルトという女性に連れてきてもらったんだ」と彼は続けた。「クロード・ルーズヴェルト夫人だ。知っているか？ 昨夜どこかで会った。もう一週間ほど酔っぱらっていてね、書斎に座れば酔いがさめるかと思ったんだ」",
+      "annotations": [
+        {
+          "id": "ch3-line-61-note-1",
+          "phrase": "I’ve been drunk for about a week now",
+          "kind": "language",
+          "explanation": "現在完了と for は現在まで継続する状態を表す。"
+        },
+        {
+          "id": "ch3-line-61-note-2",
+          "phrase": "it might sober me up",
+          "kind": "language",
+          "explanation": "sober someone up は人の酔いをさます。might は可能性を控えめに示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-62",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 389,
+      "english": "“Has it?”",
+      "japanese": "「さめましたか？」",
+      "annotations": [
+        {
+          "id": "ch3-line-62-note-1",
+          "phrase": "Has it?",
+          "kind": "language",
+          "explanation": "Has it sobered you up? の述語が省略されている。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-63",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 390,
+      "english": "“A little bit, I think. I can’t tell yet. I’ve only been here an hour. Did I tell you about the books? They’re real. They’re—”",
+      "japanese": "「少しはね、たぶん。まだ分からない。ここに来て一時間しかたっていないんだ。本の話はしたか？ 本物だよ。本物——」",
+      "annotations": [
+        {
+          "id": "ch3-line-63-note-1",
+          "phrase": "I can’t tell yet",
+          "kind": "language",
+          "explanation": "tell はここでは判断する、見分ける。yet はまだ。"
+        },
+        {
+          "id": "ch3-line-63-note-2",
+          "phrase": "Did I tell you about the books?",
+          "kind": "context",
+          "explanation": "同じ話題へ戻ってしまう様子が、男の酔いと蔵書への驚きを表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-64",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 391,
+      "english": "“You told us.”",
+      "japanese": "「聞きましたよ」",
+      "annotations": [
+        {
+          "id": "ch3-line-64-note-1",
+          "phrase": "You told us.",
+          "kind": "language",
+          "explanation": "tell は人を直接目的語に取る。ここでは既に聞いた話だと短く返す。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-65",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 392,
+      "english": "We shook hands with him gravely and went back outdoors.",
+      "japanese": "私たちは彼とまじめくさって握手し、再び外に出た。",
+      "annotations": [
+        {
+          "id": "ch3-line-65-note-1",
+          "phrase": "shook hands with him gravely",
+          "kind": "language",
+          "explanation": "shake hands with は〜と握手する。gravely は重々しく、まじめに。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-66",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 393,
+      "english": "There was dancing now on the canvas in the garden; old men pushing young girls backward in eternal graceless circles, superior couples holding each other tortuously, fashionably, and keeping in the corners—and a great number of single girls dancing individually or relieving the orchestra for a moment of the burden of the banjo or the traps. By midnight the hilarity had increased.",
+      "japanese": "庭の帆布を張った舞台ではもう踊りが始まっていた。年配の男たちが若い女性を後ろへ押しながら際限なくぎこちない円を描き、気取ったカップルが凝った流行の姿勢で抱き合って隅にとどまる。そして大勢の相手のいない女性が一人で踊ったり、楽団に代わってバンジョーや打楽器を少し演奏したりしていた。真夜中までには浮かれ騒ぎはいっそう激しくなった。",
+      "annotations": [
+        {
+          "id": "ch3-line-66-note-1",
+          "phrase": "in eternal graceless circles",
+          "kind": "language",
+          "explanation": "graceless は優雅さのない。eternal はここでは果てしなく続くようなという誇張。"
+        },
+        {
+          "id": "ch3-line-66-note-2",
+          "phrase": "holding each other tortuously, fashionably",
+          "kind": "language",
+          "explanation": "tortuously は曲がりくねって、不自然に複雑な仕方で。fashionably と並べ、流行の踊りへの皮肉を生む。"
+        },
+        {
+          "id": "ch3-line-66-note-3",
+          "phrase": "relieving the orchestra for a moment of the burden",
+          "kind": "language",
+          "explanation": "relieve A of B はAからBの負担を取り除く。客が楽器演奏を代わること。"
+        },
+        {
+          "id": "ch3-line-66-note-4",
+          "phrase": "the hilarity had increased",
+          "kind": "language",
+          "explanation": "hilarity は大笑いを伴う陽気な騒ぎ。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-67",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 394,
+      "english": "A celebrated tenor had sung in Italian, and a notorious contralto had sung in jazz, and between the numbers people were doing “stunts” all over the garden, while happy, vacuous bursts of laughter rose toward the summer sky. A pair of stage twins, who turned out to be the girls in yellow, did a baby act in costume, and champagne was served in glasses bigger than finger-bowls.",
+      "japanese": "有名なテノール歌手がイタリア語で歌い、世間を騒がせているアルト歌手がジャズを歌った。曲と曲の合間には庭じゅうで人々が余興を披露し、幸福そうだがうつろな笑い声が夏の空へ上っていった。黄色い服の二人だと分かった舞台の双子は衣装を着て赤ん坊の演技をし、シャンパンは指洗い鉢よりも大きなグラスで振る舞われた。",
+      "annotations": [
+        {
+          "id": "ch3-line-67-note-1",
+          "phrase": "between the numbers",
+          "kind": "language",
+          "explanation": "number はここでは演目・曲。"
+        },
+        {
+          "id": "ch3-line-67-note-2",
+          "phrase": "happy, vacuous bursts of laughter",
+          "kind": "context",
+          "explanation": "vacuous は中身のない。笑いの楽しさと空虚さを並置する。"
+        },
+        {
+          "id": "ch3-line-67-note-3",
+          "phrase": "who turned out to be the girls in yellow",
+          "kind": "language",
+          "explanation": "turn out to be は結局〜だと判明する。"
+        },
+        {
+          "id": "ch3-line-67-note-4",
+          "phrase": "glasses bigger than finger-bowls",
+          "kind": "language",
+          "explanation": "finger-bowl は食事の際に指を洗う小鉢。グラスの大きさを誇張する比較。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-68",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 395,
+      "english": "The moon had risen higher, and floating in the Sound was a triangle of silver scales, trembling a little to the stiff, tinny drip of the banjoes on the lawn.",
+      "japanese": "月はさらに高く昇り、海峡には銀の鱗の三角形が浮かんでいた。芝生のバンジョーの硬く金属的な、滴るような音に合わせて、わずかに震えていた。",
+      "annotations": [
+        {
+          "id": "ch3-line-68-note-1",
+          "phrase": "floating in the Sound was a triangle of silver scales",
+          "kind": "language",
+          "explanation": "場所や状態を文頭に出した倒置。銀の鱗は水面に映る月光の比喩。"
+        },
+        {
+          "id": "ch3-line-68-note-2",
+          "phrase": "the stiff, tinny drip",
+          "kind": "context",
+          "explanation": "tinny は薄っぺらな金属音。音を滴りにたとえ、光の揺れと結びつける。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-69",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 396,
+      "english": "I was still with Jordan Baker. We were sitting at a table with a man of about my age and a rowdy little girl, who gave way upon the slightest provocation to uncontrollable laughter. I was enjoying myself now. I had taken two finger-bowls of champagne, and the scene had changed before my eyes into something significant, elemental, and profound.",
+      "japanese": "私はまだジョーダン・ベイカーと一緒だった。私と同じくらいの年の男と、ほんの些細なきっかけで抑えきれない笑いに身を任せる騒がしい小柄な娘と、同じテーブルに座っていた。今では私も楽しんでいた。指洗い鉢ほどのシャンパンを二杯飲んだので、目の前の光景は何か意味深く、根源的で、深遠なものに変わっていた。",
+      "annotations": [
+        {
+          "id": "ch3-line-69-note-1",
+          "phrase": "upon the slightest provocation",
+          "kind": "language",
+          "explanation": "upon は〜するとすぐに。provocation は反応を引き起こす刺激。"
+        },
+        {
+          "id": "ch3-line-69-note-2",
+          "phrase": "gave way upon the slightest provocation to uncontrollable laughter",
+          "kind": "language",
+          "explanation": "give way to は〜に屈する、抑えきれなくなる。途中に条件を表す句が挿入される。"
+        },
+        {
+          "id": "ch3-line-69-note-3",
+          "phrase": "something significant, elemental, and profound",
+          "kind": "context",
+          "explanation": "elemental は根源的な。酒によって宴会が深遠に見えるという、語り手の主観的変化。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-70",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 397,
+      "english": "At a lull in the entertainment the man looked at me and smiled.",
+      "japanese": "余興が一息ついたとき、男は私を見て微笑んだ。",
+      "annotations": [
+        {
+          "id": "ch3-line-70-note-1",
+          "phrase": "At a lull in the entertainment",
+          "kind": "language",
+          "explanation": "lull は活動の一時的な静まり。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-71",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 398,
+      "english": "“Your face is familiar,” he said politely. “Weren’t you in the First Division during the war?”",
+      "japanese": "「お顔に見覚えがあります」と彼は丁寧に言った。「戦争中は第一師団にいませんでしたか？」",
+      "annotations": [
+        {
+          "id": "ch3-line-71-note-1",
+          "phrase": "Your face is familiar",
+          "kind": "language",
+          "explanation": "familiar は見覚えがある、よく知っている。"
+        },
+        {
+          "id": "ch3-line-71-note-2",
+          "phrase": "Weren’t you in the First Division",
+          "kind": "context",
+          "explanation": "第一次世界大戦の軍歴が二人の共通の話題となる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-72",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 399,
+      "english": "“Why yes. I was in the Twenty-eighth Infantry.”",
+      "japanese": "「ええ、そうです。第二十八歩兵連隊にいました」",
+      "annotations": [
+        {
+          "id": "ch3-line-72-note-1",
+          "phrase": "Why yes.",
+          "kind": "language",
+          "explanation": "why はここでは疑問詞ではなく、驚きや同意を添える間投詞。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-73",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 400,
+      "english": "“I was in the Sixteenth until June nineteen-eighteen. I knew I’d seen you somewhere before.”",
+      "japanese": "「私は一九一八年六月まで第十六歩兵連隊にいました。以前どこかでお会いしたと思っていました」",
+      "annotations": [
+        {
+          "id": "ch3-line-73-note-1",
+          "phrase": "I knew I’d seen you somewhere before",
+          "kind": "language",
+          "explanation": "I'd seen は I had seen の短縮形。以前の出会いを振り返る過去完了。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-74",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 401,
+      "english": "We talked for a moment about some wet, grey little villages in France. Evidently he lived in this vicinity, for he told me that he had just bought a hydroplane, and was going to try it out in the morning.",
+      "japanese": "私たちはフランスの湿った灰色の小さな村々について少し話した。どうやら彼はこの近所に住んでいるらしかった。水上飛行機を買ったばかりで、朝に試してみるつもりだと言ったからだ。",
+      "annotations": [
+        {
+          "id": "ch3-line-74-note-1",
+          "phrase": "Evidently he lived in this vicinity",
+          "kind": "language",
+          "explanation": "evidently はどうやら、vicinity は近辺。後続の for が推測の根拠を示す。"
+        },
+        {
+          "id": "ch3-line-74-note-2",
+          "phrase": "was going to try it out",
+          "kind": "language",
+          "explanation": "try something out は実際に使って試す。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-75",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 402,
+      "english": "“Want to go with me, old sport? Just near the shore along the Sound.”",
+      "japanese": "「一緒に行きませんか、君？ 海峡の岸近くを少しだけですよ」",
+      "annotations": [
+        {
+          "id": "ch3-line-75-note-1",
+          "phrase": "Want to go with me",
+          "kind": "language",
+          "explanation": "Do you want to の助動詞と主語を省略した口語。"
+        },
+        {
+          "id": "ch3-line-75-note-2",
+          "phrase": "old sport",
+          "kind": "context",
+          "explanation": "親しげな男性への呼びかけ。英国風の気取った響きもあり、ギャツビーを特徴づける。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-76",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 403,
+      "english": "“What time?”",
+      "japanese": "「何時に？」",
+      "annotations": [
+        {
+          "id": "ch3-line-76-note-1",
+          "phrase": "What time?",
+          "kind": "language",
+          "explanation": "予定時刻を尋ねる省略疑問文。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-77",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 404,
+      "english": "“Any time that suits you best.”",
+      "japanese": "「あなたにいちばん都合のよい時間に」",
+      "annotations": [
+        {
+          "id": "ch3-line-77-note-1",
+          "phrase": "that suits you best",
+          "kind": "language",
+          "explanation": "suit someone は人の都合に合う。best は最もよく。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-78",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 405,
+      "english": "It was on the tip of my tongue to ask his name when Jordan looked around and smiled.",
+      "japanese": "名前を尋ねようとして言葉が喉まで出かかったとき、ジョーダンが振り向いて微笑んだ。",
+      "annotations": [
+        {
+          "id": "ch3-line-78-note-1",
+          "phrase": "on the tip of my tongue",
+          "kind": "language",
+          "explanation": "舌の先まで出かかっている。ここでは質問を口にしようとする寸前。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-79",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 406,
+      "english": "“Having a gay time now?” she inquired.",
+      "japanese": "「今は楽しい？」と彼女は尋ねた。",
+      "annotations": [
+        {
+          "id": "ch3-line-79-note-1",
+          "phrase": "Having a gay time now?",
+          "kind": "language",
+          "explanation": "Are you having ...? の省略。gay はこの文脈では陽気な、楽しい。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-80",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 407,
+      "english": "“Much better.” I turned again to my new acquaintance. “This is an unusual party for me. I haven’t even seen the host. I live over there—” I waved my hand at the invisible hedge in the distance, “and this man Gatsby sent over his chauffeur with an invitation.”",
+      "japanese": "「ずっと楽しいよ」私はまた新しい知り合いの方を向いた。「僕には珍しいパーティーです。主人にさえ会っていない。僕はあそこに住んでいて——」私は遠くの見えない生け垣に向かって手を振った。「ギャツビーという人が運転手に招待状を持たせてよこしたんです」",
+      "annotations": [
+        {
+          "id": "ch3-line-80-note-1",
+          "phrase": "my new acquaintance",
+          "kind": "language",
+          "explanation": "acquaintance は知り合い。friend ほど親密ではない。"
+        },
+        {
+          "id": "ch3-line-80-note-2",
+          "phrase": "I haven’t even seen the host",
+          "kind": "context",
+          "explanation": "主人を見ていないという発言が、目の前の相手の正体を明かすきっかけになる。"
+        },
+        {
+          "id": "ch3-line-80-note-3",
+          "phrase": "sent over his chauffeur with an invitation",
+          "kind": "language",
+          "explanation": "send over は人や物をこちらに送る。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-81",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 408,
+      "english": "For a moment he looked at me as if he failed to understand.",
+      "japanese": "一瞬、彼は意味が分からないというように私を見た。",
+      "annotations": [
+        {
+          "id": "ch3-line-81-note-1",
+          "phrase": "as if he failed to understand",
+          "kind": "language",
+          "explanation": "as if はまるで〜のように。語り手から見た様子を示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-82",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 409,
+      "english": "“I’m Gatsby,” he said suddenly.",
+      "japanese": "「私がギャツビーです」と彼は突然言った。",
+      "annotations": [
+        {
+          "id": "ch3-line-82-note-1",
+          "phrase": "I’m Gatsby",
+          "kind": "context",
+          "explanation": "噂が先行していた主人が、名乗りによって初めて本人として現れる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-83",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 410,
+      "english": "“What!” I exclaimed. “Oh, I beg your pardon.”",
+      "japanese": "「えっ！」私は叫んだ。「ああ、失礼しました」",
+      "annotations": [
+        {
+          "id": "ch3-line-83-note-1",
+          "phrase": "I beg your pardon",
+          "kind": "language",
+          "explanation": "丁寧に非礼を詫びる定型句。聞き返す際にも使う。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-84",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 411,
+      "english": "“I thought you knew, old sport. I’m afraid I’m not a very good host.”",
+      "japanese": "「ご存じだと思っていましたよ、君。どうも私はあまりいい主人ではないようですね」",
+      "annotations": [
+        {
+          "id": "ch3-line-84-note-1",
+          "phrase": "I thought you knew",
+          "kind": "language",
+          "explanation": "thought の時制に合わせて knew とする時制の一致。"
+        },
+        {
+          "id": "ch3-line-84-note-2",
+          "phrase": "I’m afraid I’m not a very good host",
+          "kind": "language",
+          "explanation": "I'm afraid は好ましくない内容を柔らかく伝える前置き。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-85",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 412,
+      "english": "He smiled understandingly—much more than understandingly. It was one of those rare smiles with a quality of eternal reassurance in it, that you may come across four or five times in life. It faced—or seemed to face—the whole eternal world for an instant, and then concentrated on you with an irresistible prejudice in your favour.",
+      "japanese": "彼は理解を示すように微笑んだ。いや、ただ理解する以上の微笑みだった。それは人生で四、五回出会えるかどうかという、永遠の安心感を備えたまれな微笑みだった。一瞬、永遠に続く世界全体に向けられ——あるいは向けられているように見え——次に抗いがたいほどあなたに好意的な偏りをもって、あなた一人に集中するのだった。",
+      "annotations": [
+        {
+          "id": "ch3-line-85-note-1",
+          "phrase": "much more than understandingly",
+          "kind": "language",
+          "explanation": "much more than は単なる〜をはるかに超えて。直前の副詞を繰り返し、笑顔の印象の強さを示す。"
+        },
+        {
+          "id": "ch3-line-85-note-2",
+          "phrase": "a quality of eternal reassurance",
+          "kind": "language",
+          "explanation": "reassurance は不安を取り除く安心・励まし。quality は備わっている性質。"
+        },
+        {
+          "id": "ch3-line-85-note-3",
+          "phrase": "an irresistible prejudice in your favour",
+          "kind": "context",
+          "explanation": "prejudice は通常偏見だが、in your favour（あなたに有利な）によって、相手を無条件に肯定するかのような微笑みを表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-86",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 413,
+      "english": "It understood you just so far as you wanted to be understood, believed in you as you would like to believe in yourself, and assured you that it had precisely the impression of you that, at your best, you hoped to convey. Precisely at that point it vanished—and I was looking at an elegant young roughneck, a year or two over thirty, whose elaborate formality of speech just missed being absurd. Some time before he introduced himself I’d got a strong impression that he was picking his words with care.",
+      "japanese": "それはあなたが理解されたいと思うところまであなたを理解し、あなたが自分を信じたいと願うようにあなたを信じ、あなたが最良の自分でいるとき伝えたいと思う印象を、まさに受け取っていると確信させてくれた。ちょうどその瞬間に微笑みは消えた。そこにいたのは三十を一、二歳過ぎた、優雅だが粗野な若い男で、その凝った形式張った話し方は、ばかばかしく聞こえる寸前だった。彼が名乗る前から、慎重に言葉を選んでいるという強い印象を受けていた。",
+      "annotations": [
+        {
+          "id": "ch3-line-86-note-1",
+          "phrase": "just so far as you wanted to be understood",
+          "kind": "language",
+          "explanation": "so far as は〜する範囲で。受動態と組み合わせ、相手の望む理解の範囲を示す。"
+        },
+        {
+          "id": "ch3-line-86-note-2",
+          "phrase": "at your best, you hoped to convey",
+          "kind": "language",
+          "explanation": "at one's best は最良の状態で。convey は印象や意味を伝える。"
+        },
+        {
+          "id": "ch3-line-86-note-3",
+          "phrase": "an elegant young roughneck",
+          "kind": "context",
+          "explanation": "roughneck は粗野な男。elegant と並べ、洗練された外見と粗野さの共存を描く。"
+        },
+        {
+          "id": "ch3-line-86-note-4",
+          "phrase": "just missed being absurd",
+          "kind": "language",
+          "explanation": "miss doing は〜しそこなう。ここではかろうじて滑稽に聞こえずに済んでいた。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-87",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 414,
+      "english": "Almost at the moment when Mr. Gatsby identified himself a butler hurried toward him with the information that Chicago was calling him on the wire. He excused himself with a small bow that included each of us in turn.",
+      "japanese": "ギャツビー氏が名乗ったのとほぼ同時に、執事が急ぎ足で近づき、シカゴから電話がかかっていると伝えた。彼は一人ひとりに向けるような軽いお辞儀をして席を外した。",
+      "annotations": [
+        {
+          "id": "ch3-line-87-note-1",
+          "phrase": "Chicago was calling him on the wire",
+          "kind": "language",
+          "explanation": "on the wire は電話で。Chicago は都市そのものではなくそこから電話してきた人物を指す。"
+        },
+        {
+          "id": "ch3-line-87-note-2",
+          "phrase": "He excused himself",
+          "kind": "language",
+          "explanation": "excuse oneself は断りを入れてその場を離れる。"
+        },
+        {
+          "id": "ch3-line-87-note-3",
+          "phrase": "each of us in turn",
+          "kind": "language",
+          "explanation": "in turn は順番に。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-88",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 415,
+      "english": "“If you want anything just ask for it, old sport,” he urged me. “Excuse me. I will rejoin you later.”",
+      "japanese": "「何か欲しいものがあれば遠慮なく言ってください、君」と彼は念を押した。「失礼。後でまたご一緒しましょう」",
+      "annotations": [
+        {
+          "id": "ch3-line-88-note-1",
+          "phrase": "just ask for it",
+          "kind": "language",
+          "explanation": "ask for は〜を求める。just が気軽に頼んでよいことを示す。"
+        },
+        {
+          "id": "ch3-line-88-note-2",
+          "phrase": "I will rejoin you later",
+          "kind": "language",
+          "explanation": "rejoin は再び合流する。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-89",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 416,
+      "english": "When he was gone I turned immediately to Jordan—constrained to assure her of my surprise. I had expected that Mr. Gatsby would be a florid and corpulent person in his middle years.",
+      "japanese": "彼が去るとすぐジョーダンに向き直った。驚いたことを彼女に伝えずにはいられなかった。ギャツビー氏は顔色の赤い肥満した中年の人物だと予想していたのだ。",
+      "annotations": [
+        {
+          "id": "ch3-line-89-note-1",
+          "phrase": "constrained to assure her of my surprise",
+          "kind": "language",
+          "explanation": "be constrained to do は〜せざるを得ない。assure A of B はAにBを確信させる。"
+        },
+        {
+          "id": "ch3-line-89-note-2",
+          "phrase": "a florid and corpulent person",
+          "kind": "language",
+          "explanation": "florid はここでは赤ら顔の、corpulent は太った。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-90",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 417,
+      "english": "“Who is he?” I demanded. “Do you know?”",
+      "japanese": "「何者なんだ？」私は尋ねた。「知っているのかい？」",
+      "annotations": [
+        {
+          "id": "ch3-line-90-note-1",
+          "phrase": "Who is he?",
+          "kind": "context",
+          "explanation": "名前を知った後も出自や仕事についての疑問は解けていない。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-91",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 418,
+      "english": "“He’s just a man named Gatsby.”",
+      "japanese": "「ギャツビーという名前の男よ」",
+      "annotations": [
+        {
+          "id": "ch3-line-91-note-1",
+          "phrase": "just a man named Gatsby",
+          "kind": "language",
+          "explanation": "named Gatsby は過去分詞で man を修飾。just は単に、ただ。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-92",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 419,
+      "english": "“Where is he from, I mean? And what does he do?”",
+      "japanese": "「どこの出身なのかってことだよ。それに何の仕事をしているんだ？」",
+      "annotations": [
+        {
+          "id": "ch3-line-92-note-1",
+          "phrase": "what does he do",
+          "kind": "language",
+          "explanation": "職業を尋ねる定型表現。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-93",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 420,
+      "english": "“Now you’re started on the subject,” she answered with a wan smile. “Well, he told me once he was an Oxford man.”",
+      "japanese": "「あなたもその話を始めたのね」と彼女は弱々しい笑みを浮かべて答えた。「そうね、オックスフォード出身だと一度言っていたわ」",
+      "annotations": [
+        {
+          "id": "ch3-line-93-note-1",
+          "phrase": "you’re started on the subject",
+          "kind": "language",
+          "explanation": "be started on は話題に入り込んでいる状態を示す。"
+        },
+        {
+          "id": "ch3-line-93-note-2",
+          "phrase": "an Oxford man",
+          "kind": "context",
+          "explanation": "オックスフォード大学で学んだ男性を指す。ここでは本人の話をジョーダンが伝えており、学歴の詳細はまだ明らかでない。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-94",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 421,
+      "english": "A dim background started to take shape behind him, but at her next remark it faded away.",
+      "japanese": "彼の背後にぼんやりした経歴が形を取り始めたが、彼女の次の言葉で消えていった。",
+      "annotations": [
+        {
+          "id": "ch3-line-94-note-1",
+          "phrase": "started to take shape",
+          "kind": "language",
+          "explanation": "take shape は形を取る、具体化する。"
+        },
+        {
+          "id": "ch3-line-94-note-2",
+          "phrase": "it faded away",
+          "kind": "context",
+          "explanation": "推測していた経歴のイメージが崩れる。物理的な背景ではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-95",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 422,
+      "english": "“However, I don’t believe it.”",
+      "japanese": "「でも、私は信じていないわ」",
+      "annotations": [
+        {
+          "id": "ch3-line-95-note-1",
+          "phrase": "However",
+          "kind": "language",
+          "explanation": "直前の発言と逆の判断を導く接続副詞。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-96",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 423,
+      "english": "“Why not?”",
+      "japanese": "「なぜ？」",
+      "annotations": [
+        {
+          "id": "ch3-line-96-note-1",
+          "phrase": "Why not?",
+          "kind": "language",
+          "explanation": "Why don't you believe it? の省略。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-97",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 424,
+      "english": "“I don’t know,” she insisted, “I just don’t think he went there.”",
+      "japanese": "「分からないわ」と彼女は言い張った。「ただ、あそこに行ったとは思えないの」",
+      "annotations": [
+        {
+          "id": "ch3-line-97-note-1",
+          "phrase": "I just don’t think he went there",
+          "kind": "language",
+          "explanation": "think の否定を使って判断を示す。根拠の提示を伴わない。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-98",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 425,
+      "english": "Something in her tone reminded me of the other girl’s “I think he killed a man,” and had the effect of stimulating my curiosity. I would have accepted without question the information that Gatsby sprang from the swamps of Louisiana or from the lower East Side of New York. That was comprehensible. But young men didn’t—at least in my provincial inexperience I believed they didn’t—drift coolly out of nowhere and buy a palace on Long Island Sound.",
+      "japanese": "彼女の口調の何かが、別の女性の「人を殺したんじゃないか」という言葉を思い出させ、私の好奇心をかき立てた。ギャツビーがルイジアナの沼地かニューヨークのロウアー・イースト・サイドの出身だと聞いたなら、疑いもせず受け入れただろう。それなら理解できた。しかし若者が——少なくとも地方育ちの世間知らずな私はそう信じていた——どこからともなく平然と現れ、ロングアイランド海峡に宮殿を買うなどということはないのだ。",
+      "annotations": [
+        {
+          "id": "ch3-line-98-note-1",
+          "phrase": "had the effect of stimulating my curiosity",
+          "kind": "language",
+          "explanation": "have the effect of doing は結果として〜する働きを持つ。"
+        },
+        {
+          "id": "ch3-line-98-note-2",
+          "phrase": "sprang from the swamps of Louisiana",
+          "kind": "language",
+          "explanation": "spring from は〜から生じる、出身である。"
+        },
+        {
+          "id": "ch3-line-98-note-3",
+          "phrase": "in my provincial inexperience",
+          "kind": "context",
+          "explanation": "provincial は地方的・視野が狭いという含みを持つ。ニックが自分の経験不足を認め、判断の限界を示す。"
+        },
+        {
+          "id": "ch3-line-98-note-4",
+          "phrase": "drift coolly out of nowhere",
+          "kind": "language",
+          "explanation": "out of nowhere はどこからともなく。coolly は平然と。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-99",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 426,
+      "english": "“Anyhow, he gives large parties,” said Jordan, changing the subject with an urban distaste for the concrete. “And I like large parties. They’re so intimate. At small parties there isn’t any privacy.”",
+      "japanese": "「とにかく盛大なパーティーを開く人よ」とジョーダンは、都会人らしく具体的な話を嫌うように話題を変えた。「大きなパーティーは好き。とても親密になれるから。小さなパーティーにはプライバシーがないもの」",
+      "annotations": [
+        {
+          "id": "ch3-line-99-note-1",
+          "phrase": "an urban distaste for the concrete",
+          "kind": "language",
+          "explanation": "distaste for は〜への嫌悪。the concrete は具体的な事柄を指す名詞的表現。"
+        },
+        {
+          "id": "ch3-line-99-note-2",
+          "phrase": "They’re so intimate. At small parties there isn’t any privacy.",
+          "kind": "context",
+          "explanation": "大きな集まりの匿名性が個人的な会話を可能にし、小さな集まりでは他者の目を避けにくいという逆説。"
         }
       ]
     }
