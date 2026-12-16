@@ -1,0 +1,113 @@
+{
+  "kind": "original-english-summary",
+  "sections": [
+    {
+      "chapterId": "ch1",
+      "english": "Fromm begins by questioning the assumption that love is mainly a matter of finding the right person. People often devote their energy to becoming attractive rather than developing the capacity to love. He treats love as an art that requires knowledge and practice, shifting attention from being chosen by someone to the way we relate to others.",
+      "japanese": "フロムは、愛とは主として適切な相手を見つける問題だという前提を疑うことから始める。人は愛する能力を育てるより、自分を魅力的にすることに力を注ぎがちだ。彼は愛を知識と実践が必要な技術と捉え、他者に選ばれることから他者との関わり方へと関心を移す。",
+      "annotations": [
+        {
+          "phrase": "the assumption that",
+          "explanation": "～という前提。that節は assumption の内容を説明する。",
+          "kind": "language"
+        },
+        {
+          "phrase": "devote their energy to",
+          "explanation": "～に力を注ぐ。to の後は名詞または動名詞。",
+          "kind": "language"
+        },
+        {
+          "phrase": "the capacity to love",
+          "explanation": "愛する能力。capacity は可能性や能力を指す。",
+          "kind": "language"
+        },
+        {
+          "phrase": "an art that requires knowledge and practice",
+          "kind": "context",
+          "explanation": "art は絵画などの芸術だけでなく習得する技術。愛を偶然の出会いではなく能力として捉えるという本書の出発点。"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch2",
+      "english": "Human beings seek to overcome isolation, but submission and domination sacrifice the independence of one or both partners. Mature love, in Fromm's account, combines closeness with respect for individuality. Care, responsibility, respect and knowledge help explain what such a relationship involves. His theory extends beyond romantic love to friendship, family relationships and love of oneself.",
+      "japanese": "人間は孤立を乗り越えようとするが、服従と支配は一方または双方の独立性を犠牲にする。フロムの考える成熟した愛は、親密さと個人性の尊重を両立させる。配慮、責任、尊重、理解は、そのような関係の内容を説明する手掛かりとなる。理論は恋愛を越えて友愛、家族関係、自己への愛にも及ぶ。",
+      "annotations": [
+        {
+          "phrase": "submission and domination",
+          "explanation": "服従と支配。どちらも相手の自立性を損ないうる関係。",
+          "kind": "language"
+        },
+        {
+          "phrase": "in Fromm's account",
+          "explanation": "フロムの説明では。account はここでは記述・説明。",
+          "kind": "language"
+        },
+        {
+          "phrase": "respect for individuality",
+          "explanation": "個人性の尊重。individuality＝その人固有のあり方。",
+          "kind": "language"
+        },
+        {
+          "phrase": "Care, responsibility, respect and knowledge",
+          "kind": "context",
+          "explanation": "本書の愛の理論の中心となる四要素。責任は相手の人生を支配することではなく、必要に応じることと捉える。"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch3",
+      "english": "Fromm connects the difficulties of love with the structure of modern society. When success and personal worth are measured through competition and exchange, relationships can become transactions between people who assess each other's market value. His criticism is not simply about individual selfishness; it concerns the social conditions that shape our expectations of intimacy.",
+      "japanese": "フロムは愛の難しさを近代社会の構造と結びつける。成功や人の価値が競争と交換によって測られると、人間関係は互いの市場価値を評価する者同士の取引になりうる。批判は単なる個人の利己心に向けられるのではなく、親密さへの期待を形作る社会的条件に向けられる。",
+      "annotations": [
+        {
+          "phrase": "are measured through",
+          "explanation": "～を通じて測定される。受動態。",
+          "kind": "language"
+        },
+        {
+          "phrase": "assess each other's market value",
+          "explanation": "互いの市場価値を評価する。assess＝査定・評価する。",
+          "kind": "language"
+        },
+        {
+          "phrase": "social conditions that shape",
+          "explanation": "～を形作る社会的条件。shape は動詞として形成する。",
+          "kind": "language"
+        },
+        {
+          "phrase": "competition and exchange",
+          "kind": "context",
+          "explanation": "フロムは社会心理学・精神分析の視点から市場社会を批判する。これは彼の理論的診断であり、すべての恋愛を説明する実証法則ではない。"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch4",
+      "english": "Learning to love requires habits that extend beyond moments of affection. Fromm emphasizes discipline, concentration and patience as conditions for developing an art. Listening attentively rather than preparing an immediate response is one everyday example. Yet cultivating these abilities cannot guarantee that another person will love us in return; the other person's freedom must remain intact.",
+      "japanese": "愛することを学ぶには、愛情を感じる瞬間を越えて続く習慣が必要だ。フロムは技術を育てる条件として規律、集中、忍耐を重視する。すぐに返答を用意するより注意深く聞くことは、その日常的な一例である。ただし能力を育てても相手から愛される保証はない。相手の自由は損なわれてはならない。",
+      "annotations": [
+        {
+          "phrase": "extend beyond",
+          "explanation": "～を越えて及ぶ。",
+          "kind": "language"
+        },
+        {
+          "phrase": "discipline, concentration and patience",
+          "explanation": "規律・集中・忍耐。本書の習練を理解する中心語彙。",
+          "kind": "language"
+        },
+        {
+          "phrase": "remain intact",
+          "explanation": "損なわれずに残る。intact＝無傷の、完全な。",
+          "kind": "language"
+        },
+        {
+          "phrase": "Listening attentively",
+          "kind": "context",
+          "explanation": "注意深く聞くという行動は編集部による日常的な応用例。著者の原文を引用したものではない。"
+        }
+      ]
+    }
+  ]
+}

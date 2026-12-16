@@ -233,7 +233,7 @@ $('.toc-list li a').each((_,el)=>{
 });
 const body=$.root().html()||'';
 const status=d.provenance;
-const labels={coverage:{full:'全文（照合済みの範囲）',excerpt:'抜粋',summary:'独自要約（原文掲載なし）',unverified:'収録範囲未確認'},transcript:{verified:'照合済み',unverified:'未確認','not-applicable':'音声なし'},translation:{verified:'確認済み',unverified:'未確認'},rights:{original:'オリジナル',licensed:'許諾・ライセンス確認済み','public-domain':'パブリックドメイン確認済み',unverified:'未確認'}};
+const labels={coverage:{full:'全文（照合済みの範囲）',excerpt:'抜粋',summary:'独自英文要約（原著本文の転載なし）',unverified:'収録範囲未確認'},transcript:{verified:'照合済み',unverified:'未確認','not-applicable':'音声なし'},translation:{verified:'確認済み',unverified:'未確認'},rights:{original:'オリジナル',licensed:'許諾・ライセンス確認済み','public-domain':'パブリックドメイン確認済み',unverified:'未確認'}};
 ---
 <Archive title={d.title+' — The Annotated World'} description={d.description} reader>
  <script define:vars={{chapterIds:d.chapterIndex.map(c=>c.anchor)}}>
@@ -249,7 +249,7 @@ const labels={coverage:{full:'全文（照合済みの範囲）',excerpt:'抜粋
    document.head.append(style);
   }
  </script>
- <div class="reader-breadcrumbs"><a href="/">発見</a><span>/</span>{g&&<><a href={genreUrl(g.id)}>{g.name}</a><span>/</span></>}<span>対訳資料</span></div>
+ <div class="reader-breadcrumbs"><a href="/">発見</a><span>/</span>{g&&<><a href={genreUrl(g.id)}>{g.name}</a><span>/</span></>}{d.category==='洋書'?<><a href="/books/">洋書</a><span>/</span><span>英文要約・注釈</span></>:<span>対訳資料</span>}</div>
  <Fragment set:html={hero}/>
  <div class="reader-crosslinks"><div class="reader-person">{d.people.map(p=><a href={personUrl(p.id)}>{p.name}の資料 →</a>)}</div><div class="tag-row">{ts.map(t=><a class="topic-tag" href={topicUrl(t.id)}>#{t.name}</a>)}</div></div>
  <div class:list={["study-layout",{"has-video":!!d.videoId}]} data-study-reader>

@@ -62,7 +62,9 @@ for(const {id,document,chapters,bodyHtml} of sources){
   assert.equal(page('#book-guide').length,1,id+': guide missing');
   assert.equal(page('.toc a[href="#book-guide"]').length,1,id+': guide jump missing');
   assert.equal(page('#book-guide ol li').length,document.bookGuide.chapters.length,id+': guide chapter count');
-  assert.ok(['summary-excerpts','summary-only'].includes(document.bookSource.mode)?page('#book-guide').nextAll('section.sec').length>0:page('#book-guide').prevAll('section.sec').length>0,id+': guide order must match book mode');
+  assert.ok(page('#book-guide').prevAll('section.sec').length===chapters.length,id+': English reading must precede supplemental Japanese guide');
+  for(const c of chapters){const first=c.utterances[0];assert.equal(first.textKind,'editorial-summary');assert.equal(page('#'+first.id+' .en[lang="en"]').length,1);assert.equal(page('#'+first.id+' .ja[lang="ja"]').length,1);assert.ok(page('#'+first.id+' .in-situ-annotation').length>=2);assert.match(page('#'+first.id+' .speaker-line').text(),/編集部による英文要約/);}
+  assert.equal(chapters.flatMap(c=>c.utterances).filter(u=>u.textKind==='source-excerpt').length,document.bookSource.sourceParagraphCount);
   assert.equal(page('[data-utterance-play],[data-video-seek]').length,0,id+': printed book must not expose video controls');
  }
  const expected=chapters.flatMap(c=>c.utterances.map(u=>u.id));
@@ -101,7 +103,7 @@ assert.equal(shelf('.document-entry').length,books.length,'Book shelf must list 
 assert.ok(index('.aw-world-actions a[href="/books/"]').length,'Home hero must link to book shelf');
 assert.ok(index('.platform-header a[href="/books/"]').length,'Global nav must link to book shelf');
 assert.ok(home('a[href="/books/"]').length,'Library must link to book shelf');
-for(const {id} of books){const href='/read/'+id+'/';const card=shelf('.document-entry').filter((_,e)=>shelf(e).find('h3 a[href="'+href+'"]').length>0);assert.equal(card.length,1);assert.match(card.find('.aw-reading-label').text(),/要約・解説を読む/);assert.doesNotMatch(card.find('.document-facts').text(),/発話/);assert.equal(index('#video-shelf a[href="'+href+'"]').length,0);}
+for(const {id} of books){const href='/read/'+id+'/';const card=shelf('.document-entry').filter((_,e)=>shelf(e).find('h3 a[href="'+href+'"]').length>0);assert.equal(card.length,1);assert.match(card.find('.aw-reading-label').text(),/英文要約を読む/);assert.doesNotMatch(card.find('.document-facts').text(),/発話/);assert.equal(index('#video-shelf a[href="'+href+'"]').length,0);}
 assert.equal(index('#book-shelf .document-entry').length,Math.min(6,books.length));
 const examId='tokyo-2026-addison-pleasures-of-imagination';
 const examUrl='/read/'+examId+'/';

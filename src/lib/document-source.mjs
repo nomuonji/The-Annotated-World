@@ -22,19 +22,20 @@ function renderDocument(document,chapters){
  const facts=document.facts.map(f=>'<div class="meta-item"><dt>'+escape(f.label)+'</dt><dd>'+(f.url?'<a href="'+escape(f.url)+'" target="_blank" rel="noopener noreferrer">'+escape(f.value)+'</a>':escape(f.value))+'</dd></div>').join('\n');
  const guide=document.bookGuide;
  const summaryMode=['summary-excerpts','summary-only'].includes(document.bookSource?.mode);
- const bookOutline=guide?'<div class="toc book-guide" id="book-guide"><h2>作品を理解する</h2><p><strong>'+escape(guide.question)+'</strong></p><p>'+escape(guide.thesis)+'</p>'+(guide.overview?'<h3>3〜5分で分かるあらすじ</h3>'+guide.overview.split('\n').map(p=>'<p>'+escape(p)+'</p>').join(''):'')+'<h3>'+escape(guide.peopleHeading||'主要人物')+'</h3><ul>'+guide.people.map(x=>'<li><strong>'+escape(x.name)+'</strong> — '+escape(x.label)+'</li>').join('')+'</ul><h3>重要な論点</h3>'+guide.themes.map(x=>'<h4>'+escape(x.heading)+'</h4><p>'+escape(x.body)+'</p>').join('')+'<h3>全章の要点</h3><ol>'+guide.chapters.map(x=>'<li>'+(summaryMode?'<a href="#'+escape(x.id)+'">'+escape(x.title)+'</a>':'<strong>'+escape(x.title)+'</strong> — '+escape(x.note))+'</li>').join('')+'</ol><p><a href="'+escape(document.bookSource.dossierUrl)+'" target="_blank" rel="noopener noreferrer">作品全体の調査・出典（Book Discovery）</a></p></div>':'';
+ const englishFirst=isBook&&chapters.some(c=>c.utterances.some(u=>u.textKind==='editorial-summary'));
+ const bookOutline=guide?'<div class="toc book-guide" id="book-guide"><h2>日本語の補足解説</h2><p><strong>'+escape(guide.question)+'</strong></p><p>'+escape(guide.thesis)+'</p>'+(guide.overview?'<h3>3〜5分で分かるあらすじ</h3>'+guide.overview.split('\n').map(p=>'<p>'+escape(p)+'</p>').join(''):'')+'<h3>'+escape(guide.peopleHeading||'主要人物')+'</h3><ul>'+guide.people.map(x=>'<li><strong>'+escape(x.name)+'</strong> — '+escape(x.label)+'</li>').join('')+'</ul><h3>重要な論点</h3>'+guide.themes.map(x=>'<h4>'+escape(x.heading)+'</h4><p>'+escape(x.body)+'</p>').join('')+'<h3>全章の要点</h3><ol>'+guide.chapters.map(x=>'<li>'+(summaryMode?'<a href="#'+escape(x.id)+'">'+escape(x.title)+'</a>':'<strong>'+escape(x.title)+'</strong> — '+escape(x.note))+'</li>').join('')+'</ol><p><a href="'+escape(document.bookSource.dossierUrl)+'" target="_blank" rel="noopener noreferrer">作品全体の調査・出典（Book Discovery）</a></p></div>':'';
  const toc=chapters.map((c,i)=>'<li><a href="#'+escape(c.id)+'"><span class="toc-time">'+escape(c.timeRange.match(/\d{1,3}:\d{2}:\d{2}/)?.[0]||'')+'</span>'+(i+1)+'. '+escape(c.title.replace(/^\d+[.．]\s*/,''))+'</a></li>').join('\n');
  const body=chapters.map(c=>'<section class="sec" id="'+escape(c.id)+'">'+
- '<div class="sec-header"><p class="sec-time">'+escape(c.timeRange)+'</p><h2>'+escape(c.title)+'</h2><p class="sec-sub">'+escape(c.summary)+'</p></div>'+
+ '<div class="sec-header"><p class="sec-time">'+escape(c.timeRange)+'</p><h2>'+escape(c.title)+'</h2>'+(englishFirst?'':'<p class="sec-sub">'+escape(c.summary)+'</p>')+'</div>'+
  c.utterances.map(u=>'<div class="utterance" id="'+escape(u.id)+'">'+
  '<p class="speaker-line"><span class="'+escape(u.speaker.className)+'">'+escape(u.speaker.name)+'</span>'+(isBook&&u.breakBefore?' · 場面転換':isExam||isBook?'':' · '+escape(u.time))+'</p>'+
- '<p class="en">'+(isBook||document.provenance.coverage==='full'?escape(u.english):u.english)+'</p><p class="ja">'+(isBook||document.provenance.coverage==='full'?escape(u.japanese):u.japanese)+'</p>'+
+ '<p class="en" lang="en">'+(isBook||document.provenance.coverage==='full'?escape(u.english):u.english)+'</p><p class="ja" lang="ja">'+(isBook||document.provenance.coverage==='full'?escape(u.japanese):u.japanese)+'</p>'+
  (u.annotations.length?'<p class="note">'+u.annotations.map(a=>'<span class="note-entry" data-note-id="'+escape(a.id)+'" data-note-kind="'+escape(a.kind)+'"'+(a.anchor?' data-note-anchor="'+escape(a.anchor)+'"':'')+'>'+(a.phrase?'<strong>'+escape(a.phrase)+'</strong>：':'')+escape(a.explanation)+'</span>').join('')+'</p>':'')+'</div>').join('\n')+
  '</section>').join('\n');
  const sources=document.sources.items.map(s=>'<li>'+escape(s.before)+'<a href="'+escape(s.url)+'" target="_blank" rel="noopener noreferrer">'+escape(s.label)+'</a>'+escape(s.after)+'</li>').join('\n');
  return '<header class="hero"><p class="hero-meta">'+escape(document.heroMeta)+'</p><h1>'+escape(document.title)+'</h1><p class="deck">'+escape(document.description)+'</p><dl class="meta-strip">'+facts+'</dl></header>\n'+
  '<nav class="toc" aria-label="チャプター目次"><h2>'+escape(document.toc.title)+'</h2><p class="toc-lead">'+escape(document.toc.description)+'</p><ol class="toc-list">'+toc+'</ol>'+(guide?'<p><a href="#book-guide">作品全体の解説・人物・章別読解案内へ</a></p>':'')+'</nav>\n'+
- (summaryMode?bookOutline+'\n'+body:body+'\n'+bookOutline)+'\n<footer class="sources"><h2>'+escape(document.sources.title)+'</h2><ol>'+sources+'</ol></footer>';
+ (summaryMode&&!englishFirst?bookOutline+'\n'+body:body+'\n'+bookOutline)+'\n<footer class="sources"><h2>'+escape(document.sources.title)+'</h2><ol>'+sources+'</ol></footer>';
 }
 
 // New YouTube lessons may only originate from video-specific directly acquired YouTube streams.
@@ -178,6 +179,23 @@ function verifyChapter(id,chapter,seen,full=false,isBook=false,summaryOnly=false
   }
  }
 }
+// Authored summaries are a separate layer, never counted as source quotations.
+export function attachEnglishBookSummary(id,document,chapters,summary){
+ const failSummary=reason=>fail(id,'English book summary: '+reason);
+ if(summary?.kind!=='original-english-summary'||!Array.isArray(summary.sections))failSummary('missing original English summary');
+ if(summary.sections.length!==chapters.length||summary.sections.some((section,i)=>section.chapterId!==chapters[i].id))failSummary('one ordered English summary per chapter is required');
+ const seen=new Set();
+ return chapters.map((chapter,i)=>{
+  const section=summary.sections[i],uid=chapter.id+'-summary-1';
+  if(!text(section.english)||section.english.split(/\s+/).length<25||/[\u3040-\u30ff\u3400-\u9fff]/u.test(section.english)||!text(section.japanese)||!/[\u3040-\u30ff\u3400-\u9fff]/u.test(section.japanese))failSummary('English prose and Japanese translation required for '+chapter.id);
+  if(!Array.isArray(section.annotations)||section.annotations.filter(a=>a.kind==='language').length<2||!section.annotations.some(a=>a.kind==='context')||section.annotations.some(a=>!text(a.explanation)||!/[\u3040-\u30ff\u3400-\u9fff]/u.test(a.explanation)))failSummary('Japanese inline notes required for '+chapter.id);
+  if(section.sourceParagraph!==undefined||section.sourceLocator!==undefined)failSummary('editorial English must not be attributed to the original');
+  const unit={id:uid,textKind:'editorial-summary',speaker:{name:'English summary / 編集部による英文要約',className:'speaker-author'},english:section.english,japanese:section.japanese,annotations:section.annotations.map((a,j)=>({id:uid+'-note-'+(j+1),phrase:a.phrase,kind:a.kind,explanation:a.explanation}))};
+  const combined={...chapter,utterances:[unit,...chapter.utterances.map(u=>({...u,textKind:'source-excerpt'}))]};
+  verifyChapter(id,combined,seen,false,true,false);
+  return combined;
+ });
+}
 export async function loadStructuredDocuments(){
  const all=await readdir(CONTENT_DIR,{withFileTypes:true});
  const loose=all.filter(e=>e.isFile()&&/\.(?:html|meta\.json|annotations\.json)$/.test(e.name));
@@ -210,7 +228,8 @@ export async function loadStructuredDocuments(){
    if(cues[0].start>10||(id==='slavoj-zizek-how-to-become-free'&&cues.at(-1).end<5710))
     fail(id,'NO OMISSION: full candidate start/end time coverage incomplete');
   }
-  const bodyHtml=renderDocument(document,chapters);
-  return {id,document,chapters,bodyHtml};
+  const readingChapters=document.format==='洋書'?attachEnglishBookSummary(id,document,chapters,JSON.parse(await readFile(join(base,'english-summary.json'),'utf8'))):chapters;
+  const bodyHtml=renderDocument(document,readingChapters);
+  return {id,document,chapters:readingChapters,bodyHtml};
  }));
 }

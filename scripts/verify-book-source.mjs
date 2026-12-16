@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFile} from 'node:fs/promises';
-import {verifyBookSource,loadStructuredDocuments} from '../src/lib/document-source.mjs';
+import {verifyBookSource,attachEnglishBookSummary,loadStructuredDocuments} from '../src/lib/document-source.mjs';
 const dir='src/content/documents/fitzgerald-great-gatsby/';
 const doc=JSON.parse(await readFile(dir+'document.json','utf8'));
 const chapters=await Promise.all(doc.chapterOrder.map(async id=>JSON.parse(await readFile(dir+'chapters/'+id+'.json','utf8'))));
@@ -24,7 +24,8 @@ test('existing structured loader supports book and legacy documents',async()=>{
  const book=docs.find(d=>d.id==='fitzgerald-great-gatsby');
  assert.ok(book);
  assert.deepEqual(book.chapters.map(c=>c.id),doc.chapterOrder);
- assert.equal(book.chapters.flatMap(c=>c.utterances).length,doc.bookSource.sourceParagraphCount);
+ assert.equal(book.chapters.flatMap(c=>c.utterances).filter(u=>u.textKind==='source-excerpt').length,doc.bookSource.sourceParagraphCount);
+ assert.equal(book.chapters.flatMap(c=>c.utterances).filter(u=>u.textKind==='editorial-summary').length,9);
  assert.equal(book.document.bookGuide.chapters.length,9);
  assert.ok(book.bodyHtml.includes('全章の要点'));
  assert.ok(book.bodyHtml.includes('Book Discovery'));
@@ -61,4 +62,12 @@ test('protected-work summary-only permits no source text, but rejects a single i
  const bad=structuredClone(c);bad[0].utterances.push(chapters[0].utterances[0]);
  assert.throws(()=>verifyBookSource('summary-only',d,bad),/must not contain original excerpts/);
  assert.throws(()=>verifyBookSource('summary-only',{...d,provenance:{...d.provenance,rights:'unverified'}},c),/confirmed rights/);
+});
+
+test('English summary layer rejects missing chapters, non-English body, missing Japanese notes and falsely attributed prose',async()=>{
+ const data=JSON.parse(await readFile(dir+'english-summary.json','utf8'));
+ assert.equal(attachEnglishBookSummary('gatsby',doc,chapters,data).length,9);
+ for(const change of [d=>d.sections.pop(),d=>d.sections.reverse(),d=>d.sections[0].english='日本語だけの要約',d=>d.sections[0].annotations=[],d=>d.sections[0].annotations=d.sections[0].annotations.filter(a=>a.kind!=='context'),d=>d.sections[0].sourceLocator='Original',d=>d.sections[0].annotations[0].phrase='not present in the text']){
+  const bad=structuredClone(data);change(bad);assert.throws(()=>attachEnglishBookSummary('gatsby',doc,chapters,bad));
+ }
 });
