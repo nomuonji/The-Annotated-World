@@ -1,0 +1,196 @@
+{
+  "policy": "AWB-Q1",
+  "fingerprint": "17e083a32bd674ff1769906e699ab9ad50fc61fb45b69cbd6cb7cf2763da7bc5",
+  "dossierBlob": "2a923bb867dabf42631e4e929f8d1596caedcfad",
+  "reviewedAt": "2026-12-17",
+  "reviewer": "ChatGPT (editorial self-review)",
+  "method": "self-review",
+  "blockingIssues": [],
+  "limitations": [
+    "MY-64の13主張・16資料に基づく全8篇の主要論点の案内。英語原著全篇・邦訳全文は未照合。表題作以外は設定・争点が中心で全結末は解説しない。",
+    "表題作の時制・屈折・発話については研究と作者談を参照。映画の変更を区別したが、映画全編や台本の比較は未実施。Nature初出版と収録版の本文異同も未確認。",
+    "原著・既存翻訳・表紙の転載なし。路線図は編集上の比喩。独立校閲・学習者評価は未実施。"
+  ],
+  "axes": {
+    "understanding": {
+      "score": 26,
+      "rationale": "全8篇の異なる認識上の設定を具体化し、表題作の時制・文字・物理・発話・家族・脚色を結びつけた。七篇の結末や後半の論点を十分確認できていないため4点減。",
+      "evidence": [
+        {
+          "chapterId": "ch2",
+          "excerpt": "A railway map offers an analogy",
+          "observation": "順次伝達する言語と関係の同時把握を比較",
+          "sourceIds": [
+            "west",
+            "order",
+            "time"
+          ]
+        },
+        {
+          "chapterId": "ch3",
+          "excerpt": "their formal labels together in an equation",
+          "observation": "数学と関係への確信を作品の構成から読む",
+          "sourceIds": [
+            "math",
+            "order"
+          ]
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "independent of the linear order of spoken language",
+          "observation": "文字と話し言葉の構造の差を説明",
+          "sourceIds": [
+            "time",
+            "light"
+          ]
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "Foreknowledge does not remove grief",
+          "observation": "未来の知識と感情を区別",
+          "sourceIds": [
+            "time",
+            "end",
+            "author"
+          ]
+        },
+        {
+          "chapterId": "ch5",
+          "excerpt": "a promise of liberation to one group and a threat to another",
+          "observation": "技術の利益と負担の分布を具体化",
+          "sourceIds": [
+            "letters",
+            "order"
+          ]
+        },
+        {
+          "chapterId": "ch8",
+          "excerpt": "a conflict over personal autonomy",
+          "observation": "公平性と知覚を変える権限の対立",
+          "sourceIds": [
+            "looks",
+            "west"
+          ]
+        }
+      ]
+    },
+    "english": {
+      "score": 22,
+      "rationale": "984語の独自英文。比喩、関係節、対照、分詞、抽象語の組み合わせを論点に沿って用いる。各篇を短くまとめるため接続や語彙の難易度に改善の余地があり3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch1",
+          "excerpt": "differs radically from our own",
+          "observation": "架空の宇宙観を自然な比較で説明",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch2",
+          "excerpt": "would be cumbersome to describe",
+          "observation": "表現の難しさを具体的な比喩で示す",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch6",
+          "excerpt": "in its own right",
+          "observation": "解釈する仕事の独立した価値を表現",
+          "sourceIds": []
+        }
+      ]
+    },
+    "annotations": {
+      "score": 22,
+      "rationale": "語学36件・背景11件。語義だけでなく前置詞、動名詞、構文、慣用表現、作品固有の文体と科学的比喩の限界を示す。読者実測は未実施で3点減。",
+      "evidence": [
+        {
+          "chapterId": "ch2",
+          "excerpt": "poorly suited to expressing",
+          "observation": "前置詞toと動名詞を説明",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "makes the future resemble a recollection",
+          "observation": "make＋目的語＋原形を説明",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "refraction",
+          "observation": "物理的記述と架空の時間認識を区別",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch6",
+          "excerpt": "at the expense of intellectual development",
+          "observation": "価値のトレードオフを表す語法",
+          "sourceIds": []
+        }
+      ]
+    },
+    "translation": {
+      "score": 9,
+      "rationale": "9段落の英文と和訳を対照し、可能性・否定・因果・比較とフィクションの前提を保持。独立翻訳校閲は未実施なので1点減。",
+      "evidence": [
+        {
+          "chapterId": "ch3",
+          "excerpt": "without making them identical",
+          "observation": "類似と同一性を区別",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "does not imply that light consciously anticipates",
+          "observation": "光の意識を断定しない訳",
+          "sourceIds": []
+        },
+        {
+          "chapterId": "ch8",
+          "excerpt": "while resisting an institution's power",
+          "observation": "公平を支持しつつ権限には反対するという対照",
+          "sourceIds": []
+        }
+      ]
+    },
+    "accuracyRights": {
+      "score": 8,
+      "rationale": "MY-64の出典に基づき、原著・映画、作中の数学・物理と現実、独自の比喩を区別。原著転載なし。全文未照合と一部書評依存のため2点減。",
+      "evidence": [
+        {
+          "chapterId": "ch3",
+          "excerpt": "not to an established result about real arithmetic",
+          "observation": "数学の設定を実際の発見としない",
+          "sourceIds": [
+            "math"
+          ]
+        },
+        {
+          "chapterId": "ch4",
+          "excerpt": "The film Arrival changes",
+          "observation": "映画の脚色を原著と区別",
+          "sourceIds": [
+            "film",
+            "time"
+          ]
+        },
+        {
+          "chapterId": "ch6",
+          "excerpt": "adopts the form of an editorial",
+          "observation": "初出の論説形式を資料と照合",
+          "sourceIds": [
+            "science"
+          ]
+        },
+        {
+          "chapterId": "ch7",
+          "excerpt": "A man who longs to be reunited",
+          "observation": "一人の動機を紹介し全人物の物語と混同しない",
+          "sourceIds": [
+            "author",
+            "all"
+          ]
+        }
+      ]
+    }
+  }
+}
