@@ -1,8 +1,8 @@
 {
   "id": "ch3",
   "title": "3. ギャツビーのパーティーと匿名の社交",
-  "timeRange": "第3章冒頭・167読解単位",
-  "summary": "ギャツビー邸の宴会、主人との初対面、匿名の社交、ジョーダンへの秘密の話、宴会後の事故と主人の孤立。",
+  "timeRange": "第3章末尾まで・190読解単位",
+  "summary": "ギャツビー邸の華やかな宴会と孤立、主人との初対面、事故と責任、ニックの都会での日常と孤独、ジョーダンの不誠実さ、語り手自身の誠実さの宣言。",
   "genres": [
     "literature"
   ],
@@ -3968,6 +3968,679 @@
           "phrase": "a formal gesture of farewell",
           "kind": "context",
           "explanation": "大勢の客が帰った後も礼儀正しい姿勢を保つ主人。宴会の華やかさと孤立が対照をなす。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-168",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 495,
+      "breakBefore": true,
+      "english": "Reading over what I have written so far, I see I have given the impression that the events of three nights several weeks apart were all that absorbed me. On the contrary, they were merely casual events in a crowded summer, and, until much later, they absorbed me infinitely less than my personal affairs.",
+      "japanese": "ここまで書いたことを読み返すと、何週間かずつ間を置いた三晩の出来事が、私の関心のすべてだったかのような印象を与えてしまったことが分かる。実際は逆で、それらは出来事の多い夏の、たまたま起きたことにすぎなかった。ずっと後になるまでは、私自身の生活上の問題に比べれば、はるかに関心の薄いことだった。",
+      "annotations": [
+        {
+          "id": "ch3-line-168-note-1",
+          "phrase": "Reading over what I have written so far",
+          "kind": "language",
+          "explanation": "read over は読み返す。what は「私がここまで書いたこと」をまとめる関係代名詞。"
+        },
+        {
+          "id": "ch3-line-168-note-2",
+          "phrase": "all that absorbed me",
+          "kind": "language",
+          "explanation": "absorb はここでは人の関心をすっかり引きつける。"
+        },
+        {
+          "id": "ch3-line-168-note-3",
+          "phrase": "On the contrary",
+          "kind": "language",
+          "explanation": "先行する考えを否定し、それとは逆だと述べる接続表現。"
+        },
+        {
+          "id": "ch3-line-168-note-4",
+          "phrase": "merely casual events in a crowded summer",
+          "kind": "context",
+          "explanation": "語り手は物語の構成が当時の生活全体を代表していないことを明かす。選択された回想と実際の日常を区別する場面。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-169",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 496,
+      "english": "Most of the time I worked. In the early morning the sun threw my shadow westward as I hurried down the white chasms of lower New York to the Probity Trust. I knew the other clerks and young bond-salesmen by their first names, and lunched with them in dark, crowded restaurants on little pig sausages and mashed potatoes and coffee.",
+      "japanese": "大半の時間は仕事をしていた。早朝、ニューヨーク南部の白い峡谷のような街路をプロビティ・トラストへ急ぐ私の影を、太陽は西へ投げかけた。同僚の事務員や若い債券販売員とは名前で呼び合う仲で、暗く混み合った食堂で小さな豚肉のソーセージとマッシュポテト、コーヒーの昼食をともにした。",
+      "annotations": [
+        {
+          "id": "ch3-line-169-note-1",
+          "phrase": "the white chasms of lower New York",
+          "kind": "language",
+          "explanation": "chasm は深い裂け目・峡谷。高層建物の間の街路を自然の地形にたとえる。"
+        },
+        {
+          "id": "ch3-line-169-note-2",
+          "phrase": "the Probity Trust",
+          "kind": "context",
+          "explanation": "ニックの勤務先。probity は高潔さ・誠実さという意味を持つ。金融業界と語り手の自己像を結びつけて読める。"
+        },
+        {
+          "id": "ch3-line-169-note-3",
+          "phrase": "knew the other clerks and young bond-salesmen by their first names",
+          "kind": "language",
+          "explanation": "know someone by their first name は名前で呼び合える程度に知っていること。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-170",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 497,
+      "english": "I even had a short affair with a girl who lived in Jersey City and worked in the accounting department, but her brother began throwing mean looks in my direction, so when she went on her vacation in July I let it blow quietly away.",
+      "japanese": "ジャージーシティに住んで経理部で働く女性と短い恋愛関係を持ちさえした。しかし彼女の兄が私に険しい目を向けるようになったので、七月に彼女が休暇に出かけたとき、私はその関係を静かに自然消滅させた。",
+      "annotations": [
+        {
+          "id": "ch3-line-170-note-1",
+          "phrase": "had a short affair with",
+          "kind": "language",
+          "explanation": "have an affair with は人と恋愛関係を持つ。必ずしも既婚者との不倫を意味するわけではない。"
+        },
+        {
+          "id": "ch3-line-170-note-2",
+          "phrase": "throwing mean looks in my direction",
+          "kind": "language",
+          "explanation": "throw a look は視線を投げかける。mean は意地悪な、敵意のある。"
+        },
+        {
+          "id": "ch3-line-170-note-3",
+          "phrase": "I let it blow quietly away",
+          "kind": "context",
+          "explanation": "関係を明確に終わらせず、風に吹かれるように消えるに任せる比喩。ニックの対人関係の扱い方がうかがえる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-171",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 498,
+      "english": "I took dinner usually at the Yale Club—for some reason it was the gloomiest event of my day—and then I went upstairs to the library and studied investments and securities for a conscientious hour. There were generally a few rioters around, but they never came into the library, so it was a good place to work. After that, if the night was mellow, I strolled down Madison Avenue past the old Murray Hill Hotel, and over 33rd Street to the Pennsylvania Station.",
+      "japanese": "夕食はたいていイェール・クラブで取った。なぜか一日で最も陰鬱な時間だった。その後、上の階の図書室へ行き、投資や有価証券についてきっちり一時間勉強した。たいてい何人か騒ぐ者がいたが、図書室には入ってこなかったので、勉強にはよい場所だった。その後、夜が穏やかなら、マディソン街を旧マレー・ヒル・ホテルの前まで歩き、三十三丁目を通ってペンシルヴェニア駅へ向かった。",
+      "annotations": [
+        {
+          "id": "ch3-line-171-note-1",
+          "phrase": "at the Yale Club",
+          "kind": "context",
+          "explanation": "イェール大学関係者の社交施設。ニックの学歴とその社会的な人脈を示す。"
+        },
+        {
+          "id": "ch3-line-171-note-2",
+          "phrase": "investments and securities",
+          "kind": "language",
+          "explanation": "securities はここでは株式や債券などの有価証券。security の「安全」とは異なる語義。"
+        },
+        {
+          "id": "ch3-line-171-note-3",
+          "phrase": "for a conscientious hour",
+          "kind": "language",
+          "explanation": "conscientious は良心的・几帳面な。勉強する人の性質を時間に移した表現。"
+        },
+        {
+          "id": "ch3-line-171-note-4",
+          "phrase": "if the night was mellow",
+          "kind": "language",
+          "explanation": "mellow はここでは穏やかで心地よい。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-172",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 499,
+      "english": "I began to like New York, the racy, adventurous feel of it at night, and the satisfaction that the constant flicker of men and women and machines gives to the restless eye. I liked to walk up Fifth Avenue and pick out romantic women from the crowd and imagine that in a few minutes I was going to enter into their lives, and no one would ever know or disapprove.",
+      "japanese": "私はニューヨークが好きになり始めた。夜の刺激的で冒険めいた雰囲気、人々と機械の絶え間ない明滅が落ち着かない目にもたらす満足感が好きだった。五番街を歩き、群衆から物語を思わせる女性を見つけ、数分後にはその人の人生に入り込んでいて、誰にも知られず非難もされないのだと想像するのが好きだった。",
+      "annotations": [
+        {
+          "id": "ch3-line-172-note-1",
+          "phrase": "the racy, adventurous feel of it",
+          "kind": "language",
+          "explanation": "racy は生き生きした、刺激的な。feel は場所から受ける感覚・雰囲気。"
+        },
+        {
+          "id": "ch3-line-172-note-2",
+          "phrase": "the constant flicker",
+          "kind": "language",
+          "explanation": "flicker は明滅、ちらつき。人や機械の絶えず動く光景に使う。"
+        },
+        {
+          "id": "ch3-line-172-note-3",
+          "phrase": "pick out romantic women from the crowd",
+          "kind": "language",
+          "explanation": "pick out は多数の中から選び出す。romantic はここでは空想や物語をかき立てるという含み。"
+        },
+        {
+          "id": "ch3-line-172-note-4",
+          "phrase": "no one would ever know or disapprove",
+          "kind": "context",
+          "explanation": "都市の匿名性が、他人に知られずに別の人生へ入り込むという空想を可能にする。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-173",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 500,
+      "english": "Sometimes, in my mind, I followed them to their apartments on the corners of hidden streets, and they turned and smiled back at me before they faded through a door into warm darkness. At the enchanted metropolitan twilight I felt a haunting loneliness sometimes, and felt it in others—poor young clerks who loitered in front of windows waiting until it was time for a solitary restaurant dinner—young clerks in the dusk, wasting the most poignant moments of night and life.",
+      "japanese": "時には想像の中で、ひっそりした通りの角にある彼女たちのアパートまでついていった。彼女たちは振り返って私に微笑み、扉の向こうの暖かい暗闇へ消えていった。魔法にかかったような大都会の薄暮に、私は時折、離れがたい孤独を感じた。他の人々にもそれを感じた。一人で食堂の夕食を取る時刻になるまで窓の前をぶらつく気の毒な若い事務員たち。夕暮れの中で、夜と人生の最も胸に迫る瞬間を空費する若者たちだった。",
+      "annotations": [
+        {
+          "id": "ch3-line-173-note-1",
+          "phrase": "in my mind",
+          "kind": "language",
+          "explanation": "心の中で、想像の中で。実際に女性を追いかけたという叙述ではない。"
+        },
+        {
+          "id": "ch3-line-173-note-2",
+          "phrase": "a haunting loneliness",
+          "kind": "language",
+          "explanation": "haunting は心から離れない、後を引く。"
+        },
+        {
+          "id": "ch3-line-173-note-3",
+          "phrase": "loitered in front of windows",
+          "kind": "language",
+          "explanation": "loiter は特に目的もなくその場にとどまる、ぶらつく。"
+        },
+        {
+          "id": "ch3-line-173-note-4",
+          "phrase": "the most poignant moments of night and life",
+          "kind": "context",
+          "explanation": "poignant は胸に強く迫る、切ない。刺激的な大都市が同時に深い孤独をもたらす。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-174",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 501,
+      "english": "Again at eight o’clock, when the dark lanes of the Forties were lined five deep with throbbing taxicabs, bound for the theatre district, I felt a sinking in my heart. Forms leaned together in the taxis as they waited, and voices sang, and there was laughter from unheard jokes, and lighted cigarettes made unintelligible circles inside. Imagining that I, too, was hurrying towards gaiety and sharing their intimate excitement, I wished them well.",
+      "japanese": "また八時になると、四十番台の暗い通りには劇場街へ向かうエンジンの震えるタクシーが五重に並び、私は胸が沈む思いがした。待っている車内では人影が寄り添い、歌声が響き、聞こえない冗談に笑いが起こり、火のついた煙草が意味の分からない円を描いた。私もまた楽しみへ急ぎ、彼らの親密な興奮を分かち合っているのだと想像しながら、彼らの幸せを願った。",
+      "annotations": [
+        {
+          "id": "ch3-line-174-note-1",
+          "phrase": "lined five deep with throbbing taxicabs",
+          "kind": "language",
+          "explanation": "five deep は五列の厚みで並ぶこと。throbbing は脈打つような振動。"
+        },
+        {
+          "id": "ch3-line-174-note-2",
+          "phrase": "bound for the theatre district",
+          "kind": "language",
+          "explanation": "bound for は〜に向かう。"
+        },
+        {
+          "id": "ch3-line-174-note-3",
+          "phrase": "I felt a sinking in my heart",
+          "kind": "language",
+          "explanation": "胸が沈むような、落胆や寂しさを感じること。"
+        },
+        {
+          "id": "ch3-line-174-note-4",
+          "phrase": "sharing their intimate excitement",
+          "kind": "context",
+          "explanation": "外から眺める人が、想像の中で親密な集団の一員になる。第2章の「内側にも外側にもいる」という語りと響き合う。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-175",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 502,
+      "english": "For a while I lost sight of Jordan Baker, and then in midsummer I found her again. At first I was flattered to go places with her, because she was a golf champion, and everyone knew her name. Then it was something more. I wasn’t actually in love, but I felt a sort of tender curiosity. The bored haughty face that she turned to the world concealed something—most affectations conceal something eventually, even though they don’t in the beginning—and one day I found what it was.",
+      "japanese": "しばらくジョーダン・ベイカーとは会わなくなったが、真夏に再会した。初めは、彼女がゴルフの優勝者で誰もが名前を知っていたので、一緒に出歩けるのが誇らしかった。それから、それ以上のものになった。実際に恋をしていたわけではないが、優しい好奇心のようなものを感じた。世間に向けた彼女の退屈そうな傲慢な顔は、何かを隠していた。大抵の気取りは初めには何も隠していなくても、やがて何かを隠すようになる。そしてある日、それが何なのか分かった。",
+      "annotations": [
+        {
+          "id": "ch3-line-175-note-1",
+          "phrase": "I lost sight of Jordan Baker",
+          "kind": "language",
+          "explanation": "lose sight of は見失う。ここではしばらく会わなくなること。"
+        },
+        {
+          "id": "ch3-line-175-note-2",
+          "phrase": "I was flattered to go places with her",
+          "kind": "language",
+          "explanation": "be flattered は光栄に思う、得意に感じる。"
+        },
+        {
+          "id": "ch3-line-175-note-3",
+          "phrase": "a sort of tender curiosity",
+          "kind": "language",
+          "explanation": "a sort of は一種の。tender は優しい、愛情を含んだ。"
+        },
+        {
+          "id": "ch3-line-175-note-4",
+          "phrase": "most affectations conceal something eventually",
+          "kind": "context",
+          "explanation": "affectation は気取り、作った態度。ニックはジョーダンの外面的な態度と内面を結びつけようとする。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-176",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 503,
+      "english": "When we were on a house-party together up in Warwick, she left a borrowed car out in the rain with the top down, and then lied about it—and suddenly I remembered the story about her that had eluded me that night at Daisy’s. At her first big golf tournament there was a row that nearly reached the newspapers—a suggestion that she had moved her ball from a bad lie in the semifinal round. The thing approached the proportions of a scandal—then died away.",
+      "japanese": "ウォリックで泊まりがけの集まりに一緒に参加したとき、彼女は借りた車を屋根を開けたまま雨の中に放置し、そのことについて嘘をついた。するとデイジーの家で思い出せなかった彼女の話が突然よみがえった。初めて出た大きなゴルフ大会で、新聞沙汰になりかけた騒動があったのだ。準決勝でボールの不利な位置を動かしたのではないかという疑惑だった。醜聞と呼べるほどに大きくなったが、やがて消えていった。",
+      "annotations": [
+        {
+          "id": "ch3-line-176-note-1",
+          "phrase": "with the top down",
+          "kind": "language",
+          "explanation": "with＋名詞＋副詞で付帯状況を示す。top は車の開閉式の屋根。"
+        },
+        {
+          "id": "ch3-line-176-note-2",
+          "phrase": "a row that nearly reached the newspapers",
+          "kind": "language",
+          "explanation": "row はここでは騒動・言い争い。新聞に載りかけたこと。"
+        },
+        {
+          "id": "ch3-line-176-note-3",
+          "phrase": "a bad lie",
+          "kind": "language",
+          "explanation": "ゴルフの lie はボールが止まっている位置や状態。嘘を意味する lie との語義の違いに注意。"
+        },
+        {
+          "id": "ch3-line-176-note-4",
+          "phrase": "approached the proportions of a scandal",
+          "kind": "language",
+          "explanation": "proportions は規模。醜聞に発展しかけたということ。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-177",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 504,
+      "english": "A caddy retracted his statement, and the only other witness admitted that he might have been mistaken. The incident and the name had remained together in my mind.",
+      "japanese": "キャディーが証言を撤回し、もう一人しかいなかった目撃者も自分が見間違えたかもしれないと認めた。その出来事と名前が結びついたまま私の記憶に残っていた。",
+      "annotations": [
+        {
+          "id": "ch3-line-177-note-1",
+          "phrase": "retracted his statement",
+          "kind": "language",
+          "explanation": "retract は発言・証言を撤回する。"
+        },
+        {
+          "id": "ch3-line-177-note-2",
+          "phrase": "he might have been mistaken",
+          "kind": "language",
+          "explanation": "might have＋過去分詞は過去についての可能性。be mistaken は間違っている。"
+        },
+        {
+          "id": "ch3-line-177-note-3",
+          "phrase": "The incident and the name",
+          "kind": "context",
+          "explanation": "大会での不正はここでは確定していない。ニックは別の嘘をきっかけに疑惑を思い出している。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-178",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 505,
+      "english": "Jordan Baker instinctively avoided clever, shrewd men, and now I saw that this was because she felt safer on a plane where any divergence from a code would be thought impossible. She was incurably dishonest. She wasn’t able to endure being at a disadvantage and, given this unwillingness, I suppose she had begun dealing in subterfuges when she was very young in order to keep that cool, insolent smile turned to the world and yet satisfy the demands of her hard, jaunty body.",
+      "japanese": "ジョーダン・ベイカーは本能的に頭の切れる抜け目のない男たちを避けていた。今では、それが、規範から外れるなどあり得ないと思われている人間関係の中にいる方が安心できたからだと分かった。彼女の不誠実さは治りようがなかった。不利な立場に置かれることに耐えられず、そのため幼い頃から策略を使うようになったのだろう。世間にはあの冷ややかで横柄な笑みを向け続けながら、強靱で軽快な身体の欲求も満たすためだったのだと思う。",
+      "annotations": [
+        {
+          "id": "ch3-line-178-note-1",
+          "phrase": "any divergence from a code",
+          "kind": "language",
+          "explanation": "divergence は基準からの逸脱。code は行動規範。"
+        },
+        {
+          "id": "ch3-line-178-note-2",
+          "phrase": "She was incurably dishonest",
+          "kind": "context",
+          "explanation": "incurably は治癒不能なほど。これはニックの強い人物評価であり、客観的な診断ではない。"
+        },
+        {
+          "id": "ch3-line-178-note-3",
+          "phrase": "endure being at a disadvantage",
+          "kind": "language",
+          "explanation": "endure doing は〜することに耐える。at a disadvantage は不利な立場にある。"
+        },
+        {
+          "id": "ch3-line-178-note-4",
+          "phrase": "dealing in subterfuges",
+          "kind": "language",
+          "explanation": "subterfuge は真意を隠すための策略・ごまかし。deal in はここでは常習的に用いる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-179",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 506,
+      "english": "It made no difference to me. Dishonesty in a woman is a thing you never blame deeply—I was casually sorry, and then I forgot. It was on that same house-party that we had a curious conversation about driving a car. It started because she passed so close to some workmen that our fender flicked a button on one man’s coat.",
+      "japanese": "私にはどうでもよいことだった。女の不誠実さというものは、深く責めるものではない。私は軽く残念に思い、それから忘れた。その同じ泊まりがけの集まりで、車の運転について奇妙な会話をした。彼女が作業員たちのすぐそばを通り、私たちの車のフェンダーが一人の上着のボタンをかすめたのがきっかけだった。",
+      "annotations": [
+        {
+          "id": "ch3-line-179-note-1",
+          "phrase": "It made no difference to me",
+          "kind": "language",
+          "explanation": "make no difference to は人にとって違いがない、どうでもよい。"
+        },
+        {
+          "id": "ch3-line-179-note-2",
+          "phrase": "Dishonesty in a woman is a thing you never blame deeply",
+          "kind": "context",
+          "explanation": "語り手自身の性別による二重基準を示す発言。女性の不誠実さを一般化する見方を、作者や教材の判断とは区別する。"
+        },
+        {
+          "id": "ch3-line-179-note-3",
+          "phrase": "It was on that same house-party that",
+          "kind": "language",
+          "explanation": "It was ... that の強調構文。会話が起きた場を強調する。"
+        },
+        {
+          "id": "ch3-line-179-note-4",
+          "phrase": "our fender flicked a button",
+          "kind": "language",
+          "explanation": "fender は車輪を覆う泥よけ部分。flick は軽くはじく、かすめる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-180",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 507,
+      "english": "“You’re a rotten driver,” I protested. “Either you ought to be more careful, or you oughtn’t to drive at all.”",
+      "japanese": "「君はひどい運転手だね」と私は抗議した。「もっと注意するか、さもなければまったく運転しない方がいい」",
+      "annotations": [
+        {
+          "id": "ch3-line-180-note-1",
+          "phrase": "a rotten driver",
+          "kind": "language",
+          "explanation": "rotten は腐った、ここではひどい、下手な。"
+        },
+        {
+          "id": "ch3-line-180-note-2",
+          "phrase": "Either you ought to be more careful, or",
+          "kind": "language",
+          "explanation": "either A or B は二つの選択肢を提示する。ought to は〜すべき。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-181",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 508,
+      "english": "“I am careful.”",
+      "japanese": "「私は注意してるわ」",
+      "annotations": [
+        {
+          "id": "ch3-line-181-note-1",
+          "phrase": "I am careful",
+          "kind": "language",
+          "explanation": "am を用いて直前の非難を否定する。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-182",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 509,
+      "english": "“No, you’re not.”",
+      "japanese": "「いや、していないよ」",
+      "annotations": [
+        {
+          "id": "ch3-line-182-note-1",
+          "phrase": "you’re not",
+          "kind": "language",
+          "explanation": "you are not careful の形容詞部分を省略した応答。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-183",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 510,
+      "english": "“Well, other people are,” she said lightly.",
+      "japanese": "「でも、ほかの人は注意してるわ」と彼女は軽く答えた。",
+      "annotations": [
+        {
+          "id": "ch3-line-183-note-1",
+          "phrase": "other people are",
+          "kind": "language",
+          "explanation": "are careful の careful が省略される。自分ではなく他人の注意に頼るという返答。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-184",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 511,
+      "english": "“What’s that got to do with it?”",
+      "japanese": "「それが何の関係があるんだい？」",
+      "annotations": [
+        {
+          "id": "ch3-line-184-note-1",
+          "phrase": "What’s that got to do with it?",
+          "kind": "language",
+          "explanation": "have got to do with は〜と関係がある。What's はここでは What has の短縮。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-185",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 512,
+      "english": "“They’ll keep out of my way,” she insisted. “It takes two to make an accident.”",
+      "japanese": "「みんな私の邪魔にならないように避けてくれるわ」と彼女は言い張った。「事故を起こすには二人必要なのよ」",
+      "annotations": [
+        {
+          "id": "ch3-line-185-note-1",
+          "phrase": "keep out of my way",
+          "kind": "language",
+          "explanation": "keep out of someone's way は人の進路を避ける、邪魔をしない。"
+        },
+        {
+          "id": "ch3-line-185-note-2",
+          "phrase": "It takes two to make an accident",
+          "kind": "context",
+          "explanation": "事故には二人が必要だというジョーダンの主張は、他人が注意することを前提に自分の責任を軽く扱う態度を示す。現実の安全原則ではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-186",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 513,
+      "english": "“Suppose you met somebody just as careless as yourself.”",
+      "japanese": "「君と同じくらい不注意な人に出会ったらどうする？」",
+      "annotations": [
+        {
+          "id": "ch3-line-186-note-1",
+          "phrase": "Suppose you met",
+          "kind": "language",
+          "explanation": "Suppose＋過去形で仮定の状況を提示する。"
+        },
+        {
+          "id": "ch3-line-186-note-2",
+          "phrase": "just as careless as yourself",
+          "kind": "language",
+          "explanation": "just as A as B はBとまったく同じ程度にAである。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-187",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 514,
+      "english": "“I hope I never will,” she answered. “I hate careless people. That’s why I like you.”",
+      "japanese": "「そんな人に会わないことを願うわ」と彼女は答えた。「不注意な人は嫌いなの。だからあなたが好きなのよ」",
+      "annotations": [
+        {
+          "id": "ch3-line-187-note-1",
+          "phrase": "I hope I never will",
+          "kind": "language",
+          "explanation": "will の後に meet somebody ... が省略されている。"
+        },
+        {
+          "id": "ch3-line-187-note-2",
+          "phrase": "I hate careless people. That’s why I like you",
+          "kind": "context",
+          "explanation": "自分の不注意と他人の不注意への嫌悪が並ぶ。ニックを慎重な人とみなす言葉が、二人の関係を変える。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-188",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 515,
+      "english": "Her grey, sun-strained eyes stared straight ahead, but she had deliberately shifted our relations, and for a moment I thought I loved her. But I am slow-thinking and full of interior rules that act as brakes on my desires, and I knew that first I had to get myself definitely out of that tangle back home. I’d been writing letters once a week and signing them: “Love, Nick,” and all I could think of was how, when that certain girl played tennis, a faint moustache of perspiration appeared on her upper lip.",
+      "japanese": "日差しにさらされた灰色の目は前方をじっと見ていたが、彼女は意図的に私たちの関係を変えていた。一瞬、私は彼女を愛していると思った。しかし私は考えが遅く、欲望にブレーキをかける内面的な規則をいくつも持っている。まず故郷でのあのこじれた関係からきっぱり抜け出さなければならないと分かっていた。週に一度手紙を書いては「愛をこめて、ニック」と署名していたが、思い浮かぶのは、あの女性がテニスをすると上唇にうっすら口ひげのような汗が浮かぶことばかりだった。",
+      "annotations": [
+        {
+          "id": "ch3-line-188-note-1",
+          "phrase": "she had deliberately shifted our relations",
+          "kind": "language",
+          "explanation": "deliberately は意図的に。relations はここでは二人の関係性。"
+        },
+        {
+          "id": "ch3-line-188-note-2",
+          "phrase": "interior rules that act as brakes on my desires",
+          "kind": "context",
+          "explanation": "自分の欲望を抑える規範を車のブレーキにたとえる。直前の運転談義と結びついた比喩。"
+        },
+        {
+          "id": "ch3-line-188-note-3",
+          "phrase": "get myself definitely out of that tangle back home",
+          "kind": "language",
+          "explanation": "get oneself out of は自分を困難な状況から抜け出させる。tangle は絡まり、こじれた関係。"
+        },
+        {
+          "id": "ch3-line-188-note-4",
+          "phrase": "a faint moustache of perspiration",
+          "kind": "language",
+          "explanation": "perspiration は汗。上唇に浮く汗を薄い口ひげにたとえる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-189",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 516,
+      "english": "Nevertheless there was a vague understanding that had to be tactfully broken off before I was free.",
+      "japanese": "それでも、私が自由になる前に、相手の気持ちを傷つけないように解消しなければならない曖昧な了解があった。",
+      "annotations": [
+        {
+          "id": "ch3-line-189-note-1",
+          "phrase": "a vague understanding",
+          "kind": "language",
+          "explanation": "understanding はここでは暗黙の合意。vague は曖昧な。"
+        },
+        {
+          "id": "ch3-line-189-note-2",
+          "phrase": "had to be tactfully broken off",
+          "kind": "language",
+          "explanation": "break off は関係や交渉などを打ち切る。tactfully は配慮をもって。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-190",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 517,
+      "english": "Everyone suspects himself of at least one of the cardinal virtues, and this is mine: I am one of the few honest people that I have ever known.",
+      "japanese": "誰もが、自分には少なくとも一つは主要な美徳が備わっていると思っているものだ。そして私の場合はこれだ。私はこれまで知った中で数少ない誠実な人間の一人である。",
+      "annotations": [
+        {
+          "id": "ch3-line-190-note-1",
+          "phrase": "suspects himself of",
+          "kind": "language",
+          "explanation": "suspect A of B はAにBの疑いを持つ。通常は否定的な事柄に使うため、virtues との組み合わせに皮肉がある。"
+        },
+        {
+          "id": "ch3-line-190-note-2",
+          "phrase": "the cardinal virtues",
+          "kind": "language",
+          "explanation": "cardinal は最も重要な、根本的な。virtue は美徳。"
+        },
+        {
+          "id": "ch3-line-190-note-3",
+          "phrase": "I am one of the few honest people that I have ever known",
+          "kind": "context",
+          "explanation": "章末でニックは自分の誠実さを宣言する。故郷の曖昧な関係やジョーダンへの判断と照らし合わせ、自己評価と行動が一致するかを読者に考えさせる。"
         }
       ]
     }
