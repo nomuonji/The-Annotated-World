@@ -13,7 +13,7 @@
     },
     {
       "label": "収録範囲",
-      "value": "全9章中、第1章全文（原典照合済み）・第2章冒頭6読解単位"
+      "value": "全9章中、第1章全文（原典照合済み）・第2章冒頭25読解単位"
     },
     {
       "label": "原典",
@@ -121,11 +121,11 @@
     ],
     "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/gatsby.json",
     "dossierBlob": "ad040faf07704bc0dc537655018b60709c8b6eed",
-    "scope": "Chapter I complete and independently collated; Chapter II opening 6 reading units, collation pending; Chapters III–IX not included",
+    "scope": "Chapter I complete and independently collated; Chapter II opening 25 reading units, collation pending; Chapters III–IX not included",
     "sourceChapterCount": 9,
-    "sourceParagraphCount": 182,
-    "sourceSha256": "ca2f4e39cd611eef88868575ebf5cd55106bdf5b561d4a0912a442873e87195e",
-    "sourceLocator": "Project Gutenberg #64317, Chapter I complete (152 source paragraphs / 176 reading units, CI 49870051860, normalized text SHA256 cfdeea4877eba64b6b361052d70fa9c2b449d25f5402a921a2f43598e5f75e1b); Chapter II opening six reading units, web lines 312–317, independently collating in CI."
+    "sourceParagraphCount": 201,
+    "sourceSha256": "c4dfc7901eafa1e78b64152b5b954f5cdf20202cb0ce084a6f82ea54985fc7f6",
+    "sourceLocator": "Project Gutenberg #64317, Chapter I complete (152 source paragraphs / 176 reading units, CI 49870051860, normalized text SHA256 cfdeea4877eba64b6b361052d70fa9c2b449d25f5402a921a2f43598e5f75e1b); Chapter II opening 25 reading units, web lines 312–346, independent collation pending."
   },
   "bookGuide": {
     "workId": "fitzgerald-great-gatsby",
