@@ -1,0 +1,24 @@
+{
+  "id": "ch5",
+  "title": "5. 言語を作るという仕事",
+  "timeRange": "第5章の要点（編集上の見出し）",
+  "summary": "辞書や文法書は過去の記録であると同時に、将来の標準を決める働きも持つ。",
+  "genres": [
+    "society"
+  ],
+  "topics": [
+    {
+      "id": "nationalism",
+      "name": "ナショナリズム"
+    },
+    {
+      "id": "print-capitalism",
+      "name": "出版資本主義"
+    },
+    {
+      "id": "collective-memory",
+      "name": "共同体と記憶"
+    }
+  ],
+  "utterances": []
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ch1",
+  "title": "1. 国民とはどのような共同体か",
+  "timeRange": "第1章の要点（編集上の見出し）",
+  "summary": "国民の有限性・主権・同胞意識を区別し、想像された関係を偽物とはみなさない。",
+  "genres": [
+    "society"
+  ],
+  "topics": [
+    {
+      "id": "nationalism",
+      "name": "ナショナリズム"
+    },
+    {
+      "id": "print-capitalism",
+      "name": "出版資本主義"
+    },
+    {
+      "id": "collective-memory",
+      "name": "共同体と記憶"
+    }
+  ],
+  "utterances": []
+}

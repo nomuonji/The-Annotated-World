@@ -1,0 +1,24 @@
+{
+  "id": "ch3",
+  "title": "3. 出版資本主義と標準語",
+  "timeRange": "第3章の要点（編集上の見出し）",
+  "summary": "市場の拡大を求める出版業と印刷言語の安定化は読者を結ぶが、国境を自動的には決めない。",
+  "genres": [
+    "society"
+  ],
+  "topics": [
+    {
+      "id": "nationalism",
+      "name": "ナショナリズム"
+    },
+    {
+      "id": "print-capitalism",
+      "name": "出版資本主義"
+    },
+    {
+      "id": "collective-memory",
+      "name": "共同体と記憶"
+    }
+  ],
+  "utterances": []
+}
