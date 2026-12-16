@@ -13,7 +13,7 @@
     },
     {
       "label": "収録範囲",
-      "value": "全9章中、第1章全文（照合済み）、第2章末尾まで（全文照合結果待ち）、第3章冒頭18読解単位"
+      "value": "全9章中、第1・2章全文（原典照合済み）、第3章冒頭58読解単位"
     },
     {
       "label": "原典",
@@ -28,7 +28,7 @@
   ],
   "toc": {
     "title": "読解する箇所",
-    "description": "第1・2章を末尾まで収録し、第3章冒頭を追加。作品全体の読解案内と原典リンクも参照できます。"
+    "description": "第1・2章全文と第3章冒頭を収録。作品全体の読解案内と原典リンクも参照できます。"
   },
   "sources": {
     "title": "底本・出典・権利",
@@ -37,7 +37,7 @@
         "before": "原文：",
         "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
         "label": "Project Gutenberg #64317, Chapters I–III",
-        "after": " — 第1章全文と第2章冒頭117読解単位は機械照合済み。第2章末尾および第3章の新規範囲は全章・部分照合結果待ち。独自訳、既存邦訳不使用。"
+        "after": " — 第1・2章全文および第3章冒頭18読解単位まで機械照合成功（CI 49881815219、49882430015）。追加範囲は照合待ち。独自訳、既存邦訳不使用。"
       },
       {
         "before": "作品解説：",
@@ -106,7 +106,7 @@
     "transcript": "not-applicable",
     "translation": "unverified",
     "rights": "public-domain",
-    "basis": "1925年英語原著。日米の原著保護期間満了を確認した範囲で独自訳・注釈を制作。第1章全文照合済み、第2章末尾まで収録、第3章冒頭を増補。第三者の邦訳・現代版注釈・表紙を転載しない。日米以外の個別法・独自翻訳の独立校閲は未確認。",
+    "basis": "1925年英語原著。日米の原著保護期間満了を確認した範囲で独自訳・注釈を制作。第1・2章全文照合済み、第3章冒頭を増補。第三者の邦訳・現代版注釈・表紙を転載しない。日米以外の個別法・独自翻訳の独立校閲は未確認。",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
   },
   "bookSource": {
@@ -122,11 +122,11 @@
     ],
     "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/gatsby.json",
     "dossierBlob": "ad040faf07704bc0dc537655018b60709c8b6eed",
-    "scope": "Chapter I complete and independently collated; Chapter II complete draft, full-chapter collation pending; Chapter III opening 18 reading units, collation pending; Chapters IV–IX not included",
+    "scope": "Chapters I–II complete and independently collated; Chapter III opening 58 reading units, first 18 collated, extension pending; Chapters IV–IX not included",
     "sourceChapterCount": 9,
-    "sourceParagraphCount": 345,
-    "sourceSha256": "43366c0bb133cea67a80f477974b6211721a978c4b967909977e8d6701e25cca",
-    "sourceLocator": "Project Gutenberg #64317, Chapter I complete (152 original paragraphs, CI 49870051860); Chapter II complete draft (CI 49881815219 pending); Chapter III opening through Nick's decision to attach himself to someone, web lines 550–568; independently collate in CI.",
+    "sourceParagraphCount": 385,
+    "sourceSha256": "772be3ed03c55db29402bc5fcbabf0d4bbab34da8727ad00544f46330dfcce72",
+    "sourceLocator": "Project Gutenberg #64317, Chapters I–II complete (CI 49870051860, 49881815219); Chapter III opening through the library and book returned to shelf (web lines 550–633). First 18 independently collated in CI 49882430015, extension pending.",
     "completedChapterIds": [
       "ch1",
       "ch2"
