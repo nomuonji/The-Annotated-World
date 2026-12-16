@@ -20,6 +20,11 @@
           "phrase": "keeping a log",
           "explanation": "日誌をつける。log はここでは記録。",
           "kind": "language"
+        },
+        {
+          "phrase": "the habitat",
+          "kind": "context",
+          "explanation": "火星の居住施設。ワトニーの日誌形式は孤独な状況でも判断や試行錯誤を読者に伝える役割を持つ。"
         }
       ]
     },
@@ -42,13 +47,18 @@
           "phrase": "unexpected setbacks",
           "explanation": "予期しない後退や失敗。setback は目標達成を遅らせる出来事。",
           "kind": "language"
+        },
+        {
+          "phrase": "grow potatoes",
+          "kind": "context",
+          "explanation": "主人公は植物学者でもある。食料を日数で考え、足りない資源を特定するという問題解決の過程が本作の特徴。"
         }
       ]
     },
     {
       "chapterId": "ch3",
-      "english": "On Earth, NASA has already mourned Watney's apparent death. Satellite analyst Mindy Park notices signs of recent human activity near the habitat, including changes to equipment. These indirect clues convince NASA that he may be alive. The people trying to rescue him now know something that Watney himself does not know: Earth is looking for him.",
-      "japanese": "地球ではNASAがワトニーの死亡を悼んでいる。衛星画像分析担当のミンディ・パークは、施設近くの装備の変化など、最近の人間の活動の痕跡に気づく。間接的な手掛かりからNASAは生存の可能性を確信する。救助を試みる側は、ワトニー自身が知らない事実を知っている。地球は彼を捜しているのだ。",
+      "english": "On Earth, NASA has already mourned Watney's apparent death. Satellite analyst Mindy Park notices signs of recent human activity near the habitat, including changes to equipment. These indirect clues lead NASA to conclude that he is probably alive. The people trying to rescue him now know something that Watney himself does not know: Earth is looking for him.",
+      "japanese": "地球ではNASAがワトニーの死亡を悼んでいる。衛星画像分析担当のミンディ・パークは、施設近くの装備の変化など、最近の人間の活動の痕跡に気づく。間接的な手掛かりからNASAは生存している可能性が高いと判断する。救助を試みる側は、ワトニー自身が知らない事実を知っている。地球は彼を捜しているのだ。",
       "annotations": [
         {
           "phrase": "apparent death",
@@ -61,9 +71,14 @@
           "kind": "language"
         },
         {
-          "phrase": "convince NASA that",
-          "explanation": "NASAに～だと納得させる。",
-          "kind": "language"
+          "phrase": "lead NASA to conclude",
+          "kind": "language",
+          "explanation": "NASAが結論を出すよう導く。lead A to do＝Aに～させる。"
+        },
+        {
+          "phrase": "Mindy Park",
+          "kind": "context",
+          "explanation": "地球側の衛星画像担当者。主人公本人が発信できないとき、間接的な証拠から生存を推測する役割を担う。"
         }
       ]
     },
@@ -86,6 +101,11 @@
           "phrase": "draw on the expertise",
           "explanation": "専門知識を活用する。expertise は特定分野の専門的能力。",
           "kind": "language"
+        },
+        {
+          "phrase": "restore communication with Earth",
+          "kind": "context",
+          "explanation": "通信の回復は物語の転換点。個人の生存から、複数の専門家による協働へ問題解決の規模が変わる。"
         }
       ]
     },
@@ -108,6 +128,11 @@
           "phrase": "available information",
           "explanation": "利用可能な情報。結果を知った読者と当時の意思決定者を区別する。",
           "kind": "language"
+        },
+        {
+          "phrase": "the crew's perspective",
+          "kind": "context",
+          "explanation": "同じ撤退を異なる視点で描くことで、結果だけで当時の判断を評価する危うさが示される。"
         }
       ]
     },
@@ -130,13 +155,18 @@
           "phrase": "on behalf of",
           "explanation": "～を代表して、～に代わって。意思決定の権限という論点。",
           "kind": "language"
+        },
+        {
+          "phrase": "A new rescue plan",
+          "kind": "context",
+          "explanation": "物資をどこへ送るかという計画変更は、帰還中の隊員に新たなリスクを負わせる。技術的可能性と意思決定の正当性が別の論点になる。"
         }
       ]
     },
     {
       "chapterId": "ch7",
-      "english": "To reach the point from which he can be rescued, Watney travels a long distance across Mars. Communication fails again, leaving him unaware of dangers visible to observers on Earth. He must interpret local changes in his surroundings and respond to them. The narrative alternates between what he knows and what others can see.",
-      "japanese": "救助される地点に到達するため、ワトニーは火星を長距離移動する。通信が再び途切れ、地球の観測者には見える危険を彼は知らない。周囲の身近な変化を読み取り、それに対応しなければならない。物語は本人が知ることと他者から見えることを交互に描く。",
+      "english": "To reach the point from which he can be rescued, Watney travels a long distance across Mars. Communication has already failed again, leaving him unaware of dangers visible to observers on Earth. He must interpret local changes in his surroundings and respond to them. The narrative alternates between what he knows and what others can see.",
+      "japanese": "救助される地点に到達するため、ワトニーは火星を長距離移動する。通信はすでに再び途切れており、地球の観測者には見える危険を彼は知らない。周囲の身近な変化を読み取り、それに対応しなければならない。物語は本人が知ることと他者から見えることを交互に描く。",
       "annotations": [
         {
           "phrase": "from which he can be rescued",
@@ -152,6 +182,11 @@
           "phrase": "alternates between",
           "explanation": "～と～を交互に扱う。",
           "kind": "language"
+        },
+        {
+          "phrase": "observers on Earth",
+          "kind": "context",
+          "explanation": "地球側の観測情報と火星の現地情報が一致しないことが緊張を生む。遠隔支援にも通信という前提条件がある。"
         }
       ]
     },
@@ -174,6 +209,11 @@
           "phrase": "prove indispensable",
           "explanation": "不可欠だと分かる。prove＋形容詞は結果として～だと判明する。",
           "kind": "language"
+        },
+        {
+          "phrase": "an individual achievement alone",
+          "kind": "context",
+          "explanation": "科学知識だけでなく、分担と情報共有により救助が実現するという本作の読み方。"
         }
       ]
     }
