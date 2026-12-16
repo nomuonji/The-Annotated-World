@@ -1,8 +1,8 @@
 {
   "id": "ch2",
   "title": "2. 灰の谷と広告の目",
-  "timeRange": "第2章冒頭・81読解単位",
-  "summary": "灰の谷、ウィルソン夫妻、ニューヨークでの買い物とアパートの来客。マートルの階級的自己演出とニックの酔った語りを読む。",
+  "timeRange": "第2章冒頭・117読解単位",
+  "summary": "灰の谷、ウィルソン夫妻、ニューヨークでの買い物とアパートの来客。マートルの階級的自己演出、ギャツビーの噂、離婚をめぐる虚偽を読む。",
   "genres": [
     "literature"
   ],
@@ -1994,6 +1994,768 @@
           "phrase": "implying that a dozen chefs awaited her orders there",
           "kind": "context",
           "explanation": "実際に料理人がいるとは書かれていない。身のこなしが豪邸の女主人のようだというニックの皮肉。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-82",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 258,
+      "english": "“I’ve done some nice things out on Long Island,” asserted Mr. McKee.",
+      "japanese": "「ロングアイランドではなかなかいい作品を撮りましたよ」とマッキー氏は自信ありげに言った。",
+      "annotations": [
+        {
+          "id": "ch2-line-82-note-1",
+          "phrase": "done some nice things",
+          "kind": "language",
+          "explanation": "things は写真作品を漠然と指す。do はここでは制作する。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-83",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 259,
+      "english": "Tom looked at him blankly.",
+      "japanese": "トムは何のことか分からないという顔で彼を見た。",
+      "annotations": [
+        {
+          "id": "ch2-line-83-note-1",
+          "phrase": "looked at him blankly",
+          "kind": "language",
+          "explanation": "blankly は無表情に、理解できない様子で。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-84",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 260,
+      "english": "“Two of them we have framed downstairs.”",
+      "japanese": "「そのうち二点は階下で額に入れてあります」",
+      "annotations": [
+        {
+          "id": "ch2-line-84-note-1",
+          "phrase": "Two of them we have framed downstairs",
+          "kind": "language",
+          "explanation": "目的語 Two of them を文頭に出して強調。frame は額に入れる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-85",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 261,
+      "english": "“Two what?” demanded Tom.",
+      "japanese": "「何が二つだ？」とトムが問い返した。",
+      "annotations": [
+        {
+          "id": "ch2-line-85-note-1",
+          "phrase": "Two what",
+          "kind": "language",
+          "explanation": "聞き取れなかった名詞の部分を what に置き換える聞き返し。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-86",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 262,
+      "english": "“Two studies. One of them I call Montauk Point—The Gulls, and the other I call Montauk Point—The Sea.”",
+      "japanese": "「写真作品が二点です。一つは『モントーク岬——カモメ』、もう一つは『モントーク岬——海』と名づけています」",
+      "annotations": [
+        {
+          "id": "ch2-line-86-note-1",
+          "phrase": "Two studies",
+          "kind": "language",
+          "explanation": "study は芸術では習作・研究的な作品。ここでは写真作品。"
+        },
+        {
+          "id": "ch2-line-86-note-2",
+          "phrase": "One of them I call",
+          "kind": "language",
+          "explanation": "目的語 One of them の前置。call A B はAをBと名づける。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-87",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 263,
+      "english": "The sister Catherine sat down beside me on the couch.",
+      "japanese": "妹のキャサリンがソファで私の隣に腰を下ろした。",
+      "annotations": [
+        {
+          "id": "ch2-line-87-note-1",
+          "phrase": "beside me on the couch",
+          "kind": "language",
+          "explanation": "beside は〜の隣に。couch はソファ。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-88",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 264,
+      "english": "“Do you live down on Long Island, too?” she inquired.",
+      "japanese": "「あなたもロングアイランドに住んでいるの？」と彼女は尋ねた。",
+      "annotations": [
+        {
+          "id": "ch2-line-88-note-1",
+          "phrase": "down on Long Island",
+          "kind": "language",
+          "explanation": "down はここでは話者から見た地理的な方向を漠然と示す。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-89",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 265,
+      "english": "“I live at West Egg.”",
+      "japanese": "「ウェスト・エッグに住んでいます」",
+      "annotations": [
+        {
+          "id": "ch2-line-89-note-1",
+          "phrase": "at West Egg",
+          "kind": "language",
+          "explanation": "at は場所を一点として捉える前置詞。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-90",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 266,
+      "english": "“Really? I was down there at a party about a month ago. At a man named Gatsby’s. Do you know him?”",
+      "japanese": "「本当？ 一か月くらい前、あそこでパーティーに行ったわ。ギャツビーっていう人の家よ。知っている？」",
+      "annotations": [
+        {
+          "id": "ch2-line-90-note-1",
+          "phrase": "At a man named Gatsby’s",
+          "kind": "language",
+          "explanation": "所有格 Gatsby's の後ろに house などが省略されている。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-91",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 267,
+      "english": "“I live next door to him.”",
+      "japanese": "「彼の隣に住んでいます」",
+      "annotations": [
+        {
+          "id": "ch2-line-91-note-1",
+          "phrase": "next door to him",
+          "kind": "language",
+          "explanation": "next door to は〜の隣に。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-92",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 268,
+      "english": "“Well, they say he’s a nephew or a cousin of Kaiser Wilhelm’s. That’s where all his money comes from.”",
+      "japanese": "「あの人、皇帝ヴィルヘルムの甥かいとこだっていう話よ。お金はみんなそこから来ているんですって」",
+      "annotations": [
+        {
+          "id": "ch2-line-92-note-1",
+          "phrase": "they say",
+          "kind": "language",
+          "explanation": "不特定の人々による噂を導入する表現。"
+        },
+        {
+          "id": "ch2-line-92-note-2",
+          "phrase": "Kaiser Wilhelm’s",
+          "kind": "context",
+          "explanation": "ドイツ皇帝ヴィルヘルム2世を指す。ギャツビーの血縁についての発言は作中の噂であり、確認された事実ではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-93",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 269,
+      "english": "“Really?”",
+      "japanese": "「そうなんですか？」",
+      "annotations": [
+        {
+          "id": "ch2-line-93-note-1",
+          "phrase": "Really",
+          "kind": "language",
+          "explanation": "驚きや疑いを込めた短い応答。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-94",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 270,
+      "english": "She nodded.",
+      "japanese": "彼女はうなずいた。",
+      "annotations": [
+        {
+          "id": "ch2-line-94-note-1",
+          "phrase": "She nodded",
+          "kind": "context",
+          "explanation": "根拠を提示する代わりに、うなずいて噂を肯定している。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-95",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 271,
+      "english": "“I’m scared of him. I’d hate to have him get anything on me.”",
+      "japanese": "「あの人は怖いわ。私の弱みなんか握られたくないもの」",
+      "annotations": [
+        {
+          "id": "ch2-line-95-note-1",
+          "phrase": "get anything on me",
+          "kind": "language",
+          "explanation": "get something on someone は相手に不利な情報や証拠を手に入れる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-96",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 272,
+      "english": "This absorbing information about my neighbour was interrupted by Mrs. McKee’s pointing suddenly at Catherine:",
+      "japanese": "隣人についてのこの興味深い情報は、マッキー夫人が突然キャサリンを指さしたことで途切れた。",
+      "annotations": [
+        {
+          "id": "ch2-line-96-note-1",
+          "phrase": "This absorbing information",
+          "kind": "context",
+          "explanation": "absorbing は夢中にさせるほど興味深い。根拠のない噂を information と呼ぶ語り口には皮肉も読み取れる。"
+        },
+        {
+          "id": "ch2-line-96-note-2",
+          "phrase": "Mrs. McKee’s pointing suddenly",
+          "kind": "language",
+          "explanation": "所有格を動名詞の意味上の主語にする形。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-97",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 273,
+      "english": "“Chester, I think you could do something with her,” she broke out, but Mr. McKee only nodded in a bored way, and turned his attention to Tom.",
+      "japanese": "「チェスター、彼女なら何か撮れそうじゃない」と彼女は突然言ったが、マッキー氏は退屈そうにうなずいただけで、トムの方へ注意を向けた。",
+      "annotations": [
+        {
+          "id": "ch2-line-97-note-1",
+          "phrase": "do something with her",
+          "kind": "language",
+          "explanation": "ここでは彼女を被写体に何か作品を作ること。"
+        },
+        {
+          "id": "ch2-line-97-note-2",
+          "phrase": "turned his attention to Tom",
+          "kind": "language",
+          "explanation": "turn one's attention to は〜に注意を向ける。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-98",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 274,
+      "english": "“I’d like to do more work on Long Island, if I could get the entry. All I ask is that they should give me a start.”",
+      "japanese": "「ロングアイランドでもっと仕事をしたいんです。あちらの人たちに近づくきっかけさえあれば。仕事を始める機会をくれれば、それでいいんです」",
+      "annotations": [
+        {
+          "id": "ch2-line-98-note-1",
+          "phrase": "if I could get the entry",
+          "kind": "language",
+          "explanation": "entry はここでは特定の社交圏に入るための足がかり。"
+        },
+        {
+          "id": "ch2-line-98-note-2",
+          "phrase": "All I ask is that",
+          "kind": "language",
+          "explanation": "私が求めるのは〜だけだ、という強調構文。"
+        },
+        {
+          "id": "ch2-line-98-note-3",
+          "phrase": "give me a start",
+          "kind": "context",
+          "explanation": "富裕層の顧客につながる紹介が写真家の仕事の機会になる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-99",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 275,
+      "english": "“Ask Myrtle,” said Tom, breaking into a short shout of laughter as Mrs. Wilson entered with a tray. “She’ll give you a letter of introduction, won’t you, Myrtle?”",
+      "japanese": "「マートルに頼めよ」とトムは、ウィルソン夫人が盆を持って入ってくるなり、短く大きな笑い声を上げて言った。「紹介状を書いてくれるぞ。そうだろう、マートル？」",
+      "annotations": [
+        {
+          "id": "ch2-line-99-note-1",
+          "phrase": "breaking into a short shout of laughter",
+          "kind": "language",
+          "explanation": "break into は突然〜し始める。"
+        },
+        {
+          "id": "ch2-line-99-note-2",
+          "phrase": "a letter of introduction",
+          "kind": "context",
+          "explanation": "紹介状。人脈を介した仕事への接近をトムが冗談に変える。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-100",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 276,
+      "english": "“Do what?” she asked, startled.",
+      "japanese": "「何をするって？」と彼女は驚いて尋ねた。",
+      "annotations": [
+        {
+          "id": "ch2-line-100-note-1",
+          "phrase": "Do what",
+          "kind": "language",
+          "explanation": "依頼内容を聞き返す口語表現。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-101",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 277,
+      "english": "“You’ll give McKee a letter of introduction to your husband, so he can do some studies of him.” His lips moved silently for a moment as he invented, “ ‘George B. Wilson at the Gasoline Pump,’ or something like that.”",
+      "japanese": "「マッキーに君の旦那への紹介状を書いてやるんだ。旦那を題材に写真を撮れるようにな」彼はしばらく声を出さず唇を動かし、題名を考えついた。「『ガソリンポンプのそばのジョージ・B・ウィルソン』とか、そんなところだ」",
+      "annotations": [
+        {
+          "id": "ch2-line-101-note-1",
+          "phrase": "so he can do some studies of him",
+          "kind": "language",
+          "explanation": "so は目的を示す。ここで最初の he はマッキー、him はウィルソン。"
+        },
+        {
+          "id": "ch2-line-101-note-2",
+          "phrase": "George B. Wilson at the Gasoline Pump",
+          "kind": "context",
+          "explanation": "海辺の芸術写真の題名をまねて、マートルの夫の労働を笑いの対象にする。トムの経済的優位も表れる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-102",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 278,
+      "english": "Catherine leaned close to me and whispered in my ear:",
+      "japanese": "キャサリンは私に身を寄せ、耳元でささやいた。",
+      "annotations": [
+        {
+          "id": "ch2-line-102-note-1",
+          "phrase": "leaned close to me",
+          "kind": "language",
+          "explanation": "lean close to は〜の近くに身を寄せる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-103",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 279,
+      "english": "“Neither of them can stand the person they’re married to.”",
+      "japanese": "「あの二人とも、自分の結婚相手に我慢できないのよ」",
+      "annotations": [
+        {
+          "id": "ch2-line-103-note-1",
+          "phrase": "Neither of them",
+          "kind": "language",
+          "explanation": "二人のどちらも〜ない。"
+        },
+        {
+          "id": "ch2-line-103-note-2",
+          "phrase": "can stand the person they’re married to",
+          "kind": "language",
+          "explanation": "stand は我慢する。be married to は〜と結婚している。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-104",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 280,
+      "english": "“Can’t they?”",
+      "japanese": "「そうなんですか？」",
+      "annotations": [
+        {
+          "id": "ch2-line-104-note-1",
+          "phrase": "Can’t they",
+          "kind": "language",
+          "explanation": "直前の否定的内容に対する反復疑問。驚きや確認を表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-105",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 281,
+      "english": "“Can’t stand them.” She looked at Myrtle and then at Tom. “What I say is, why go on living with them if they can’t stand them? If I was them I’d get a divorce and get married to each other right away.”",
+      "japanese": "「我慢できないのよ」彼女はマートルを見て、それからトムを見た。「私に言わせれば、我慢できないのになぜ一緒に暮らし続けるの？ 私だったら離婚して、すぐにお互いと結婚するわ」",
+      "annotations": [
+        {
+          "id": "ch2-line-105-note-1",
+          "phrase": "why go on living with them",
+          "kind": "language",
+          "explanation": "why＋動詞原形で、なぜ〜するのかと問いかける。go on doing は続ける。"
+        },
+        {
+          "id": "ch2-line-105-note-2",
+          "phrase": "If I was them",
+          "kind": "language",
+          "explanation": "仮定法の口語形。形式的には If I were them。"
+        },
+        {
+          "id": "ch2-line-105-note-3",
+          "phrase": "get a divorce and get married to each other right away",
+          "kind": "context",
+          "explanation": "キャサリンは離婚と再婚を簡単な解決策として語るが、トム自身の意思はここでは確認されていない。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-106",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 282,
+      "english": "“Doesn’t she like Wilson either?”",
+      "japanese": "「彼女もウィルソンが好きではないんですか？」",
+      "annotations": [
+        {
+          "id": "ch2-line-106-note-1",
+          "phrase": "either",
+          "kind": "language",
+          "explanation": "否定文の末尾で「〜もまた…ない」を表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-107",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 283,
+      "english": "The answer to this was unexpected. It came from Myrtle, who had overheard the question, and it was violent and obscene.",
+      "japanese": "これに対する答えは意外だった。質問を耳にしていたマートル自身が答えたのだが、それは激しく、卑猥な言葉だった。",
+      "annotations": [
+        {
+          "id": "ch2-line-107-note-1",
+          "phrase": "had overheard the question",
+          "kind": "language",
+          "explanation": "overhear は意図せず他人の会話を耳にする、立ち聞きする。"
+        },
+        {
+          "id": "ch2-line-107-note-2",
+          "phrase": "it was violent and obscene",
+          "kind": "context",
+          "explanation": "ニックはマートルの具体的な言葉を再現せず、その激しさだけを伝えている。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-108",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 284,
+      "english": "“You see,” cried Catherine triumphantly. She lowered her voice again. “It’s really his wife that’s keeping them apart. She’s a Catholic, and they don’t believe in divorce.”",
+      "japanese": "「ほらね」とキャサリンは勝ち誇ったように叫んだ。彼女はまた声を落とした。「本当はトムの奥さんが二人の邪魔をしているのよ。カトリックだから離婚を認めないの」",
+      "annotations": [
+        {
+          "id": "ch2-line-108-note-1",
+          "phrase": "It’s really his wife that’s keeping them apart",
+          "kind": "language",
+          "explanation": "It is A that ... の強調構文。keep A apart はAを引き離した状態にする。"
+        },
+        {
+          "id": "ch2-line-108-note-2",
+          "phrase": "She’s a Catholic",
+          "kind": "context",
+          "explanation": "これはキャサリンが語る説明であり、直後にニックが否定する。宗派についての事実と、作中人物の口実を区別する。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-109",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 285,
+      "english": "Daisy was not a Catholic, and I was a little shocked at the elaborateness of the lie.",
+      "japanese": "デイジーはカトリックではなかった。その嘘の作り込みように私は少し驚いた。",
+      "annotations": [
+        {
+          "id": "ch2-line-109-note-1",
+          "phrase": "the elaborateness of the lie",
+          "kind": "language",
+          "explanation": "elaborateness は凝っていること、手が込んでいること。"
+        },
+        {
+          "id": "ch2-line-109-note-2",
+          "phrase": "Daisy was not a Catholic",
+          "kind": "context",
+          "explanation": "語り手が噂と自分の知識の矛盾を明示する。誰が嘘を作ったのかはこの一文だけでは断定できない。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-110",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 286,
+      "english": "“When they do get married,” continued Catherine, “they’re going West to live for a while until it blows over.”",
+      "japanese": "「二人が実際に結婚したら」とキャサリンは続けた。「騒ぎが収まるまでしばらく西部で暮らすんですって」",
+      "annotations": [
+        {
+          "id": "ch2-line-110-note-1",
+          "phrase": "When they do get married",
+          "kind": "language",
+          "explanation": "do は動詞を強調し、実際に結婚するとき、という意味。"
+        },
+        {
+          "id": "ch2-line-110-note-2",
+          "phrase": "until it blows over",
+          "kind": "language",
+          "explanation": "blow over は騒動や問題が自然に収まる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-111",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 287,
+      "english": "“It’d be more discreet to go to Europe.”",
+      "japanese": "「ヨーロッパに行く方が人目を避けられるでしょうね」",
+      "annotations": [
+        {
+          "id": "ch2-line-111-note-1",
+          "phrase": "It’d be more discreet",
+          "kind": "language",
+          "explanation": "It would be ... の短縮。discreet は慎重な、人目を引かない。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-112",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 288,
+      "english": "“Oh, do you like Europe?” she exclaimed surprisingly. “I just got back from Monte Carlo.”",
+      "japanese": "「まあ、ヨーロッパはお好き？」と彼女は意外なほど勢いよく言った。「モンテカルロから帰ったばかりなの」",
+      "annotations": [
+        {
+          "id": "ch2-line-112-note-1",
+          "phrase": "I just got back from Monte Carlo",
+          "kind": "language",
+          "explanation": "get back from は〜から帰る。Monte Carlo はモナコの地区で、カジノで知られる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-113",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 289,
+      "english": "“Really.”",
+      "japanese": "「そうですか」",
+      "annotations": [
+        {
+          "id": "ch2-line-113-note-1",
+          "phrase": "Really",
+          "kind": "language",
+          "explanation": "疑問符ではなく句点で示される応答。熱意の程度を読む手掛かりになる。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-114",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 290,
+      "english": "“Just last year. I went over there with another girl.”",
+      "japanese": "「つい去年のことよ。女友達と行ったの」",
+      "annotations": [
+        {
+          "id": "ch2-line-114-note-1",
+          "phrase": "went over there",
+          "kind": "language",
+          "explanation": "go over there は向こうへ行く。ここでは大西洋を渡る旅行。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-115",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 291,
+      "english": "“Stay long?”",
+      "japanese": "「長く滞在したんですか？」",
+      "annotations": [
+        {
+          "id": "ch2-line-115-note-1",
+          "phrase": "Stay long",
+          "kind": "language",
+          "explanation": "Did you stay long? の主語・助動詞を省略した会話表現。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-116",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 292,
+      "english": "“No, we just went to Monte Carlo and back. We went by way of Marseilles. We had over twelve hundred dollars when we started, but we got gyped out of it all in two days in the private rooms. We had an awful time getting back, I can tell you. God, how I hated that town!”",
+      "japanese": "「いいえ、モンテカルロに行って帰っただけ。マルセイユ経由でね。出発したときは千二百ドル以上あったけど、会員制の賭博室で二日間のうちに全部すっからかんになったわ。帰るのは本当に大変だったのよ。ああ、あの町にはうんざりした！」",
+      "annotations": [
+        {
+          "id": "ch2-line-116-note-1",
+          "phrase": "by way of Marseilles",
+          "kind": "language",
+          "explanation": "by way of は〜を経由して。Marseilles はマルセイユ。"
+        },
+        {
+          "id": "ch2-line-116-note-2",
+          "phrase": "got gyped out of it all",
+          "kind": "language",
+          "explanation": "だまされて全部失った、という意味の口語。gyp はロマの人々に対する偏見に由来するとされる侮蔑的表現なので、現代の会話での使用は避けたい。"
+        },
+        {
+          "id": "ch2-line-116-note-3",
+          "phrase": "in the private rooms",
+          "kind": "context",
+          "explanation": "モンテカルロの賭博施設での損失についてのキャサリンの説明。損失の原因が実際に不正だったかは不明。"
+        },
+        {
+          "id": "ch2-line-116-note-4",
+          "phrase": "had an awful time getting back",
+          "kind": "language",
+          "explanation": "have a hard/awful time doing は〜するのに苦労する。"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-117",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 293,
+      "english": "The late afternoon sky bloomed in the window for a moment like the blue honey of the Mediterranean—then the shrill voice of Mrs. McKee called me back into the room.",
+      "japanese": "夕方の空が一瞬、地中海の青い蜂蜜のように窓いっぱいに花開いた。するとマッキー夫人の甲高い声が、私を部屋へと引き戻した。",
+      "annotations": [
+        {
+          "id": "ch2-line-117-note-1",
+          "phrase": "like the blue honey of the Mediterranean",
+          "kind": "context",
+          "explanation": "地中海への想像が窓の空の色に重なる共感覚的な比喩。"
+        },
+        {
+          "id": "ch2-line-117-note-2",
+          "phrase": "called me back into the room",
+          "kind": "language",
+          "explanation": "物理的に外出したわけではなく、空想から目の前の会話へ意識を戻されること。"
         }
       ]
     }
