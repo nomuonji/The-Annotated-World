@@ -1,8 +1,8 @@
 {
   "id": "ch1",
   "title": "1. ニックの判断と特権",
-  "timeRange": "第1章冒頭・第1〜130段落",
-  "summary": "ニックの自己像と東西エッグの階級差、トム邸の夕食と不倫の露呈。声・会話の省略・社交上の取り繕いから人物関係を読む。",
+  "timeRange": "第1章冒頭・第1〜154段落",
+  "summary": "ニックの自己像、東西エッグの階級差、トム邸の夕食と不倫、デイジーの出産回想、ジョーダンの正体。語り手の判断と登場人物の発言を区別して読む。",
   "genres": [
     "literature"
   ],
@@ -3297,6 +3297,559 @@
           "phrase": "trying to look pleasantly interested and a little deaf",
           "kind": "context",
           "explanation": "会話に関心を示しながら夫婦の口論は聞こえなかったふりをする、ニックの社交上の態度。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-131",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 131,
+      "english": "Daisy took her face in her hands as if feeling its lovely shape, and her eyes moved gradually out into the velvet dusk. I saw that turbulent emotions possessed her, so I asked what I thought would be some sedative questions about her little girl.",
+      "japanese": "デイジーは美しい顔の形を確かめるように両手で顔を包み、その目は次第にビロードのような夕闇へと向いた。激しい感情にとらわれているのが見えたので、私は彼女の幼い娘について、気持ちを鎮められそうな質問をした。",
+      "annotations": [
+        {
+          "id": "ch1-line-131-note-1",
+          "phrase": "the velvet dusk",
+          "kind": "language",
+          "explanation": "velvet はビロード。夕闇の柔らかく深い質感を布にたとえる。"
+        },
+        {
+          "id": "ch1-line-131-note-2",
+          "phrase": "turbulent emotions possessed her",
+          "kind": "language",
+          "explanation": "turbulent は激しく乱れた。感情を主語にし、人を支配するものとして描く。"
+        },
+        {
+          "id": "ch1-line-131-note-3",
+          "phrase": "some sedative questions",
+          "kind": "language",
+          "explanation": "sedative は鎮静作用のある。質問を気持ちを落ち着かせる薬に見立てる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-132",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 132,
+      "english": "“We don’t know each other very well, Nick,” she said suddenly. “Even if we are cousins. You didn’t come to my wedding.”",
+      "japanese": "「私たち、お互いをあまりよく知らないわね、ニック」と彼女は突然言った。「親戚同士なのに。あなた、私の結婚式にも来なかったわ」",
+      "annotations": [
+        {
+          "id": "ch1-line-132-note-1",
+          "phrase": "Even if we are cousins",
+          "kind": "language",
+          "explanation": "even if はたとえ〜でも。ここでは親戚である事実を認めながら、心理的な距離を強調する。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-133",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 133,
+      "english": "“I wasn’t back from the war.”",
+      "japanese": "「まだ戦争から帰っていなかったんだ」",
+      "annotations": [
+        {
+          "id": "ch1-line-133-note-1",
+          "phrase": "wasn’t back from the war",
+          "kind": "language",
+          "explanation": "be back from は〜から戻っている状態。結婚式に出なかった理由は第一次世界大戦への従軍。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-134",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 134,
+      "english": "“That’s true.” She hesitated. “Well, I’ve had a very bad time, Nick, and I’m pretty cynical about everything.”",
+      "japanese": "「そうだったわね」彼女はためらった。「ねえ、ニック、私、ずいぶんつらい思いをしてきたの。今では何もかも冷めた目で見てしまうわ」",
+      "annotations": [
+        {
+          "id": "ch1-line-134-note-1",
+          "phrase": "I’ve had a very bad time",
+          "kind": "language",
+          "explanation": "have a bad time はつらい経験をする。現在完了で過去の経験が現在の気持ちにつながっている。"
+        },
+        {
+          "id": "ch1-line-134-note-2",
+          "phrase": "pretty cynical about everything",
+          "kind": "language",
+          "explanation": "pretty はかなり、cynical は人の誠意や価値を信じず冷笑的な。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-135",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 135,
+      "english": "Evidently she had reason to be. I waited but she didn’t say any more, and after a moment I returned rather feebly to the subject of her daughter.",
+      "japanese": "そうなる理由は確かにありそうだった。私は待ったが彼女はそれ以上話さず、しばらくして、私はいささか頼りない調子で娘の話題に戻った。",
+      "annotations": [
+        {
+          "id": "ch1-line-135-note-1",
+          "phrase": "she had reason to be",
+          "kind": "language",
+          "explanation": "be の後に直前の cynical が省略されている。"
+        },
+        {
+          "id": "ch1-line-135-note-2",
+          "phrase": "rather feebly",
+          "kind": "language",
+          "explanation": "feebly は力なく、弱々しく。ニックは適切な応答を見つけられない。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-136",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 136,
+      "english": "“I suppose she talks, and—eats, and everything.”",
+      "japanese": "「もうしゃべったり、食べたり、いろいろできるんだろうね」",
+      "annotations": [
+        {
+          "id": "ch1-line-136-note-1",
+          "phrase": "and everything",
+          "kind": "language",
+          "explanation": "具体例に続けて「その他いろいろ」を示す口語。気まずさから出るとりとめのない質問。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-137",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 137,
+      "english": "“Oh, yes.” She looked at me absently. “Listen, Nick; let me tell you what I said when she was born. Would you like to hear?”",
+      "japanese": "「ええ」彼女はぼんやり私を見た。「聞いて、ニック。あの子が生まれたとき、私が何て言ったか話してあげる。聞きたい？」",
+      "annotations": [
+        {
+          "id": "ch1-line-137-note-1",
+          "phrase": "looked at me absently",
+          "kind": "language",
+          "explanation": "absently は上の空で。absent-minded と同じく注意が別の所に向いている様子。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-138",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 138,
+      "english": "“Very much.”",
+      "japanese": "「ぜひ聞きたい」",
+      "annotations": [
+        {
+          "id": "ch1-line-138-note-1",
+          "phrase": "Very much",
+          "kind": "language",
+          "explanation": "I'd like to hear very much の省略。直前の質問への自然な短い返答。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-139",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 139,
+      "english": "“It’ll show you how I’ve gotten to feel about—things. Well, she was less than an hour old and Tom was God knows where. I woke up out of the ether with an utterly abandoned feeling, and asked the nurse right away if it was a boy or a girl. She told me it was a girl, and so I turned my head away and wept. ‘All right,’ I said, ‘I’m glad it’s a girl. And I hope she’ll be a fool—that’s the best thing a girl can be in this world, a beautiful little fool.’",
+      "japanese": "「私が物事をどう感じるようになったか、これで分かると思うわ。あの子が生まれてまだ一時間も経っていなくて、トムはどこにいるのかさっぱり分からなかった。エーテル麻酔から目が覚めたとき、すっかり見捨てられたような気持ちで、すぐ看護師に男の子か女の子か聞いたの。女の子だと言われて、私は顔をそむけて泣いたわ。『そう』と言ったの。『女の子でよかった。愚か者になってほしいわ。この世で女の子がなれるいちばんいいもの、それは美しくて小さな愚か者よ』」",
+      "annotations": [
+        {
+          "id": "ch1-line-139-note-1",
+          "phrase": "how I’ve gotten to feel about—things",
+          "kind": "language",
+          "explanation": "get to feel は次第にそう感じるようになる。ダッシュは言葉を探すための間。"
+        },
+        {
+          "id": "ch1-line-139-note-2",
+          "phrase": "God knows where",
+          "kind": "language",
+          "explanation": "どこにいるのか見当もつかない、という慣用句。"
+        },
+        {
+          "id": "ch1-line-139-note-3",
+          "phrase": "out of the ether",
+          "kind": "context",
+          "explanation": "ether はここでは出産時に用いられた麻酔薬。麻酔から覚めた直後の孤独を語る。"
+        },
+        {
+          "id": "ch1-line-139-note-4",
+          "phrase": "with an utterly abandoned feeling",
+          "kind": "language",
+          "explanation": "utterly は完全に、abandoned は見捨てられた。単に一人でいる以上の孤立感。"
+        },
+        {
+          "id": "ch1-line-139-note-5",
+          "phrase": "a beautiful little fool",
+          "kind": "context",
+          "explanation": "デイジーは女性に美しさや無知が求められる社会を悲観していると読める。ただし彼女の発言であり、作品の規範的結論とは区別する。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-140",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 140,
+      "english": "“You see I think everything’s terrible anyhow,” she went on in a convinced way. “Everybody thinks so—the most advanced people. And I know. I’ve been everywhere and seen everything and done everything.” Her eyes flashed around her in a defiant way, rather like Tom’s, and she laughed with thrilling scorn. “Sophisticated—God, I’m sophisticated!”",
+      "japanese": "「つまり、どうせ何もかもひどいものだと思うの」と彼女は確信した様子で続けた。「みんなそう思ってるわ、いちばん進んだ人たちはね。私には分かるの。どこへでも行ったし、何でも見たし、何でもしたもの」トムに少し似た挑戦的な様子で目をきらめかせ、ぞくっとするような軽蔑を込めて笑った。「世慣れてるのよ——ああ、私って本当に世慣れてる！」",
+      "annotations": [
+        {
+          "id": "ch1-line-140-note-1",
+          "phrase": "the most advanced people",
+          "kind": "context",
+          "explanation": "ここでは社会的に先進的・洗練されていると彼女がみなす人々。権威を借りた一般化でもある。"
+        },
+        {
+          "id": "ch1-line-140-note-2",
+          "phrase": "in a defiant way",
+          "kind": "language",
+          "explanation": "defiant は挑戦的な、反抗的な。トムと似た視線という観察に注目。"
+        },
+        {
+          "id": "ch1-line-140-note-3",
+          "phrase": "Sophisticated—God, I’m sophisticated!",
+          "kind": "context",
+          "explanation": "sophisticated は世慣れた、洗練された。繰り返す自己評価から、苦痛だけでなく階級的自己演出も読み取れる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-141",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 141,
+      "english": "The instant her voice broke off, ceasing to compel my attention, my belief, I felt the basic insincerity of what she had said. It made me uneasy, as though the whole evening had been a trick of some sort to exact a contributory emotion from me. I waited, and sure enough, in a moment she looked at me with an absolute smirk on her lovely face, as if she had asserted her membership in a rather distinguished secret society to which she and Tom belonged.",
+      "japanese": "彼女の声が途切れ、私の注意や信頼を引きつけなくなったその瞬間、私は彼女の言ったことに根本的な不誠実さを感じた。夕べの出来事全体が、私からそれに応じた感情を引き出すための何かの仕掛けだったかのようで、不安になった。私は待った。すると案の定、彼女は美しい顔にこれ以上ない得意げな笑みを浮かべて私を見た。まるで自分とトムが属する、かなり高貴な秘密結社の一員であることを示したかのようだった。",
+      "annotations": [
+        {
+          "id": "ch1-line-141-note-1",
+          "phrase": "The instant her voice broke off",
+          "kind": "language",
+          "explanation": "the instant は「〜した瞬間に」。break off は突然途切れる。"
+        },
+        {
+          "id": "ch1-line-141-note-2",
+          "phrase": "the basic insincerity of what she had said",
+          "kind": "context",
+          "explanation": "デイジーの不誠実さはニックの評価。出産時の苦痛まで虚偽だったと本文は確定していない。"
+        },
+        {
+          "id": "ch1-line-141-note-3",
+          "phrase": "to exact a contributory emotion from me",
+          "kind": "language",
+          "explanation": "exact A from B はBからAを要求・取り立てる。共感を引き出す仕掛けだとニックは感じる。"
+        },
+        {
+          "id": "ch1-line-141-note-4",
+          "phrase": "as if she had asserted her membership",
+          "kind": "language",
+          "explanation": "as if＋過去完了で、そうしたかのように見える過去の行為を表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-142",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 142,
+      "breakBefore": true,
+      "english": "Inside, the crimson room bloomed with light. Tom and Miss Baker sat at either end of the long couch and she read aloud to him from the Saturday Evening Post—the words, murmurous and uninflected, running together in a soothing tune. The lamplight, bright on his boots and dull on the autumn-leaf yellow of her hair, glinted along the paper as she turned a page with a flutter of slender muscles in her arms.",
+      "japanese": "家の中では深紅の部屋が光で花開いていた。トムとベイカー嬢は長椅子の両端に座り、彼女は『サタデー・イブニング・ポスト』を彼に読み聞かせていた。言葉は低く単調で、つながって心を鎮める旋律になっていた。ランプの光は彼の長靴の上では明るく、秋の葉のような黄色い彼女の髪には鈍く映り、細い腕の筋肉をかすかに動かしてページをめくるたびに紙面をきらめかせた。",
+      "annotations": [
+        {
+          "id": "ch1-line-142-note-1",
+          "phrase": "the crimson room bloomed with light",
+          "kind": "language",
+          "explanation": "bloom は花開く。深紅の部屋が照明によって生き生きとする様子。"
+        },
+        {
+          "id": "ch1-line-142-note-2",
+          "phrase": "the Saturday Evening Post",
+          "kind": "context",
+          "explanation": "当時広く読まれていた米国の週刊誌。小説などを連載していた。"
+        },
+        {
+          "id": "ch1-line-142-note-3",
+          "phrase": "murmurous and uninflected",
+          "kind": "language",
+          "explanation": "murmurous は低くささやくような、uninflected は抑揚のない。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-143",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 143,
+      "english": "When we came in she held us silent for a moment with a lifted hand.",
+      "japanese": "私たちが入ると、彼女は片手を上げてしばらく黙らせた。",
+      "annotations": [
+        {
+          "id": "ch1-line-143-note-1",
+          "phrase": "held us silent",
+          "kind": "language",
+          "explanation": "hold＋目的語＋形容詞は、人や物を一定の状態に保つ。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-144",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 144,
+      "english": "“To be continued,” she said, tossing the magazine on the table, “in our very next issue.”",
+      "japanese": "「続きは」と彼女は雑誌をテーブルに放って言った。「次号でお届けします」",
+      "annotations": [
+        {
+          "id": "ch1-line-144-note-1",
+          "phrase": "To be continued",
+          "kind": "language",
+          "explanation": "連載の末尾に使う「続く」の定型句。受動態の不定詞。"
+        },
+        {
+          "id": "ch1-line-144-note-2",
+          "phrase": "in our very next issue",
+          "kind": "language",
+          "explanation": "issue は雑誌の号。very はまさに次の、と強調する。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-145",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 145,
+      "english": "Her body asserted itself with a restless movement of her knee, and she stood up.",
+      "japanese": "彼女の身体は膝を落ち着きなく動かして存在を主張し、彼女は立ち上がった。",
+      "annotations": [
+        {
+          "id": "ch1-line-145-note-1",
+          "phrase": "Her body asserted itself",
+          "kind": "language",
+          "explanation": "assert oneself は自分の存在や意志をはっきり示す。身体の動きを主体として描く。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-146",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 146,
+      "english": "“Ten o’clock,” she remarked, apparently finding the time on the ceiling. “Time for this good girl to go to bed.”",
+      "japanese": "「十時ね」と彼女は、天井で時刻を見つけたかのように言った。「このいい子はもう寝る時間だわ」",
+      "annotations": [
+        {
+          "id": "ch1-line-146-note-1",
+          "phrase": "apparently finding the time on the ceiling",
+          "kind": "context",
+          "explanation": "天井を見上げるだけで時刻を知ったような態度を、ニックが冗談めかして描く。"
+        },
+        {
+          "id": "ch1-line-146-note-2",
+          "phrase": "Time for this good girl to go to bed",
+          "kind": "language",
+          "explanation": "It's time for A to do の It's が省かれた形。this good girl は自分を茶化して指す。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-147",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 147,
+      "english": "“Jordan’s going to play in the tournament tomorrow,” explained Daisy, “over at Westchester.”",
+      "japanese": "「ジョーダンは明日トーナメントに出るのよ」とデイジーが説明した。「ウェストチェスターの方でね」",
+      "annotations": [
+        {
+          "id": "ch1-line-147-note-1",
+          "phrase": "play in the tournament",
+          "kind": "language",
+          "explanation": "tournament は競技大会。play in は大会に参加して競技する。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-148",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 148,
+      "english": "“Oh—you’re Jordan Baker.”",
+      "japanese": "「ああ——君がジョーダン・ベイカーか」",
+      "annotations": [
+        {
+          "id": "ch1-line-148-note-1",
+          "phrase": "you’re Jordan Baker",
+          "kind": "context",
+          "explanation": "名前を聞いてニックが相手を有名な競技者として認識する。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-149",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 149,
+      "english": "I knew now why her face was familiar—its pleasing contemptuous expression had looked out at me from many rotogravure pictures of the sporting life at Asheville and Hot Springs and Palm Beach. I had heard some story of her too, a critical, unpleasant story, but what it was I had forgotten long ago.",
+      "japanese": "なぜ彼女の顔に見覚えがあったのか、今や分かった。魅力的だが人を見下すようなその表情が、アッシュビル、ホットスプリングズ、パームビーチでのスポーツ生活を伝える多数のグラビア写真から私を見つめていたのだ。彼女について批判的で不愉快な噂も聞いたことがあったが、どんな話だったかはとうに忘れていた。",
+      "annotations": [
+        {
+          "id": "ch1-line-149-note-1",
+          "phrase": "rotogravure pictures",
+          "kind": "context",
+          "explanation": "グラビア印刷による写真。当時の雑誌・新聞の写真報道で、スポーツ選手の知名度が高まる経路。"
+        },
+        {
+          "id": "ch1-line-149-note-2",
+          "phrase": "what it was I had forgotten long ago",
+          "kind": "language",
+          "explanation": "間接疑問の what it was を文頭に置く。噂の内容については語り手が忘れたと明示している。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-150",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 150,
+      "english": "“Good night,” she said softly. “Wake me at eight, won’t you.”",
+      "japanese": "「おやすみなさい」と彼女は静かに言った。「八時に起こしてくれる？」",
+      "annotations": [
+        {
+          "id": "ch1-line-150-note-1",
+          "phrase": "Wake me at eight, won’t you",
+          "kind": "language",
+          "explanation": "命令文の後に won’t you を付けて依頼を柔らかくする。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-151",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 151,
+      "english": "“If you’ll get up.”",
+      "japanese": "「ちゃんと起きるならね」",
+      "annotations": [
+        {
+          "id": "ch1-line-151-note-1",
+          "phrase": "If you’ll get up",
+          "kind": "language",
+          "explanation": "条件節の will はここでは意志。起きるつもりがあるなら、という返答。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-152",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 152,
+      "english": "“I will. Good night, Mr. Carraway. See you anon.”",
+      "japanese": "「起きるわ。おやすみなさい、キャラウェイさん。また近いうちに」",
+      "annotations": [
+        {
+          "id": "ch1-line-152-note-1",
+          "phrase": "See you anon",
+          "kind": "language",
+          "explanation": "anon はほどなく、また後で。現代の日常会話ではやや古風な言い方。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-153",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 153,
+      "english": "“Of course you will,” confirmed Daisy. “In fact I think I’ll arrange a marriage. Come over often, Nick, and I’ll sort of—oh—fling you together. You know—lock you up accidentally in linen closets and push you out to sea in a boat, and all that sort of thing—”",
+      "japanese": "「もちろんまた会うわよ」とデイジーが請け合った。「いっそ結婚を取り持ってあげようかしら。しょっちゅう遊びに来て、ニック。そしたら二人を、ほら、なんとなくくっつけてあげる。うっかりリネン収納室に閉じ込めたり、小舟に乗せて海へ押し出したり、そういうことをね——」",
+      "annotations": [
+        {
+          "id": "ch1-line-153-note-1",
+          "phrase": "I’ll arrange a marriage",
+          "kind": "language",
+          "explanation": "arrange a marriage は結婚を取り決める・縁を取り持つ。ここでは冗談めかした仲介。"
+        },
+        {
+          "id": "ch1-line-153-note-2",
+          "phrase": "fling you together",
+          "kind": "language",
+          "explanation": "fling は勢いよく投げる。二人を強引に引き合わせる比喩。"
+        },
+        {
+          "id": "ch1-line-153-note-3",
+          "phrase": "and all that sort of thing",
+          "kind": "language",
+          "explanation": "そういった類いのこと、その他いろいろ。列挙を曖昧に締める口語。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-154",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 154,
+      "english": "“Good night,” called Miss Baker from the stairs. “I haven’t heard a word.”",
+      "japanese": "「おやすみなさい」とベイカー嬢は階段から声をかけた。「一言も聞こえなかったわ」",
+      "annotations": [
+        {
+          "id": "ch1-line-154-note-1",
+          "phrase": "I haven’t heard a word",
+          "kind": "language",
+          "explanation": "not ... a word は一言も〜ない。聞いていないふりをする社交上の返答とも読める。"
         }
       ]
     }
