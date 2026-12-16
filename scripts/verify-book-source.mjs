@@ -11,7 +11,7 @@ test('reject unverified publication rights',()=>assert.throws(()=>verifyBookSour
 test('reject deleted or reordered paragraphs',()=>{
  const c=structuredClone(chapters);c[0].utterances.pop();
  assert.throws(()=>verifyBookSource('gatsby',doc,c),/omitted|coverage/);
- const d=structuredClone(chapters);d[0].utterances.reverse();
+ const d=structuredClone(chapters);if(d[0].utterances.length>1)d[0].utterances.reverse();else d.reverse();
  assert.throws(()=>verifyBookSource('gatsby',doc,d),/reordered/);
 });
 test('reject modified source despite valid order',()=>{
