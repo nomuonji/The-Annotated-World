@@ -42,7 +42,7 @@ const documents=defineCollection({
    const date=document.heroMeta.match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);
    return {
     id,title:document.title.split(' — ')[0],headline:document.title,description:document.description,
-    meta:document.heroMeta,author:facts.get('話者')||'',duration:facts.get('収録時間')||'',
+    meta:document.heroMeta,author:facts.get('著者')||facts.get('話者')||'',duration:facts.get('収録時間')||'',
     date:date?date[1]+'-'+date[2].padStart(2,'0')+'-'+date[3].padStart(2,'0'):'',
     provenance:extra.provenance||null,category:extra.format||'資料',genre:extra.genre||null,difficulty:extra.difficulty||null,
     englishFeatures:extra.englishFeatures,series:extra.series||null,people:extra.people,topics:extra.topics,
