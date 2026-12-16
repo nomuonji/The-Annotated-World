@@ -1,8 +1,8 @@
 {
   "id": "ch1",
   "title": "1. ニックの判断と特権",
-  "timeRange": "第1章冒頭・第1〜81段落",
-  "summary": "ニックの価値観、東西エッグの階級差、トム邸での会話。デイジーがギャツビーの名に反応するところまで、人物の声・身振り・口語を読む。",
+  "timeRange": "第1章冒頭・第1〜104段落",
+  "summary": "ニックの自己像、東西エッグの階級差、トム邸の社交と夕食。トムの人種主義的発言を当時の疑似科学と階級的不安の文脈で読む。",
   "genres": [
     "literature"
   ],
@@ -2133,6 +2133,570 @@
           "phrase": "as though he were moving a checker to another square",
           "kind": "context",
           "explanation": "checker は盤上ゲームの駒。ニックを自分の意のままに動かすトムの支配性が比喩に表れる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-82",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 82,
+      "english": "Slenderly, languidly, their hands set lightly on their hips, the two young women preceded us out on to a rosy-coloured porch, open toward the sunset, where four candles flickered on the table in the diminished wind.",
+      "japanese": "ほっそりとした姿で気だるげに、腰に軽く手を当てた若い女性二人が、私たちに先立って薔薇色のポーチへ出た。夕日に向かって開けたそこでは、弱まった風にテーブルの四本の蝋燭が揺れていた。",
+      "annotations": [
+        {
+          "id": "ch1-line-82-note-1",
+          "phrase": "Slenderly, languidly",
+          "kind": "language",
+          "explanation": "slender はほっそりした、languid は気だるい。姿と動きを一緒に描く。"
+        },
+        {
+          "id": "ch1-line-82-note-2",
+          "phrase": "preceded us out on to",
+          "kind": "language",
+          "explanation": "precede は〜に先立つ。二人が先にポーチへ出た。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-83",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 83,
+      "english": "“Why candles?” objected Daisy, frowning. She snapped them out with her fingers. “In two weeks it’ll be the longest day in the year.” She looked at us all radiantly. “Do you always watch for the longest day of the year and then miss it? I always watch for the longest day in the year and then miss it.”",
+      "japanese": "「どうして蝋燭なんか？」デイジーは顔をしかめ、指で火を消した。「あと二週間で一年でいちばん昼が長い日になるのよ」晴れやかに皆を見回した。「いちばん昼が長い日を楽しみにして、結局見逃しちゃうことってない？ 私はいつもそうなの」",
+      "annotations": [
+        {
+          "id": "ch1-line-83-note-1",
+          "phrase": "snapped them out with her fingers",
+          "kind": "language",
+          "explanation": "ここでは指で蝋燭の火を消す。"
+        },
+        {
+          "id": "ch1-line-83-note-2",
+          "phrase": "watch for the longest day",
+          "kind": "language",
+          "explanation": "watch for は何かが来るのを注意して待つ。longest day は夏至。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-84",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 84,
+      "english": "“We ought to plan something,” yawned Miss Baker, sitting down at the table as if she were getting into bed.",
+      "japanese": "「何か計画を立てなくちゃね」とベイカー嬢はあくび混じりに言い、まるでベッドに入るように食卓についた。",
+      "annotations": [
+        {
+          "id": "ch1-line-84-note-1",
+          "phrase": "as if she were getting into bed",
+          "kind": "context",
+          "explanation": "着席を就寝になぞらえ、社交に対する気だるさを表す。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-85",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 85,
+      "english": "“All right,” said Daisy. “What’ll we plan?” She turned to me helplessly: “What do people plan?”",
+      "japanese": "「そうね」とデイジーは言った。「何を計画しましょう？」途方に暮れたように私を向いた。「みんなは何を計画するものなの？」",
+      "annotations": [
+        {
+          "id": "ch1-line-85-note-1",
+          "phrase": "What’ll we plan",
+          "kind": "language",
+          "explanation": "What will we plan? の短縮形。"
+        },
+        {
+          "id": "ch1-line-85-note-2",
+          "phrase": "What do people plan",
+          "kind": "context",
+          "explanation": "時間の使い道を自分たちで決められない退屈さが現れる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-86",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 86,
+      "english": "Before I could answer her eyes fastened with an awed expression on her little finger.",
+      "japanese": "私が答える前に、彼女は驚いたような顔で自分の小指に見入った。",
+      "annotations": [
+        {
+          "id": "ch1-line-86-note-1",
+          "phrase": "her eyes fastened",
+          "kind": "language",
+          "explanation": "fasten on は注意や視線を何かに固定する。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-87",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 87,
+      "english": "“Look!” she complained; “I hurt it.”",
+      "japanese": "「見て！」彼女は不満げに言った。「痛めちゃったの」",
+      "annotations": [
+        {
+          "id": "ch1-line-87-note-1",
+          "phrase": "I hurt it",
+          "kind": "language",
+          "explanation": "hurt は過去形も同形。it は直前の小指。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-88",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 88,
+      "english": "We all looked—the knuckle was black and blue.",
+      "japanese": "皆で見ると、指の関節は青黒くなっていた。",
+      "annotations": [
+        {
+          "id": "ch1-line-88-note-1",
+          "phrase": "black and blue",
+          "kind": "language",
+          "explanation": "打撲で青あざができた状態を表す慣用表現。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-89",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 89,
+      "english": "“You did it, Tom,” she said accusingly. “I know you didn’t mean to, but you did do it. That’s what I get for marrying a brute of a man, a great, big, hulking physical specimen of a—”",
+      "japanese": "「あなたがやったのよ、トム」と彼女は責めるように言った。「わざとじゃなかったのは分かってるけど、実際あなたがやったんだから。こんな野蛮な男と結婚した報いね。この大きくて、ごつくて、体ばかり立派な——」",
+      "annotations": [
+        {
+          "id": "ch1-line-89-note-1",
+          "phrase": "you did do it",
+          "kind": "language",
+          "explanation": "強調の did。実際にやったことを念押しする。"
+        },
+        {
+          "id": "ch1-line-89-note-2",
+          "phrase": "That’s what I get for marrying",
+          "kind": "language",
+          "explanation": "That's what I get for ... は〜した結果こういう目に遭ったという口語。"
+        },
+        {
+          "id": "ch1-line-89-note-3",
+          "phrase": "a great, big, hulking physical specimen",
+          "kind": "context",
+          "explanation": "hulking は大きく不格好な。トムの肉体の力が妻にとって負担にもなる。故意の怪我とは断定されていない。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-90",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 90,
+      "english": "“I hate that word ‘hulking,’ ” objected Tom crossly, “even in kidding.”",
+      "japanese": "「『ごつい』って言葉は嫌いなんだ」とトムはいらいらして反論した。「冗談でもな」",
+      "annotations": [
+        {
+          "id": "ch1-line-90-note-1",
+          "phrase": "objected Tom crossly",
+          "kind": "language",
+          "explanation": "crossly は不機嫌に、いらいらして。"
+        },
+        {
+          "id": "ch1-line-90-note-2",
+          "phrase": "even in kidding",
+          "kind": "language",
+          "explanation": "kid は冗談を言う。冗談であっても、という譲歩。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-91",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 91,
+      "english": "“Hulking,” insisted Daisy.",
+      "japanese": "「ごつい」とデイジーはあくまで繰り返した。",
+      "annotations": [
+        {
+          "id": "ch1-line-91-note-1",
+          "phrase": "insisted Daisy",
+          "kind": "context",
+          "explanation": "嫌がる語を繰り返す。軽口という形の反抗。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-92",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 92,
+      "english": "Sometimes she and Miss Baker talked at once, unobtrusively and with a bantering inconsequence that was never quite chatter, that was as cool as their white dresses and their impersonal eyes in the absence of all desire. They were here, and they accepted Tom and me, making only a polite pleasant effort to entertain or to be entertained. They knew that presently dinner would be over and a little later the evening too would be over and casually put away.",
+      "japanese": "時折、彼女とベイカー嬢は同時に話した。目立たないように、冗談めかしてとりとめもなく、しかし単なるおしゃべりとは少し違う調子で。それは白い服や、何も欲していないときのよそよそしい目と同じくらい冷ややかだった。二人はそこにいて、トムと私を受け入れ、互いを楽しませるために礼儀正しく快い程度の努力をするだけだった。じきに夕食が終わり、もう少しすれば夜も終わって、何気なく片づけられると知っていた。",
+      "annotations": [
+        {
+          "id": "ch1-line-92-note-1",
+          "phrase": "a bantering inconsequence",
+          "kind": "language",
+          "explanation": "bantering は軽口を交わすような、inconsequence はとりとめのなさ。"
+        },
+        {
+          "id": "ch1-line-92-note-2",
+          "phrase": "to entertain or to be entertained",
+          "kind": "language",
+          "explanation": "能動と受動の不定詞の並列。"
+        },
+        {
+          "id": "ch1-line-92-note-3",
+          "phrase": "casually put away",
+          "kind": "context",
+          "explanation": "夜を使い終えた物のように片づける比喩。余暇に対する冷淡な時間感覚。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-93",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 93,
+      "english": "It was sharply different from the West, where an evening was hurried from phase to phase towards its close, in a continually disappointed anticipation or else in sheer nervous dread of the moment itself.",
+      "japanese": "それは西部とは際立って違っていた。西部では夜の集まりが、期待を絶えず裏切られながら、あるいはその場自体にただただ緊張して怯えながら、段階を追って急いで終わりへ向かっていくのだった。",
+      "annotations": [
+        {
+          "id": "ch1-line-93-note-1",
+          "phrase": "from phase to phase",
+          "kind": "language",
+          "explanation": "ある段階から次の段階へ。"
+        },
+        {
+          "id": "ch1-line-93-note-2",
+          "phrase": "in a continually disappointed anticipation",
+          "kind": "language",
+          "explanation": "anticipation は期待。それが満たされない状態が続く。"
+        },
+        {
+          "id": "ch1-line-93-note-3",
+          "phrase": "or else in sheer nervous dread",
+          "kind": "language",
+          "explanation": "or else は別の可能性。sheer は純然たる、dread は強い恐れ。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-94",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 94,
+      "english": "“You make me feel uncivilized, Daisy,” I confessed on my second glass of corky but rather impressive claret. “Can’t you talk about crops or something?”",
+      "japanese": "「君たちといると、自分が田舎者みたいに思えてくるよ、デイジー」と私は、コルク臭がするがなかなか立派な赤ワインの二杯目を飲みながら打ち明けた。「作物の話とか、そういう話はできないのかい？」",
+      "annotations": [
+        {
+          "id": "ch1-line-94-note-1",
+          "phrase": "make me feel uncivilized",
+          "kind": "language",
+          "explanation": "make＋目的語＋動詞原形。文明的でない気分にさせる。"
+        },
+        {
+          "id": "ch1-line-94-note-2",
+          "phrase": "corky but rather impressive claret",
+          "kind": "language",
+          "explanation": "claret はボルドー系赤ワイン。corky はコルク臭のする。"
+        },
+        {
+          "id": "ch1-line-94-note-3",
+          "phrase": "talk about crops or something",
+          "kind": "context",
+          "explanation": "都会風の社交とニックの中西部的な感覚の対比。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-95",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 95,
+      "english": "I meant nothing in particular by this remark, but it was taken up in an unexpected way.",
+      "japanese": "この発言に特別な意図はなかったが、思いがけない形で話題として取り上げられた。",
+      "annotations": [
+        {
+          "id": "ch1-line-95-note-1",
+          "phrase": "meant nothing in particular",
+          "kind": "language",
+          "explanation": "特に何かを意図したわけではない。"
+        },
+        {
+          "id": "ch1-line-95-note-2",
+          "phrase": "it was taken up",
+          "kind": "language",
+          "explanation": "take up はここでは発言を受けて話題にする。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-96",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 96,
+      "english": "“Civilization’s going to pieces,” broke out Tom violently. “I’ve gotten to be a terrible pessimist about things. Have you read The Rise of the Coloured Empires by this man Goddard?”",
+      "japanese": "「文明が崩壊しつつあるんだ」とトムは激しい口調で言い出した。「この頃はどうにも悲観的になってね。ゴダードという男の『有色人種の帝国の台頭』を読んだことがあるか？」",
+      "annotations": [
+        {
+          "id": "ch1-line-96-note-1",
+          "phrase": "going to pieces",
+          "kind": "language",
+          "explanation": "go to pieces は崩壊する、まとまりを失う。"
+        },
+        {
+          "id": "ch1-line-96-note-2",
+          "phrase": "I’ve gotten to be",
+          "kind": "language",
+          "explanation": "get to be は次第にある状態になる。現在完了で以前からの変化を示す。"
+        },
+        {
+          "id": "ch1-line-96-note-3",
+          "phrase": "The Rise of the Coloured Empires",
+          "kind": "context",
+          "explanation": "架空の書名。1920年のロスロップ・ストッダードの白人至上主義的著作への暗示と研究者は指摘する。出典欄の M. Gidley および Reading for Justice 参照。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-97",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 97,
+      "english": "“Why, no,” I answered, rather surprised by his tone.",
+      "japanese": "「いや、読んでない」と、私はその口調にいささか驚いて答えた。",
+      "annotations": [
+        {
+          "id": "ch1-line-97-note-1",
+          "phrase": "Why, no",
+          "kind": "language",
+          "explanation": "why は疑問詞でなく驚きなどを添える間投詞。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-98",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 98,
+      "english": "“Well, it’s a fine book, and everybody ought to read it. The idea is if we don’t look out the white race will be—will be utterly submerged. It’s all scientific stuff; it’s been proved.”",
+      "japanese": "「すばらしい本でね、みんな読むべきだ。要するに、気をつけなければ白人は——完全にのみ込まれてしまうというんだ。科学的な話ばかりだよ。証明されているんだ」",
+      "annotations": [
+        {
+          "id": "ch1-line-98-note-1",
+          "phrase": "if we don’t look out",
+          "kind": "language",
+          "explanation": "look out は危険に注意する、用心する。"
+        },
+        {
+          "id": "ch1-line-98-note-2",
+          "phrase": "utterly submerged",
+          "kind": "language",
+          "explanation": "utterly は完全に、submerge は水に沈める。勢力が圧倒されるという比喩。"
+        },
+        {
+          "id": "ch1-line-98-note-3",
+          "phrase": "It’s all scientific stuff; it’s been proved",
+          "kind": "context",
+          "explanation": "トムが人種的優越を科学の権威で正当化する発言。当時流布した優生学・人種主義の疑似科学であり、科学的に証明された事実ではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-99",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 99,
+      "english": "“Tom’s getting very profound,” said Daisy, with an expression of unthoughtful sadness. “He reads deep books with long words in them. What was that word we—”",
+      "japanese": "「トムったらずいぶん深遠になったのよ」とデイジーは、何も考えていないような悲しげな表情で言った。「長ったらしい単語の出てくる難しい本を読むの。あの単語、何だったかしら——」",
+      "annotations": [
+        {
+          "id": "ch1-line-99-note-1",
+          "phrase": "getting very profound",
+          "kind": "context",
+          "explanation": "profound は深遠な。知的権威への気取りを軽い皮肉で扱う。"
+        },
+        {
+          "id": "ch1-line-99-note-2",
+          "phrase": "an expression of unthoughtful sadness",
+          "kind": "language",
+          "explanation": "悲しげな表情と深く考えていない内面をずらす描写。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-100",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 100,
+      "english": "“Well, these books are all scientific,” insisted Tom, glancing at her impatiently. “This fellow has worked out the whole thing. It’s up to us, who are the dominant race, to watch out or these other races will have control of things.”",
+      "japanese": "「いいか、こういう本はみんな科学的なんだ」とトムは苛立たしげに彼女を見て言い張った。「この男はすべて解明したんだ。支配的な人種である我々が警戒しなければ、ほかの人種が物事を支配するようになるぞ」",
+      "annotations": [
+        {
+          "id": "ch1-line-100-note-1",
+          "phrase": "worked out the whole thing",
+          "kind": "language",
+          "explanation": "work out は考えて解明する・答えを出す。"
+        },
+        {
+          "id": "ch1-line-100-note-2",
+          "phrase": "It’s up to us",
+          "kind": "language",
+          "explanation": "it is up to A to do はAに責任や判断が委ねられている。"
+        },
+        {
+          "id": "ch1-line-100-note-3",
+          "phrase": "who are the dominant race",
+          "kind": "context",
+          "explanation": "トム自身の白人至上主義的前提であって、客観的な人種の優劣を示すものではない。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-101",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 101,
+      "english": "“We’ve got to beat them down,” whispered Daisy, winking ferociously toward the fervent sun.",
+      "japanese": "「やっつけなくちゃね」とデイジーはささやき、燃えるような太陽に向かって猛烈にウインクした。",
+      "annotations": [
+        {
+          "id": "ch1-line-101-note-1",
+          "phrase": "We’ve got to beat them down",
+          "kind": "language",
+          "explanation": "have got to は〜しなければならない。beat down は打ち負かす・抑え込む。"
+        },
+        {
+          "id": "ch1-line-101-note-2",
+          "phrase": "winking ferociously",
+          "kind": "context",
+          "explanation": "ferociously は凶暴なほど激しく。ウインクとの組合せに皮肉を読む余地がある。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-102",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 102,
+      "english": "“You ought to live in California—” began Miss Baker, but Tom interrupted her by shifting heavily in his chair.",
+      "japanese": "「カリフォルニアに住めばいいのに——」とベイカー嬢が言いかけたが、トムが椅子の上でどっしりと身じろぎして遮った。",
+      "annotations": [
+        {
+          "id": "ch1-line-102-note-1",
+          "phrase": "interrupted her by shifting heavily",
+          "kind": "language",
+          "explanation": "by＋動名詞は手段。身じろぎだけで会話を遮る。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-103",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 103,
+      "english": "“This idea is that we’re Nordics. I am, and you are, and you are, and—” After an infinitesimal hesitation he included Daisy with a slight nod, and she winked at me again. “—And we’ve produced all the things that go to make civilization—oh, science and art, and all that. Do you see?”",
+      "japanese": "「この考え方によると、我々は北方人種なんだ。俺も、君も、君も、それから——」ほんの一瞬ためらった後、彼は軽くうなずいてデイジーもそこに加えた。彼女はまた私にウインクした。「——我々が文明を形づくるあらゆるものを生み出してきた。ほら、科学とか芸術とか、そういうものだ。分かるか？」",
+      "annotations": [
+        {
+          "id": "ch1-line-103-note-1",
+          "phrase": "we’re Nordics",
+          "kind": "context",
+          "explanation": "当時の人種主義・優生学における北欧系白人を優越視する分類。現代の科学的に妥当な人間の優劣の分類ではない。"
+        },
+        {
+          "id": "ch1-line-103-note-2",
+          "phrase": "an infinitesimal hesitation",
+          "kind": "language",
+          "explanation": "infinitesimal は極めて小さい、無限小の。"
+        },
+        {
+          "id": "ch1-line-103-note-3",
+          "phrase": "the things that go to make civilization",
+          "kind": "language",
+          "explanation": "go to make は全体を構成する、成り立たせる。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-104",
+      "speaker": {
+        "name": "Nick Carraway",
+        "className": "speaker-author"
+      },
+      "sourceParagraph": 104,
+      "english": "There was something pathetic in his concentration, as if his complacency, more acute than of old, was not enough to him any more. When, almost immediately, the telephone rang inside and the butler left the porch Daisy seized upon the momentary interruption and leaned towards me.",
+      "japanese": "彼の集中ぶりにはどこか哀れなものがあった。昔よりも強まった自己満足だけでは、もはや足りなくなったかのようだった。ほとんど直後に屋内で電話が鳴り、執事がポーチを離れると、デイジーはその一瞬の中断を逃さず、私の方へ身を乗り出した。",
+      "annotations": [
+        {
+          "id": "ch1-line-104-note-1",
+          "phrase": "something pathetic in his concentration",
+          "kind": "context",
+          "explanation": "ニックはトムの熱心さを安定した自信ではなく不安の表れとして観察する。"
+        },
+        {
+          "id": "ch1-line-104-note-2",
+          "phrase": "his complacency, more acute than of old",
+          "kind": "language",
+          "explanation": "complacency は自己満足。of old は以前の。"
+        },
+        {
+          "id": "ch1-line-104-note-3",
+          "phrase": "seized upon the momentary interruption",
+          "kind": "language",
+          "explanation": "seize upon は機会をすかさず利用する。momentary は一瞬の。"
         }
       ]
     }
