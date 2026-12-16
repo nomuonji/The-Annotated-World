@@ -85,6 +85,16 @@ export function compareChapter(source,local,{complete=false}={}){
   missingParagraphBoundaryCount:missingParagraphBoundaries.length,missingParagraphBoundaries:missingParagraphBoundaries.slice(0,30),
   passed:textMatches&&breaksMatch&&missingParagraphBoundaries.length===0};
 }
+export function compareSelectedExcerpts(source,local){
+ const sourceText=source.paragraphs.map(normalize).join(' ');
+ let cursor=0;
+ const excerpts=local.utterances.map(u=>{
+  const passage=normalize(u.english),index=passage?sourceText.indexOf(passage,cursor):-1;
+  if(index>=0)cursor=index+passage.length;
+  return {id:u.id,sourceOffset:index,passed:index>=0};
+ });
+ return {chapter:source.id,mode:'summary-excerpts',sourceCount:source.paragraphs.length,localCount:excerpts.length,excerpts,passed:excerpts.length>0&&excerpts.every(x=>x.passed)};
+}
 async function main(){
  const root='src/content/documents/fitzgerald-great-gatsby';
  const doc=JSON.parse(await readFile(root+'/document.json','utf8'));
@@ -103,7 +113,7 @@ async function main(){
   const source=chapters.find(c=>c.id===id);
   if(!source)throw Error('Unknown local chapter '+id);
   const complete=doc.provenance.coverage==='full'||(doc.bookSource.completedChapterIds??['ch1']).includes(id);
-  results.push(compareChapter(source,local,{complete}));
+  results.push(doc.bookSource.mode==='summary-excerpts'?compareSelectedExcerpts(source,local):compareChapter(source,local,{complete}));
  }
  const report={source:URL,sourceHtmlSha256:digest(html),checkedAt:new Date().toISOString(),chapterCounts:chapters.map(c=>({id:c.id,paragraphs:c.paragraphs.length})),results};
  await mkdir('world-audit',{recursive:true});
