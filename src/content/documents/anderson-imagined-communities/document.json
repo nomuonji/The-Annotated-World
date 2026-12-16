@@ -1,0 +1,491 @@
+{
+  "title": "Imagined Communities — 想像の共同体｜英文要約と日本語注釈",
+  "heroMeta": "Benedict Anderson · 1983年初刊・2006年版参照 · 独自英文解説",
+  "description": "国民が想像される仕組みを、新聞、出版資本主義、植民地制度、人口調査、記憶から読み解く1,115語の英文と日本語注釈。",
+  "facts": [
+    {
+      "label": "著者",
+      "value": "Benedict Anderson（ベネディクト・アンダーソン）"
+    },
+    {
+      "label": "初版",
+      "value": "1983年・英語原著（1991年改訂・2006年版参照）"
+    },
+    {
+      "label": "収録範囲",
+      "value": "第1〜11章の主要論点を独自英文11段落で解説、語学・背景注釈58件。巻末増補未収録。原著本文転載なし。"
+    },
+    {
+      "label": "原著",
+      "value": "Verso Books 英語版",
+      "url": "https://www.versobooks.com/products/1126-imagined-communities"
+    },
+    {
+      "label": "作品全体の調査",
+      "value": "MY-64 書籍解説",
+      "url": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/anderson-imagined-communities.json"
+    }
+  ],
+  "toc": {
+    "title": "第1〜11章の要点",
+    "description": "国民の定義から出版・制度・記憶へ。巻末増補は未確認のため対象外。"
+  },
+  "sources": {
+    "title": "参考文献・確認範囲",
+    "items": [
+      {
+        "before": "",
+        "label": "定本想像の共同体　ナショナリズムの起源と流行",
+        "url": "https://www.books.or.jp/book-details/9784904701089",
+        "after": " — 対象ISBNと版元を照合。このISBNの発売日は2009年11月22日と掲載。定本そのものの初出とは分けて扱う。"
+      },
+      {
+        "before": "",
+        "label": "定本想像の共同体：ナショナリズムの起源と流行（BA82756793）",
+        "url": "https://ci.nii.ac.jp/ncid/BA82756793",
+        "after": " — 2007年7月の定本は原著2006年版の訳。第6刷（2010年5月）以降はISBN 9784904701089のみ、と注記。手元の刷の特定はしていない。"
+      },
+      {
+        "before": "",
+        "label": "定本想像の共同体（BB50802276）",
+        "url": "https://www.lib.kansai-u.ac.jp/webopac/ctlsrh.do?locale=ja&ncid=BA82756793&search_mode=detail&tab_num=0",
+        "after": " — 白石隆・白石さや訳、ISBN 9784904701089と別番号9784886115089の併記および第6刷以降の注記を確認。"
+      },
+      {
+        "before": "",
+        "label": "定本想像の共同体　内容細目",
+        "url": "https://www.shiga-pref-library.jp/wo/opc_srh/srh_detail/2056109/",
+        "after": " — 定本の版を共有する別番号の書誌。本文各章の見出しに使用。巻末増補の邦題表記が版元側の紹介と異なるため、増補は原題で示した。"
+      },
+      {
+        "before": "",
+        "label": "Imagined Communities: An Introduction",
+        "url": "https://www.versobooks.com/blogs/news/4011-imagined-communities-an-introduction",
+        "after": " — 国民の定義、ゲルナーへの応答、有限性・主権・水平な仲間意識の説明を照合。"
+      },
+      {
+        "before": "",
+        "label": "The Origins of National Consciousness",
+        "url": "https://www.versobooks.com/blogs/news/4812-the-origins-of-national-consciousness",
+        "after": " — 出版市場の拡大、出版言語の三つの働き、言語圏と国家が一致しないとの留保を確認。"
+      },
+      {
+        "before": "",
+        "label": "Benedict Anderson, Imagined Communities（Verso, 2006）",
+        "url": "https://ci.nii.ac.jp/ncid/BA79169381",
+        "after": " — Verso 2006年版の書誌。第2章（pp.9–36）、第4〜9章（pp.47–162）から、各解説に記した箇所を照合。書誌ページ自体に本文の掲載はない。"
+      },
+      {
+        "before": "",
+        "label": "Census, Map, Museum",
+        "url": "https://ci.nii.ac.jp/ncid/BA1329435X",
+        "after": " — Verso 1991年改訂版の書誌。第10章（pp.163–186）から、英領マラヤの分類、地図のロゴ、インドネシアの記念物を照合。2006年版との逐語比較はしていない。"
+      },
+      {
+        "before": "",
+        "label": "E. M. Merewether, Report on the Census of the Straits Settlements, taken on the 5th April 1891",
+        "url": "https://ci.nii.ac.jp/ncid/BA2650431X",
+        "after": " — 1892年刊の複製版書誌。記入見本Bの第7・8欄は原資料の検索用テキストで確認し、画像との対照はできていない。著者の事例とは別に、本ガイドで追加した史料。"
+      },
+      {
+        "before": "",
+        "label": "Memory and Forgetting",
+        "url": "https://www.versobooks.com/products/1126-imagined-communities",
+        "after": " — 出版社の書籍案内。参照した第11章は改訂版のpp.187–206。ルナンの表現と、事件の名前を覚えながら忘れるという逆説を扱う節を照合。"
+      },
+      {
+        "before": "",
+        "label": "Partha Chatterjee, Whose Imagined Community?",
+        "url": "https://press.princeton.edu/books/paperback/9780691019437/the-nation-and-its-fragments",
+        "after": " — The Nation and Its Fragments（1993）の第1章、pp.3–13。既製の型への異論、物質的領域と精神的領域の区別、ベンガル語の出版に着目。リンク先は収録書の案内。"
+      },
+      {
+        "before": "MY-64：",
+        "label": "調査資料",
+        "url": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/anderson-imagined-communities.json",
+        "after": " — 原著主要箇所と書誌・研究の参照。原著全章・邦訳・巻末増補全文未照合。"
+      }
+    ]
+  },
+  "chapterOrder": [
+    "ch1",
+    "ch2",
+    "ch3",
+    "ch4",
+    "ch5",
+    "ch6",
+    "ch7",
+    "ch8",
+    "ch9",
+    "ch10",
+    "ch11"
+  ],
+  "genre": "society",
+  "format": "洋書",
+  "difficulty": "B2",
+  "englishFeatures": [],
+  "people": [
+    {
+      "id": "benedict-anderson",
+      "name": "Benedict Anderson",
+      "ja": "ベネディクト・アンダーソン"
+    }
+  ],
+  "topics": [
+    {
+      "id": "nationalism",
+      "name": "ナショナリズム"
+    },
+    {
+      "id": "print-capitalism",
+      "name": "出版資本主義"
+    },
+    {
+      "id": "collective-memory",
+      "name": "共同体と記憶"
+    }
+  ],
+  "provenance": {
+    "coverage": "summary",
+    "transcript": "not-applicable",
+    "translation": "unverified",
+    "rights": "original",
+    "basis": "原著は著作権保護中として扱う。独自英文と和訳・注釈のみを掲載。原著、既存邦訳、表紙の転載なし。MY-64の原著公開章・主要箇所の調査、書誌、研究に依拠。全編・巻末増補は未照合。",
+    "sourceUrl": "https://www.versobooks.com/products/1126-imagined-communities"
+  },
+  "bookSource": {
+    "mode": "summary-only",
+    "workId": "anderson-imagined-communities",
+    "edition": "1983 English original, 1991 revised edition, 2006 edition; Japanese bibliographic reference Shiraishi translation",
+    "checkedAt": "2026-12-17",
+    "territory": "Original rights not cleared; editorial summaries only, no source text.",
+    "rightsBasis": "Independently authored commentary only. No original passages, existing translation or cover reproduction.",
+    "rightsUrls": [
+      "https://www.versobooks.com/products/1126-imagined-communities",
+      "https://laws.e-gov.go.jp/law/345AC0000000048"
+    ],
+    "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/anderson-imagined-communities.json",
+    "dossierBlob": "06771286129a5746a983c4ba9ae55166064eaac3",
+    "scope": "Partial overview of main issues from chapters 1–11; additional 2006 afterword excluded, original full text not collated.",
+    "sourceChapterCount": 11,
+    "summarySectionCount": 11,
+    "sourceParagraphCount": 0,
+    "sourceSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "completedChapterIds": [],
+    "sourceLocator": "MY-64 dossier: official excerpts, cited chapter locations and bibliographic records; no original quotations."
+  },
+  "bookGuide": {
+    "workId": "anderson-imagined-communities",
+    "dossierBlob": "06771286129a5746a983c4ba9ae55166064eaac3",
+    "question": "一生会わない他者を、なぜ自分と同じ国民として思い描けるのか。",
+    "thesis": "国民的なつながりは、言語と市場だけでなく、時間の共有、制度上の移動、領土や過去の表象によって形づくられる。",
+    "overview": "国民が想像された共同体だということは、架空の集団だという意味ではない。新聞の同時性、印刷言語、官吏や学生の移動経路などが、見知らぬ人々の関係を思い描く条件を作る。ただし言語の共有だけでは国境は決まらない。\n王朝も国民の理念を支配の維持に使いうる。植民地行政の人口調査・地図・博物館は人々、土地、過去の分類を残し、独立後の運動もそれらを転用できる。国民の過去を語り直す記憶と忘却にも注意を向ける。\n後のチャタジーの批判は、植民地側の文化的主体性を問う。誰がどの制度を通じて共同体を作るのかという問いを深められる。第8章の人種主義論の全容と巻末増補は未確認。",
+    "people": [
+      {
+        "id": "imagine",
+        "name": "想像の共同体",
+        "label": "相手を直接知らなくても、自分とどう結ばれているかを思い描ける。架空の団体という意味ではない。",
+        "refs": [
+          "intro"
+        ]
+      },
+      {
+        "id": "limited",
+        "name": "有限性",
+        "label": "国民の範囲は変わりうるが、全人類と同じ範囲になることを前提にしない。",
+        "refs": [
+          "intro"
+        ]
+      },
+      {
+        "id": "sovereign",
+        "name": "主権",
+        "label": "王家の神聖な権利に代わり、自分たちが自分たちを治める集団として国民が想像される。",
+        "refs": [
+          "intro"
+        ]
+      },
+      {
+        "id": "horizontal",
+        "name": "同胞意識",
+        "label": "現実の格差と、国民としては対等な仲間だと感じることは同時に存在しうる。",
+        "refs": [
+          "intro",
+          "book"
+        ]
+      },
+      {
+        "id": "time",
+        "name": "同時性",
+        "label": "直接の因果関係がない出来事を、同じ暦の上で並行して起きるものとして捉えること。",
+        "refs": [
+          "book"
+        ]
+      },
+      {
+        "id": "readers",
+        "name": "見えない読者",
+        "label": "他の読者の顔を知らなくても、似た時刻に同じ紙面を開く人々の存在を想定できる。",
+        "refs": [
+          "book"
+        ]
+      },
+      {
+        "id": "print",
+        "name": "出版資本主義",
+        "label": "より広い市場を求める出版業と印刷の反復可能性、言語の多様さが結びつくこと。",
+        "refs": [
+          "print"
+        ]
+      },
+      {
+        "id": "language",
+        "name": "出版言語",
+        "label": "複数の地方語の話者が一つの文章を読める範囲。そこに国境が引かれると決まってはいない。",
+        "refs": [
+          "print",
+          "book"
+        ]
+      },
+      {
+        "id": "pilgrimage",
+        "name": "制度の中の巡礼",
+        "label": "役人の異動や生徒の進学を繰り返し方向づける道筋。共通の行き先と制約が仲間を見えやすくする。",
+        "refs": [
+          "book"
+        ]
+      },
+      {
+        "id": "official",
+        "name": "公定ナショナリズム",
+        "label": "国民の名で統治するという考えを、従来の支配を保つために君主側が使い直す。",
+        "refs": [
+          "book"
+        ]
+      },
+      {
+        "id": "grid",
+        "name": "分類の枠",
+        "label": "人、土地、過去を一つずつ区切り、それぞれに決まった置き場所があるように整理する発想。",
+        "refs": [
+          "census"
+        ]
+      },
+      {
+        "id": "census",
+        "name": "人口調査",
+        "label": "数を数える前に集計の区分が設けられる。本人の自己理解と一致する保証はない。",
+        "refs": [
+          "census",
+          "form"
+        ]
+      },
+      {
+        "id": "logo",
+        "name": "ロゴとしての地図",
+        "label": "記号を取り去った輪郭を、大量に複製できる標章として使うこと。",
+        "refs": [
+          "census"
+        ]
+      },
+      {
+        "id": "museum",
+        "name": "記念物の複製",
+        "label": "特定の場所にしかない遺跡を持ち運べる図像にして、広く共有可能な過去として示す。",
+        "refs": [
+          "census"
+        ]
+      },
+      {
+        "id": "memory",
+        "name": "記憶と忘却",
+        "label": "出来事の名前は記憶しつつ、それを最初から一つの国民の内側の対立として読み直す。",
+        "refs": [
+          "memory"
+        ]
+      },
+      {
+        "id": "authorship",
+        "name": "想像の担い手",
+        "label": "既存の型の共有と、受け取った側の仕事を区別するチャタジーの問題提起。",
+        "refs": [
+          "reply"
+        ]
+      }
+    ],
+    "themes": [
+      {
+        "id": "time",
+        "heading": "同じ時間と同じ言語は同じ国を意味しない",
+        "body": "新聞の流通範囲と出版言語の範囲、行政上の進路は一致するとは限らない。",
+        "refs": [
+          "book",
+          "print"
+        ]
+      },
+      {
+        "id": "agency",
+        "heading": "支配の道具を誰が作り直すのか",
+        "body": "植民地の分類や文化的な媒体を引き継ぐことと、旧支配者の政治目的を引き継ぐことは異なる。チャタジーの批判もこの点を別の角度から考えさせる。",
+        "refs": [
+          "census",
+          "reply"
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch1",
+        "title": "国民とはどのような共同体か",
+        "note": "国民の有限性・主権・同胞意識を区別し、想像された関係を偽物とはみなさない。",
+        "refs": [
+          "intro"
+        ]
+      },
+      {
+        "id": "ch2",
+        "title": "新聞が作る同時性",
+        "note": "新聞の日付が異なる事件を同時代に置き、読者の習慣が見知らぬ他者を想像させる。",
+        "refs": [
+          "book"
+        ]
+      },
+      {
+        "id": "ch3",
+        "title": "出版資本主義と標準語",
+        "note": "市場の拡大を求める出版業と印刷言語の安定化は読者を結ぶが、国境を自動的には決めない。",
+        "refs": [
+          "print"
+        ]
+      },
+      {
+        "id": "ch4",
+        "title": "クレオール官吏と植民地の境界",
+        "note": "スペイン領アメリカの新聞の流通と官吏の赴任・昇進経路から、言語圏と政治的境界の違いを読む。",
+        "refs": [
+          "book",
+          "print"
+        ]
+      },
+      {
+        "id": "ch5",
+        "title": "言語を作るという仕事",
+        "note": "辞書や文法書は過去の記録であると同時に、将来の標準を決める働きも持つ。",
+        "refs": [
+          "book",
+          "print"
+        ]
+      },
+      {
+        "id": "ch6",
+        "title": "公定ナショナリズムと王朝",
+        "note": "王朝は民衆的な国民運動に対抗して国民の名を使い、従来の支配を維持しようとすることがある。",
+        "refs": [
+          "book"
+        ]
+      },
+      {
+        "id": "ch7",
+        "title": "教育制度が結ぶ遠い仲間",
+        "note": "オランダ領東インドの共通の教育課程と進学経路は、離れた地域の生徒を結びつける。",
+        "refs": [
+          "book"
+        ]
+      },
+      {
+        "id": "ch8",
+        "title": "国歌と同時性",
+        "note": "一緒に歌う経験は共同体の同時性を身体的に感じる契機となるが、全員の信念の一致を証明しない。",
+        "refs": [
+          "book"
+        ]
+      },
+      {
+        "id": "ch9",
+        "title": "革命後も残る国家の道具",
+        "note": "政権が替わっても行政記録・人口調査・地図などの分類や道具は継承されうる。",
+        "refs": [
+          "book",
+          "census"
+        ]
+      },
+      {
+        "id": "ch10",
+        "title": "人口調査・地図・博物館",
+        "note": "人口の分類、領土の輪郭、遺跡の複製が、後の政治運動にも利用可能な共同体の形を作る。",
+        "refs": [
+          "census",
+          "form"
+        ]
+      },
+      {
+        "id": "ch11",
+        "title": "記憶と忘却、後の批判",
+        "note": "過去の対立が同胞間の争いとして語り直される逆説と、後のチャタジーによる植民地側の主体性の議論を扱う。",
+        "refs": [
+          "memory",
+          "reply",
+          "intro"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "edition",
+        "title": "定本想像の共同体　ナショナリズムの起源と流行",
+        "url": "https://www.books.or.jp/book-details/9784904701089"
+      },
+      {
+        "id": "cinii",
+        "title": "定本想像の共同体：ナショナリズムの起源と流行（BA82756793）",
+        "url": "https://ci.nii.ac.jp/ncid/BA82756793"
+      },
+      {
+        "id": "catalog",
+        "title": "定本想像の共同体（BB50802276）",
+        "url": "https://www.lib.kansai-u.ac.jp/webopac/ctlsrh.do?locale=ja&ncid=BA82756793&search_mode=detail&tab_num=0"
+      },
+      {
+        "id": "contents",
+        "title": "定本想像の共同体　内容細目",
+        "url": "https://www.shiga-pref-library.jp/wo/opc_srh/srh_detail/2056109/"
+      },
+      {
+        "id": "intro",
+        "title": "Imagined Communities: An Introduction",
+        "url": "https://www.versobooks.com/blogs/news/4011-imagined-communities-an-introduction"
+      },
+      {
+        "id": "print",
+        "title": "The Origins of National Consciousness",
+        "url": "https://www.versobooks.com/blogs/news/4812-the-origins-of-national-consciousness"
+      },
+      {
+        "id": "book",
+        "title": "Benedict Anderson, Imagined Communities（Verso, 2006）",
+        "url": "https://ci.nii.ac.jp/ncid/BA79169381"
+      },
+      {
+        "id": "census",
+        "title": "Census, Map, Museum",
+        "url": "https://ci.nii.ac.jp/ncid/BA1329435X"
+      },
+      {
+        "id": "form",
+        "title": "E. M. Merewether, Report on the Census of the Straits Settlements, taken on the 5th April 1891",
+        "url": "https://ci.nii.ac.jp/ncid/BA2650431X"
+      },
+      {
+        "id": "memory",
+        "title": "Memory and Forgetting",
+        "url": "https://www.versobooks.com/products/1126-imagined-communities"
+      },
+      {
+        "id": "reply",
+        "title": "Partha Chatterjee, Whose Imagined Community?",
+        "url": "https://press.princeton.edu/books/paperback/9780691019437/the-nation-and-its-fragments"
+      }
+    ],
+    "peopleHeading": "主要概念と英語表現"
+  }
+}

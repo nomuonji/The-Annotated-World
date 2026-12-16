@@ -1,0 +1,416 @@
+{
+  "kind": "original-english-summary",
+  "sections": [
+    {
+      "chapterId": "ch1",
+      "paragraphs": [
+        {
+          "english": "Anderson begins by asking what kind of community a nation is. Most citizens will never meet most of their fellow citizens, yet they can regard those strangers as belonging to the same political community. Calling this relationship imagined does not make it fraudulent. The question is how people represent their connection to others. A nation is understood as bounded by the existence of other nations, as entitled to govern itself, and as a community of fellow members despite actual inequalities. A newspaper audience may also imagine its distant members, but its existence alone does not establish a claim to political sovereignty.",
+          "japanese": "アンダーソンは国家を支える国民がどのような共同体なのかを問うことから始める。市民の多くは他の市民の大部分に会うことはないが、その見知らぬ人々を同じ政治的共同体に属する存在とみなせる。この関係を想像されたものと呼んでも、偽物になるわけではない。問題は人々が他者とのつながりをどのように思い描くかである。国民は、他の国民の存在によって範囲が限られ、自らを統治する権利を持ち、現実の格差にもかかわらず同胞で構成される共同体として理解される。新聞の読者も遠くの読者を想像するかもしれないが、読者集団の存在だけでは政治的主権への要求は成立しない。",
+          "annotations": [
+            {
+              "phrase": "regard those strangers as",
+              "explanation": "見知らぬ人々を～とみなす。regard A as B はAをBとして捉える。",
+              "kind": "language"
+            },
+            {
+              "phrase": "does not make it fraudulent",
+              "explanation": "それを偽物にするわけではない。fraudulent は欺瞞的・不正なという意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "as entitled to govern itself",
+              "explanation": "自ら統治する権利を持つものとして。be entitled to do は～する権利がある。",
+              "kind": "language"
+            },
+            {
+              "phrase": "despite actual inequalities",
+              "explanation": "現実の格差にもかかわらず。despite の後には名詞句が続く。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Calling this relationship imagined",
+              "explanation": "第1章では共同体を本物か偽物かで区別するのではなく、どのように想像されるかを問う。imagined は架空という意味に限定されない。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch2",
+      "paragraphs": [
+        {
+          "english": "Consider the front page of a newspaper containing a report on a port, a political resignation and a sporting result. The events need not cause one another to appear together. Their common date makes them intelligible as parts of a world unfolding simultaneously. The act of reading creates a further connection: readers can assume that strangers elsewhere are opening the same issue around the same time. Seeing another passenger with the newspaper reinforces that assumption. Anderson's analysis therefore distinguishes simultaneous events from the simultaneous activity of readers. Neither requires that those readers personally know one another.",
+          "japanese": "港についての報道、政治家の辞任、スポーツの結果が載った新聞の一面を考えてみよう。出来事同士に因果関係がなくても、同じ紙面に掲載される。共通の日付によって、同時に展開している世界の一部として理解できるのだ。読む行為はさらに別のつながりを作る。読者は、よその場所でも見知らぬ人が同じころ同じ号を開いていると考えられる。乗り物で同じ新聞を持つ人を見かければ、その想定は強まる。したがってアンダーソンの分析は、出来事の同時性と読者の行為の同時性を区別して考えることを可能にする。どちらも読者が互いを直接知っている必要はない。",
+          "annotations": [
+            {
+              "phrase": "need not cause one another",
+              "explanation": "互いの原因である必要はない。need not は必要性の否定。",
+              "kind": "language"
+            },
+            {
+              "phrase": "makes them intelligible",
+              "explanation": "それらを理解可能にする。make＋目的語＋形容詞。intelligible は意味が理解できるということ。",
+              "kind": "language"
+            },
+            {
+              "phrase": "a world unfolding simultaneously",
+              "explanation": "同時に展開している世界。unfold は出来事が進行し姿を現すこと。",
+              "kind": "language"
+            },
+            {
+              "phrase": "reinforces that assumption",
+              "explanation": "その想定を強める。reinforce は既存の考えや傾向を補強する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Their common date",
+              "explanation": "第2章の新聞論を説明するための架空の見出し。日付による時間の共有と、同じ号を読む人々の想像は区別できる。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch3",
+      "paragraphs": [
+        {
+          "english": "Printing technology does not produce national consciousness by itself. Publishers seeking a larger market have an incentive to reach people beyond the comparatively restricted readership of Latin. A printed language can connect speakers whose local forms of speech differ, while repeated editions help stabilize its written form across time. This process also creates hierarchies: some varieties acquire the authority of a standard, whereas others remain less visible in print. A common language of publication thus makes certain connections easier without determining the eventual borders of a nation. The commercial decisions of publishers have consequences that extend beyond their immediate business purposes.",
+          "japanese": "印刷技術だけで国民意識が生まれるわけではない。より大きな市場を求める出版社には、比較的限られたラテン語の読者層を越えて人々に届ける動機がある。印刷言語は地域ごとの話し言葉が異なる人々を結びつけ、版を重ねることは時代を越えて書き言葉の形を安定させる助けになる。この過程は序列も作る。ある言語変種は標準としての権威を得る一方、印刷物の中で目立たない変種も残る。したがって共通の出版言語は特定のつながりを容易にするが、最終的な国境を決定するわけではない。出版社の商業的判断は、直接の事業目的を越えた結果を伴う。",
+          "annotations": [
+            {
+              "phrase": "by itself",
+              "explanation": "それだけで。単独の要因では十分でないことを表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "have an incentive to",
+              "explanation": "～する動機がある。incentive は行動を促す利益・誘因。",
+              "kind": "language"
+            },
+            {
+              "phrase": "comparatively restricted readership",
+              "explanation": "比較的限られた読者層。readership は集合的な読者の範囲を指す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "acquire the authority of a standard",
+              "explanation": "標準としての権威を得る。acquire は能力・地位などを獲得すること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "A printed language",
+              "explanation": "第3章の出版資本主義では市場・印刷・言語の多様性の組合せが重要。出版言語の共通性だけから国境を導くことはできない。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch4",
+      "paragraphs": [
+        {
+          "english": "Spanish America offers a challenge to any explanation based on language alone. People in Mexico and Buenos Aires could read Spanish, but a report from one region might reach the other months later. Administrative careers created another boundary. Officials born in Spain could move through a wider imperial system, whereas locally born people of European descent often faced more restricted opportunities within a particular colony. Repeated encounters with others facing similar limits could help create a sense of shared circumstances. The geographical reach of a common language was therefore different from the geographical reach of a newspaper or a career.",
+          "japanese": "スペイン領アメリカは、言語だけに基づく説明への反例となる。メキシコとブエノスアイレスの人々はスペイン語を読めたが、一方の地域の報道が他方へ届くのは数か月後になることもあった。行政官の経歴はもう一つの境界を作った。スペイン本国生まれの官吏はより広い帝国の制度内を移動できたが、現地生まれのヨーロッパ系の人々には、特定の植民地内での限られた機会しかないことが多かった。同じ制約に直面する人々との繰り返しの出会いは、共通した境遇の感覚を育てる助けになりうる。したがって共通言語が届く地理的範囲は、新聞や経歴が届く地理的範囲とは異なっていた。",
+          "annotations": [
+            {
+              "phrase": "offers a challenge to",
+              "explanation": "～に疑問を突きつける。challenge は異議・反例を意味する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "based on language alone",
+              "explanation": "言語だけに基づく。過去分詞句が explanation を修飾する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "people of European descent",
+              "explanation": "ヨーロッパ系の人々。descent は血統・出自を意味する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "facing similar limits",
+              "explanation": "同様の制約に直面している。現在分詞が others を修飾する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Administrative careers",
+              "explanation": "第4章のクレオール官吏の移動・昇進経路。行政上の制約と新聞の流通は、同じ言語を使う人々が別々の国民を想像する理由を考える手掛かりとなる。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch5",
+      "paragraphs": [
+        {
+          "english": "The making of national languages involves decisions about the future as well as records of the past. Dictionaries and grammars may appear simply to describe how a population already speaks, yet choosing which forms to include helps determine what later generations learn as correct. Anderson discusses the nineteenth-century work of language scholars, including disputes about the writing system used for Romanian. The development of a common written language can enable a wider reading public while placing particular forms of speech in a privileged position. Cultural standardization is consequently a historical activity, not the automatic expression of a timeless national identity.",
+          "japanese": "国民的な言語の形成には、過去の記録だけでなく未来についての判断も関わる。辞書や文法書は、人々がすでに使っている言葉を単に記述するように見えるが、どの形を収録するかという選択は、後の世代が正しいものとして学ぶ内容を決める助けになる。アンダーソンは19世紀の言語研究者の活動を論じ、ルーマニア語に用いる文字体系をめぐる争いも取り上げる。共通の書き言葉の発展はより広い読者集団を可能にする一方、特定の話し方を優位な位置に置くこともある。したがって文化の標準化は歴史的な営みであり、時代を越えて不変の国民的な自己認識が自動的に表れたものではない。",
+          "annotations": [
+            {
+              "phrase": "as well as records of the past",
+              "explanation": "過去の記録に加えて。as well as は二つの側面を並べる。",
+              "kind": "language"
+            },
+            {
+              "phrase": "which forms to include",
+              "explanation": "どの形を収録するか。疑問詞＋to不定詞で選択の内容を表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "in a privileged position",
+              "explanation": "優位な立場に。privileged は特別な利益・権威を得ていること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "a timeless national identity",
+              "explanation": "時代を越えて変わらない国民的自己認識。timeless は時間による変化を受けないという意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "the writing system used for Romanian",
+              "explanation": "第5章で扱われるルーマニア語の辞書・文法・文字表記の論点。標準語が自然に一つだけ定まるという理解を問い直す。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch6",
+      "paragraphs": [
+        {
+          "english": "Nationalism also presents a problem for established dynasties. If legitimate authority increasingly appears to belong to a people rather than a ruling family, a dynasty may attempt to identify itself with a nation instead of simply surrendering power. Anderson calls attention to official nationalism as a response to the emergence of popular national movements. The tension becomes especially visible in a multilingual empire, where rulers may promote identification with a particular national language while retaining control over populations that speak other languages. National language can therefore serve opposing political projects: the pursuit of self-government and the preservation of an existing imperial order.",
+          "japanese": "ナショナリズムは既存の王朝にとっても問題となる。正当な権威が支配する家系ではなく人民に属するものとますます考えられるなら、王朝は単に権力を放棄するのではなく、自らを国民と結びつけようとするかもしれない。アンダーソンは民衆的な国民運動の登場への反応として公定ナショナリズムに注目する。この緊張は多言語の帝国でとりわけ明確になる。支配者は特定の国民的言語との同一化を促しながら、別の言語を話す人々への支配を維持しうる。したがって国民的な言語は、自治の追求と既存の帝国秩序の維持という対立する政治的企てに用いられることがある。",
+          "annotations": [
+            {
+              "phrase": "established dynasties",
+              "explanation": "既存の王朝。dynasty は支配権を世襲する家系。",
+              "kind": "language"
+            },
+            {
+              "phrase": "identify itself with a nation",
+              "explanation": "自らを国民と結びつける。identify with は自己をある集団や価値と同一視する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "retaining control over",
+              "explanation": "～への支配を維持しながら。retain はすでに持つものを保つ。",
+              "kind": "language"
+            },
+            {
+              "phrase": "opposing political projects",
+              "explanation": "対立する政治的企て。project は計画だけでなく継続的な活動の構想を指す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "official nationalism",
+              "explanation": "第6章の公定ナショナリズム。民衆的な国民運動への王朝側の対応という力関係を考える。すべての国家主導の政策を同一視する用語ではない。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch7",
+      "paragraphs": [
+        {
+          "english": "Colonial education could have effects that its administrators did not intend. In the Dutch East Indies, students from different islands passed through comparable educational stages, used common teaching materials and could imagine a route leading toward Batavia. A student did not need to reach the capital personally to understand that others occupied corresponding positions within the same system. Shared curricula and institutional destinations made distant people recognizable as potential companions. This example broadens the analysis beyond the circulation of publications. It also shows why a community shaped by colonial institutions need not remain loyal to the political authority that established them.",
+          "japanese": "植民地教育はその運営者が意図しなかった影響を持ちうる。オランダ領東インドでは、異なる島々の生徒が似た教育段階を経て、共通の教材を使い、バタヴィアへ至る進路を思い描けた。本人が首都に到達しなくても、他の人々が同じ制度内の対応する位置にいることを理解できた。共通の教育課程や制度上の行き先は、遠くの人々を仲間になりうる存在として認識させた。この例は分析を出版物の流通の先へ広げる。また植民地制度によって形づくられた共同体が、その制度を作った政治権力に忠誠を保つ必要がない理由も示す。",
+          "annotations": [
+            {
+              "phrase": "did not intend",
+              "explanation": "意図しなかった。intend は目的として考えること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "passed through comparable educational stages",
+              "explanation": "似た教育段階を経た。comparable は比較可能な程度に共通点があること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "occupied corresponding positions",
+              "explanation": "対応する位置にいた。occupy は役割・地位を占める意味にも使う。",
+              "kind": "language"
+            },
+            {
+              "phrase": "need not remain loyal to",
+              "explanation": "～への忠誠を保つ必要はない。loyal to は支持や忠実さを保つ対象を示す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Batavia",
+              "explanation": "バタヴィアは当時のオランダ領東インドの行政中心地で、現在のジャカルタに当たる。第7章は教育制度の共通の進路に注目する。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch8",
+      "paragraphs": [
+        {
+          "english": "A national anthem makes the experience of simultaneity audible. Participants do not take turns speaking as they would in a conversation; they pronounce the same words together. Even people who have never met can hear themselves contributing to a shared sound. This helps explain how attachment to an imagined community can be experienced rather than merely stated as an abstract political doctrine. It does not establish that every participant sings voluntarily or holds the same beliefs. The example clarifies one aspect of Anderson's discussion of patriotism; it is not a complete explanation of the relationship between nationalism and racism.",
+          "japanese": "国歌は同時性の経験を耳で聞けるものにする。参加者は会話のように順番に発言するのではなく、同じ言葉を一緒に口にする。互いに会ったことのない人々でも、共通の音に自分が加わっていることを聞き取れる。これは想像の共同体への愛着が、抽象的な政治教義として述べられるだけでなく、経験されうることを説明する手掛かりになる。ただし参加者全員が自発的に歌い、同じ信念を持つことを確定するものではない。この例はアンダーソンの愛国心についての議論の一面を明らかにするが、ナショナリズムと人種主義の関係の全体を説明するものではない。",
+          "annotations": [
+            {
+              "phrase": "makes the experience of simultaneity audible",
+              "explanation": "同時性の経験を聞こえるものにする。make＋目的語＋形容詞。audible は聞き取れるという意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "take turns speaking",
+              "explanation": "交代で話す。take turns＋動名詞は順番に同じ行為をすること。",
+              "kind": "language"
+            },
+            {
+              "phrase": "rather than merely stated",
+              "explanation": "単に述べられるのではなく。merely はそれだけにすぎないという限定。",
+              "kind": "language"
+            },
+            {
+              "phrase": "holds the same beliefs",
+              "explanation": "同じ信念を持つ。hold は見解や信念を持つという意味にもなる。",
+              "kind": "language"
+            },
+            {
+              "phrase": "A national anthem",
+              "explanation": "第8章の歌の同時性を取り上げた部分的な解説。章の人種主義に関する論証全体は既存資料で未照合。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch9",
+      "paragraphs": [
+        {
+          "english": "A revolution may change the rulers of a country without immediately changing the instruments through which it is governed. New officials inherit administrative records, population surveys and maps produced under the previous regime. Using those materials does not necessarily mean endorsing the former rulers' political ideals. Yet the categories embedded in the records can continue to influence how people and territories are understood. Anderson's attention to institutional inheritance prepares his discussion of the census, the map and the museum. The question is not only who holds power, but which inherited arrangements continue to organize the exercise of that power.",
+          "japanese": "革命は国の支配者を変えても、統治に使われる道具をすぐには変えないことがある。新しい官吏は前の体制で作られた行政記録、人口調査、地図を引き継ぐ。それらの資料を使うことは、前の支配者の政治理念を支持することを必ずしも意味しない。しかし記録に組み込まれた区分は、人々や領土の理解のされ方に影響を及ぼし続けることがある。制度の継承へのアンダーソンの注目は、人口調査、地図、博物館の議論につながる。問題は誰が権力を持つかだけでなく、どの継承された仕組みがその権力の行使を組織し続けるかである。",
+          "annotations": [
+            {
+              "phrase": "instruments through which",
+              "explanation": "それを通じて使われる道具。through which は手段を表す関係詞。",
+              "kind": "language"
+            },
+            {
+              "phrase": "endorsing the former rulers' political ideals",
+              "explanation": "以前の支配者の政治理念を支持すること。endorse は承認・支持する。",
+              "kind": "language"
+            },
+            {
+              "phrase": "embedded in the records",
+              "explanation": "記録に組み込まれた。embed は内部に埋め込むこと。",
+              "kind": "language"
+            },
+            {
+              "phrase": "institutional inheritance",
+              "explanation": "制度の継承。inheritance は財産以外にも、過去から受け継ぐものを指す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "New officials inherit administrative records",
+              "explanation": "第9章末尾の国家機構の継承をめぐる議論。政権の理念と行政手段を区別して、第10章の三つの道具へつなぐ。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch10",
+      "paragraphs": [
+        {
+          "english": "A census must decide how to classify people before it can count them. Anderson notices that colonial classifications may provide separate residual categories for different groups, requiring a person to belong to one larger category even when none of its subdivisions fits. A map performs a different operation on territory: stripped of geographical detail, a recognizable outline can become a reproducible emblem. Museums and images of monuments similarly make selected versions of the past available to dispersed audiences. These instruments do not simply reflect a community that already exists. They help establish recognizable categories of population, territory and heritage that later political movements can appropriate.",
+          "japanese": "人口調査は人を数える前に、どのように分類するかを決めなければならない。アンダーソンは植民地期の分類が、異なる集団ごとに別々の残余区分を設けることがあると指摘する。下位区分のどれにも当てはまらなくても、一つの大区分に属するよう求めるのである。地図は領土に対して別の操作を行う。地理的な細部を取り除けば、見分けやすい輪郭が繰り返し複製できる標章になりうる。博物館や遺跡の図像も同様に、選び取られた過去の姿を離れた観客に届ける。これらの道具は既存の共同体を単に反映するのではない。後の政治運動が取り入れられる、認識可能な人口・領土・遺産の区分を確立する助けとなる。",
+          "annotations": [
+            {
+              "phrase": "separate residual categories",
+              "explanation": "別々の残余区分。residual は他の区分に当てはまらず残ったものを表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "none of its subdivisions fits",
+              "explanation": "下位区分のどれにも当てはまらない。fit は条件や分類に合うという意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "stripped of geographical detail",
+              "explanation": "地理的な細部を取り除かれて。strip A of B はAからBを取り去る。",
+              "kind": "language"
+            },
+            {
+              "phrase": "a reproducible emblem",
+              "explanation": "複製できる標章。emblem は集団・理念などを示す象徴的な図像。",
+              "kind": "language"
+            },
+            {
+              "phrase": "can appropriate",
+              "explanation": "取り入れて自らのものにできる。appropriate は動詞として他者の物や表現を自らの用途に転用する意味。",
+              "kind": "language"
+            },
+            {
+              "phrase": "colonial classifications",
+              "explanation": "第10章の人口調査の例。分類は本人の自己理解をそのまま表すとは限らない。",
+              "kind": "context"
+            },
+            {
+              "phrase": "Museums and images of monuments",
+              "explanation": "ボロブドゥールの図像のように、複製によって離れた場所で共有される過去が作られる。実際の児童の反応を検証したという意味ではない。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterId": "ch11",
+      "paragraphs": [
+        {
+          "english": "The final chapter examines an apparent paradox in national memory. People can be taught the names of conflicts that they are also expected to have forgotten as divisions among themselves. Retelling earlier conflicts as struggles within a single nation gives their participants a shared identity that may not have been obvious at the time. Memory is therefore not merely the preservation of information, and forgetting need not mean its complete disappearance. A further question comes from Partha Chatterjee's criticism of ready-made national models: colonized intellectuals also shaped their own cultural worlds. Anderson's framework is most useful when we ask who constructs a shared narrative, through which institutions, and under what constraints.",
+          "japanese": "最終章は国民の記憶にある一見逆説的な事態を検討する。人々は、互いの分裂としてはすでに忘れたとされる対立の名前を教えられることがある。以前の対立を一つの国民の内部の争いとして語り直すと、当時は自明ではなかったかもしれない共通の帰属が当事者に与えられる。したがって記憶は情報の保存だけではなく、忘却も情報の完全な消失を意味する必要はない。パルタ・チャタジーによる既成の国民モデルへの批判から、さらに問いが生まれる。植民地の知識人も自らの文化的世界を形づくったのである。アンダーソンの枠組みは、誰が、どの制度を通して、どの制約の下で共通の物語を作るのかを問うときに最も役立つ。",
+          "annotations": [
+            {
+              "phrase": "an apparent paradox",
+              "explanation": "一見すると逆説的な事態。apparent は外見上そう見えること。paradox は矛盾して見える関係。",
+              "kind": "language"
+            },
+            {
+              "phrase": "Retelling earlier conflicts",
+              "explanation": "以前の対立を語り直すこと。re- は再び行うことを表す。",
+              "kind": "language"
+            },
+            {
+              "phrase": "may not have been obvious at the time",
+              "explanation": "当時は自明ではなかったかもしれない。may＋have＋過去分詞で過去への推量。",
+              "kind": "language"
+            },
+            {
+              "phrase": "ready-made national models",
+              "explanation": "既成の国民モデル。ready-made はすでに作られ、利用できる状態。",
+              "kind": "language"
+            },
+            {
+              "phrase": "national memory",
+              "explanation": "第11章のルナンをめぐる記憶と忘却の議論。対立の名前を覚えていることと、その対立の意味づけを変えることを区別する。",
+              "kind": "context"
+            },
+            {
+              "phrase": "Partha Chatterjee's criticism",
+              "explanation": "チャタジーの批判は原著の最終章そのものではなく、後の研究者の応答。ベンガルの出版活動などを通して植民地側の文化的主体性を論じる。",
+              "kind": "context"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
