@@ -25,7 +25,8 @@ test('existing structured loader supports book and legacy documents',async()=>{
  assert.ok(book);
  assert.deepEqual(book.chapters.map(c=>c.id),doc.chapterOrder);
  assert.equal(book.chapters.flatMap(c=>c.utterances).filter(u=>u.textKind==='source-excerpt').length,doc.bookSource.sourceParagraphCount);
- assert.equal(book.chapters.flatMap(c=>c.utterances).filter(u=>u.textKind==='editorial-summary').length,9);
+ const editorial=JSON.parse(await readFile(dir+'english-summary.json','utf8'));
+ assert.equal(book.chapters.flatMap(c=>c.utterances).filter(u=>u.textKind==='editorial-summary').length,editorial.sections.reduce((n,s)=>n+(s.paragraphs?.length??1),0));
  assert.equal(book.document.bookGuide.chapters.length,9);
  assert.ok(book.bodyHtml.includes('全章の要点'));
  assert.ok(book.bodyHtml.includes('Book Discovery'));
