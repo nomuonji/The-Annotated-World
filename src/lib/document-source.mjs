@@ -21,19 +21,19 @@ function renderDocument(document,chapters){
  const isBook=document.format==='洋書';
  const facts=document.facts.map(f=>'<div class="meta-item"><dt>'+escape(f.label)+'</dt><dd>'+(f.url?'<a href="'+escape(f.url)+'" target="_blank" rel="noopener noreferrer">'+escape(f.value)+'</a>':escape(f.value))+'</dd></div>').join('\n');
  const guide=document.bookGuide;
- const bookOutline=guide?'<div class="book-guide"><h3>作品を理解する</h3><p><strong>'+escape(guide.question)+'</strong></p><p>'+escape(guide.thesis)+'</p><h3>主要人物</h3><ul>'+guide.people.map(x=>'<li><strong>'+escape(x.name)+'</strong> — '+escape(x.label)+'</li>').join('')+'</ul><h3>重要な論点</h3>'+guide.themes.map(x=>'<h4>'+escape(x.heading)+'</h4><p>'+escape(x.body)+'</p>').join('')+'<h3>全章の読解案内（本文収録とは別）</h3><ol>'+guide.chapters.map(x=>'<li><strong>'+escape(x.title)+'</strong> — '+escape(x.note)+'</li>').join('')+'</ol><p><a href="'+escape(document.bookSource.dossierUrl)+'" target="_blank" rel="noopener noreferrer">作品全体の調査・出典（Book Discovery）</a></p></div>':'';
+ const bookOutline=guide?'<div class="toc book-guide" id="book-guide"><h2>作品を理解する</h2><p><strong>'+escape(guide.question)+'</strong></p><p>'+escape(guide.thesis)+'</p><h3>主要人物</h3><ul>'+guide.people.map(x=>'<li><strong>'+escape(x.name)+'</strong> — '+escape(x.label)+'</li>').join('')+'</ul><h3>重要な論点</h3>'+guide.themes.map(x=>'<h4>'+escape(x.heading)+'</h4><p>'+escape(x.body)+'</p>').join('')+'<h3>全章の読解案内（本文収録とは別）</h3><ol>'+guide.chapters.map(x=>'<li><strong>'+escape(x.title)+'</strong> — '+escape(x.note)+'</li>').join('')+'</ol><p><a href="'+escape(document.bookSource.dossierUrl)+'" target="_blank" rel="noopener noreferrer">作品全体の調査・出典（Book Discovery）</a></p></div>':'';
  const toc=chapters.map((c,i)=>'<li><a href="#'+escape(c.id)+'"><span class="toc-time">'+escape(c.timeRange.match(/\d{1,3}:\d{2}:\d{2}/)?.[0]||'')+'</span>'+(i+1)+'. '+escape(c.title.replace(/^\d+[.．]\s*/,''))+'</a></li>').join('\n');
  const body=chapters.map(c=>'<section class="sec" id="'+escape(c.id)+'">'+
  '<div class="sec-header"><p class="sec-time">'+escape(c.timeRange)+'</p><h2>'+escape(c.title)+'</h2><p class="sec-sub">'+escape(c.summary)+'</p></div>'+
  c.utterances.map(u=>'<div class="utterance" id="'+escape(u.id)+'">'+
- '<p class="speaker-line"><span class="'+escape(u.speaker.className)+'">'+escape(u.speaker.name)+'</span>'+(isExam||isBook?'':' · '+escape(u.time))+'</p>'+
+ '<p class="speaker-line"><span class="'+escape(u.speaker.className)+'">'+escape(u.speaker.name)+'</span>'+(isBook&&u.breakBefore?' · 場面転換':isExam||isBook?'':' · '+escape(u.time))+'</p>'+
  '<p class="en">'+(isBook||document.provenance.coverage==='full'?escape(u.english):u.english)+'</p><p class="ja">'+(isBook||document.provenance.coverage==='full'?escape(u.japanese):u.japanese)+'</p>'+
  (u.annotations.length?'<p class="note">'+u.annotations.map(a=>'<span class="note-entry" data-note-id="'+escape(a.id)+'" data-note-kind="'+escape(a.kind)+'"'+(a.anchor?' data-note-anchor="'+escape(a.anchor)+'"':'')+'>'+(a.phrase?'<strong>'+escape(a.phrase)+'</strong>：':'')+escape(a.explanation)+'</span>').join('')+'</p>':'')+'</div>').join('\n')+
  '</section>').join('\n');
  const sources=document.sources.items.map(s=>'<li>'+escape(s.before)+'<a href="'+escape(s.url)+'" target="_blank" rel="noopener noreferrer">'+escape(s.label)+'</a>'+escape(s.after)+'</li>').join('\n');
  return '<header class="hero"><p class="hero-meta">'+escape(document.heroMeta)+'</p><h1>'+escape(document.title)+'</h1><p class="deck">'+escape(document.description)+'</p><dl class="meta-strip">'+facts+'</dl></header>\n'+
- '<nav class="toc" aria-label="チャプター目次"><h2>'+escape(document.toc.title)+'</h2><p class="toc-lead">'+escape(document.toc.description)+'</p>'+bookOutline+'<ol class="toc-list">'+toc+'</ol></nav>\n'+
- body+'\n<footer class="sources"><h2>'+escape(document.sources.title)+'</h2><ol>'+sources+'</ol></footer>';
+ '<nav class="toc" aria-label="チャプター目次"><h2>'+escape(document.toc.title)+'</h2><p class="toc-lead">'+escape(document.toc.description)+'</p><ol class="toc-list">'+toc+'</ol>'+(guide?'<p><a href="#book-guide">作品全体の解説・人物・章別読解案内へ</a></p>':'')+'</nav>\n'+
+ body+'\n'+bookOutline+'\n<footer class="sources"><h2>'+escape(document.sources.title)+'</h2><ol>'+sources+'</ol></footer>';
 }
 
 // New YouTube lessons may only originate from video-specific directly acquired YouTube streams.
