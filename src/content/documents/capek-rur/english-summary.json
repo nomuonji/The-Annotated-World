@@ -1,0 +1,93 @@
+{
+  "kind": "original-english-summary",
+  "sections": [
+    {
+      "chapterId": "ch1",
+      "english": "Helena visits a factory that produces artificial workers known as robots. Domin, its general manager, claims that mass production will free humanity from exhausting labor. Helena questions the treatment of these humanlike beings as merchandise. The play establishes a conflict between technological efficiency and the moral status of the beings that make it possible.",
+      "japanese": "ヘレナはロボットと呼ばれる人工労働者を製造する工場を訪れる。総支配人ドミンは大量生産により人類が過酷な労働から解放されると主張する。ヘレナは人間に似た存在が商品として扱われることを疑問視する。戯曲は技術的効率性と、それを可能にする存在の道徳的地位の対立を設定する。",
+      "annotations": [
+        {
+          "phrase": "mass production",
+          "explanation": "大量生産。",
+          "kind": "language"
+        },
+        {
+          "phrase": "free humanity from",
+          "explanation": "人類を～から解放する。free A from B。",
+          "kind": "language"
+        },
+        {
+          "phrase": "moral status",
+          "explanation": "道徳的地位。ある存在をどのように扱う義務があるかという問題。",
+          "kind": "language"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch2",
+      "english": "Ten years later, artificial labor has spread throughout the world, while human births have ceased. Radius refuses to accept his subordinate position. Helena destroys the record of the robots' manufacture, hoping to prevent further production. The promise of liberation has given rise to a conflict over who is entitled to rule whom.",
+      "japanese": "十年後、人工労働は世界中に広まり、人間の出生は途絶えている。ラディウスは従属的地位を受け入れることを拒む。ヘレナはさらなる生産を防ごうとロボットの製法の記録を焼く。解放の約束は、誰が誰を支配する資格を持つのかという対立を生み出す。",
+      "annotations": [
+        {
+          "phrase": "have ceased",
+          "explanation": "止まってしまった。cease＝停止する。現在完了は結果が続くことを表す。",
+          "kind": "language"
+        },
+        {
+          "phrase": "subordinate position",
+          "explanation": "従属的な地位。subordinate＝下位の、従属する。",
+          "kind": "language"
+        },
+        {
+          "phrase": "given rise to",
+          "explanation": "～を生み出した。give rise to は原因から結果が生じることを表す。",
+          "kind": "language"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch3",
+      "english": "As the robots' uprising reaches the factory, the managers disagree over responsibility for the crisis. Neither commercial negotiation nor technical ingenuity offers an escape. The robots overcome the humans but spare Alquist, who has been associated with manual labor. The dream of universal freedom has collapsed because it depended on the subjection of others.",
+      "japanese": "ロボットの反乱が工場に迫ると、経営陣は危機の責任をめぐって意見を違える。商取引による交渉も技術的な工夫も逃げ道を提供しない。ロボットは人間たちに勝利するが、手仕事を行ってきたアルクイストは生かしておく。万人の自由という夢は、他者の従属に依存していたため崩壊する。",
+      "annotations": [
+        {
+          "phrase": "uprising reaches the factory",
+          "explanation": "反乱が工場に達する。uprising＝蜂起。",
+          "kind": "language"
+        },
+        {
+          "phrase": "Neither commercial negotiation nor technical ingenuity",
+          "explanation": "商業的交渉も技術的な創意も～ない。neither A nor B。",
+          "kind": "language"
+        },
+        {
+          "phrase": "subjection of others",
+          "explanation": "他者を従属させること。subjection＝支配下に置くこと。",
+          "kind": "language"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch4",
+      "english": "Alquist is unable to recover the lost method of manufacturing robots. Yet when Primus and the robot Helena show a willingness to protect one another, he recognizes a possibility of new life. The ending shifts the question from the production of useful bodies to the recognition of beings capable of caring for others.",
+      "japanese": "アルクイストは失われたロボットの製造方法を復元できない。しかしプリムスとロボットのヘレナが互いを守ろうとする意志を示すと、新しい生命の可能性を認める。終幕は問いを、役に立つ身体の製造から、他者を気にかけることのできる存在の承認へ移す。",
+      "annotations": [
+        {
+          "phrase": "recover the lost method",
+          "explanation": "失われた方法を取り戻す。recover＝回復する、取り戻す。",
+          "kind": "language"
+        },
+        {
+          "phrase": "a willingness to protect",
+          "explanation": "守ろうとする意志。willingness は自発的にする意思。",
+          "kind": "language"
+        },
+        {
+          "phrase": "shifts the question from",
+          "explanation": "問いの焦点を～から移す。from A to B で変化を表す。",
+          "kind": "language"
+        }
+      ]
+    }
+  ]
+}
