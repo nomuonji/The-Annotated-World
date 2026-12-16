@@ -1,7 +1,7 @@
 {
-  "title": "The Great Gatsby — グレート・ギャツビー（第1・2章）",
-  "heroMeta": "F. Scott Fitzgerald · 1925年刊 · 第1・2章の注釈付き読解",
-  "description": "貧しい出自から富を築いたギャツビーは、かつて愛したデイジーを取り戻そうとする。第1章の緑の灯から第2章の灰の谷、マートルの消費、宴会の崩壊まで、独自和訳・語学注釈・文学的解説付きで読む。",
+  "title": "The Great Gatsby — グレート・ギャツビー（第1・2章・第3章冒頭）",
+  "heroMeta": "F. Scott Fitzgerald · 1925年刊 · 第1〜3章の注釈付き読解",
+  "description": "ギャツビーが追い求める富と過去の恋。第1章の緑の灯、第2章の灰の谷と宴会の崩壊、第3章の華やかなパーティーの冒頭を、独自和訳・語学注釈・文学的解説付きで読む。",
   "facts": [
     {
       "label": "著者",
@@ -13,7 +13,7 @@
     },
     {
       "label": "収録範囲",
-      "value": "全9章中、第1章全文（照合済み）・第2章末尾まで（151読解単位、全章照合待ち）"
+      "value": "全9章中、第1章全文（照合済み）、第2章末尾まで（全文照合結果待ち）、第3章冒頭18読解単位"
     },
     {
       "label": "原典",
@@ -28,7 +28,7 @@
   ],
   "toc": {
     "title": "読解する箇所",
-    "description": "第1・2章を末尾まで収録。第1章は独立原典照合済み、第2章の全章照合は未完了。第3〜9章は原典リンクと作品全体の読解案内を参照。"
+    "description": "第1・2章を末尾まで収録し、第3章冒頭を追加。作品全体の読解案内と原典リンクも参照できます。"
   },
   "sources": {
     "title": "底本・出典・権利",
@@ -36,8 +36,8 @@
       {
         "before": "原文：",
         "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
-        "label": "Project Gutenberg #64317, Chapters I–II",
-        "after": " — 第1章全文および第2章冒頭117読解単位まで原典照合成功（CI 49881203672）。第2章末尾まで増補し、全章照合待ち。独自訳、既存邦訳不使用。"
+        "label": "Project Gutenberg #64317, Chapters I–III",
+        "after": " — 第1章全文と第2章冒頭117読解単位は機械照合済み。第2章末尾および第3章の新規範囲は全章・部分照合結果待ち。独自訳、既存邦訳不使用。"
       },
       {
         "before": "作品解説：",
@@ -73,7 +73,8 @@
   },
   "chapterOrder": [
     "ch1",
-    "ch2"
+    "ch2",
+    "ch3"
   ],
   "genre": "literature",
   "format": "洋書",
@@ -105,7 +106,7 @@
     "transcript": "not-applicable",
     "translation": "unverified",
     "rights": "public-domain",
-    "basis": "1925年英語原著。日米の原著保護期間満了を確認した範囲で、独自訳・注釈を制作。第1章全文照合済み、第2章末尾まで収録・全章照合待ち。第三者の邦訳・現代版注釈・表紙を転載しない。日米以外の個別法・独自翻訳の独立校閲は未確認。",
+    "basis": "1925年英語原著。日米の原著保護期間満了を確認した範囲で独自訳・注釈を制作。第1章全文照合済み、第2章末尾まで収録、第3章冒頭を増補。第三者の邦訳・現代版注釈・表紙を転載しない。日米以外の個別法・独自翻訳の独立校閲は未確認。",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
   },
   "bookSource": {
@@ -121,11 +122,11 @@
     ],
     "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/gatsby.json",
     "dossierBlob": "ad040faf07704bc0dc537655018b60709c8b6eed",
-    "scope": "Chapter I complete and independently collated; Chapter II through final paragraph (151 reading units), first 117 collated in CI 49881203672, full-chapter collation pending; Chapters III–IX not included",
+    "scope": "Chapter I complete and independently collated; Chapter II complete draft, full-chapter collation pending; Chapter III opening 18 reading units, collation pending; Chapters IV–IX not included",
     "sourceChapterCount": 9,
-    "sourceParagraphCount": 327,
-    "sourceSha256": "7ddfc74698579da0be8c5e71f7eeca8b323bbd2f90ff8de412baae9615804dd7",
-    "sourceLocator": "Project Gutenberg #64317, Chapter I complete (152 source paragraphs / 176 reading units, CI 49870051860); Chapter II through final paragraph, web extraction lines 312–548; first 117 units independently collated in CI 49881203672; complete Chapter II comparison pending.",
+    "sourceParagraphCount": 345,
+    "sourceSha256": "43366c0bb133cea67a80f477974b6211721a978c4b967909977e8d6701e25cca",
+    "sourceLocator": "Project Gutenberg #64317, Chapter I complete (152 original paragraphs, CI 49870051860); Chapter II complete draft (CI 49881815219 pending); Chapter III opening through Nick's decision to attach himself to someone, web lines 550–568; independently collate in CI.",
     "completedChapterIds": [
       "ch1",
       "ch2"
