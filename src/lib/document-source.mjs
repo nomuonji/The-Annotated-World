@@ -188,7 +188,7 @@ export function attachEnglishBookSummary(id,document,chapters,summary){
  return chapters.map((chapter,i)=>{
   const section=summary.sections[i],uid=chapter.id+'-summary-1';
   if(!text(section.english)||section.english.split(/\s+/).length<25||/[\u3040-\u30ff\u3400-\u9fff]/u.test(section.english)||!text(section.japanese)||!/[\u3040-\u30ff\u3400-\u9fff]/u.test(section.japanese))failSummary('English prose and Japanese translation required for '+chapter.id);
-  if(!Array.isArray(section.annotations)||section.annotations.length<2||section.annotations.some(a=>!text(a.explanation)||!/[\u3040-\u30ff\u3400-\u9fff]/u.test(a.explanation)))failSummary('Japanese inline notes required for '+chapter.id);
+  if(!Array.isArray(section.annotations)||section.annotations.filter(a=>a.kind==='language').length<2||!section.annotations.some(a=>a.kind==='context')||section.annotations.some(a=>!text(a.explanation)||!/[\u3040-\u30ff\u3400-\u9fff]/u.test(a.explanation)))failSummary('Japanese inline notes required for '+chapter.id);
   if(section.sourceParagraph!==undefined||section.sourceLocator!==undefined)failSummary('editorial English must not be attributed to the original');
   const unit={id:uid,textKind:'editorial-summary',speaker:{name:'English summary / 編集部による英文要約',className:'speaker-author'},english:section.english,japanese:section.japanese,annotations:section.annotations.map((a,j)=>({id:uid+'-note-'+(j+1),phrase:a.phrase,kind:a.kind,explanation:a.explanation}))};
   const combined={...chapter,utterances:[unit,...chapter.utterances.map(u=>({...u,textKind:'source-excerpt'}))]};
