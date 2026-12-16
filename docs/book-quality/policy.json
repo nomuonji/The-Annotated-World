@@ -1,0 +1,81 @@
+{
+  "version": "AWB-Q1",
+  "minimumWords": 600,
+  "targetWords": [
+    800,
+    1200
+  ],
+  "minimumTotal": 85,
+  "axes": {
+    "understanding": {
+      "max": 30,
+      "min": 25
+    },
+    "english": {
+      "max": 25,
+      "min": 20
+    },
+    "annotations": {
+      "max": 25,
+      "min": 20
+    },
+    "translation": {
+      "max": 10,
+      "min": 8
+    },
+    "accuracyRights": {
+      "max": 10,
+      "min": 8
+    }
+  },
+  "legacyRework": {
+    "achebe-things-fall-apart": {
+      "chapters/ch1.json": "ecc3fb4204f791cefa52840e94b6211cac4bd959",
+      "chapters/ch2.json": "6dd7ea9bc7f0b8058dc47b80c0457cf2da6d6111",
+      "chapters/ch3.json": "4b0b002a90f9c3d5675656ec04a32d2a80ed01b5",
+      "document.json": "a279ecf7a7b61f6ecd6455c4ef76c8fd6675d1f6",
+      "english-summary.json": "b265baededf7d4607605c8d48f2737c30de3b63e"
+    },
+    "capek-rur": {
+      "chapters/ch1.json": "ecad39459835c9c61841087d03b68d3fc8bfef5c",
+      "chapters/ch2.json": "dc9f69d12cc665fce8e1358596551864d766af79",
+      "chapters/ch3.json": "aa028ec26fb2511984f53133c992235c255a7e19",
+      "chapters/ch4.json": "6e0d35ffaad075746fc6eff1ac9d440258243168",
+      "document.json": "efacbd3786648085b6c4faca120457280d25dffa",
+      "english-summary.json": "ec3553e329a41fe811d1723d5f532cf656bdd4c9"
+    },
+    "fitzgerald-great-gatsby": {
+      "chapters/ch1.json": "fe65d3f5b6d0e5c89070fa7e4a27040bddf67ecb",
+      "chapters/ch2.json": "f98363e77c003ca6268204dc1de03c2fc982bc28",
+      "chapters/ch3.json": "7ed280eff839c870a2d890e8af8d88ffba0dd355",
+      "chapters/ch4.json": "0f51b0c9a6ba7275351b2b866fc47e224d47bab5",
+      "chapters/ch5.json": "5bf88c6a4cc3bf190a4a80ad0556bce8ae59edaa",
+      "chapters/ch6.json": "1bdd196e3a678cb95c95eacac1552c7c2de34715",
+      "chapters/ch7.json": "f45980ab2ed8a836c550085674181daf3d1d0359",
+      "chapters/ch8.json": "fb1f7a23102c79250ac7364f93df6d505e0b97ad",
+      "chapters/ch9.json": "6467669715c83537b1bfbffacd742e2b80e3e3df",
+      "document.json": "849137ecd283d528d0c3b4a3515211fcba07e242",
+      "english-summary.json": "0f0a0234cf91284fcac2baf6685b31902e494c8d"
+    },
+    "fromm-art-of-loving": {
+      "chapters/ch1.json": "4fdb9271e7a1d49eda1f7fc24f22693ec3c5c674",
+      "chapters/ch2.json": "848e9f9d1b18219a47e86efae9e65cab36338d6a",
+      "chapters/ch3.json": "f7b21446e12633433e251806c825d655b7357f9a",
+      "chapters/ch4.json": "cdb14628893f67b19f7c4b61b5466835db806f36",
+      "document.json": "e0a920ab69798412b14d2ef1f5ad6567f6f27154",
+      "english-summary.json": "36a4ad299781aff94b8e06eff60826e41b5e689e"
+    },
+    "weir-the-martian": {
+      "chapters/ch1.json": "ecc437ce16f062977d620714b31e59b838c3480d",
+      "chapters/ch2.json": "d0f4e782e254a9e98c9713899ef8d54a2f0e9512",
+      "chapters/ch3.json": "303ce5539dc4455419456bf83cae8ed702e6e75c",
+      "chapters/ch4.json": "79740b775d670aba31c8787bb7f053bcdf091f9d",
+      "chapters/ch5.json": "e7fd5b0f6fddf67c8bd66a5f49975a849ae9b096",
+      "chapters/ch6.json": "c70b36da8200739ff16f0342f7bbd8846934daee",
+      "chapters/ch7.json": "1df099d799967d011beb38601c8dac21a7be6d96",
+      "chapters/ch8.json": "51be5476e6183a04f397acf92a1ca3c4eefe10c4",
+      "document.json": "b31d63c0a84ca9c3e9ae4cdb28528ec65c693365",
+      "english-summary.json": "f56035664e913d678e9b58cd400da95fd31b247a"
+    }
+  }
+}
