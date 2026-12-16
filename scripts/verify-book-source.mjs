@@ -5,7 +5,7 @@ import {readFile} from 'node:fs/promises';
 import {verifyBookSource,loadStructuredDocuments} from '../src/lib/document-source.mjs';
 const dir='src/content/documents/fitzgerald-great-gatsby/';
 const doc=JSON.parse(await readFile(dir+'document.json','utf8'));
-const chapters=[JSON.parse(await readFile(dir+'chapters/ch1.json','utf8'))];
+const chapters=await Promise.all(doc.chapterOrder.map(async id=>JSON.parse(await readFile(dir+'chapters/'+id+'.json','utf8'))));
 test('book evidence, source order and actual paragraph digest',()=>verifyBookSource('gatsby',doc,chapters));
 test('reject unverified publication rights',()=>assert.throws(()=>verifyBookSource('gatsby',{...doc,provenance:{...doc.provenance,rights:'unverified'}},chapters),/confirmed rights/));
 test('reject deleted or reordered paragraphs',()=>{
@@ -23,7 +23,8 @@ test('existing structured loader supports book and legacy documents',async()=>{
  const docs=await loadStructuredDocuments();
  const book=docs.find(d=>d.id==='fitzgerald-great-gatsby');
  assert.ok(book);
- assert.equal(book.chapters[0].utterances.length,doc.bookSource.sourceParagraphCount);
+ assert.deepEqual(book.chapters.map(c=>c.id),doc.chapterOrder);
+ assert.equal(book.chapters.flatMap(c=>c.utterances).length,doc.bookSource.sourceParagraphCount);
  assert.equal(book.document.bookGuide.chapters.length,9);
  assert.ok(book.bodyHtml.includes('全章の読解案内'));
  assert.ok(book.bodyHtml.includes('Book Discovery'));
@@ -36,4 +37,12 @@ test('reject mismatched or dangling MY-64 guide references',()=>{
  assert.throws(()=>verifyBookSource('gatsby',d,chapters),/identity\/blob/);
  const e=structuredClone(doc);e.bookGuide.people[0].refs.push('unknown-source');
  assert.throws(()=>verifyBookSource('gatsby',e,chapters),/unresolved reference/);
+});
+
+test('reject missing or reordered chapters when multiple chapters are included',()=>{
+ if(chapters.length<2)return;
+ assert.throws(()=>verifyBookSource('gatsby',doc,chapters.slice(0,-1)),/omitted/);
+ assert.throws(()=>verifyBookSource('gatsby',doc,[...chapters].reverse()),/reordered/);
+ const changed=structuredClone(chapters);changed.at(-1).utterances[0].english+=' altered';
+ assert.throws(()=>verifyBookSource('gatsby',doc,changed),/text changed/);
 });
