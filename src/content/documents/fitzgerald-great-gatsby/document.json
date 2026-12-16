@@ -13,7 +13,7 @@
     },
     {
       "label": "収録範囲",
-      "value": "全9章中、第1・2章全文（原典照合済み）、第3章冒頭122読解単位"
+      "value": "全9章中、第1・2章全文（原典照合済み）、第3章冒頭167読解単位"
     },
     {
       "label": "原典",
@@ -122,11 +122,11 @@
     ],
     "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/gatsby.json",
     "dossierBlob": "ad040faf07704bc0dc537655018b60709c8b6eed",
-    "scope": "Chapters I–II complete and independently collated; Chapter III opening 122 reading units, first 99 collated, extension pending; Chapters IV–IX not included",
+    "scope": "Chapters I–II complete and independently collated; Chapter III opening 167 reading units, extension pending; Chapters IV–IX not included",
     "sourceChapterCount": 9,
-    "sourceParagraphCount": 449,
-    "sourceSha256": "95da0423167d8d7b205517ec772b38284fe36c2c370ff24d742d100f182f1149",
-    "sourceLocator": "Project Gutenberg #64317, Chapters I–II complete (CI 49870051860, 49881815219); Chapter III opening through the quarrelling couples (web extraction lines 550–735). First 99 independently collated in CI 49883642232, extension pending.",
+    "sourceParagraphCount": 494,
+    "sourceSha256": "4a6c5e127051c6fb557a628460d7fc5f3408322f82fcb0c26db12d889e2f09d9",
+    "sourceLocator": "Project Gutenberg #64317, Chapters I–II complete (CI 49870051860, 49881815219); Chapter III through the party aftermath before the section break (web lines 550–811). Latest extension pending independent collation.",
     "completedChapterIds": [
       "ch1",
       "ch2"
