@@ -1,7 +1,7 @@
 {
   "title": "The Great Gatsby — グレート・ギャツビー（第1章冒頭）",
   "heroMeta": "F. Scott Fitzgerald · 1925年刊 · 第1章冒頭の注釈付き読解",
-  "description": "貧しい出自から富を築いたギャツビーは、かつて愛したデイジーを取り戻そうとする。しかし金銭では家柄、相手の意思、過ぎた時間を自由にはできない。物語を語るニック自身も裕福な家の出身だ。第1章の冒頭では、他人を裁かないという彼の自己像と、特権や他者への距離感がにじむ。本教材は冒頭5段落の試読版。",
+  "description": "貧しい出自から富を築いたギャツビーは、かつて愛したデイジーを取り戻そうとする。しかし金銭では家柄、相手の意思、過ぎた時間を自由にはできない。物語を語るニック自身も裕福な家の出身だ。第1章の冒頭では、他人を裁かないという彼の自己像と、特権や他者への距離感がにじむ。本教材は冒頭10段落の試読版。",
   "facts": [
     {
       "label": "著者",
@@ -13,7 +13,7 @@
     },
     {
       "label": "収録範囲",
-      "value": "全9章中、第1章冒頭5段落のみ"
+      "value": "全9章中、第1章冒頭10段落のみ"
     },
     {
       "label": "原典",
@@ -37,7 +37,7 @@
         "before": "原文：",
         "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
         "label": "Project Gutenberg #64317, Chapter I",
-        "after": " — 2025-01-26更新版の冒頭5段落。独自日本語訳、既存邦訳を使用しない。"
+        "after": " — 2025-01-26更新版の冒頭10段落。独自日本語訳、既存邦訳を使用しない。"
       },
       {
         "before": "作品解説：",
@@ -92,7 +92,7 @@
     "transcript": "not-applicable",
     "translation": "unverified",
     "rights": "public-domain",
-    "basis": "1925年英語原著。著者1940年没、米国PDと日本の旧法＋戦時加算を確認。原文は冒頭5段落のみ。第三者の邦訳・現代版注釈・表紙を転載しない。日本・米国以外の個別法は未確認。独自翻訳は独立校閲未実施。",
+    "basis": "1925年英語原著。著者1940年没、米国PDと日本の旧法＋戦時加算を確認。原文は冒頭10段落のみ。第三者の邦訳・現代版注釈・表紙を転載しない。日本・米国以外の個別法は未確認。独自翻訳は独立校閲未実施。",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
   },
   "bookSource": {
@@ -108,15 +108,57 @@
     ],
     "dossierUrl": "https://github.com/nomuonji/book-discovery/blob/master/src/data/reading-library/gatsby.json",
     "dossierBlob": "ad040faf07704bc0dc537655018b60709c8b6eed",
-    "scope": "Chapter I opening five paragraphs; not complete book",
+    "scope": "Chapter I opening ten paragraphs; not complete book",
     "sourceChapterCount": 9,
-    "sourceParagraphCount": 5,
-    "sourceSha256": "82c7cfed1084e2456abb985c08eb98c8f1c9f0fb54013abdff07658bdc92915f"
+    "sourceParagraphCount": 10,
+    "sourceSha256": "3c7103c9bd58b59cc6d407451e3b98f4105ddfe1ba0ee1f0bd3fda3314fec375"
   },
   "bookGuide": {
+    "workId": "fitzgerald-great-gatsby",
+    "dossierBlob": "ad040faf07704bc0dc537655018b60709c8b6eed",
     "question": "ギャツビーはなぜ、富を手に入れても望んだ人生を手に入れられないのか。",
     "thesis": "富による自己形成の可能性と、家柄・他者の自由・時間の不可逆性の限界が交差する小説。出来事を語るニック自身の階級的位置と判断を考えると、単なる恋愛悲劇や成功神話の否定に収まらない。",
-    "points": [
+    "people": [
+      {
+        "id": "gatsby",
+        "name": "ジェイ・ギャツビー",
+        "label": "自己を作り直す者",
+        "refs": [
+          "ch6",
+          "ch8"
+        ]
+      },
+      {
+        "id": "nick",
+        "name": "ニック・キャラウェイ",
+        "label": "物語を選び直す語り手",
+        "refs": [
+          "ch1",
+          "ch9",
+          "mccann"
+        ]
+      },
+      {
+        "id": "daisy",
+        "name": "デイジー・ブキャナン",
+        "label": "人間であると同時に階級の象徴にされる",
+        "refs": [
+          "ch1",
+          "ch7",
+          "ch8"
+        ]
+      },
+      {
+        "id": "tom",
+        "name": "トム・ブキャナン",
+        "label": "継承された特権を守る者",
+        "refs": [
+          "ch1",
+          "ch9"
+        ]
+      }
+    ],
+    "themes": [
       {
         "id": "narrator",
         "heading": "ニックは信用できる語り手なのか",
@@ -139,35 +181,160 @@
         ]
       }
     ],
-    "people": [
+    "chapters": [
       {
-        "id": "gatsby",
-        "name": "ジェイ・ギャツビー",
-        "explanation": "貧しい出自を越えて自分を理想化する。デイジーとの再会は富の獲得だけでなく、理想の自己が過去に成立していたことを確かめる試みになる。",
+        "id": "ch1",
+        "title": "語り手と二つの地区",
+        "note": "読解の問い：なぜ判断を控えると宣言する語り手を通じて物語を読むのか。 本作での役割：語り手の特権と判断の限界を設定し、遠い光を後の読解へつなぐ。（主要場面に基づく編集上の章題・読解案内。確認範囲は出典欄参照。）",
         "refs": [
-          "ch6",
+          "ch1"
+        ]
+      },
+      {
+        "id": "ch2",
+        "title": "灰の谷と別の生活への欲望",
+        "note": "読解の問い：灰の谷と富裕層の生活を並べると何が見えるか。 本作での役割：社会的位置の非対称性を、マートルの願望と広告の風景に結びつける。（主要場面に基づく編集上の章題・読解案内。確認範囲は出典欄参照。）",
+        "refs": [
+          "ch2"
+        ]
+      },
+      {
+        "id": "ch3",
+        "title": "パーティと責任",
+        "note": "読解の問い：来客の多さは関係の深さを意味するか。 本作での役割：本の外観と使われ方、運転談義、最終章の葬儀との対照を準備する。（主要場面に基づく編集上の章題・読解案内。確認範囲は出典欄参照。）",
+        "refs": [
+          "ch3"
+        ]
+      },
+      {
+        "id": "ch4",
+        "title": "過去の開示と再会の依頼",
+        "note": "読解の問い：なぜ邸宅が必要だったのか。 本作での役割：ジョーダンの回想が、それまで目的の見えなかった富の外観を再解釈させる。（主要場面に基づく編集上の章題・読解案内。確認範囲は出典欄参照。）",
+        "refs": [
+          "ch4"
+        ]
+      },
+      {
+        "id": "ch5",
+        "title": "再会と象徴の変化",
+        "note": "読解の問い：待ち望んだ再会で欲望は満たされたのか。 本作での役割：時計・衣服・桟橋の光の意味が変わり、夢と現在の相手との距離が浮かぶ。（主要場面に基づく編集上の章題・読解案内。確認範囲は出典欄参照。）",
+        "refs": [
+          "ch5"
+        ]
+      },
+      {
+        "id": "ch6",
+        "title": "改名と過去の再現",
+        "note": "読解の問い：自己形成と過去の回復は同じ目標か。 本作での役割：改名と過去再現の主張を接続し、将来へ向けた夢が過去に拘束される矛盾を提示する。（主要場面に基づく編集上の章題・読解案内。確認範囲は出典欄参照。）",
+        "refs": [
+          "ch6"
+        ]
+      },
+      {
+        "id": "ch7",
+        "title": "階級の衝突と事故",
+        "note": "読解の問い：誰の発言・行動が過去の再現を不可能にするか。 本作での役割：デイジーと娘、階級の対立、事故についての証言を接続し、願望と責任の食い違いを明示する。（主要場面に基づく編集上の章題・読解案内。確認範囲は出典欄参照。）",
+        "refs": [
+          "ch7"
+        ]
+      },
+      {
+        "id": "ch8",
+        "title": "希望の残存と誤認",
+        "note": "読解の問い：ニックの賛辞と批判をどう両立させて読むか。 本作での役割：他者の判断を待つギャツビーと、情報の限られた語り手の描写を区別する。（主要場面に基づく編集上の章題・読解案内。確認範囲は出典欄参照。）",
+        "refs": [
           "ch8"
         ]
       },
       {
-        "id": "nick",
-        "name": "ニック・キャラウェイ",
-        "explanation": "判断を控えると宣言する一方、特定の人々を厳しく裁き、ギャツビーを例外化する。彼自身も裕福な家の援助を受ける。",
+        "id": "ch9",
+        "title": "葬儀と語りの結末",
+        "note": "読解の問い：誰が成功と責任の意味を決めているのか。 本作での役割：父・事業仲間・ジョーダン・トムの異なる証言や評価が、ニックの最終判断を相対化する。（主要場面に基づく編集上の章題・読解案内。確認範囲は出典欄参照。）",
         "refs": [
-          "ch1",
-          "ch9",
-          "mccann"
+          "ch9"
         ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "edition",
+        "title": "村上春樹翻訳ライブラリー グレート・ギャツビー",
+        "url": "https://www.chuko.co.jp/tanko/2006/11/403504.html"
       },
       {
-        "id": "daisy",
-        "name": "デイジー・ブキャナン",
-        "explanation": "ギャツビーの理想の対象である一方、出産時の孤独や女性に課される期待を語り、トムを一度も愛さなかったとは言えないと認める。彼女を富の象徴だけに還元すると、本人の発言とギャツビーの要求とのずれを見落とす。",
-        "refs": [
-          "ch1",
-          "ch7",
-          "ch8"
-        ]
+        "id": "original",
+        "title": "The Great Gatsby, ebook #64317",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "cain",
+        "title": "American Dreaming: Really Reading The Great Gatsby",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7467143/"
+      },
+      {
+        "id": "mccann",
+        "title": "Careful People: Nick Carraway on Class and Authority—Then and Now",
+        "url": "https://academic.oup.com/alh/article-abstract/37/4/1008/8482964"
+      },
+      {
+        "id": "catalog",
+        "title": "グレート・ギャツビー",
+        "url": "https://ci.nii.ac.jp/ncid/BA79155591"
+      },
+      {
+        "id": "ch1",
+        "title": "The Great Gatsby — Chapter 1",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "ch2",
+        "title": "The Great Gatsby — Chapter 2",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "ch3",
+        "title": "The Great Gatsby — Chapter 3",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "ch4",
+        "title": "The Great Gatsby — Chapter 4",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "ch5",
+        "title": "The Great Gatsby — Chapter 5",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "ch6",
+        "title": "The Great Gatsby — Chapter 6",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "ch7",
+        "title": "The Great Gatsby — Chapter 7",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "ch8",
+        "title": "The Great Gatsby — Chapter 8",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "ch9",
+        "title": "The Great Gatsby — Chapter 9",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html"
+      },
+      {
+        "id": "loc",
+        "title": "The Great Gatsby: Establishing the Historical Context with Primary Sources",
+        "url": "https://blogs.loc.gov/teachers/2015/03/the-great-gatsby-establishing-the-historical-context-with-primary-sources/"
+      },
+      {
+        "id": "berman",
+        "title": "The Great Gatsby and the twenties",
+        "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-f-scott-fitzgerald/great-gatsby-and-the-twenties/B398DA1FFC373F5EB45B9048979F02F7"
       }
     ]
   }
