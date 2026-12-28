@@ -1,4 +1,4 @@
-import { writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 
 export const origin = 'https://the-annotated-world.pages.dev';
 
@@ -20,7 +20,15 @@ function xmlEscape(value) {
 }
 
 export async function writeSearchFiles(dir, pages) {
-  const urls = publicUrls(pages);
+  const urls = [];
+  for (const url of publicUrls(pages)) {
+    const pathname = new URL(url).pathname;
+    const file = new URL('.' + pathname + (pathname.endsWith('/') ? '' : '/') + 'index.html', dir);
+    const html = await readFile(file, 'utf8');
+    const robots = html.match(/<meta\b[^>]*>/gi) || [];
+    if (robots.some(tag => /\bname=["']robots["']/i.test(tag) && /\bnoindex\b/i.test(tag))) continue;
+    urls.push(url);
+  }
   if (!urls.includes(origin + '/')) throw new Error('Homepage missing from generated routes');
   const entries = urls.map(url => '  <url><loc>' + xmlEscape(url) + '</loc></url>').join('\n');
   const xml = '<?xml version="1.0" encoding="UTF-8"?>\n' +
