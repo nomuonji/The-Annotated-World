@@ -29,7 +29,9 @@ jobs:
           if git grep -I -n -F -e '/brand/annotator-cover.webp' -e '/brand/annotator-desk.avif' -e '/brand/annotator.webp' -- src public scripts tools templates; then
             echo 'Retired asset referenced'; exit 1
           fi
+      - run: node --test scripts/test-analytics.mjs scripts/test-search-index.mjs
       - run: npm run build
+      - run: node scripts/verify-search-build.mjs
       - run: npm run verify:archive
       - run: test -s dist/workspace/index.html
       - run: npx playwright install chromium
