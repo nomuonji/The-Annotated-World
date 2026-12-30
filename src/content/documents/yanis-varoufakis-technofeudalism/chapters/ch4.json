@@ -1,0 +1,187 @@
+{
+  "id": "ch4",
+  "title": "4. Addicting Devices",
+  "timeRange": "00:10:40 - 00:13:29",
+  "summary": "「私たちは本当にデバイスに依存させられているのか」という問いに対し、バルファキスはSpotifyなどを楽しむ自分自身を例に「ユーザーを責めない」としつつ、問題は技術そのものではなく少数者による独占と依存を最大化するアルゴリズム設計にあると指摘する。スマホを捨てる個人的な脱出やラッダイト的な技術否定は解決策にならないと論じる。",
+  "genres": [
+    "technology",
+    "society"
+  ],
+  "topics": [
+    {
+      "id": "technofeudalism",
+      "name": "テクノ封建制"
+    },
+    {
+      "id": "cloud-capital",
+      "name": "クラウド資本とクラウド・レント"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch4-line-1",
+      "speaker": {
+        "name": "Eshe Nelson",
+        "className": "speaker-host"
+      },
+      "time": "00:10:40",
+      "english": "to absolutely come back to this point about the impact it has on today's current inflation crisis but one other just kind of big broader question is does does this system only work if we are somewhat beholden to kind of these devices and it's Alexa Siri and these companies I mean we we tend to use them for what feels like quite. trivial things these days you describe them as us training them and they train us but it's when you look at what people ask these things it's like what is the weather what's the like you know recipe for this thing what's the sports score in what in what ways do you feel like we are or aren't actually beholden to these you know these devices these companies the ability to actually",
+      "japanese": "ええ、現在のインフレ危機への影響については、ぜひ後ほど戻って伺いたいと思います。ただその前に、もう一つ大きな・広い質問をさせてください。このシステムは、私たちがこれらのデバイス——つまりAlexaやSiri、そしてこうした企業——にある程度依存し、縛られている場合にのみ機能するのでしょうか？ 私たちは普段、天気はどうだとか、この料理のレシピは何だとか、スポーツのスコアはどうなったとか、かなり些細なことのように感じる用途で使っています。あなたが「私たちが彼らを訓練し、彼らが私たちを訓練する」と描写されているように、実際にはどの程度、私たちはこれらのデバイスや企業から抜け出せなくなっているのでしょうか——もし私たちが離れることを選んだとしても？ それはご著書にある「新しい農奴制」という考えと関わっているのですか？",
+      "sourceCues": [
+        {
+          "index": 77,
+          "start": 640.0,
+          "end": 650.0,
+          "text": "to absolutely come back to this point about the impact it has on today's current inflation crisis but one other just kind of big broader question is does does this system only work if we are"
+        },
+        {
+          "index": 78,
+          "start": 650.0,
+          "end": 659.0,
+          "text": "somewhat beholden to kind of these devices and it's Alexa Siri and these companies I mean we we tend to use them for what feels like quite."
+        },
+        {
+          "index": 79,
+          "start": 659.0,
+          "end": 660.0,
+          "text": "trivial things"
+        },
+        {
+          "index": 80,
+          "start": 660.0,
+          "end": 670.0,
+          "text": "these days you describe them as us training them and they train us but it's when you look at what people ask these things it's like what is the weather what's the like you know recipe for this thing what's the sports"
+        },
+        {
+          "index": 81,
+          "start": 670.0,
+          "end": 680.0,
+          "text": "score in what in what ways do you feel like we are or aren't actually beholden to these you know these devices these companies the ability to actually"
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "ch4-line-2",
+      "speaker": {
+        "name": "Yanis Varoufakis",
+        "className": "speaker-varoufakis"
+      },
+      "time": "00:11:20",
+      "english": "move away from them should we should we choose is it that because you have this kind of idea of a new surom in your book look is I'm not. prone to again as I said moralizing I don't like to tell people oh you know you naughty boy or girl you know you should not be addicted to the machine I'm addicted to the machine these machines are extremely useful um I find them you know in my research in my studying in my enjoyment of Life listening to music you know Spotify is a great source of joy for me you know I suddenly I I can I can listen to any song that I remember from my childhood and suddenly I can. I can listen to it I'm never going to turn against the users of these apps and these platforms uh but I need to focus on the fact that these algorithms which could be perfectly useful and perfectly benign because they are owned by very very few people whose job is to maximize Cloud rent extraction these algorithms are WR. in order to be addictive and to be addictive in a way which is quite pernicious for the psyche of our people and especially younger people so I don't blame people for using them I I'm not a lite I do not believe even though I shouldn't say that because Lites were very misunderstood and they were quite wonderful activists in their time and they they've been given a very bad press but you know what I mean I'm not anti- technology I'm not saying that we should go back to the cave there's no doubt that if you want to escape. feudalism you know you get rid of your smartphone you get an old Nokia uh you use uh cash all the time uh you never go online but that is not the solution it is like saying if imagine if this was the 1770s when Adam Smith was writing his Stone about The Wealth of Nations and the transition of feudalism to capitalism imagine if we were saying okay well this is not a very good development um so let's abandon machinery and let's let's go back to Hammers and sickles no I I do find.",
+      "japanese": "繰り返しになりますが、私は説教をする傾向にはありません。「ああ、お行儀の悪い子だね、機械に依存してはいけないよ」などと言いたくないのです。私自身が機械に依存しています。これらの機械は極めて便利です。研究でも、勉強でも、人生の楽しみでも、音楽を聴くことでも役立ちます。たとえばSpotifyは私にとって大きな喜びの源です。子どもの頃に覚えていたどんな曲でも、突然すぐに聴くことができるのですから。ですから私は、これらのアプリやプラットフォームの利用者に敵対するつもりは一切ありません。しかし私が焦点を当てなければならないのは、本来は完全に有用で無害であり得るこれらのアルゴリズムが、クラウド・レントの抽出を最大化する任務を負ったごく少数の人々によって所有されているために、依存症を引き起こすように——しかも私たちの人々、とりわけ若い人々の精神にとってかなり有害な形で——書かれているという事実です。だからといって、それを使う人々を責めているわけではありません。私は技術否定派（ラッダイト）ではありません。もっともラッダイトたちは非常に誤解されていて、当時はとても素晴らしい活動家であり、ひどい悪評を立てられてきたので、そう呼ぶべきではないかもしれませんが、言いたいことはお分かりでしょう。私は反テクノロジーではないし、洞窟へ戻れと言っているわけでもありません。もちろん封建制から逃れたいなら、スマホを捨てて古いNokiaを手に入れ、常に現金を使い、決してオンラインに行かなければよいでしょう。しかしそれは解決策ではありません。1770年代、アダム・スミスが『国富論』で封建制から資本主義への移行について書いていた時代に、「これはあまり良い発展ではないから機械を捨てて鎌と槌に戻ろう」と言うようなものなのです。",
+      "sourceCues": [
+        {
+          "index": 82,
+          "start": 680.0,
+          "end": 690.0,
+          "text": "move away from them should we should we choose is it that because you have this kind of idea of a new surom in your book look is I'm not."
+        },
+        {
+          "index": 83,
+          "start": 690.0,
+          "end": 700.0,
+          "text": "prone to again as I said moralizing I don't like to tell people oh you know you naughty boy or girl you know you should not be addicted to the machine"
+        },
+        {
+          "index": 84,
+          "start": 700.0,
+          "end": 710.0,
+          "text": "I'm addicted to the machine these machines are extremely useful um I find them you know in my research in my studying in my enjoyment of Life listening"
+        },
+        {
+          "index": 85,
+          "start": 710.0,
+          "end": 719.0,
+          "text": "to music you know Spotify is a great source of joy for me you know I suddenly I I can I can listen to any song that I remember from my childhood and suddenly I can."
+        },
+        {
+          "index": 86,
+          "start": 719.0,
+          "end": 720.0,
+          "text": "I can listen"
+        },
+        {
+          "index": 87,
+          "start": 720.0,
+          "end": 730.0,
+          "text": "to it I'm never going to turn against the users of these apps and these platforms uh but I need to"
+        },
+        {
+          "index": 88,
+          "start": 730.0,
+          "end": 740.0,
+          "text": "focus on the fact that these algorithms which could be perfectly useful and perfectly benign because they"
+        },
+        {
+          "index": 89,
+          "start": 740.0,
+          "end": 749.0,
+          "text": "are owned by very very few people whose job is to maximize Cloud rent extraction these algorithms are WR."
+        },
+        {
+          "index": 90,
+          "start": 749.0,
+          "end": 750.0,
+          "text": "in order"
+        },
+        {
+          "index": 91,
+          "start": 750.0,
+          "end": 760.0,
+          "text": "to be addictive and to be addictive in a way which is quite pernicious for the psyche of our people and especially younger people so I don't blame people"
+        },
+        {
+          "index": 92,
+          "start": 760.0,
+          "end": 770.0,
+          "text": "for using them I I'm not a lite I do not believe even though I shouldn't say that because Lites were very misunderstood and they were quite wonderful activists"
+        },
+        {
+          "index": 93,
+          "start": 770.0,
+          "end": 779.0,
+          "text": "in their time and they they've been given a very bad press but you know what I mean I'm not anti- technology I'm not saying that we should go back to the cave there's no doubt that if you want to escape."
+        },
+        {
+          "index": 94,
+          "start": 779.0,
+          "end": 780.0,
+          "text": "feudalism you know"
+        },
+        {
+          "index": 95,
+          "start": 780.0,
+          "end": 790.0,
+          "text": "you get rid of your smartphone you get an old Nokia uh you use uh cash all the time uh you never go online but that is not the solution"
+        },
+        {
+          "index": 96,
+          "start": 790.0,
+          "end": 800.0,
+          "text": "it is like saying if imagine if this was the 1770s when Adam Smith was writing his Stone about The Wealth of Nations and the transition of feudalism to capitalism imagine if we were saying okay"
+        },
+        {
+          "index": 97,
+          "start": 800.0,
+          "end": 809.0,
+          "text": "well this is not a very good development um so let's abandon machinery and let's let's go back to Hammers and sickles no I I do find."
+        }
+      ],
+      "annotations": [
+        {
+          "id": "ch4-line-2-note-1",
+          "phrase": "pernicious",
+          "kind": "language",
+          "explanation": "「有害な、蝕むような」。気づきにくい形でじわじわ悪影響を与えるニュアンス。"
+        },
+        {
+          "id": "ch4-line-2-note-2",
+          "phrase": "bad press",
+          "kind": "language",
+          "explanation": "「悪評、ネガティブな評判」。given a very bad press で「ひどく悪く言われてきた」。"
+        }
+      ]
+    }
+  ]
+}

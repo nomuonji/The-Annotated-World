@@ -1,0 +1,90 @@
+{
+  "title": "Yanis Varoufakis: Technofeudalism and the End of Capitalism",
+  "heroMeta": "The Institute of Art and Ideas (IAI) / Eshe Nelson × Yanis Varoufakis / 24m50s",
+  "description": "元ギリシャ財務大臣ヤニス・バルファキスが、ニューヨーク・タイムズ記者エシェ・ネルソンのインタビューに応じ、2008年以降の量的緩和と緊縮財政がいかにビッグテックの「クラウド資本」と「クラウド・レント」を生み、資本主義を「テクノ封建制」へ変質させたのかを論じる対談（全6章・省略なし対訳）。",
+  "facts": [
+    {
+      "label": "話者",
+      "value": "Yanis Varoufakis（経済学者・元ギリシャ財務大臣）、Eshe Nelson（New York Times記者）"
+    },
+    {
+      "label": "収録時間",
+      "value": "24分50秒"
+    },
+    {
+      "label": "元動画",
+      "value": "YouTube (The Institute of Art and Ideas)",
+      "url": "https://www.youtube.com/watch?v=X3FdIyNMaFY"
+    }
+  ],
+  "toc": {
+    "title": "チャプター目次",
+    "description": "全6章・189字幕キュー（省略なし）。"
+  },
+  "sources": {
+    "title": "出典・資料",
+    "items": [
+      {
+        "before": "元動画：",
+        "url": "https://www.youtube.com/watch?v=X3FdIyNMaFY",
+        "label": "YouTube",
+        "after": "（2024年3月19日公開・The Institute of Art and Ideas）"
+      }
+    ]
+  },
+  "chapterOrder": [
+    "ch1",
+    "ch2",
+    "ch3",
+    "ch4",
+    "ch5",
+    "ch6"
+  ],
+  "genre": "society",
+  "format": "講演・対談",
+  "people": [
+    {
+      "id": "yanis-varoufakis",
+      "name": "Yanis Varoufakis",
+      "ja": "ヤニス・バルファキス"
+    },
+    {
+      "id": "eshe-nelson",
+      "name": "Eshe Nelson",
+      "ja": "エシェ・ネルソン"
+    }
+  ],
+  "topics": [
+    {
+      "id": "technofeudalism",
+      "name": "テクノ封建制"
+    },
+    {
+      "id": "cloud-capital",
+      "name": "クラウド資本とクラウド・レント"
+    },
+    {
+      "id": "central-banks",
+      "name": "中央銀行と金融政策"
+    }
+  ],
+  "provenance": {
+    "coverage": "full",
+    "transcript": "unverified",
+    "translation": "unverified",
+    "rights": "unverified",
+    "basis": "YouTube英語自動字幕（189キュー）を全編そのまま収録し、省略なしで日本語対訳を付与。人名・固有名詞の誤認識や権利関係は未検証。",
+    "sourceUrl": "https://www.youtube.com/watch?v=X3FdIyNMaFY"
+  },
+  "youtubeCapture": {
+    "provider": "youtube",
+    "videoId": "X3FdIyNMaFY",
+    "method": "youtube-auto-captions",
+    "language": "en",
+    "tool": "youtube_mcp:get_video_transcript",
+    "capturedAt": "2026-12-30T08:29:57Z",
+    "sha256": "5d4f44878fd8ab64db2a4979833a38820f4bd7d792084f6170ae74ee494aa30e",
+    "transport": "youtube-direct",
+    "sourceCueCount": 189
+  }
+}

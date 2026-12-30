@@ -1,0 +1,97 @@
+{
+  "id": "ch1",
+  "title": "1. Introduction",
+  "timeRange": "00:00:00 - 00:01:10",
+  "summary": "ニューヨーク・タイムズの経済記者エシェ・ネルソンが、元ギリシャ財務大臣ヤニス・バルファキスを迎え、資本主義の終焉・中央銀行の役割・インフレ危機・新著『テクノ封建制』の核心に迫る対談の冒頭。",
+  "genres": [
+    "society",
+    "technology"
+  ],
+  "topics": [
+    {
+      "id": "technofeudalism",
+      "name": "テクノ封建制"
+    },
+    {
+      "id": "central-banks",
+      "name": "中央銀行と金融政策"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch1-line-1",
+      "speaker": {
+        "name": "Yanis Varoufakis",
+        "className": "speaker-varoufakis"
+      },
+      "time": "00:00:00",
+      "english": "I don't like to tell people oh you know you naughty boy or girl you know you should not be addicted to the machine I'm addicted to the",
+      "japanese": "「機械に依存してはいけないよ、悪い子だね」と人に言うのは好きではありません。私自身が機械に依存しているのですから。",
+      "sourceCues": [
+        {
+          "index": 0,
+          "start": 0.0,
+          "end": 13.0,
+          "text": "I don't like to tell people oh you know you naughty boy or girl you know you should not be addicted to the machine I'm addicted to the"
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "ch1-line-2",
+      "speaker": {
+        "name": "Eshe Nelson",
+        "className": "speaker-host"
+      },
+      "time": "00:00:13",
+      "english": "machine right hello everyone and welcome to this month's Institute of Art and ideas live event my name is ISA Nelson I'm an economics and business reporter for the New York Times based in London thank you for joining me now for an interview with yanis baracus the grp. Economist and politician on why he believes capitalism has ended what's replaced it and why central banks are partially the culprit Janis thank you so much for joining us this evening I really appreciate that pleasure you're in Athens so a little bit couple hours behind us so thank you um we're here to talk about central banks and I also want to get to the current inflation situation but I'd like to take a step back first um because you link central banks in a really interesting. way to the big point you make in your latest book techn feudalism what killed capitalism could you just tell us what is techn feudalism it sounds absurd",
+      "japanese": "皆さんこんにちは。今月のInstitute of Art and Ideas（IAI）ライブイベントへようこそ。ロンドン拠点でニューヨーク・タイムズの経済・ビジネス記者を務めるエシェ・ネルソンです。本日は経済学者・政治家のヤニス・バルファキスをお迎えし、なぜ資本主義は終わったと考えるのか、何がそれに取って代わったのか、そしてなぜ中央銀行が部分的な原因なのかを伺います。お越しいただきありがとうございます。—こちらこそ。—今アテネにいらっしゃるので時差が2時間ほどありますね。本日は中央銀行と現在のインフレ状況についてお話ししますが、まずは一歩引いて、新著『テクノ封建制——何が資本主義を殺したか』の核心と中央銀行の結びつきから伺います。テクノ封建制とは何でしょうか？",
+      "sourceCues": [
+        {
+          "index": 1,
+          "start": 13.0,
+          "end": 20.0,
+          "text": "machine right hello everyone and welcome to this month's Institute of Art and ideas"
+        },
+        {
+          "index": 2,
+          "start": 20.0,
+          "end": 30.0,
+          "text": "live event my name is ISA Nelson I'm an economics and business reporter for the New York Times based in London thank you for joining me now for an interview with yanis baracus the grp."
+        },
+        {
+          "index": 3,
+          "start": 30.0,
+          "end": 40.0,
+          "text": "Economist and politician on why he believes capitalism has ended what's replaced it and why central banks are partially the culprit Janis thank you so much for joining"
+        },
+        {
+          "index": 4,
+          "start": 40.0,
+          "end": 50.0,
+          "text": "us this evening I really appreciate that pleasure you're in Athens so a little bit couple hours behind us so thank you um we're here to talk about"
+        },
+        {
+          "index": 5,
+          "start": 50.0,
+          "end": 60.0,
+          "text": "central banks and I also want to get to the current inflation situation but I'd like to take a step back first um because you link central banks in a really interesting."
+        },
+        {
+          "index": 6,
+          "start": 60.0,
+          "end": 70.0,
+          "text": "way to the big point you make in your latest book techn feudalism what killed capitalism could you just tell us what is techn feudalism it sounds absurd"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "ch1-line-2-note-1",
+          "phrase": "culprit",
+          "kind": "language",
+          "explanation": "「（問題などの）元凶、原因」。ここでは中央銀行が資本主義の変質に加担したニュアンスで使われている。"
+        }
+      ]
+    }
+  ]
+}

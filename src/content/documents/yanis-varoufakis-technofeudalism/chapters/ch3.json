@@ -1,0 +1,255 @@
+{
+  "id": "ch3",
+  "title": "3. Profit Turns into Rent",
+  "timeRange": "00:06:50 - 00:10:40",
+  "summary": "「利潤がレントに変わると、なぜ普通の市民に悪影響が出るのか」というネルソンの問いに対し、バルファキスは道徳論ではなく構造論として、GMやVWなど従来企業（売上の約85%を賃金へ還元）とMeta（1%未満）を比較する。レントが所得の循環から抜けることで中央銀行は紙幣を刷り続けざるを得ず、UberやDeliverooなどの不安定雇用が危機を招く構造を解説する。",
+  "genres": [
+    "society",
+    "technology"
+  ],
+  "topics": [
+    {
+      "id": "technofeudalism",
+      "name": "テクノ封建制"
+    },
+    {
+      "id": "cloud-capital",
+      "name": "クラウド資本とクラウド・レント"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch3-line-1",
+      "speaker": {
+        "name": "Eshe Nelson",
+        "className": "speaker-host"
+      },
+      "time": "00:06:50",
+      "english": "not a market so you're kind of describing you know we had the 2008 crisis huge amounts of money flooded into system and heading into direction of particularly. tech companies in both the US and China and so now it's an economic system that as you say isn't being driven by profits but is instead being driven by rent but just take that one step further you know it sounds bad but I just explain why it's bad for me or you know the person my neighbor like why that change",
+      "japanese": "なるほど、2008年危機の後に巨額の資金がシステムへ流れ込み、特にアメリカと中国のテック企業に向かい、今や利潤ではなくレントで動く経済システムになったということですね。もう一歩踏み込んでください。聞こえは悪いですが、私や近所の人にとって、私たちが気づいてさえいないかもしれないこの体制変化がなぜ実際に悪いのか説明してもらえますか？",
+      "sourceCues": [
+        {
+          "index": 48,
+          "start": 410.0,
+          "end": 419.0,
+          "text": "not a market so you're kind of describing you know we had the 2008 crisis huge amounts of money flooded into system and heading into direction of particularly."
+        },
+        {
+          "index": 49,
+          "start": 419.0,
+          "end": 420.0,
+          "text": "tech"
+        },
+        {
+          "index": 50,
+          "start": 420.0,
+          "end": 430.0,
+          "text": "companies in both the US and China and so now it's an economic system that as you say isn't being driven by profits but is instead being driven by rent but just"
+        },
+        {
+          "index": 51,
+          "start": 430.0,
+          "end": 440.0,
+          "text": "take that one step further you know it sounds bad but I just explain why it's bad for me or you know the person my neighbor like why that change"
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "ch3-line-2",
+      "speaker": {
+        "name": "Yanis Varoufakis",
+        "className": "speaker-varoufakis"
+      },
+      "time": "00:07:20",
+      "english": "in system which we may not really perceive has happened is actually bad for us look this is I'm not making a moral case I'm not moralizing. I'm not saying this is bad because you know Jeff basis is getting rich and people no what I'm saying is this the the economy that we live in when a large amount of profit turns into rent or is skimmed off by rers that economic energy think of it as economic energy is taken out of the circular flow of income because when Jeff basos gains another 10 billion. through the practices of amazon.com he has absolutely no reason to invest it into the economy that your neighbors are participating in let me give you a very simple numerical example take you know General Motors or Volkswagen of or British Aerospace you one of the traditional capitalist firms they more or less it this is interesting that more or less spend am about the same proportion of their revenues on wages it's about 85%. all the large corporations traditional corporations capitalist corporations of every1 pound that they extract from the market they pay 85 in wages and that money that 85 pounds circulates in the economy do you know what the percentage is that Mr zukerberg play pays his his his employees in meta less than one less than 1% goes to workers so that money again this is not. moral point I'm making uh it's a it's a factual point it's a point that this money is extracted from the circular flow of and that isue what that does is",
+      "japanese": "いいえ、私は道徳論を述べているのではありませんし、道徳的な説教をしているわけでもありません。「ジェフ・ベゾスばかりが金持ちになってけしからん」などと言っているのではないのです。私が言っているのはこういうことです。私たちが暮らす経済において、利潤の大部分がレント（地代）に変わり、レンティア（不労所得者）によって吸い上げられると、いわば「経済エネルギー」が所得の循環フローから抜き取られてしまいます。なぜならジェフ・ベゾスがAmazon.comの仕組みを通じて新たに100億ドルを得ても、あなたの隣人が参加している実体経済にそれを再投資する理由はまったくないからです。非常に単純な数字の例を挙げましょう。ゼネラルモーターズやフォルクスワーゲン、あるいはブリティッシュ・エアロスペース（BAEシステムズ）のような伝統的な資本主義企業を思い浮かべてみてください。興味深いことに、これらの企業は売上のほぼ同じ割合——およそ85%——を賃金に費やしています。伝統的な資本主義の大企業は、市場から得た1ポンドのうち85ペンスを賃金として支払い、そのお金が経済の中を循環するのです。ではマーク・ザッカーバーグがMetaの従業員に支払う割合はいくつかご存じでしょうか？ 1%未満です。繰り返しますが、これは道徳的な主張ではなく、事実としての指摘なのです。",
+      "sourceCues": [
+        {
+          "index": 52,
+          "start": 440.0,
+          "end": 449.0,
+          "text": "in system which we may not really perceive has happened is actually bad for us look this is I'm not making a moral case I'm not moralizing."
+        },
+        {
+          "index": 53,
+          "start": 449.0,
+          "end": 450.0,
+          "text": "I'm not saying"
+        },
+        {
+          "index": 54,
+          "start": 450.0,
+          "end": 460.0,
+          "text": "this is bad because you know Jeff basis is getting rich and people no what I'm saying is this the the economy that we live in"
+        },
+        {
+          "index": 55,
+          "start": 460.0,
+          "end": 470.0,
+          "text": "when a large amount of profit turns into rent or is skimmed off by rers that economic"
+        },
+        {
+          "index": 56,
+          "start": 470.0,
+          "end": 480.0,
+          "text": "energy think of it as economic energy is taken out of the circular flow of income because when Jeff basos gains another 10 billion."
+        },
+        {
+          "index": 57,
+          "start": 480.0,
+          "end": 490.0,
+          "text": "through the practices of amazon.com he has absolutely no reason to invest it into the economy that your neighbors are participating in let me give you"
+        },
+        {
+          "index": 58,
+          "start": 490.0,
+          "end": 500.0,
+          "text": "a very simple numerical example take you know General Motors or Volkswagen of or British Aerospace you one of the traditional capitalist firms"
+        },
+        {
+          "index": 59,
+          "start": 500.0,
+          "end": 510.0,
+          "text": "they more or less it this is interesting that more or less spend am about the same proportion of their revenues on wages it's about 85%."
+        },
+        {
+          "index": 60,
+          "start": 510.0,
+          "end": 520.0,
+          "text": "all the large corporations traditional corporations capitalist corporations of every1 pound that they extract from the market they pay 85"
+        },
+        {
+          "index": 61,
+          "start": 520.0,
+          "end": 530.0,
+          "text": "in wages and that money that 85 pounds circulates in the economy do you know what the percentage is that Mr zukerberg play pays his"
+        },
+        {
+          "index": 62,
+          "start": 530.0,
+          "end": 539.0,
+          "text": "his his employees in meta less than one less than 1% goes to workers so that money again this is not."
+        },
+        {
+          "index": 63,
+          "start": 539.0,
+          "end": 540.0,
+          "text": "moral point"
+        },
+        {
+          "index": 64,
+          "start": 540.0,
+          "end": 550.0,
+          "text": "I'm making uh it's a it's a factual point it's a point that this money is extracted from the circular flow of and that isue what that does is"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "ch3-line-2-note-1",
+          "phrase": "circular flow of income",
+          "kind": "language",
+          "explanation": "「所得の循環フロー」。企業から家計へ賃金が支払われ、消費を通じて再び企業へ戻るマクロ経済の循環構造。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-3",
+      "speaker": {
+        "name": "Yanis Varoufakis",
+        "className": "speaker-varoufakis"
+      },
+      "time": "00:09:10",
+      "english": "it forces central banks to keep printing even today through various ways in order to replenish the Lost economic activity energy so even even though now we we've moved from deflation to inflation a serious cost of living crisis. central banks even though they want to diminish the amount of money printing they do they are stopped from doing that because the more Cloud rent is extracted from the economy due to this transition from what I call from capitalism to what I call techn capitalism techn feudalism right this essentially makes the the job of central Bankers impossible governments are fiscally stressed so there's nothing they can do. about it and in the meantime you have the depreciation of the quality of jobs that people do with the shift of um employment to a kind of of techn feudal environment think of people working for Uber for delu for Amazon Amazon warehouses precariously employed labor which cannot make plans for future expenditure on houses on uh uh. on on durables so the whole system becomes much more prone to crisis and that is something that your neighbor should care about yeah let me I want",
+      "japanese": "この資金が循環から抜き取られる結果、失われた経済エネルギーを補うために、中央銀行は今日に至るまで様々な形で紙幣を刷り続けざるを得なくなります。ですから、デフレからインフレ——深刻な生活費危機——へと移行した今でさえ、中央銀行はマネー印刷を減らしたいのに減らせないのです。資本主義からテクノ封建制への移行によってクラウド・レントが経済から抜き取られるほど、中央銀行家の仕事は不可能になり、財政的に追い詰められた政府にも打つ手がなくなります。その間にも、UberやDeliveroo、Amazonの倉庫のようなテクノ封建的環境へ雇用が移ることで、人々の仕事の質は劣化します。住宅や耐久消費財への将来支出を計画できない不安定雇用が増え、システム全体がはるかに危機に陥りやすくなるのです。それこそ、あなたの隣人が気にかけるべきことです。",
+      "sourceCues": [
+        {
+          "index": 65,
+          "start": 550.0,
+          "end": 560.0,
+          "text": "it forces central banks to keep printing even today through various ways in order to replenish the Lost economic"
+        },
+        {
+          "index": 66,
+          "start": 560.0,
+          "end": 569.0,
+          "text": "activity energy so even even though now we we've moved from deflation to inflation a serious cost of living crisis."
+        },
+        {
+          "index": 67,
+          "start": 569.0,
+          "end": 570.0,
+          "text": "central"
+        },
+        {
+          "index": 68,
+          "start": 570.0,
+          "end": 580.0,
+          "text": "banks even though they want to diminish the amount of money printing they do they are stopped from doing that because the more Cloud rent is"
+        },
+        {
+          "index": 69,
+          "start": 580.0,
+          "end": 590.0,
+          "text": "extracted from the economy due to this transition from what I call from capitalism to what I call techn capitalism techn feudalism right this"
+        },
+        {
+          "index": 70,
+          "start": 590.0,
+          "end": 599.0,
+          "text": "essentially makes the the job of central Bankers impossible governments are fiscally stressed so there's nothing they can do."
+        },
+        {
+          "index": 71,
+          "start": 599.0,
+          "end": 600.0,
+          "text": "about it"
+        },
+        {
+          "index": 72,
+          "start": 600.0,
+          "end": 610.0,
+          "text": "and in the meantime you have the depreciation of the quality of jobs that people do with the shift"
+        },
+        {
+          "index": 73,
+          "start": 610.0,
+          "end": 620.0,
+          "text": "of um employment to a kind of of techn feudal environment think of people working for Uber for delu for Amazon Amazon"
+        },
+        {
+          "index": 74,
+          "start": 620.0,
+          "end": 629.0,
+          "text": "warehouses precariously employed labor which cannot make plans for future expenditure on houses on uh uh."
+        },
+        {
+          "index": 75,
+          "start": 629.0,
+          "end": 630.0,
+          "text": "on"
+        },
+        {
+          "index": 76,
+          "start": 630.0,
+          "end": 640.0,
+          "text": "on durables so the whole system becomes much more prone to crisis and that is something that your neighbor should care about yeah let me I want"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "ch3-line-3-note-1",
+          "phrase": "cost of living crisis",
+          "kind": "language",
+          "explanation": "「生活費危機」。インフレで賃金の伸びを物価上昇が上回り、家計が圧迫される状況。"
+        },
+        {
+          "id": "ch3-line-3-note-2",
+          "phrase": "prone to crisis",
+          "kind": "language",
+          "explanation": "「危機に陥りやすい」。be prone to 〜 で「〜しやすい（望ましくない傾向）」。"
+        }
+      ]
+    }
+  ]
+}
