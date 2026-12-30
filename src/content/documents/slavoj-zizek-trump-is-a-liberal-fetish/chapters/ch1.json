@@ -1,1 +1,673 @@
-{"id":"ch1","title":"1. Elon Musk and the Age of Shamelessness","timeRange":"00:00:10 - 00:12:20","summary":"トランプ政権の関税発動（「解放の日」）を皮切りに、ジジェクは現代の権力者（トランプ、バンス、マスク）が従来の象徴的権威とは異なる「猥褻さ」と「恥の喪失」を纏っている点を指摘する。フロイトの『トーテムとタブー』、ラカンの1968年批判、マルクス『ドイツ・イデオロギー』とマスクの比較、Uberなどのギグ経済、そしてガザ・西岸地区の現実を通じて、「恥を失うことに転覆的なものは何もない」と論じる。","genres":["philosophy","society"],"topics":[{"id":"trumpism","name":"トランプ主義・ポピュリズム"},{"id":"psychoanalysis","name":"精神分析"},{"id":"may-1968","name":"1968年と文化革命の転用"}],"utterances":[{"id":"ch1-line-1","speaker":{"name":"Flo Read","className":"speaker-host"},"time":"00:00:10","english":"so I want to start by wishing you a happy liberation day today marks the moment that Donald Trump imposed tariffs on almost every country in the world except did you read it russia and North Korea literally it's literally it's incredible a left-leaning optimist might say this marks the end of an age of craven free trade are you such an optimist do you feel liberated no for for now I will begin with a","japanese":"まずは「解放の日おめでとう」と申し上げるところから始めたいと思います。今日、ドナルド・トランプがロシアと北朝鮮を除く世界のほぼすべての国に関税を課しました——読みましたか？ 文字通り信じられないことです。左派寄りの楽観主義者なら、これは卑屈な自由貿易の時代の終わりを告げるものだと言うかもしれません。あなたはそうした楽観主義者ですか？ 解放されたと感じますか？","sourceCues":[{"index":0,"start":10.0,"text":"so I want to start by wishing you a happy liberation day today marks the moment that Donald Trump imposed tariffs on almost every","end":20.0},{"index":1,"start":20.0,"text":"country in the world except did you read it russia and North Korea literally it's literally it's incredible a left-leaning optimist","end":30.0},{"index":2,"start":30.0,"text":"might say this marks the end of an age of craven free trade are you such an optimist do you feel liberated no for for now I will begin with a","end":40.0}],"annotations":[{"id":"ch1-line-1-note-1","phrase":"craven free trade","kind":"language","explanation":"cravenは「卑屈な、臆病な」の意。新自由主義的な自由貿易への追従を皮肉る硬めの表現。"}]},{"id":"ch1-line-2","speaker":{"name":"Slavoj Žižek","className":"speaker-zizek"},"time":"00:00:30","english":"rather simple trip joke but it's very realist times which are today it's suicidal to be an optimist because you are just all the time disappointed if you are a pessimist then from time to time something small happens here and there you know which gives you some hope but I really think that here I sympathize with my friend although we had disagreements Jiannis Vufakis we have great disagreements but nonetheless everything has to be rethought when people like Trump Vance Elon Musk is this in the","japanese":"いいえ。まずは単純なジョークから始めますが、とても現実的な話です。今日のような時代に楽観主義者でいるのは自殺行為です。いつも失望することになるからです。悲観主義者でいれば、たまにあちこちで小さなことが起きて、少しは希望が持てる。ただ、ここでは大きな意見の相違はあるものの友人のヤニス・バルファキスに共感します。トランプやバンス、イーロン・マスクのような人々がアメリカで統治者になったとき、あらゆるものを考え直さなければなりません。","sourceCues":[{"index":3,"start":40.0,"text":"rather simple trip joke but it's very realist times which are today it's suicidal to be an optimist because you are just all the time disappointed","end":51.0},{"index":4,"start":51.0,"text":"if you are a pessimist then from time to time something small happens here and there you know which gives you some","end":60.0},{"index":5,"start":60.0,"text":"hope but I really think that here I sympathize with my friend although we had disagreements Jiannis Vufakis we","end":70.0},{"index":6,"start":70.0,"text":"have great disagreements but nonetheless everything has to be rethought when people like Trump Vance Elon Musk is this in the","end":80.0}],"annotations":[]},{"id":"ch1-line-3","speaker":{"name":"Slavoj Žižek","className":"speaker-zizek"},"time":"00:01:20","english":"United States become those who rule because what are they they are no longer traditional but by traditional I not mean 17th century i mean even a couple of decades ago figures of authority the first thing is that obscenity even making jokes about himself is part of their image that's why I found something terribly wrong with all those left liberal comedians like John Stewart who just repeat this regular jokes making fun of Trump sorry Trump is already a caricature of himself in some sense of first to be so that I don't lose time sorry reought here especially","japanese":"彼らは何者なのか？ 彼らはもはや伝統的な——ここでいう伝統的とは17世紀ではなく、ほんの二、三十年前の意味ですが——権威の象徴ではありません。まず、猥褻さや自分自身を茶化すことすら彼らのイメージの一部になっています。だからこそ、ジョン・スチュワートのような左派リベラル系コメディアンがトランプをからかう決まりきったジョークを繰り返すことに、私はひどい間違いを感じるのです。悪いが、トランプはすでに自分自身の戯画（カリカチュア）なのです。","sourceCues":[{"index":7,"start":80.0,"text":"United States become those who rule because what are they they are no longer traditional but by","end":90.0},{"index":8,"start":90.0,"text":"traditional I not mean 17th century i mean even a couple of decades ago figures of authority the first thing is that obscenity","end":100.0},{"index":9,"start":100.0,"text":"even making jokes about himself is part of their image that's why I found something terribly","end":110.0},{"index":10,"start":110.0,"text":"wrong with all those left liberal comedians like John Stewart who just repeat this regular jokes making fun of Trump sorry Trump is","end":120.0},{"index":11,"start":120.0,"text":"already a caricature of himself in some sense of first to be so that I don't lose time sorry reought here especially","end":130.0}],"annotations":[{"id":"ch1-line-3-note-1","phrase":"a caricature of himself","kind":"language","explanation":"「彼自身の戯画」。対象がすでに誇張・自己パロディ化しているため、通常の風刺が効かなくなることを示す表現。"}]},{"id":"ch1-line-4","speaker":{"name":"Slavoj Žižek","className":"speaker-zizek"},"time":"00:02:00","english":"I'm saying this without any trace of irony very seriously with a standard feminist attitude which tries to blame somehow find it patriarchy and so on probably it is but not in the usual traditional sense i here refer to the best of critical theory already in the late30s adorno the great one wrote a wonderful text where he emphasized that figures like Hitler they are not paternal figures they function in a totally different way now there there are debates how do they function one nice Freudian theory is that you know in his totem and taboo Freud has this","japanese":"ある意味で、まず時間を無駄にしないように言うと——皮肉など一切なしに大真面目に言っていますが——標準的なフェミニズムの態度のように、そこを家父長制のせいにして見出そうとする試みについては、おそらくそうなのでしょうが、通常の伝統的な意味においてではありません。ここで私は最良の批判理論を引き合いに出します。すでに1930年代後半に、偉大なアドルノが素晴らしいテクストを書き、ヒトラーのような人物は父性的な存在ではなく、まったく異なる仕方で機能するのだと強調しました。","sourceCues":[{"index":12,"start":130.0,"text":"I'm saying this without any trace of irony very seriously with a standard feminist attitude which tries","end":140.0},{"index":13,"start":140.0,"text":"to blame somehow find it patriarchy and so on probably it is but not in the usual","end":150.0},{"index":14,"start":150.0,"text":"traditional sense i here refer to the best of critical theory already in the late30s adorno the great one wrote a wonderful","end":160.0},{"index":15,"start":160.0,"text":"text where he emphasized that figures like Hitler they are not paternal figures they function in a totally","end":170.0},{"index":16,"start":170.0,"text":"different way now there there are debates how do they function one nice Freudian theory is that you know in his totem and taboo Freud has this","end":180.0}],"annotations":[{"id":"ch1-line-4-note-1","phrase":"Adorno","kind":"context","explanation":"テオドール・W・アドルノ。フランクフルト学派の哲学者・社会学者。権威主義的パーソナリティやファシスト指導者の心理構造を分析した。"}]},{"id":"ch1-line-5","speaker":{"name":"Slavoj Žižek","className":"speaker-zizek"},"time":"00:02:50","english":"mythic history of there was father primordial father who terrorized all the family rape had sex with all women and then sons gather kill the father the father returns as a ghost a symbolic authority that's how we get normal symbolic power lung gave a proper interpretation of this he said freud got it wrong first comes the symbolic father and today with figures like uh Kim Jong-un Trump and so on these are figures of primordial father in all their obscenity but are they even I think things get so perversed are they even paternal figures no matter how perverted look I was thinking about not too much but nonetheless Elon Musk as a figure you know and you know what he reminded me","japanese":"では、彼らはいかに機能するのか議論があります。フロイトの興味深い理論の一つは、『トーテムとタブー』における神話的歴史です。家族全員を恐怖に陥れ、すべての女性と性交する原初の父がいて、息子たちが集まってその父を殺すと、父は亡霊、すなわち象徴的権威として戻ってくる。こうして通常の象徴的権力が生まれます。ラカンはこれに適切な解釈を与えました。彼は、フロイトは間違っている、まず象徴的父が先に来るのだと言いました。そして今日、金正恩やトランプのような人物は、あらゆる猥褻さをまとった原初の父の像です。しかし、事態はそこまで倒錯してしまっているわけですが、彼らはどれほど倒錯していようとも、そもそも父性的な存在とさえ言えるのでしょうか？","sourceCues":[{"index":17,"start":180.0,"text":"mythic history of there was father primordial father who terrorized all the family rape had sex with all women","end":190.0},{"index":18,"start":190.0,"text":"and then sons gather kill the father the father returns as a ghost a symbolic authority that's how we get normal symbolic power lung gave","end":200.0},{"index":19,"start":200.0,"text":"a proper interpretation of this he said freud got it wrong first comes the symbolic father and today with figures like","end":210.0},{"index":20,"start":210.0,"text":"uh Kim Jong-un Trump and so on these are figures of primordial father in all their obscenity but are","end":220.0},{"index":21,"start":220.0,"text":"they even I think things get so perversed are they even paternal figures no matter how perverted look","end":230.0},{"index":22,"start":230.0,"text":"I was thinking about not too much but nonetheless Elon Musk as a figure you know and you know what he reminded me","end":240.0}],"annotations":[]},{"id":"ch1-line-6","speaker":{"name":"Slavoj Žižek","className":"speaker-zizek"},"time":"00:03:50","english":"of marks in I think his worst work in manuscript German ideology he gives there a theory of how communism will look and he says you will change your do different thing in the morning you will work on a field in the afternoon you will write books in the evening you will get and so on isn't this how musk works for two hours he makes plan how to fly to Mars then what to do with Tesla then how to fire 5,000 more federal employees and so on with him you get this absolute madness of you know jumping from here to there and it's the same with his sex relations the last time I read is that he says 13 or 14 children each of them of course with a different woman mhm and it's something so perverted you know that I learned from friends in LA that for his daughters","japanese":"見てください、あまり深くではないもののイーロン・マスクという人物について考えていたのですが、彼が誰を思い出させたか分かりますか？ マルクスです。私の考えでは彼の最悪の著作である草稿『ドイツ・イデオロギー』の中で、彼は共産主義がどのようなものになるかという理論を述べていて、人は朝には畑で働き、昼には本を書き、夕方には批評をする、といった具合にいろいろなことをすると書いています。マスクの働き方はまさにこれではないですか？ 2時間は火星へ飛ぶ計画を立て、次はテスラをどうするか、その次はさらに5,000人の連邦職員をどう解雇するか、といった具合です。彼の場合、あちこちへ飛び回る絶対的な狂気が見られます。","sourceCues":[{"index":23,"start":240.0,"text":"of marks in I think his worst work in manuscript German ideology he gives there a theory of how communism will look","end":250.0},{"index":24,"start":250.0,"text":"and he says you will change your do different thing in the morning you will work on a field in the afternoon you will write books","end":260.0},{"index":25,"start":260.0,"text":"in the evening you will get and so on isn't this how musk works for two hours he makes plan how to fly to Mars then what to","end":270.0},{"index":26,"start":270.0,"text":"do with Tesla then how to fire 5,000 more federal employees and so on with him you get this absolute madness of you know jumping","end":280.0},{"index":27,"start":280.0,"text":"from here to there and it's the same with his sex relations the last time I read is that he says 13 or 14 children","end":290.0},{"index":28,"start":290.0,"text":"each of them of course with a different woman mhm and it's something so perverted you know that I learned from friends in LA that for his daughters","end":300.0}],"annotations":[]},{"id":"ch1-line-7","speaker":{"name":"Slavoj Žižek","className":"speaker-zizek"},"time":"00:04:40","english":"he constructed it's not just homeschooling that teachers came but he constructed a small high school just for a couple of his children where they were taught the way he wanted which meant uh no humanities no music no foreign languages no just other things isn't in this almost something I would say in a naive way communist in the sense of free it's a false form of freedom you know in the sense of as if freedom is you jump here there and so on and so my conclusion so that I don't lose myself uh isn't a figure like Musk the last outcome unexpected","japanese":"そして彼の性関係も同じです。最後に読んだところでは、13人か14人の子どもがいて、もちろんそれぞれ別の女性との間にもうけています。しかも実に倒錯しているのは、ロサンゼルスの友人から聞いた話ですが、彼は子どもたちのために——単に家庭教師が来るホームスクーリングではなく——ほんの数人の子どもだけの小さな高校を作り、自分の望む通りに教えさせたというのです。それは人文学なし、音楽なし、外国語なし、それ以外のものだけという意味でした。これはある意味で、素朴な言い方をすれば、偽りの自由——まるで自由とはあちこちへ飛び回ることであるかのような——という意味で共産主義的ですらないでしょうか？","sourceCues":[{"index":29,"start":300.0,"text":"he constructed it's not just homeschooling that teachers came but he constructed a small high school","end":310.0},{"index":30,"start":310.0,"text":"just for a couple of his children where they were taught the way he wanted which meant uh no humanities no music no foreign","end":320.0},{"index":31,"start":320.0,"text":"languages no just other things isn't in this almost something I would say in a naive way","end":330.0},{"index":32,"start":330.0,"text":"communist in the sense of free it's a false form of freedom you know in the sense of as if freedom is you jump here there and so on and","end":340.0},{"index":33,"start":340.0,"text":"so my conclusion so that I don't lose myself uh isn't a figure like Musk the last outcome unexpected","end":350.0}],"annotations":[]},{"id":"ch1-line-8","speaker":{"name":"Slavoj Žižek","className":"speaker-zizek"},"time":"00:05:40","english":"of 68 when we were dreaming think about how to avoid alienated language or wonder i think the only way to understand this new right-wing populist politicians is to see them as the final outcome of 68 68 was a very ambiguous event it it is a big the biggest model of how the system appropriated what it was perceived to be a subversive movement there were three main goals they said against factories for more creative work they said sexual liberation and they said against alienated universities studying must be more individual creative that's what we are getting today in a perverted form instead of this being just one of the numbers putting together a car you get uh you get precarious work which is I think the most horrible thing you can imagine","japanese":"それで話を見失わないうちに結論を言うと、マスクのような人物は、私たちが疎外された労働をどう避けるか夢見ていた1968年の、最後の予期せぬ帰結ではないでしょうか。この新しい右派ポピュリスト政治家たちを理解する唯一の方法は、彼らを68年の最終的な帰結として見ることだと思います。68年は非常に両義的な出来事でした。転覆的な運動だと見なされていたものを、体制がいかに取り込んでしまったかを示す最大のモデルです。主な目標は3つありました。工場に反対しより創造的な労働を求めること、性の解放、そして疎外された大学に反対し、学びはより個人的で創造的でなければならないということ。それが今日、倒錯した形で実現されているのです。","sourceCues":[{"index":34,"start":350.0,"text":"of 68 when we were dreaming think about how to avoid alienated language or wonder i think the only way","end":360.0},{"index":35,"start":360.0,"text":"to understand this new right-wing populist politicians is to see them as the final outcome of","end":371.0},{"index":36,"start":371.0,"text":"68 68 was a very ambiguous event it it is a big the biggest model of how","end":380.0},{"index":37,"start":380.0,"text":"the system appropriated what it was perceived to be a subversive movement there were three main goals they said against","end":390.0},{"index":38,"start":390.0,"text":"factories for more creative work they said sexual liberation and they said against alienated universities","end":400.0},{"index":39,"start":400.0,"text":"studying must be more individual creative that's what we are getting today in a perverted form instead of this being","end":410.0},{"index":40,"start":410.0,"text":"just one of the numbers putting together a car you get uh you get precarious work which is I think the most horrible thing you can imagine","end":420.0}],"annotations":[]},{"id":"ch1-line-9","speaker":{"name":"Slavoj Žižek","className":"speaker-zizek"},"time":"00:06:50","english":"because you know what it's ingenious look for me a typical capitalist company today is something like Uber they claim we have nothing to do with capitalism we are poor neutral mediators we have people who offer something cars I mean drives and people who need them we just bring them together and the idea beneath it it works so well ideologically is that you who think you are exploited you are all small capitalists they claim look at the precarious worker if you are Uber driver or work artificially on a computer you own your means of production so Marxist exploitation how can you be a victim if you are a perpetrator a victim yes so this is how this lesson of against alienated factory work was appropriated then education well you see this realized not only in the United but now in England how precisely this higher class humanities department now I know what happened with my friend Frank Ruda in Dundee","japanese":"車を組み立てるただの番号の一つになる代わりに、あなたが手に入れるのは不安定労働（プレカリアート労働）であり、これは想像しうる最も恐ろしいものだと思います。なぜか分かりますか？ 実に巧妙だからです。私にとって今日の典型的な資本主義企業はUberのようなものです。彼らは主張します。「私たちは資本主義とは何の関係もない、純粋で中立的な仲介者にすぎない。運転を提供する人と必要とする人がいて、私たちはただ引き合わせているだけだ」と。そしてその背後にあるイデオロギー的に実によく機能する考え方は、「搾取されていると思っているお前たちは、全員が小さな資本家なのだ」というものです。不安定労働者を見てみてください。Uberの運転手であれパソコンで働く人であれ、あなたは自分の生産手段を所有している。だからマルクス主義的な搾取は成り立たない——自分が加害者なのにどうして被害者でありうるのか？ こうして「疎外された工場労働への反対」という教訓は取り込まれたのです。","sourceCues":[{"index":41,"start":420.0,"text":"because you know what it's ingenious look for me a typical capitalist company today is something like Uber","end":430.0},{"index":42,"start":430.0,"text":"they claim we have nothing to do with capitalism we are poor neutral mediators we have people who offer something cars I mean drives and people","end":440.0},{"index":43,"start":440.0,"text":"who need them we just bring them together and the idea beneath it it works so well ideologically is that you who think","end":450.0},{"index":44,"start":450.0,"text":"you are exploited you are all small capitalists they claim look at the precarious worker if you are Uber driver or work artificially","end":460.0},{"index":45,"start":460.0,"text":"on a computer you own your means of production so Marxist exploitation how can you be a victim if you are a perpetrator a victim yes so this is","end":470.0},{"index":46,"start":470.0,"text":"how this lesson of against alienated factory work was appropriated then education well you see this realized not","end":480.0},{"index":47,"start":480.0,"text":"only in the United but now in England how precisely this higher class humanities department now I know what happened with my friend Frank Ruda in Dundee","end":490.0}],"annotations":[{"id":"ch1-line-9-note-1","phrase":"precarious work","kind":"language","explanation":"雇用保障や福利厚生のない不安定な労働。ギグワークやフリーランスなど、社会学ではprecariat（プレカリアート）と呼ばれる層に関わる語。"}]},{"id":"ch1-line-10","speaker":{"name":"Slavoj Žižek","className":"speaker-zizek"},"time":"00:07:50","english":"at Kingston here and so on they claim precisely this is abstract university not connected with real life and so on and sexuality it goes by itself what you I uh you get this so-called free sexuality and so on which is very commodified it's not so my just to finish my I think that I was there I'm old enough in","japanese":"次に教育です。これはアメリカだけでなく今やイギリスでも実現しているのを目にしますが、まさにこうした一流の人文学部が——ダンディーにいる友人のフランク・ルーダに起きたことや、ここのキングストン大学でのことも知っていますが——「現実の生活と結びついていない抽象的な大学だ」と主張されて削られていくのです。そしてセクシュアリティは言うまでもありません。いわゆる自由な性というものを手に入れますが、それは高度に商品化されています。","sourceCues":[{"index":48,"start":490.0,"text":"at Kingston here and so on they claim precisely this is abstract university not connected with real life and so on and sexuality it","end":500.0},{"index":49,"start":500.0,"text":"goes by itself what you I uh you get this so-called free sexuality and so on which is very commodified","end":510.0},{"index":50,"start":510.0,"text":"it's not so my just to finish my I think that I was there I'm old enough in","end":520.0}],"annotations":[]},{"id":"ch1-line-11","speaker":{"name":"Slavoj Žižek","className":"speaker-zizek"},"time":"00:08:30","english":"68 like I was 17 18 I was not participating but observing it and my impression was that something bothered me already at that point this hidden anti-feminist aspect which was hysteria was perceived as a that term hysterics just uh provoke but they really need want a new master perversion was supposed to be good the big lesson and Freud already said this it's wonderful Freud says nowhere is the unconscious more inaccessible than in a perversion because would have thought it's the opposite you know isn't the pervert one who brings out all the dirty stuff does all the disgusting drinks no Lung also returns to Freud here and says that every power structure need at its hidden obscene underground perverts to do it lon's critique of 68 is very interesting he opposes himself to this formula","japanese":"締めくくりに言うと、私はそこにいましたし、もう十分年を取っています。68年には17歳か18歳で、参加はせず観察していましたが、すでにその時点で私を悩ませていたものがありました。隠れた反フェミニズム的側面です。ヒステリーというものが——ヒステリー患者はただ挑発しているだけで、本当は新しい主人を求めているのだ、と見なされていました。そして倒錯こそが良いものだとされたのです。しかしフロイトはすでに素晴らしいことを言っています。無意識が倒錯においてほど近づきがたい場所はない、と。普通は逆だと思うでしょう？ 倒錯者こそが汚いものをすべて表に出し、おぞましいことを全部やってのけるのではないかと。違います。ラカンもここでフロイトに立ち返り、あらゆる権力構造は、それを実行するために隠れた猥褻な地下空間に倒錯者たちを必要とするのだと言っています。","sourceCues":[{"index":51,"start":520.0,"text":"68 like I was 17 18 I was not participating but observing it and my impression was that something","end":530.0},{"index":52,"start":530.0,"text":"bothered me already at that point this hidden anti-feminist aspect which was hysteria was perceived as","end":540.0},{"index":53,"start":540.0,"text":"a that term hysterics just uh provoke but they really need want a new master perversion was supposed to be good the big lesson","end":550.0},{"index":54,"start":550.0,"text":"and Freud already said this it's wonderful Freud says nowhere is the unconscious more inaccessible than in","end":560.0},{"index":55,"start":560.0,"text":"a perversion because would have thought it's the opposite you know isn't the pervert one who brings out all the dirty stuff does all the disgusting","end":570.0},{"index":56,"start":570.0,"text":"drinks no Lung also returns to Freud here and says that every power structure need at its hidden obscene underground","end":580.0},{"index":57,"start":580.0,"text":"perverts to do it lon's critique of 68 is very interesting he opposes himself to this formula","end":590.0}],"annotations":[]},{"id":"ch1-line-12","speaker":{"name":"Slavoj Žižek","className":"speaker-zizek"},"time":"00:09:40","english":"which was popular if you speak a little bit French songs on enjoy without obstacles you know my first organization is Yes elon Musk you know pure sexual freedom yeah yeah and actually disassociated cuz he uses IVF i think Lon says something very interesting he says \"You revolutionaries want to get rid of the master but you will get a new master","japanese":"ラカンの68年批判は非常に興味深いものです。彼は、フランス語が少し分かれば馴染みのある流行の標語「jouir sans entraves（障害なしに享楽せよ）」に反対しました。私の最初の連想はイーロン・マスクです。純粋な性の自由、そう、そして実際には体外受精（IVF）を使うので身体から切り離されているのです。","sourceCues":[{"index":58,"start":590.0,"text":"which was popular if you speak a little bit French songs on enjoy without obstacles you know my first organization is Yes","end":600.0},{"index":59,"start":600.0,"text":"elon Musk you know pure sexual freedom yeah yeah and actually disassociated cuz he uses IVF i think Lon says something","end":610.0},{"index":60,"start":610.0,"text":"very interesting he says \"You revolutionaries want to get rid of the master but you will get a new master","end":620.0}],"annotations":[]},{"id":"ch1-line-13","speaker":{"name":"Slavoj Žižek","className":"speaker-zizek"},"time":"00:10:00","english":"which will be even worse.\" And I think Lon was way ahead not that he was a genius he was lucky ahead of his time these guys Elon Musk Trump are the new masters that wouldn't have been possible without the 68 revolution in what precise sense here Long says something wonderful he says \"My lesson what I'm trying to teach you protesting students is don't lose the sense of shame there is nothing subversive in losing sense of shame and I think this is so important today okay it's usually to take but not just there how Israel is doing in Gaza and I'm not simply saying Hamas is innocent and so on things get","japanese":"ラカンは非常に興味深いことを言っています。「君たち革命家たちは主人を取り除きたがっているが、君たちが手に入れるのは以前よりさらに悪い新しい主人だろう」と。そしてラカンは時代をはるかに先取りしていたと思います——天才だったからではなく、幸運にも時代の一歩先を行っていたのです。イーロン・マスクやトランプのような連中は、68年革命がなければありえなかった新しい主人たちです。正確にはどういう意味においてか？ ここでラカンは素晴らしいことを言います。「抗議する学生の君たちに私が教えようとしている教訓はこれだ。恥の感覚を失うな。恥の感覚を失うことに転覆的なものは何もない」と。","sourceCues":[{"index":61,"start":620.0,"text":"which will be even worse.\" And I think Lon was way ahead not that he was a genius he was lucky ahead of his time these guys Elon","end":630.0},{"index":62,"start":630.0,"text":"Musk Trump are the new masters that wouldn't have been possible without the 68 revolution in what precise sense","end":640.0},{"index":63,"start":640.0,"text":"here Long says something wonderful he says \"My lesson what I'm trying to teach you protesting students is","end":650.0},{"index":64,"start":650.0,"text":"don't lose the sense of shame there is nothing subversive in losing sense of shame and I think this is so important today okay","end":660.0},{"index":65,"start":660.0,"text":"it's usually to take but not just there how Israel is doing in Gaza and I'm not simply saying Hamas is innocent and so on things get","end":670.0}],"annotations":[]},{"id":"ch1-line-14","speaker":{"name":"Slavoj Žižek","className":"speaker-zizek"},"time":"00:10:50","english":"much more complex there the latest data prove do follow news that Israel was financing Hamas it's a very dark game my god this is why they arrested now a billionaire friend of Nan but let's drop this what I'm saying is that where do I see shamelessness it's a minor example i forgot his name uh you know that coirector of no other land the Palestinian guy you know what stops me not the fact that he was beaten and so on i I don't think Israel is necessarily much worse than others here i think all of them torture beat and so on but what shocked me is that you saw the scene it's all","japanese":"そしてこれは今日、極めて重要だと思います。ガザでのイスラエルの振る舞いだけではありません——もちろんハマスが無実だなどと言っているわけではなく、事態はもっと複雑です。ニュースを追っていれば分かりますが、最新のデータはイスラエルがハマスに資金提供していたことを証明していますし、実に暗いゲームです。だからこそネタニヤフの億万長者の友人が逮捕されたのですが、その話は置きましょう——私が言いたいのは、どこに厚顔無恥さ（恥知らずさ）を見るかということです。小さな例ですが、名前を忘れました、パレスチナ人の彼、『ノー・アザー・ランド』の共同監督のことです。","sourceCues":[{"index":66,"start":670.0,"text":"much more complex there the latest data prove do follow news that Israel was financing Hamas it's a very dark game my god this is","end":680.0},{"index":67,"start":680.0,"text":"why they arrested now a billionaire friend of Nan but let's drop this what I'm saying is that where do I see shamelessness it's a minor example i forgot","end":690.0},{"index":68,"start":690.0,"text":"his name uh you know that coirector of no other land the Palestinian guy you know what stops me not the fact that he was beaten and so on i I don't think","end":700.0},{"index":69,"start":700.0,"text":"Israel is necessarily much worse than others here i think all of them torture beat and so on but what shocked me is that you saw the scene it's all","end":710.0}],"annotations":[{"id":"ch1-line-14-note-1","phrase":"No Other Land","kind":"context","explanation":"パレスチナ人とイスラエル人の監督らが共同制作したドキュメンタリー映画（2024年）。2025年アカデミー賞長編ドキュメンタリー賞受賞。"}]},{"id":"ch1-line-15","speaker":{"name":"Slavoj Žižek","className":"speaker-zizek"},"time":"00:11:50","english":"recorded settlers come provoke him they beat him then the police or arrest him take him claiming for health reasons he's just chained to whatever for 20 hours set free no explanation it's we are more and more approaching this open shamelessness you know the good old times where at least you felt the","japanese":"私に衝撃を与えたのは何か分かりますか？ 彼が殴られたこと自体ではありません——ここでイスラエルが他より必ずしもずっと悪いとは思わず、どこも拷問や暴行はやるものだと思っています——衝撃だったのは、その光景がすべて録画されていたことです。入植者がやって来て彼を挑発し、殴り、そこへ警察が来て彼を逮捕し、「健康上の理由」と称して連れ去り、20時間ほど何かに鎖で繋いだままにし、何の説明もなく釈放する。私たちはますます、この剥き出しの恥知らずさに近づいています。少なくとも何らかの虚偽の説明を用意する必要性を感じていた古き良き時代が懐かしいほどです。","sourceCues":[{"index":70,"start":710.0,"text":"recorded settlers come provoke him they beat him then the police or arrest him take him claiming for","end":720.0},{"index":71,"start":720.0,"text":"health reasons he's just chained to whatever for 20 hours set free no explanation it's","end":730.0},{"index":72,"start":730.0,"text":"we are more and more approaching this open shamelessness you know the good old times where at least you felt the","end":740.0}],"annotations":[]}]}
+{
+  "id": "ch1",
+  "title": "1. Elon Musk and the Age of Shamelessness",
+  "timeRange": "00:00:10 - 00:12:20",
+  "summary": "トランプ政権の関税発動（「解放の日」）を皮切りに、ジジェクは現代の権力者（トランプ、バンス、マスク）が従来の象徴的権威とは異なる「猥褻さ」と「恥の喪失」を纏っている点を指摘する。フロイトの『トーテムとタブー』、ラカンの1968年批判、マルクス『ドイツ・イデオロギー』とマスクの比較、Uberなどのギグ経済、そしてガザ・西岸地区の現実を通じて、「恥を失うことに転覆的なものは何もない」と論じる。",
+  "genres": [
+    "philosophy",
+    "society"
+  ],
+  "topics": [
+    {
+      "id": "trumpism",
+      "name": "トランプ主義・ポピュリズム"
+    },
+    {
+      "id": "psychoanalysis",
+      "name": "精神分析"
+    },
+    {
+      "id": "may-1968",
+      "name": "1968年と文化革命の転用"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch1-line-1",
+      "speaker": {
+        "name": "Flo Read",
+        "className": "speaker-host"
+      },
+      "time": "00:00:10",
+      "english": "so I want to start by wishing you a happy liberation day today marks the moment that Donald Trump imposed tariffs on almost every country in the world except did you read it russia and North Korea literally it's literally it's incredible a left-leaning optimist might say this marks the end of an age of craven free trade are you such an optimist do you feel liberated no for for now I will begin with a",
+      "japanese": "まずは「解放の日おめでとう」と申し上げるところから始めたいと思います。今日、ドナルド・トランプがロシアと北朝鮮を除く世界のほぼすべての国に関税を課しました——読みましたか？ 文字通り信じられないことです。左派寄りの楽観主義者なら、これは卑屈な自由貿易の時代の終わりを告げるものだと言うかもしれません。あなたはそうした楽観主義者ですか？ 解放されたと感じますか？",
+      "sourceCues": [
+        {
+          "index": 0,
+          "start": 10.0,
+          "text": "so I want to start by wishing you a happy liberation day today marks the moment that Donald Trump imposed tariffs on almost every",
+          "end": 20.0
+        },
+        {
+          "index": 1,
+          "start": 20.0,
+          "text": "country in the world except did you read it russia and North Korea literally it's literally it's incredible a left-leaning optimist",
+          "end": 30.0
+        },
+        {
+          "index": 2,
+          "start": 30.0,
+          "text": "might say this marks the end of an age of craven free trade are you such an optimist do you feel liberated no for for now I will begin with a",
+          "end": 40.0
+        }
+      ],
+      "annotations": [
+        {
+          "id": "ch1-line-1-note-1",
+          "phrase": "craven free trade",
+          "kind": "language",
+          "explanation": "cravenは「卑屈な、臆病な」の意。新自由主義的な自由貿易への追従を皮肉る硬めの表現。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-2",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:00:30",
+      "english": "rather simple trip joke but it's very realist times which are today it's suicidal to be an optimist because you are just all the time disappointed if you are a pessimist then from time to time something small happens here and there you know which gives you some hope but I really think that here I sympathize with my friend although we had disagreements Jiannis Vufakis we have great disagreements but nonetheless everything has to be rethought when people like Trump Vance Elon Musk is this in the",
+      "japanese": "いいえ。まずは単純なジョークから始めますが、とても現実的な話です。今日のような時代に楽観主義者でいるのは自殺行為です。いつも失望することになるからです。悲観主義者でいれば、たまにあちこちで小さなことが起きて、少しは希望が持てる。ただ、ここでは大きな意見の相違はあるものの友人のヤニス・バルファキスに共感します。トランプやバンス、イーロン・マスクのような人々がアメリカで統治者になったとき、あらゆるものを考え直さなければなりません。",
+      "sourceCues": [
+        {
+          "index": 3,
+          "start": 40.0,
+          "text": "rather simple trip joke but it's very realist times which are today it's suicidal to be an optimist because you are just all the time disappointed",
+          "end": 51.0
+        },
+        {
+          "index": 4,
+          "start": 51.0,
+          "text": "if you are a pessimist then from time to time something small happens here and there you know which gives you some",
+          "end": 60.0
+        },
+        {
+          "index": 5,
+          "start": 60.0,
+          "text": "hope but I really think that here I sympathize with my friend although we had disagreements Jiannis Vufakis we",
+          "end": 70.0
+        },
+        {
+          "index": 6,
+          "start": 70.0,
+          "text": "have great disagreements but nonetheless everything has to be rethought when people like Trump Vance Elon Musk is this in the",
+          "end": 80.0
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "ch1-line-3",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:01:20",
+      "english": "United States become those who rule because what are they they are no longer traditional but by traditional I not mean 17th century i mean even a couple of decades ago figures of authority the first thing is that obscenity even making jokes about himself is part of their image that's why I found something terribly wrong with all those left liberal comedians like John Stewart who just repeat this regular jokes making fun of Trump sorry Trump is already a caricature of himself in some sense of first to be so that I don't lose time sorry reought here especially",
+      "japanese": "彼らは何者なのか？ 彼らはもはや伝統的な——ここでいう伝統的とは17世紀ではなく、ほんの二、三十年前の意味ですが——権威の象徴ではありません。まず、猥褻さや自分自身を茶化すことすら彼らのイメージの一部になっています。だからこそ、ジョン・スチュワートのような左派リベラル系コメディアンがトランプをからかう決まりきったジョークを繰り返すことに、私はひどい間違いを感じるのです。悪いが、トランプはすでに自分自身の戯画（カリカチュア）なのです。",
+      "sourceCues": [
+        {
+          "index": 7,
+          "start": 80.0,
+          "text": "United States become those who rule because what are they they are no longer traditional but by",
+          "end": 90.0
+        },
+        {
+          "index": 8,
+          "start": 90.0,
+          "text": "traditional I not mean 17th century i mean even a couple of decades ago figures of authority the first thing is that obscenity",
+          "end": 100.0
+        },
+        {
+          "index": 9,
+          "start": 100.0,
+          "text": "even making jokes about himself is part of their image that's why I found something terribly",
+          "end": 110.0
+        },
+        {
+          "index": 10,
+          "start": 110.0,
+          "text": "wrong with all those left liberal comedians like John Stewart who just repeat this regular jokes making fun of Trump sorry Trump is",
+          "end": 120.0
+        },
+        {
+          "index": 11,
+          "start": 120.0,
+          "text": "already a caricature of himself in some sense of first to be so that I don't lose time sorry reought here especially",
+          "end": 130.0
+        }
+      ],
+      "annotations": [
+        {
+          "id": "ch1-line-3-note-1",
+          "phrase": "a caricature of himself",
+          "kind": "language",
+          "explanation": "「彼自身の戯画」。対象がすでに誇張・自己パロディ化しているため、通常の風刺が効かなくなることを示す表現。"
+        }
+      ]
+    },
+    {
+      "id": "ch1-line-4",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:02:00",
+      "english": "I'm saying this without any trace of irony very seriously with a standard feminist attitude which tries to blame somehow find it patriarchy and so on probably it is but not in the usual traditional sense i here refer to the best of critical theory already in the late30s adorno the great one wrote a wonderful text where he emphasized that figures like Hitler they are not paternal figures they function in a totally different way now there there are debates how do they function one nice Freudian theory is that you know in his totem and taboo Freud has this",
+      "japanese": "ある意味で、まず時間を無駄にしないように言うと——皮肉など一切なしに大真面目に言っていますが——標準的なフェミニズムの態度のように、そこを家父長制のせいにして見出そうとする試みについては、おそらくそうなのでしょうが、通常の伝統的な意味においてではありません。ここで私は最良の批判理論を引き合いに出します。すでに1930年代後半に、偉大なアドルノが素晴らしいテクストを書き、ヒトラーのような人物は父性的な存在ではなく、まったく異なる仕方で機能するのだと強調しました。",
+      "sourceCues": [
+        {
+          "index": 12,
+          "start": 130.0,
+          "text": "I'm saying this without any trace of irony very seriously with a standard feminist attitude which tries",
+          "end": 140.0
+        },
+        {
+          "index": 13,
+          "start": 140.0,
+          "text": "to blame somehow find it patriarchy and so on probably it is but not in the usual",
+          "end": 150.0
+        },
+        {
+          "index": 14,
+          "start": 150.0,
+          "text": "traditional sense i here refer to the best of critical theory already in the late30s adorno the great one wrote a wonderful",
+          "end": 160.0
+        },
+        {
+          "index": 15,
+          "start": 160.0,
+          "text": "text where he emphasized that figures like Hitler they are not paternal figures they function in a totally",
+          "end": 170.0
+        },
+        {
+          "index": 16,
+          "start": 170.0,
+          "text": "different way now there there are debates how do they function one nice Freudian theory is that you know in his totem and taboo Freud has this",
+          "end": 180.0
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "ch1-line-5",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:02:50",
+      "english": "mythic history of there was father primordial father who terrorized all the family rape had sex with all women and then sons gather kill the father the father returns as a ghost a symbolic authority that's how we get normal symbolic power lung gave a proper interpretation of this he said freud got it wrong first comes the symbolic father and today with figures like uh Kim Jong-un Trump and so on these are figures of primordial father in all their obscenity but are they even I think things get so perversed are they even paternal figures no matter how perverted look I was thinking about not too much but nonetheless Elon Musk as a figure you know and you know what he reminded me",
+      "japanese": "では、彼らはいかに機能するのか議論があります。フロイトの興味深い理論の一つは、『トーテムとタブー』における神話的歴史です。家族全員を恐怖に陥れ、すべての女性と性交する原初の父がいて、息子たちが集まってその父を殺すと、父は亡霊、すなわち象徴的権威として戻ってくる。こうして通常の象徴的権力が生まれます。ラカンはこれに適切な解釈を与えました。彼は、フロイトは間違っている、まず象徴的父が先に来るのだと言いました。そして今日、金正恩やトランプのような人物は、あらゆる猥褻さをまとった原初の父の像です。しかし、事態はそこまで倒錯してしまっているわけですが、彼らはどれほど倒錯していようとも、そもそも父性的な存在とさえ言えるのでしょうか？",
+      "sourceCues": [
+        {
+          "index": 17,
+          "start": 180.0,
+          "text": "mythic history of there was father primordial father who terrorized all the family rape had sex with all women",
+          "end": 190.0
+        },
+        {
+          "index": 18,
+          "start": 190.0,
+          "text": "and then sons gather kill the father the father returns as a ghost a symbolic authority that's how we get normal symbolic power lung gave",
+          "end": 200.0
+        },
+        {
+          "index": 19,
+          "start": 200.0,
+          "text": "a proper interpretation of this he said freud got it wrong first comes the symbolic father and today with figures like",
+          "end": 210.0
+        },
+        {
+          "index": 20,
+          "start": 210.0,
+          "text": "uh Kim Jong-un Trump and so on these are figures of primordial father in all their obscenity but are",
+          "end": 220.0
+        },
+        {
+          "index": 21,
+          "start": 220.0,
+          "text": "they even I think things get so perversed are they even paternal figures no matter how perverted look",
+          "end": 230.0
+        },
+        {
+          "index": 22,
+          "start": 230.0,
+          "text": "I was thinking about not too much but nonetheless Elon Musk as a figure you know and you know what he reminded me",
+          "end": 240.0
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "ch1-line-6",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:03:50",
+      "english": "of marks in I think his worst work in manuscript German ideology he gives there a theory of how communism will look and he says you will change your do different thing in the morning you will work on a field in the afternoon you will write books in the evening you will get and so on isn't this how musk works for two hours he makes plan how to fly to Mars then what to do with Tesla then how to fire 5,000 more federal employees and so on with him you get this absolute madness of you know jumping from here to there and it's the same with his sex relations the last time I read is that he says 13 or 14 children each of them of course with a different woman mhm and it's something so perverted you know that I learned from friends in LA that for his daughters",
+      "japanese": "見てください、あまり深くではないもののイーロン・マスクという人物について考えていたのですが、彼が誰を思い出させたか分かりますか？ マルクスです。私の考えでは彼の最悪の著作である草稿『ドイツ・イデオロギー』の中で、彼は共産主義がどのようなものになるかという理論を述べていて、人は朝には畑で働き、昼には本を書き、夕方には批評をする、といった具合にいろいろなことをすると書いています。マスクの働き方はまさにこれではないですか？ 2時間は火星へ飛ぶ計画を立て、次はテスラをどうするか、その次はさらに5,000人の連邦職員をどう解雇するか、といった具合です。彼の場合、あちこちへ飛び回る絶対的な狂気が見られます。",
+      "sourceCues": [
+        {
+          "index": 23,
+          "start": 240.0,
+          "text": "of marks in I think his worst work in manuscript German ideology he gives there a theory of how communism will look",
+          "end": 250.0
+        },
+        {
+          "index": 24,
+          "start": 250.0,
+          "text": "and he says you will change your do different thing in the morning you will work on a field in the afternoon you will write books",
+          "end": 260.0
+        },
+        {
+          "index": 25,
+          "start": 260.0,
+          "text": "in the evening you will get and so on isn't this how musk works for two hours he makes plan how to fly to Mars then what to",
+          "end": 270.0
+        },
+        {
+          "index": 26,
+          "start": 270.0,
+          "text": "do with Tesla then how to fire 5,000 more federal employees and so on with him you get this absolute madness of you know jumping",
+          "end": 280.0
+        },
+        {
+          "index": 27,
+          "start": 280.0,
+          "text": "from here to there and it's the same with his sex relations the last time I read is that he says 13 or 14 children",
+          "end": 290.0
+        },
+        {
+          "index": 28,
+          "start": 290.0,
+          "text": "each of them of course with a different woman mhm and it's something so perverted you know that I learned from friends in LA that for his daughters",
+          "end": 300.0
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "ch1-line-7",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:04:40",
+      "english": "he constructed it's not just homeschooling that teachers came but he constructed a small high school just for a couple of his children where they were taught the way he wanted which meant uh no humanities no music no foreign languages no just other things isn't in this almost something I would say in a naive way communist in the sense of free it's a false form of freedom you know in the sense of as if freedom is you jump here there and so on and so my conclusion so that I don't lose myself uh isn't a figure like Musk the last outcome unexpected",
+      "japanese": "そして彼の性関係も同じです。最後に読んだところでは、13人か14人の子どもがいて、もちろんそれぞれ別の女性との間にもうけています。しかも実に倒錯しているのは、ロサンゼルスの友人から聞いた話ですが、彼は子どもたちのために——単に家庭教師が来るホームスクーリングではなく——ほんの数人の子どもだけの小さな高校を作り、自分の望む通りに教えさせたというのです。それは人文学なし、音楽なし、外国語なし、それ以外のものだけという意味でした。これはある意味で、素朴な言い方をすれば、偽りの自由——まるで自由とはあちこちへ飛び回ることであるかのような——という意味で共産主義的ですらないでしょうか？",
+      "sourceCues": [
+        {
+          "index": 29,
+          "start": 300.0,
+          "text": "he constructed it's not just homeschooling that teachers came but he constructed a small high school",
+          "end": 310.0
+        },
+        {
+          "index": 30,
+          "start": 310.0,
+          "text": "just for a couple of his children where they were taught the way he wanted which meant uh no humanities no music no foreign",
+          "end": 320.0
+        },
+        {
+          "index": 31,
+          "start": 320.0,
+          "text": "languages no just other things isn't in this almost something I would say in a naive way",
+          "end": 330.0
+        },
+        {
+          "index": 32,
+          "start": 330.0,
+          "text": "communist in the sense of free it's a false form of freedom you know in the sense of as if freedom is you jump here there and so on and",
+          "end": 340.0
+        },
+        {
+          "index": 33,
+          "start": 340.0,
+          "text": "so my conclusion so that I don't lose myself uh isn't a figure like Musk the last outcome unexpected",
+          "end": 350.0
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "ch1-line-8",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:05:40",
+      "english": "of 68 when we were dreaming think about how to avoid alienated language or wonder i think the only way to understand this new right-wing populist politicians is to see them as the final outcome of 68 68 was a very ambiguous event it it is a big the biggest model of how the system appropriated what it was perceived to be a subversive movement there were three main goals they said against factories for more creative work they said sexual liberation and they said against alienated universities studying must be more individual creative that's what we are getting today in a perverted form instead of this being just one of the numbers putting together a car you get uh you get precarious work which is I think the most horrible thing you can imagine",
+      "japanese": "それで話を見失わないうちに結論を言うと、マスクのような人物は、私たちが疎外された労働をどう避けるか夢見ていた1968年の、最後の予期せぬ帰結ではないでしょうか。この新しい右派ポピュリスト政治家たちを理解する唯一の方法は、彼らを68年の最終的な帰結として見ることだと思います。68年は非常に両義的な出来事でした。転覆的な運動だと見なされていたものを、体制がいかに取り込んでしまったかを示す最大のモデルです。主な目標は3つありました。工場に反対しより創造的な労働を求めること、性の解放、そして疎外された大学に反対し、学びはより個人的で創造的でなければならないということ。それが今日、倒錯した形で実現されているのです。",
+      "sourceCues": [
+        {
+          "index": 34,
+          "start": 350.0,
+          "text": "of 68 when we were dreaming think about how to avoid alienated language or wonder i think the only way",
+          "end": 360.0
+        },
+        {
+          "index": 35,
+          "start": 360.0,
+          "text": "to understand this new right-wing populist politicians is to see them as the final outcome of",
+          "end": 371.0
+        },
+        {
+          "index": 36,
+          "start": 371.0,
+          "text": "68 68 was a very ambiguous event it it is a big the biggest model of how",
+          "end": 380.0
+        },
+        {
+          "index": 37,
+          "start": 380.0,
+          "text": "the system appropriated what it was perceived to be a subversive movement there were three main goals they said against",
+          "end": 390.0
+        },
+        {
+          "index": 38,
+          "start": 390.0,
+          "text": "factories for more creative work they said sexual liberation and they said against alienated universities",
+          "end": 400.0
+        },
+        {
+          "index": 39,
+          "start": 400.0,
+          "text": "studying must be more individual creative that's what we are getting today in a perverted form instead of this being",
+          "end": 410.0
+        },
+        {
+          "index": 40,
+          "start": 410.0,
+          "text": "just one of the numbers putting together a car you get uh you get precarious work which is I think the most horrible thing you can imagine",
+          "end": 420.0
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "ch1-line-9",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:06:50",
+      "english": "because you know what it's ingenious look for me a typical capitalist company today is something like Uber they claim we have nothing to do with capitalism we are poor neutral mediators we have people who offer something cars I mean drives and people who need them we just bring them together and the idea beneath it it works so well ideologically is that you who think you are exploited you are all small capitalists they claim look at the precarious worker if you are Uber driver or work artificially on a computer you own your means of production so Marxist exploitation how can you be a victim if you are a perpetrator a victim yes so this is how this lesson of against alienated factory work was appropriated then education well you see this realized not only in the United but now in England how precisely this higher class humanities department now I know what happened with my friend Frank Ruda in Dundee",
+      "japanese": "車を組み立てるただの番号の一つになる代わりに、あなたが手に入れるのは不安定労働（プレカリアート労働）であり、これは想像しうる最も恐ろしいものだと思います。なぜか分かりますか？ 実に巧妙だからです。私にとって今日の典型的な資本主義企業はUberのようなものです。彼らは主張します。「私たちは資本主義とは何の関係もない、純粋で中立的な仲介者にすぎない。運転を提供する人と必要とする人がいて、私たちはただ引き合わせているだけだ」と。そしてその背後にあるイデオロギー的に実によく機能する考え方は、「搾取されていると思っているお前たちは、全員が小さな資本家なのだ」というものです。不安定労働者を見てみてください。Uberの運転手であれパソコンで働く人であれ、あなたは自分の生産手段を所有している。だからマルクス主義的な搾取は成り立たない——自分が加害者なのにどうして被害者でありうるのか？ こうして「疎外された工場労働への反対」という教訓は取り込まれたのです。",
+      "sourceCues": [
+        {
+          "index": 41,
+          "start": 420.0,
+          "text": "because you know what it's ingenious look for me a typical capitalist company today is something like Uber",
+          "end": 430.0
+        },
+        {
+          "index": 42,
+          "start": 430.0,
+          "text": "they claim we have nothing to do with capitalism we are poor neutral mediators we have people who offer something cars I mean drives and people",
+          "end": 440.0
+        },
+        {
+          "index": 43,
+          "start": 440.0,
+          "text": "who need them we just bring them together and the idea beneath it it works so well ideologically is that you who think",
+          "end": 450.0
+        },
+        {
+          "index": 44,
+          "start": 450.0,
+          "text": "you are exploited you are all small capitalists they claim look at the precarious worker if you are Uber driver or work artificially",
+          "end": 460.0
+        },
+        {
+          "index": 45,
+          "start": 460.0,
+          "text": "on a computer you own your means of production so Marxist exploitation how can you be a victim if you are a perpetrator a victim yes so this is",
+          "end": 470.0
+        },
+        {
+          "index": 46,
+          "start": 470.0,
+          "text": "how this lesson of against alienated factory work was appropriated then education well you see this realized not",
+          "end": 480.0
+        },
+        {
+          "index": 47,
+          "start": 480.0,
+          "text": "only in the United but now in England how precisely this higher class humanities department now I know what happened with my friend Frank Ruda in Dundee",
+          "end": 490.0
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "ch1-line-10",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:07:50",
+      "english": "at Kingston here and so on they claim precisely this is abstract university not connected with real life and so on and sexuality it goes by itself what you I uh you get this so-called free sexuality and so on which is very commodified it's not so my just to finish my I think that I was there I'm old enough in",
+      "japanese": "次に教育です。これはアメリカだけでなく今やイギリスでも実現しているのを目にしますが、まさにこうした一流の人文学部が——ダンディーにいる友人のフランク・ルーダに起きたことや、ここのキングストン大学でのことも知っていますが——「現実の生活と結びついていない抽象的な大学だ」と主張されて削られていくのです。そしてセクシュアリティは言うまでもありません。いわゆる自由な性というものを手に入れますが、それは高度に商品化されています。",
+      "sourceCues": [
+        {
+          "index": 48,
+          "start": 490.0,
+          "text": "at Kingston here and so on they claim precisely this is abstract university not connected with real life and so on and sexuality it",
+          "end": 500.0
+        },
+        {
+          "index": 49,
+          "start": 500.0,
+          "text": "goes by itself what you I uh you get this so-called free sexuality and so on which is very commodified",
+          "end": 510.0
+        },
+        {
+          "index": 50,
+          "start": 510.0,
+          "text": "it's not so my just to finish my I think that I was there I'm old enough in",
+          "end": 520.0
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "ch1-line-11",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:08:30",
+      "english": "68 like I was 17 18 I was not participating but observing it and my impression was that something bothered me already at that point this hidden anti-feminist aspect which was hysteria was perceived as a that term hysterics just uh provoke but they really need want a new master perversion was supposed to be good the big lesson and Freud already said this it's wonderful Freud says nowhere is the unconscious more inaccessible than in a perversion because would have thought it's the opposite you know isn't the pervert one who brings out all the dirty stuff does all the disgusting drinks no Lung also returns to Freud here and says that every power structure need at its hidden obscene underground perverts to do it lon's critique of 68 is very interesting he opposes himself to this formula",
+      "japanese": "締めくくりに言うと、私はそこにいましたし、もう十分年を取っています。68年には17歳か18歳で、参加はせず観察していましたが、すでにその時点で私を悩ませていたものがありました。隠れた反フェミニズム的側面です。ヒステリーというものが——ヒステリー患者はただ挑発しているだけで、本当は新しい主人を求めているのだ、と見なされていました。そして倒錯こそが良いものだとされたのです。しかしフロイトはすでに素晴らしいことを言っています。無意識が倒錯においてほど近づきがたい場所はない、と。普通は逆だと思うでしょう？ 倒錯者こそが汚いものをすべて表に出し、おぞましいことを全部やってのけるのではないかと。違います。ラカンもここでフロイトに立ち返り、あらゆる権力構造は、それを実行するために隠れた猥褻な地下空間に倒錯者たちを必要とするのだと言っています。",
+      "sourceCues": [
+        {
+          "index": 51,
+          "start": 520.0,
+          "text": "68 like I was 17 18 I was not participating but observing it and my impression was that something",
+          "end": 530.0
+        },
+        {
+          "index": 52,
+          "start": 530.0,
+          "text": "bothered me already at that point this hidden anti-feminist aspect which was hysteria was perceived as",
+          "end": 540.0
+        },
+        {
+          "index": 53,
+          "start": 540.0,
+          "text": "a that term hysterics just uh provoke but they really need want a new master perversion was supposed to be good the big lesson",
+          "end": 550.0
+        },
+        {
+          "index": 54,
+          "start": 550.0,
+          "text": "and Freud already said this it's wonderful Freud says nowhere is the unconscious more inaccessible than in",
+          "end": 560.0
+        },
+        {
+          "index": 55,
+          "start": 560.0,
+          "text": "a perversion because would have thought it's the opposite you know isn't the pervert one who brings out all the dirty stuff does all the disgusting",
+          "end": 570.0
+        },
+        {
+          "index": 56,
+          "start": 570.0,
+          "text": "drinks no Lung also returns to Freud here and says that every power structure need at its hidden obscene underground",
+          "end": 580.0
+        },
+        {
+          "index": 57,
+          "start": 580.0,
+          "text": "perverts to do it lon's critique of 68 is very interesting he opposes himself to this formula",
+          "end": 590.0
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "ch1-line-12",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:09:40",
+      "english": "which was popular if you speak a little bit French songs on enjoy without obstacles you know my first organization is Yes elon Musk you know pure sexual freedom yeah yeah and actually disassociated cuz he uses IVF i think Lon says something very interesting he says \"You revolutionaries want to get rid of the master but you will get a new master",
+      "japanese": "ラカンの68年批判は非常に興味深いものです。彼は、フランス語が少し分かれば馴染みのある流行の標語「jouir sans entraves（障害なしに享楽せよ）」に反対しました。私の最初の連想はイーロン・マスクです。純粋な性の自由、そう、そして実際には体外受精（IVF）を使うので身体から切り離されているのです。",
+      "sourceCues": [
+        {
+          "index": 58,
+          "start": 590.0,
+          "text": "which was popular if you speak a little bit French songs on enjoy without obstacles you know my first organization is Yes",
+          "end": 600.0
+        },
+        {
+          "index": 59,
+          "start": 600.0,
+          "text": "elon Musk you know pure sexual freedom yeah yeah and actually disassociated cuz he uses IVF i think Lon says something",
+          "end": 610.0
+        },
+        {
+          "index": 60,
+          "start": 610.0,
+          "text": "very interesting he says \"You revolutionaries want to get rid of the master but you will get a new master",
+          "end": 620.0
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "ch1-line-13",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:10:00",
+      "english": "which will be even worse.\" And I think Lon was way ahead not that he was a genius he was lucky ahead of his time these guys Elon Musk Trump are the new masters that wouldn't have been possible without the 68 revolution in what precise sense here Long says something wonderful he says \"My lesson what I'm trying to teach you protesting students is don't lose the sense of shame there is nothing subversive in losing sense of shame and I think this is so important today okay it's usually to take but not just there how Israel is doing in Gaza and I'm not simply saying Hamas is innocent and so on things get",
+      "japanese": "ラカンは非常に興味深いことを言っています。「君たち革命家たちは主人を取り除きたがっているが、君たちが手に入れるのは以前よりさらに悪い新しい主人だろう」と。そしてラカンは時代をはるかに先取りしていたと思います——天才だったからではなく、幸運にも時代の一歩先を行っていたのです。イーロン・マスクやトランプのような連中は、68年革命がなければありえなかった新しい主人たちです。正確にはどういう意味においてか？ ここでラカンは素晴らしいことを言います。「抗議する学生の君たちに私が教えようとしている教訓はこれだ。恥の感覚を失うな。恥の感覚を失うことに転覆的なものは何もない」と。",
+      "sourceCues": [
+        {
+          "index": 61,
+          "start": 620.0,
+          "text": "which will be even worse.\" And I think Lon was way ahead not that he was a genius he was lucky ahead of his time these guys Elon",
+          "end": 630.0
+        },
+        {
+          "index": 62,
+          "start": 630.0,
+          "text": "Musk Trump are the new masters that wouldn't have been possible without the 68 revolution in what precise sense",
+          "end": 640.0
+        },
+        {
+          "index": 63,
+          "start": 640.0,
+          "text": "here Long says something wonderful he says \"My lesson what I'm trying to teach you protesting students is",
+          "end": 650.0
+        },
+        {
+          "index": 64,
+          "start": 650.0,
+          "text": "don't lose the sense of shame there is nothing subversive in losing sense of shame and I think this is so important today okay",
+          "end": 660.0
+        },
+        {
+          "index": 65,
+          "start": 660.0,
+          "text": "it's usually to take but not just there how Israel is doing in Gaza and I'm not simply saying Hamas is innocent and so on things get",
+          "end": 670.0
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "ch1-line-14",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:10:50",
+      "english": "much more complex there the latest data prove do follow news that Israel was financing Hamas it's a very dark game my god this is why they arrested now a billionaire friend of Nan but let's drop this what I'm saying is that where do I see shamelessness it's a minor example i forgot his name uh you know that coirector of no other land the Palestinian guy you know what stops me not the fact that he was beaten and so on i I don't think Israel is necessarily much worse than others here i think all of them torture beat and so on but what shocked me is that you saw the scene it's all",
+      "japanese": "そしてこれは今日、極めて重要だと思います。ガザでのイスラエルの振る舞いだけではありません——もちろんハマスが無実だなどと言っているわけではなく、事態はもっと複雑です。ニュースを追っていれば分かりますが、最新のデータはイスラエルがハマスに資金提供していたことを証明していますし、実に暗いゲームです。だからこそネタニヤフの億万長者の友人が逮捕されたのですが、その話は置きましょう——私が言いたいのは、どこに厚顔無恥さ（恥知らずさ）を見るかということです。小さな例ですが、名前を忘れました、パレスチナ人の彼、『ノー・アザー・ランド』の共同監督のことです。",
+      "sourceCues": [
+        {
+          "index": 66,
+          "start": 670.0,
+          "text": "much more complex there the latest data prove do follow news that Israel was financing Hamas it's a very dark game my god this is",
+          "end": 680.0
+        },
+        {
+          "index": 67,
+          "start": 680.0,
+          "text": "why they arrested now a billionaire friend of Nan but let's drop this what I'm saying is that where do I see shamelessness it's a minor example i forgot",
+          "end": 690.0
+        },
+        {
+          "index": 68,
+          "start": 690.0,
+          "text": "his name uh you know that coirector of no other land the Palestinian guy you know what stops me not the fact that he was beaten and so on i I don't think",
+          "end": 700.0
+        },
+        {
+          "index": 69,
+          "start": 700.0,
+          "text": "Israel is necessarily much worse than others here i think all of them torture beat and so on but what shocked me is that you saw the scene it's all",
+          "end": 710.0
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "ch1-line-15",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:11:50",
+      "english": "recorded settlers come provoke him they beat him then the police or arrest him take him claiming for health reasons he's just chained to whatever for 20 hours set free no explanation it's we are more and more approaching this open shamelessness you know the good old times where at least you felt the",
+      "japanese": "私に衝撃を与えたのは何か分かりますか？ 彼が殴られたこと自体ではありません——ここでイスラエルが他より必ずしもずっと悪いとは思わず、どこも拷問や暴行はやるものだと思っています——衝撃だったのは、その光景がすべて録画されていたことです。入植者がやって来て彼を挑発し、殴り、そこへ警察が来て彼を逮捕し、「健康上の理由」と称して連れ去り、20時間ほど何かに鎖で繋いだままにし、何の説明もなく釈放する。私たちはますます、この剥き出しの恥知らずさに近づいています。少なくとも何らかの虚偽の説明を用意する必要性を感じていた古き良き時代が懐かしいほどです。",
+      "sourceCues": [
+        {
+          "index": 70,
+          "start": 710.0,
+          "text": "recorded settlers come provoke him they beat him then the police or arrest him take him claiming for",
+          "end": 720.0
+        },
+        {
+          "index": 71,
+          "start": 720.0,
+          "text": "health reasons he's just chained to whatever for 20 hours set free no explanation it's",
+          "end": 730.0
+        },
+        {
+          "index": 72,
+          "start": 730.0,
+          "text": "we are more and more approaching this open shamelessness you know the good old times where at least you felt the",
+          "end": 740.0
+        }
+      ],
+      "annotations": []
+    }
+  ]
+}
