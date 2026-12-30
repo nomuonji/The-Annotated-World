@@ -1,0 +1,112 @@
+{
+  "title": "Slavoj Žižek: Trump is a liberal fetish",
+  "heroMeta": "UnHerd · Flo Read × Slavoj Žižek · 2025年4月9日公開 · 1:17:37",
+  "description": "UnHerdのFlo Readが哲学者スラヴォイ・ジジェクを迎え、トランプ2.0政権の関税政策（「解放の日」）、イーロン・マスクと1968年の文化革命の転用、「恥の喪失」、リベラル左派にとってのフェティッシュとしてのトランプ、デジタル国家とエコロジー、さらには質疑応答でのトイレ三類型・プーチン・エイリアネーション（疎外）の擁護までを縦横に語った公開対談の全編英日対訳。",
+  "facts": [
+    {
+      "label": "話者",
+      "value": "Slavoj Žižek / Flo Read（司会）"
+    },
+    {
+      "label": "収録時間",
+      "value": "1時間17分37秒（全465字幕セグメント）"
+    },
+    {
+      "label": "公開日",
+      "value": "2025年4月9日（UnHerd）"
+    },
+    {
+      "label": "元動画",
+      "value": "YouTube（UnHerd）",
+      "url": "https://www.youtube.com/watch?v=1CS7EoRMhfs"
+    }
+  ],
+  "toc": {
+    "title": "チャプター目次",
+    "description": "元の4チャプター構成のうち長尺の2パートをテーマ別に分割し、全6チャプター（欠落なし・全465キュー完全対応）で収録しています。"
+  },
+  "sources": {
+    "title": "出典・資料",
+    "items": [
+      {
+        "before": "元動画：",
+        "url": "https://www.youtube.com/watch?v=1CS7EoRMhfs",
+        "linkText": "Slavoj Žižek: Trump is a liberal fetish — UnHerd (YouTube)",
+        "after": "（2025年4月9日公開）"
+      },
+      {
+        "before": "公式サイト：",
+        "url": "https://unherd.com/watch-listen/trump-is-a-liberal-fetish/",
+        "linkText": "UnHerd — Trump is a liberal fetish",
+        "after": ""
+      }
+    ]
+  },
+  "chapterOrder": [
+    "ch1",
+    "ch2",
+    "ch3",
+    "ch4",
+    "ch5",
+    "ch6"
+  ],
+  "genre": "philosophy",
+  "format": "講演・対談",
+  "difficulty": "C1",
+  "people": [
+    {
+      "id": "slavoj-zizek",
+      "name": "Slavoj Žižek",
+      "ja": "スラヴォイ・ジジェク"
+    },
+    {
+      "id": "flo-read",
+      "name": "Flo Read",
+      "ja": "フロー・リード"
+    }
+  ],
+  "topics": [
+    {
+      "id": "trumpism",
+      "name": "トランプ主義・ポピュリズム"
+    },
+    {
+      "id": "psychoanalysis",
+      "name": "精神分析（フロイト・ラカン）"
+    },
+    {
+      "id": "may-1968",
+      "name": "1968年と文化革命の転用"
+    },
+    {
+      "id": "liberalism-and-left",
+      "name": "リベラリズムと左派の危機"
+    },
+    {
+      "id": "digital-state-and-ecology",
+      "name": "デジタル国家とエコロジー"
+    },
+    {
+      "id": "alienation",
+      "name": "疎外の擁護・他者理解"
+    }
+  ],
+  "provenance": {
+    "coverage": "full",
+    "transcript": "unverified",
+    "translation": "unverified",
+    "rights": "unverified",
+    "basis": "YouTube自動生成英語字幕（全465セグメント）をそのまま基に作成。人名・書名等の明らかな自動字幕誤変換（例: Lacan, Varoufakis, Kurosawa等）を整形し、全編を省略なしで英日対訳化。",
+    "sourceUrl": "https://www.youtube.com/watch?v=1CS7EoRMhfs"
+  },
+  "youtubeCapture": {
+    "provider": "youtube",
+    "videoId": "1CS7EoRMhfs",
+    "method": "youtube-auto-captions",
+    "language": "en",
+    "tool": "youtube_mcp:get_video_transcript",
+    "capturedAt": "2026-12-30T06:07:34Z",
+    "sha256": "075f55975c3d66f799551e81ec245f9209b4c23e881a378295a251bb941e41ec",
+    "transport": "youtube-direct"
+  }
+}
