@@ -38,7 +38,20 @@ try{
  }
  assert.equal(await p.locator('#result-grid .aw-cover-failed .cover-fallback:visible').count(),2);
  await p.locator('#find').fill('zizek');report.fallbacks.push({path:'/library/',condition:'all images and external resources blocked',pass:true});
- await p.goto(base+'/');const videoCovers=p.locator('#video-shelf .document-cover');assert.equal(await videoCovers.count(),2);for(const cover of await videoCovers.all()){await cover.scrollIntoViewIfNeeded();await cover.locator('.source-thumbnail[hidden]').waitFor({state:'attached',timeout:10000});await cover.locator('.cover-fallback').waitFor({state:'visible',timeout:10000});}assert.equal(await p.locator('#video-shelf .cover-fallback:visible').count(),2);report.fallbacks.push({path:'/',condition:'source thumbnails and scene art blocked',pass:true});
+ await p.goto(base+'/');
+ const catalogResponse=await p.request.get(base+'/catalog.json');
+ assert.ok(catalogResponse.ok(),'Catalog must be available for the video fallback audit');
+ const videoDocs=(await catalogResponse.json()).documents.filter(d=>d.videoId).slice(0,13);
+ assert.ok(videoDocs.length>0,'Home video shelf must have source videos');
+ const videoCovers=p.locator('#video-shelf .document-cover');
+ assert.equal(await videoCovers.count(),videoDocs.length,'Every home video must have a cover');
+ for(const cover of await videoCovers.all()){
+  await cover.scrollIntoViewIfNeeded();
+  await cover.locator('.source-thumbnail[hidden]').waitFor({state:'attached',timeout:10000});
+  await cover.locator('.cover-fallback').waitFor({state:'visible',timeout:10000});
+ }
+ assert.equal(await p.locator('#video-shelf .cover-fallback:visible').count(),videoDocs.length,'Every blocked video thumbnail must show its fallback');
+ report.fallbacks.push({path:'/',condition:'source thumbnails and scene art blocked',pass:true});
  for(const id of ['slavoj-zizek-how-to-become-free','slavoj-zizek-signs-from-the-future']){
   await p.goto(base+'/read/'+id+'/?chapter=ch1');
   assert.ok(await p.locator('.study-original .sec.chapter-selected .en').first().isVisible());
