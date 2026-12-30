@@ -2,6 +2,7 @@ import {loadStructuredDocuments} from '../src/lib/document-source.mjs';
 import assert from 'node:assert/strict';
 import { readdir, readFile } from 'node:fs/promises';
 import { load } from 'cheerio';
+import { sourceCueCoverageError } from '../src/lib/source-cue-ranges.mjs';
 const sources=await loadStructuredDocuments();
 const home=load(await readFile('dist/library/index.html','utf8'));
 assert.equal(home('.document-entry').length,sources.length,'Library should list every source exactly once');
@@ -74,11 +75,11 @@ for(const {id,document,chapters,bodyHtml} of sources){
   assert.equal(page('.note.annotation-converted').length,expected.length,id+': visible duplicate note panel');
  }else{
   const cues=chapters.flatMap(ch=>ch.utterances.flatMap(u=>u.sourceCues));
-  assert.equal(cues.length,document.youtubeCapture.sourceCueCount,'Full transcript source cue count differs');
+  assert.equal(sourceCueCoverageError(cues,document.youtubeCapture.sourceCueCount),null,
+   'NO OMISSION: complete source captions must appear in order');
   if(id==='slavoj-zizek-how-to-become-free'){
    assert.equal(cues.length,1533,'Žižek 95-minute lesson must include all 1533 cues');
   }
-  assert.deepEqual(cues.map(cue=>cue.index),Array.from({length:document.youtubeCapture.sourceCueCount},(_,i)=>i),'NO OMISSION: each caption exactly once');
   assert.equal(page('.utterance').length,expected.length,'Every translated passage must be present in the reader');
   assert.equal(page('.ja').length,expected.length,'No Japanese translation may be omitted');
  }

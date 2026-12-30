@@ -17,6 +17,7 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: node --test scripts/verify-youtube-caption-capture.test.mjs
       - run: npm run prose:test
+      - run: node --test scripts/test-source-cue-ranges.mjs
       - run: npm run content:check
       - name: Test independent book collation
         if: ${{ hashFiles('scripts/audit-gatsby-source.test.mjs') != '' }}

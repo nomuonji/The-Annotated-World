@@ -1,0 +1,406 @@
+{
+  "id": "ch2",
+  "title": "2. What is Technofeudalism?",
+  "timeRange": "00:01:00 - 00:06:59",
+  "summary": "バルファキスは資本主義を市場そのものと同一視せず、封建制の地代に代わって利潤が重要になった経済体制として説明する。金融危機後の量的緩和と緊縮、ビッグテックのクラウド資本とクラウド・レントを取り上げ、アルゴリズムが市場を迂回するという見方を示す。",
+  "genres": [
+    "society",
+    "technology"
+  ],
+  "topics": [
+    {
+      "id": "technofeudalism",
+      "name": "テクノ封建制"
+    },
+    {
+      "id": "cloud-capital",
+      "name": "クラウド資本とクラウド・レント"
+    },
+    {
+      "id": "central-banks",
+      "name": "中央銀行と金融政策"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch2-line-1",
+      "time": "00:01:00",
+      "speaker": {
+        "name": "Yanis Varoufakis",
+        "className": "speaker-varoufakis"
+      },
+      "english": "It sounds absurd to to hear somebody like me saying that capitalism is finished, because wherever you look what you see is a triumph of capital over labor, over polit, politics, a wholesale cap capitalist triumph. And yet here I am saying that capitalism is already gone. So, to be specific here, um, uh, what do I mean by capitalism? What do we mean by capitalism? It's not markets. The idea that capitalism is a system of markets is very, very weak. And it doesn't really capture what capitalism was supposed to be about. Capitalism was supposed to be the, the economic system that, uh, followed from the great transformation of feudalism, uh, that, uh, shifted power from the owners of land to the owners of machinery, of capital, of produced means of production. And also channeled all economic activity through markets. That's where markets come in. So, labor markets, real estate markets, which didn't exist under feudalism. So profit takes over from ground rent. And markets engulf the whole of economic um activity. That in my view is on already on the way out if not dead and bu already since 20 8.",
+      "japanese": "私のような人間が「資本主義は終わった」と言うのは、馬鹿げて聞こえるでしょう。どこを見ても、労働や政治に対する資本の勝利が見えるからです。まさに資本の全面的な勝利です。それでも私は、資本主義はすでに去ったと言っています。では、もう少しはっきりさせましょう。資本主義とは何を指すのでしょうか。市場のことではありません。資本主義を市場のシステムと定義するだけでは、その本質を十分に捉えられません。資本主義とは、封建制からの大変革を経て生まれた経済体制です。権力は土地の所有者から、機械や資本、つまり生産された生産手段の所有者へ移り、経済活動は市場を通じて行われるようになりました。ここで市場が重要になります。封建制にはなかった労働市場や不動産市場が生まれ、地代に代わって利潤が主役になり、市場が経済活動全体を覆ったのです。私の見方では、その体制はすでに衰退し、2008年ごろには死に絶えていたとさえ言えます。",
+      "annotations": [
+        {
+          "id": "ch2-line-1-note-1",
+          "phrase": "ground rent",
+          "kind": "context",
+          "explanation": "封建制における「地代」。バルファキスはこれを現代プラットフォームの手数料（クラウド・レント）と対比させている。"
+        }
+      ],
+      "sourceCues": [
+        {
+          "index": 6,
+          "start": 60.0,
+          "end": 70.0,
+          "text": "way to the big point you make in your latest book techn feudalism what killed capitalism could you just tell us what is techn feudalism it sounds absurd",
+          "from": 135
+        },
+        {
+          "index": 7,
+          "start": 70.0,
+          "end": 80.0,
+          "text": "to to hear somebody like me saying that capitalism is finished because wherever you look what you see is a Triumph of capital over labor over polit politics"
+        },
+        {
+          "index": 8,
+          "start": 80.0,
+          "end": 91.0,
+          "text": "a wholesale cap capitalist Triumph and yet here I am saying that capitalism is already gone so to be specific here."
+        },
+        {
+          "index": 9,
+          "start": 91.0,
+          "end": 100.0,
+          "text": "um uh what do I mean by capitalism what do we mean by capitalism it's not markets the idea that capitalism is a system of markets is"
+        },
+        {
+          "index": 10,
+          "start": 100.0,
+          "end": 110.0,
+          "text": "very very weak and it doesn't really capture what capitalism was supposed to be about capitalism was supposed to be the the economic system that uh followed from the"
+        },
+        {
+          "index": 11,
+          "start": 110.0,
+          "end": 119.0,
+          "text": "great transformation of feudalism uh that uh shifted power from the owners of land."
+        },
+        {
+          "index": 12,
+          "start": 119.0,
+          "end": 120.0,
+          "text": "to"
+        },
+        {
+          "index": 13,
+          "start": 120.0,
+          "end": 130.0,
+          "text": "the owners of Machinery of capital of produced means of production and also channeled all economic activity through markets that's where markets come"
+        },
+        {
+          "index": 14,
+          "start": 130.0,
+          "end": 140.0,
+          "text": "in so labor markets real estate markets which didn't exist under feudalism so profit takes over from ground rent and markets engulf the whole of"
+        },
+        {
+          "index": 15,
+          "start": 140.0,
+          "end": 149.0,
+          "text": "economic um activity that in my view is on already on the way out if not dead and bu already since 20."
+        },
+        {
+          "index": 16,
+          "start": 149.0,
+          "end": 150.0,
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-2",
+      "time": "00:02:30",
+      "speaker": {
+        "name": "Yanis Varoufakis",
+        "className": "speaker-varoufakis"
+      },
+      "english": "We had two major major events um outcomes following flowing out of the disaster the financial sector disaster in 2008. Uh, the first one you already mentioned. What did the great and the good do after the great crash of 2008? They got together under, if you remember, the, uh, uh, the offices of Goldman Brown in London in April 2009. And the G7 and the G20 decided to coordinate their money printing central bank money printing capacity, printed around $35 trillion what we would call quantitative eing these days quantitive easing. Yes, that's a nice, polite term. They printed huge quantities of money, I mean, torrents of cash which they gave to the financial sector to float. And at the same time every single one of them whether they admitted to it or not doesn't matter uh practiced quite harsh austerity, fiscal austerity. So you have this amazing combination. On the one hand you have the greatest liquidity in the financial circuits or financial capital in the history of capitalism, huh, huge liquidity. And at the same time very low levels of demand for investment. Because when you practice hostility aggregate demand crashes. Even if you give money to big business they're not going to invest. Because they look at the many the masses and they say, well, they can't afford to buy um expensive uh products from us so we're not going to. So they take the available liquidity and usually what they mostly did with it was to pump it back into the financial sector to buy back their own shares for instance. And therefore you had asset price inflation and price deflation at the same time.",
+      "japanese": "2008年の金融部門の破綻から、二つの大きな結果が生まれました。最初の一つは先ほど触れられましたね。大暴落の後、各国の指導者は何をしたでしょうか。ご記憶のとおり、2009年4月にロンドンのゴードン・ブラウンのもとへ集まりました。G7とG20は中央銀行による資金供給を協調させ、およそ35兆ドルを供給したという話です。今日でいう量的緩和ですね。ずいぶん丁寧な呼び名です。金融部門を支えるために、膨大な現金を流し込みました。同時に、認めようと認めまいと、彼らはそろって厳しい財政緊縮を実施しました。すると、奇妙な組み合わせが生まれます。一方では、金融の世界に資本主義史上最大の流動性があり、他方では、投資への需要がたいへん低いのです。緊縮を進めれば総需要が落ち込みます。大企業にお金を渡しても、投資はしません。大勢の人々を見て、高価な製品を買う余裕はないと考えるからです。そこで企業は、手元にある資金を金融部門に戻し、たとえば自社株を買い戻しました。その結果、資産価格のインフレと物価のデフレが同時に起きたのです。大量の資金供給と厳しい緊縮が、同時に進んだという点が重要です。",
+      "annotations": [
+        {
+          "id": "ch2-line-2-note-1",
+          "phrase": "fiscal austerity",
+          "kind": "language",
+          "explanation": "「緊縮財政」。政府支出の削減や増税で財政赤字を抑える政策。"
+        },
+        {
+          "id": "ch2-line-2-note-2",
+          "phrase": "aggregate demand",
+          "kind": "language",
+          "explanation": "「総需要」。経済全体における財・サービスへの需要の総量。"
+        },
+        {
+          "id": "ch2-line-2-note-3",
+          "phrase": "Goldman Brown",
+          "kind": "context",
+          "explanation": "自動字幕の表記です。2009年の英国首相 Gordon Brown を指す可能性があります。音声は未照合です。"
+        },
+        {
+          "id": "ch2-line-2-note-4",
+          "phrase": "$35 trillion",
+          "kind": "context",
+          "explanation": "字幕上の金額です。音声と原字幕ファイルを照合できていないため、数値は要確認です。"
+        }
+      ],
+      "sourceCues": [
+        {
+          "index": 17,
+          "start": 150.0,
+          "end": 160.0,
+          "text": "we had two major major events um outcomes following flowing out of the disaster the financial"
+        },
+        {
+          "index": 18,
+          "start": 160.0,
+          "end": 170.0,
+          "text": "sector disaster in 2008 uh the first one you already mentioned what did the Great and the good do after the great crash of"
+        },
+        {
+          "index": 19,
+          "start": 170.0,
+          "end": 180.0,
+          "text": "2008 they got together under if you remember the uh uh the offices of Goldman Brown in London in April 2009."
+        },
+        {
+          "index": 20,
+          "start": 180.0,
+          "end": 190.0,
+          "text": "and the G7 and the G20 decided to coordinate their money printing central bank money printing capacity printed around $35 trillion what we"
+        },
+        {
+          "index": 21,
+          "start": 190.0,
+          "end": 200.0,
+          "text": "would call quantitative eing these days quantitive easing yes that's a nice polite term they printed huge quantities of money I mean torrents of cash which they gave to the financial sector to float"
+        },
+        {
+          "index": 22,
+          "start": 200.0,
+          "end": 210.0,
+          "text": "and at the same time every single one of them whether they admitted to it or not doesn't matter uh practiced quite harsh austerity fiscal austerity."
+        },
+        {
+          "index": 23,
+          "start": 210.0,
+          "end": 220.0,
+          "text": "so you have this amazing combination on the one hand you have the greatest liquidity in the financial circuits or financial capital in the history of capitalism huh huge"
+        },
+        {
+          "index": 24,
+          "start": 220.0,
+          "end": 230.0,
+          "text": "liquidity and at the same time very low levels of demand for investment because when you practice hostility aggregate demand crashes even"
+        },
+        {
+          "index": 25,
+          "start": 230.0,
+          "end": 240.0,
+          "text": "if you give money to Big Business they're not going to invest because they look at the many the masses and they say well they can't afford to buy um expensive uh products from us so we're not going to."
+        },
+        {
+          "index": 26,
+          "start": 240.0,
+          "end": 250.0,
+          "text": "so they take the available liquidity and usually what they mostly did with it was to pump it back into the financial sector to buy back their own shares for instance and therefore you had asset price inflation"
+        },
+        {
+          "index": 27,
+          "start": 250.0,
+          "end": 260.0,
+          "text": "and price deflation at the same time the only investment serious investment that took place between 2009 and today",
+          "to": 36
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-3",
+      "time": "00:04:10",
+      "speaker": {
+        "name": "Yanis Varoufakis",
+        "className": "speaker-varoufakis"
+      },
+      "english": "The only investment, serious investment, that took place between 2009 and today and 2023, let's say, um, was in what I call cloud capital in big tech algorithmic machinery, machinery from, from optic fibers, server farms and so on. You know Silicon Valleys but not only Silicon Valley but also the equivalent in China. Because you have these new two big techs you have a american big tech and a chinese big tech. And why is this relevant to what I was saying before about capitalism and being replaced or killed off? Well, if profits, if my hypothesis is right in my book that profits have been replaced on the one hand by state money, the quantity vising that you mentioned and and by the massive rents retained by big tech. So every time you buy something of Amazon.com, anything between 20 and 40% of the price is schemed off by Jeff Blazers from the capitalist who actually sells whatever it is that you're buying electric bicycle, exercise bike, binoculars, you know, books, whatever. Everything you sell is charg a huge amount of what is equivalent to ground rent in fudal terms. I call it cloud rent because it is the money that capitalist vasel capitalist have to pay to big tech to to gain access to you.",
+      "japanese": "2009年から、たとえば2023年までの間に行われた本格的な投資は、私が「クラウド資本」と呼ぶもの、つまりビッグテックのアルゴリズムを動かす機械への投資でした。光ファイバーやサーバー群などです。シリコンバレーだけでなく、中国にもその相当物があります。米国と中国に、それぞれ新しい巨大なテック企業群が生まれたのです。これが、資本主義が置き換えられた、あるいは葬られたという話と、どう関係するのでしょうか。著書で示した私の仮説が正しければ、利潤に代わって、一方には国家が供給するお金、つまり先ほどの量的緩和があり、他方にはビッグテックが得る莫大なレントがあります。Amazon.comで自転車やエクササイズバイク、双眼鏡、本などを買うたびに、実際に商品を売る資本家から価格の20〜40%がジェフ・ベゾスに取られるというのです。これは封建制の地代に相当する大きな取り分です。私はそれを「クラウド・レント」と呼びます。従属する資本家が、顧客であるあなたに接触するためにビッグテックへ支払うお金だからです。",
+      "annotations": [
+        {
+          "id": "ch2-line-3-note-1",
+          "phrase": "Cloud rent",
+          "kind": "context",
+          "explanation": "バルファキスの造語。AmazonやApp Storeなどプラットフォーム支配者が市場アクセスと引き換えに徴収する手数料を指す。"
+        },
+        {
+          "id": "ch2-line-3-note-2",
+          "phrase": "Jeff Blazers",
+          "kind": "context",
+          "explanation": "自動字幕の表記です。文脈上は Amazon 創業者 Jeff Bezos を指すと考えられます。"
+        }
+      ],
+      "sourceCues": [
+        {
+          "index": 27,
+          "start": 250.0,
+          "end": 260.0,
+          "text": "and price deflation at the same time the only investment serious investment that took place between 2009 and today",
+          "from": 36
+        },
+        {
+          "index": 28,
+          "start": 260.0,
+          "end": 269.0,
+          "text": "and 2023 let's say um was in what I call Cloud capital in big Tech algorithmic Machinery Machinery from."
+        },
+        {
+          "index": 29,
+          "start": 269.0,
+          "end": 270.0,
+          "text": "from optic"
+        },
+        {
+          "index": 30,
+          "start": 270.0,
+          "end": 280.0,
+          "text": "fibers server farms and so on you know silicon valleys but not only Silicon Valley but also the equivalent in China because you have these new two big techs you have a"
+        },
+        {
+          "index": 31,
+          "start": 280.0,
+          "end": 290.0,
+          "text": "American big Tech and a Chinese big Tech and why is this relevant to what I was saying before about capitalism and being replaced or killed off"
+        },
+        {
+          "index": 32,
+          "start": 290.0,
+          "end": 299.0,
+          "text": "well if profits if my hypothesis is right in my book that profits have been replaced on the One Hand by state money the."
+        },
+        {
+          "index": 33,
+          "start": 299.0,
+          "end": 300.0,
+          "text": "quantity"
+        },
+        {
+          "index": 34,
+          "start": 300.0,
+          "end": 310.0,
+          "text": "vising that you mentioned and and by the massive rents retained by big Tech so every time you buy something of amazon.com"
+        },
+        {
+          "index": 35,
+          "start": 310.0,
+          "end": 320.0,
+          "text": "anything between 20 and 40% of the price is schemed off by Jeff Blazers from the capitalist who actually sells whatever it is that you're buying electric bicycle exercise bike"
+        },
+        {
+          "index": 36,
+          "start": 320.0,
+          "end": 329.0,
+          "text": "binoculars you know books whatever everything you sell is charg a huge amount of what is equivalent to ground rent in fudal terms."
+        },
+        {
+          "index": 37,
+          "start": 329.0,
+          "end": 330.0,
+          "text": "I"
+        },
+        {
+          "index": 38,
+          "start": 330.0,
+          "end": 340.0,
+          "text": "call it Cloud rent because it is the money that capitalist vasel capitalist have to pay to Big Tech to to gain access to you and add to",
+          "to": 124
+        }
+      ]
+    },
+    {
+      "id": "ch2-line-4",
+      "time": "00:05:30",
+      "speaker": {
+        "name": "Yanis Varoufakis",
+        "className": "speaker-varoufakis"
+      },
+      "english": "And add to this the remarkable reinforcement le mechanism, machine learning aid driven algorithms. Which, you know, take Alexa or ci or any of these interfaces. What these things do? I mean they are pieces of capital, right? But they are not capital like steam engines or indeed industrial robots, because, because they not produced means of production. They produced means of behavioral modification that has never existed before in the history of capitalism. So we train Alexa to train us to train it to train us to know us well enough to give us fantastic advice. Advice which I personally follow because when it recommends a book I usually want to read it. Okay, and then not only does it actually do the job of the advertiser of Don Draper in mman if you ever watch that great series right. But it also so it's an automated cap version of Don Draper. But unlike Don Draper and all the great advertisers such and such, and so on who were very good at implanting in your head ideas of what you wanted to buy. Yeah such and such and d d could not sell it to you. You had to go to the shops to get it. Well now the same algorithm sells it to you. It arrives on your doorstep bypassing markets. Because Amazon.com is not a market.",
+      "japanese": "そこに加わるのが、機械学習やAIを使ったアルゴリズムの、驚くべき強化の仕組みです。AlexaやSiriのようなインターフェースを考えてください。こうしたものは何をするのでしょうか。どれも資本の一種ですが、蒸気機関や産業用ロボットと同じ資本ではありません。生産された生産手段ではなく、生産された行動変容の手段なのです。資本主義の歴史にはなかったものです。私たちはAlexaを訓練して、Alexaに私たちを訓練させ、そのAlexaをまた訓練します。やがて私たちを十分に理解し、すばらしい助言をくれるようになります。私自身、その助言に従います。本を勧められると、たいてい読みたくなるからです。ドラマ『マッドメン』のドン・ドレイパーのような広告マンの仕事を、自動化しているとも言えます。ただ、かつての広告マンは欲しいという考えを人の頭に植え付けるのが得意でも、その場で商品を売ることはできませんでした。店まで行く必要があったのです。今では同じアルゴリズムが商品を売り、市場を迂回して玄関先まで届けます。Amazon.comは市場ではない、というのはそういう意味です。",
+      "annotations": [
+        {
+          "id": "ch2-line-4-note-1",
+          "phrase": "Behavioral modification",
+          "kind": "language",
+          "explanation": "「行動変容」。ここではアルゴリズムがユーザーの欲望や購買行動を直接誘導・形成する性質を指す。"
+        }
+      ],
+      "sourceCues": [
+        {
+          "index": 38,
+          "start": 330.0,
+          "end": 340.0,
+          "text": "call it Cloud rent because it is the money that capitalist vasel capitalist have to pay to Big Tech to to gain access to you and add to",
+          "from": 124
+        },
+        {
+          "index": 39,
+          "start": 340.0,
+          "end": 350.0,
+          "text": "this the remarkable reinforcement Le mechanism machine learning Aid driven algorithms which you know take Alexa or Ci or any of"
+        },
+        {
+          "index": 40,
+          "start": 350.0,
+          "end": 359.0,
+          "text": "these interfaces what these things do I mean they are pieces of capital right but they are not Capital like steam engines or indeed industrial robots because because."
+        },
+        {
+          "index": 41,
+          "start": 359.0,
+          "end": 360.0,
+          "text": "they not"
+        },
+        {
+          "index": 42,
+          "start": 360.0,
+          "end": 370.0,
+          "text": "produced means of production they produced means of Behavioral modification that has never existed before in the history of capitalism so we train Alexa to train us to train it to train"
+        },
+        {
+          "index": 43,
+          "start": 370.0,
+          "end": 380.0,
+          "text": "us to know us well enough to give us fantastic advice advice which I personally follow because when it recommends a book I usually want to read it okay and then not only does it actually do"
+        },
+        {
+          "index": 44,
+          "start": 380.0,
+          "end": 389.0,
+          "text": "the job of the advertiser of Don Draper in mman if you ever watch that great Series right but it also so it's an automated cap."
+        },
+        {
+          "index": 45,
+          "start": 389.0,
+          "end": 390.0,
+          "text": "version"
+        },
+        {
+          "index": 46,
+          "start": 390.0,
+          "end": 400.0,
+          "text": "of Don Draper but unlike Don Draper and all the great advertisers such and such and so on who were very good at implanting in your head ideas of what you wanted to buy"
+        },
+        {
+          "index": 47,
+          "start": 400.0,
+          "end": 410.0,
+          "text": "yeah such and such and d d could not sell it to you you had to go to the shops to get it well now the same algorithm sells it to you it arrives on your doorstep bypassing markets because amazon.com is"
+        },
+        {
+          "index": 48,
+          "start": 410.0,
+          "end": 419.0,
+          "text": "not a market so you're kind of describing you know we had the 2008 crisis huge amounts of money flooded into system and heading into direction of particularly.",
+          "to": 12
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+  "id": "ch6",
+  "title": "6. Inflation and Policy Solutions",
+  "timeRange": "00:18:50 - 00:24:50",
+  "summary": "インフレ抑制とクラウド資本のジレンマを整理したうえで、バルファキスは2つの政策提言を示す。(1) 中央銀行はQEの単純な逆回し（QT）ではなく、金利を一気に3.5%前後へ上げて資産バブルを冷ましつつ、欧州投資銀行（EIB）など公的グリーン投資銀行の債券購入で年間5,000億規模のグリーン投資へ資金を流すこと。(2) OECDの枠組みを超えてAmazon等の利益移転を止める本格的な「クラウド課税」を導入すること。",
+  "genres": [
+    "society",
+    "technology"
+  ],
+  "topics": [
+    {
+      "id": "central-banks",
+      "name": "中央銀行と金融政策"
+    },
+    {
+      "id": "technofeudalism",
+      "name": "テクノ封建制"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch6-line-1",
+      "time": "00:18:50",
+      "speaker": {
+        "name": "Eshe Nelson",
+        "className": "speaker-host"
+      },
+      "english": "But let's bring that to today's crisis, because you mentioned, uh, near at the start there that one of the things that could be a consequence of this is that central bankers haven't been able to, uh, combat the current rise in inflation maybe as forcefully as they otherwise would. Was that the points you were making?",
+      "japanese": "では、今の危機に話を戻しましょう。冒頭で、この状況のために中央銀行は本来できたほど強力に、現在のインフレに対処できなくなっている、とおっしゃいました。先ほどの論点の一つは、そのことだったのでしょうか。",
+      "annotations": [],
+      "sourceCues": [
+        {
+          "index": 141,
+          "start": 1130.0,
+          "end": 1138.0,
+          "text": "but let's bring that to today's crisis because you mentioned uh near at the start there that one of the things that could be a consequence of this is."
+        },
+        {
+          "index": 142,
+          "start": 1138.0,
+          "end": 1140.0,
+          "text": "that Central Bankers haven't been"
+        },
+        {
+          "index": 143,
+          "start": 1140.0,
+          "end": 1150.0,
+          "text": "able to uh combat the current rise in inflation maybe as forcefully as they otherwise would was that the points you were making it's one of the points I'm making it's one of the points I'm",
+          "to": 127
+        }
+      ]
+    },
+    {
+      "id": "ch6-line-2",
+      "time": "00:19:00",
+      "speaker": {
+        "name": "Yanis Varoufakis",
+        "className": "speaker-varoufakis"
+      },
+      "english": "It's one of the points I'm making. It's one of the points I'm making. You have this, um, two-way process. On the one hand central banks that have caused an inflationary bout in conjunction with the supply chain disruption due to the pandemic are trying to wind this down. They're trying to arrest inflation at a time when the increasing predominance the increas in power of what I call cloud capital, and its capacity to extract thre from the economy calls upon central the central bankers not to do that which they want to do in order to address inflation. So that, that is the conundrum, as I said.",
+      "japanese": "それも私の論点の一つです。ここでは二つの力が同時に働いています。一方で、中央銀行は、パンデミックによるサプライチェーンの混乱と重なって生じたインフレを抑えようとしています。他方で、私がクラウド資本と呼ぶものの力が増し、経済からレントを取り出す能力も強まっています。そのため中央銀行は、インフレ対策として自分たちが望む行動を取ることが難しくなります。先ほど言った難問とは、そのことです。",
+      "annotations": [
+        {
+          "id": "ch6-line-2-note-1",
+          "phrase": "conundrum",
+          "kind": "language",
+          "explanation": "「難問、ジレンマ」。解決が極めて難しい構造的な問題。"
+        }
+      ],
+      "sourceCues": [
+        {
+          "index": 143,
+          "start": 1140.0,
+          "end": 1150.0,
+          "text": "able to uh combat the current rise in inflation maybe as forcefully as they otherwise would was that the points you were making it's one of the points I'm making it's one of the points I'm",
+          "from": 127
+        },
+        {
+          "index": 144,
+          "start": 1150.0,
+          "end": 1160.0,
+          "text": "making you have this um two-way process on the one hand central banks that have caused an inflationary bout"
+        },
+        {
+          "index": 145,
+          "start": 1160.0,
+          "end": 1169.0,
+          "text": "in conjunction with the supply chain disruption due to the pandemic are trying to wind this down."
+        },
+        {
+          "index": 146,
+          "start": 1169.0,
+          "end": 1170.0,
+          "text": "they're trying"
+        },
+        {
+          "index": 147,
+          "start": 1170.0,
+          "end": 1180.0,
+          "text": "to arrest inflation at a time when the increasing predominance the increas in power of what I"
+        },
+        {
+          "index": 148,
+          "start": 1180.0,
+          "end": 1190.0,
+          "text": "call Cloud capital and its capacity to extract thre from the economy calls upon Central the central Bankers not to do that which they want to do in order to address"
+        },
+        {
+          "index": 149,
+          "start": 1190.0,
+          "end": 1198.0,
+          "text": "inflation so that that is the conundrum as I said and so I mean we we can't.",
+          "to": 49
+        }
+      ]
+    },
+    {
+      "id": "ch6-line-3",
+      "time": "00:19:50",
+      "speaker": {
+        "name": "Eshe Nelson",
+        "className": "speaker-host"
+      },
+      "english": "And so, I mean, we, we can't turn back time. So we can't go back and undo you know the past decade and a and a half. Nor necessarily would central bankers have responded differently. But going, but going forward, I mean. What do you think could be done differently? I mean you're not just a man of ideas, you're also a man of political action. Um, what would you, what would you like to see the shape of policy be like? How do you, you know, now you've alerted us to a a situation to avoid its escalation or to kind of take a handle on the current crisis. What would you maybe like to see?",
+      "japanese": "時間を戻すことはできません。過去15年ほどをやり直すこともできませんし、やり直せたとして中央銀行家が必ずしも違う対応をしたとは限りません。では、これからは何を変えられるでしょうか。思想家であると同時に政治の実践者でもあるあなたは、どのような政策を望みますか。今の状況を指摘されたうえで、危機の悪化を防ぎ、現在の危機に対処するには、何が必要だと考えますか。",
+      "annotations": [],
+      "sourceCues": [
+        {
+          "index": 149,
+          "start": 1190.0,
+          "end": 1198.0,
+          "text": "inflation so that that is the conundrum as I said and so I mean we we can't.",
+          "from": 49
+        },
+        {
+          "index": 150,
+          "start": 1198.0,
+          "end": 1200.0,
+          "text": "turn back time so we can't"
+        },
+        {
+          "index": 151,
+          "start": 1200.0,
+          "end": 1210.0,
+          "text": "go back and Undo You know the past decade and a and a half nor necessarily would Central Bankers have responded differently but going but going forward I mean"
+        },
+        {
+          "index": 152,
+          "start": 1210.0,
+          "end": 1220.0,
+          "text": "what do you think could be done differently I mean you're not just a man of ideas you're also a man of political action um what would you what would you like to see the shape of policy be like how do you"
+        },
+        {
+          "index": 153,
+          "start": 1220.0,
+          "end": 1228.0,
+          "text": "you know now you've alerted us to a a situation to avoid its escalation or to kind of take a handle on the current crisis."
+        },
+        {
+          "index": 154,
+          "start": 1228.0,
+          "end": 1230.0,
+          "text": "what would you maybe like to see"
+        }
+      ]
+    },
+    {
+      "id": "ch6-line-4",
+      "time": "00:20:30",
+      "speaker": {
+        "name": "Yanis Varoufakis",
+        "className": "speaker-varoufakis"
+      },
+      "english": "Well, a number of things. Firstly I think it was a very big mistake of central bankers to assume, and that was an assumption, I don't think they actually thought too much about it. That quantitative easing should simply be turned into quantitive tightening in the reverse. What do I mean by that? Remember after 2009 they started reducing interest rates, reducing, reducing, reducing until they hit the zero low bound. When that didn't work they started printing money. So they assume that quantitive tightening must be the opposite. First, they stop printing and then they increase interest rates. Look at the European Central Bank.",
+      "japanese": "いくつかあります。第一に、量的緩和をそのまま逆回しにすれば量的引き締めになる、と中央銀行家が想定したのは大きな誤りでした。おそらく、その前提を十分に考えもしなかったのでしょう。どういう意味か説明します。2009年以降、中央銀行は金利を下げ続け、ゼロ金利下限に達しました。それでもうまくいかないと、お金を供給し始めました。だから引き締めでは逆の手順を踏めばよいと考えたのです。まず資金供給を止め、それから金利を上げる、という順序です。たとえば欧州中央銀行を見てください。",
+      "annotations": [
+        {
+          "id": "ch6-line-4-note-1",
+          "phrase": "zero low bound",
+          "kind": "context",
+          "explanation": "正しくは zero lower bound（ゼロ金利下限）。名目金利をゼロ以下に下げにくい金融政策上の制約。"
+        }
+      ],
+      "sourceCues": [
+        {
+          "index": 155,
+          "start": 1230.0,
+          "end": 1240.0,
+          "text": "well a number of things firstly I think it was a very big mistake of central Bankers to assume and that was an assumption I don't think they actually thought too much about it"
+        },
+        {
+          "index": 156,
+          "start": 1240.0,
+          "end": 1250.0,
+          "text": "that quantitative easing should simply be turned into quantitive tightening in the reverse what do I mean by that"
+        },
+        {
+          "index": 157,
+          "start": 1250.0,
+          "end": 1258.0,
+          "text": "remember after 2009 they started reducing interest rates reducing reducing reducing until they hit the zero low bound when that didn't work."
+        },
+        {
+          "index": 158,
+          "start": 1258.0,
+          "end": 1260.0,
+          "text": "they started printing money"
+        },
+        {
+          "index": 159,
+          "start": 1260.0,
+          "end": 1270.0,
+          "text": "so they assume that quantitive tightening must be the opposite first they stop printing and then they increase interest rates look"
+        },
+        {
+          "index": 160,
+          "start": 1270.0,
+          "end": 1280.0,
+          "text": "at the European Central Bank H okay yes but to but to various extents because obviously only the only the bank of England is the one selling assets right lots of other central banks are still kind",
+          "to": 28
+        }
+      ]
+    },
+    {
+      "id": "ch6-line-7",
+      "time": "00:21:10",
+      "speaker": {
+        "name": "Eshe Nelson",
+        "className": "speaker-host"
+      },
+      "english": "H, okay, yes, but to, but to various extents. Because obviously only the only the Bank of England is the one selling assets, right? Lots of other central banks are still kind of reinvesting much of those.",
+      "japanese": "ええ、ただ、その程度はさまざまですね。実際に資産を売却しているのはイングランド銀行だけで、ほかの中央銀行の多くは、かなりの部分を再投資しているのではありませんか。",
+      "annotations": [],
+      "sourceCues": [
+        {
+          "index": 160,
+          "start": 1270.0,
+          "end": 1280.0,
+          "text": "at the European Central Bank H okay yes but to but to various extents because obviously only the only the bank of England is the one selling assets right lots of other central banks are still kind",
+          "from": 28
+        },
+        {
+          "index": 161,
+          "start": 1280.0,
+          "end": 1288.0,
+          "text": "of reinvesting much of those they sto prin they sto they stopped printing both ECB both the ECB and the FED stopped printing first.",
+          "to": 28
+        }
+      ]
+    },
+    {
+      "id": "ch6-line-8",
+      "time": "00:21:20",
+      "speaker": {
+        "name": "Yanis Varoufakis",
+        "className": "speaker-varoufakis"
+      },
+      "english": "They sto, prin, they sto. They stopped printing both ECB, both the ECB and the Fed stopped printing first. Stopped printing, they wound down their printing slowly month by month. And then they started in increasing interest rates.",
+      "japanese": "資金供給を止めたのです。欧州中央銀行も米連邦準備制度も、まず新たな供給を止めました。月ごとに少しずつ供給を縮め、その後に金利を上げ始めたのです。",
+      "annotations": [],
+      "sourceCues": [
+        {
+          "index": 161,
+          "start": 1280.0,
+          "end": 1288.0,
+          "text": "of reinvesting much of those they sto prin they sto they stopped printing both ECB both the ECB and the FED stopped printing first.",
+          "from": 28
+        },
+        {
+          "index": 162,
+          "start": 1288.0,
+          "end": 1290.0,
+          "text": "stopped printing they wound"
+        },
+        {
+          "index": 163,
+          "start": 1290.0,
+          "end": 1300.0,
+          "text": "down their printing slowly month by month and then they started in increasing interest rates what I had recommended was that the they they increase interest rates very",
+          "to": 92
+        }
+      ]
+    },
+    {
+      "id": "ch6-line-9",
+      "time": "00:21:30",
+      "speaker": {
+        "name": "Yanis Varoufakis",
+        "className": "speaker-varoufakis"
+      },
+      "english": "What I had recommended was that the, they, they increase interest rates very quickly, very quickly. Not by 25 basic points, or 50 basic. Take them up immediately from 0 point something to three, three and a half percent in a month. But at the same time don't stop printing: but what do I mean by printing? Print more money to channnel into productive capital, in conjunction with what I mentioned before. You remember I said, you know, for, for, for instance the European Union has the European Investment Bank. So my recommendation to the European Union was: increase interest rates immediately from minus 7% to 3 and a half% to arrest inflation. While continuing to print the same quantities of money every month, but not, don't buy Greek bonds or Italian bonds or Coca-Cola bonds. You know, but buy ei bonds and have a half a trillion per year green transition investment program in order to, to ensure that you do not fall into recession. Especially in the things that we need to invest in like you know green energy. And I was saying that before Putin invaded Ukraine. So that's one thing I think that investment program in order to to ensure that you do not fall into recession especially in the things that we need to invest in like you know green energy and I was saying that before Putin invaded Ukraine so that's one thing I think that.",
+      "japanese": "私が提案したのは、金利を非常に速く上げることでした。25や50ベーシスポイントずつではなく、ゼロ点何%から3〜3.5%へ、一か月で引き上げるのです。同時に資金供給は止めません。ここでいう資金供給とは何か。生産的な資本に向けて、もっとお金を供給することです。先ほど話したことと結びつけて考えてください。たとえばEUには欧州投資銀行があります。私がEUに提案したのは、インフレを抑えるために金利をマイナス7%から直ちに3.5%へ引き上げ、同時に毎月の資金供給量を維持することでした。ただし、ギリシャやイタリア、コカ・コーラの債券ではなく、欧州投資銀行の債券を買うのです。年間5,000億規模のグリーン移行投資を行えば、グリーンエネルギーなど投資が必要な分野を支えながら、景気後退を避けられます。プーチンがウクライナに侵攻する前から、私はそう言っていました。この投資計画によって景気後退を防ぎ、特にグリーンエネルギーのような、投資が必要な分野を支えるのです。プーチンがウクライナに侵攻する前から、私はそう言っていました。これが第一の提案です。",
+      "annotations": [
+        {
+          "id": "ch6-line-9-note-1",
+          "phrase": "minus 7%",
+          "kind": "context",
+          "explanation": "自動字幕は minus 7% と記録しています。音声と元の字幕ファイルを確認できていないため、数値は要確認です。"
+        },
+        {
+          "id": "ch6-line-9-note-2",
+          "phrase": "green transition investment program",
+          "kind": "context",
+          "explanation": "字幕172と173には同一の文が記録されています。両方の字幕と時刻を保持しています。音声上の反復は未確認です。"
+        }
+      ],
+      "sourceCues": [
+        {
+          "index": 163,
+          "start": 1290.0,
+          "end": 1300.0,
+          "text": "down their printing slowly month by month and then they started in increasing interest rates what I had recommended was that the they they increase interest rates very",
+          "from": 92
+        },
+        {
+          "index": 164,
+          "start": 1300.0,
+          "end": 1310.0,
+          "text": "quickly very quickly not by 25 basic points or 50 basic take them up immediately from 0 point something to three three and a half percent"
+        },
+        {
+          "index": 165,
+          "start": 1310.0,
+          "end": 1319.0,
+          "text": "in a month but at the same time don't stop printing but what do I mean by printing."
+        },
+        {
+          "index": 166,
+          "start": 1319.0,
+          "end": 1320.0,
+          "text": "print more money"
+        },
+        {
+          "index": 167,
+          "start": 1320.0,
+          "end": 1330.0,
+          "text": "to channnel into productive capital in conjunction with what I mentioned before you remember I said you know for for for instance the European Union"
+        },
+        {
+          "index": 168,
+          "start": 1330.0,
+          "end": 1340.0,
+          "text": "has the European Investment Bank so my recommendation to the European Union was increase interest rates immediately from minus 7% to 3 and a half%"
+        },
+        {
+          "index": 169,
+          "start": 1340.0,
+          "end": 1348.0,
+          "text": "to arrest inflation while continuing to print the same quantities of money every month but not don't buy Greek."
+        },
+        {
+          "index": 170,
+          "start": 1348.0,
+          "end": 1350.0,
+          "text": "bonds or Italian bonds"
+        },
+        {
+          "index": 171,
+          "start": 1350.0,
+          "end": 1360.0,
+          "text": "or Coca-Cola bonds you know but buy EI bonds and have a half a trillion per year green transition"
+        },
+        {
+          "index": 172,
+          "start": 1360.0,
+          "end": 1370.0,
+          "text": "investment program in order to to ensure that you do not fall into recession especially in the things that we need to invest in like you know Green energy and I was saying that before Putin invaded Ukraine so that's one thing I think that."
+        },
+        {
+          "index": 173,
+          "start": 1370.0,
+          "end": 1378.0,
+          "text": "investment program in order to to ensure that you do not fall into recession especially in the things that we need to invest in like you know Green energy and I was saying that before Putin invaded Ukraine so that's one thing I think that."
+        }
+      ]
+    },
+    {
+      "id": "ch6-line-5",
+      "time": "00:22:58",
+      "speaker": {
+        "name": "Yanis Varoufakis",
+        "className": "speaker-varoufakis"
+      },
+      "english": "Banks should pluck the money tree, but in conjunction with investment banks, green investment banks. I would prefer them to be public because private investment banks don't really exist that actually invest in things that humanity needs and pay. We have COP 28 now. It, this is a major cop out and you can see that no one is seriously thinking about where the money is going to come from. Uh we have fiscally stressed governments the, all the, it's green washing.",
+      "japanese": "中央銀行は資金を供給し、それを投資銀行、特にグリーン投資銀行と組み合わせるべきです。私は公的な銀行が望ましいと思います。人類に必要なものへ実際に投資する民間の投資銀行は、ほとんどありません。COP28を見ても、必要なお金をどこから持ってくるのか、誰も真剣に考えていないようです。政府は財政的に厳しく、これでは大きな言い逃れやグリーンウォッシュになってしまいます。",
+      "annotations": [
+        {
+          "id": "ch6-line-5-note-1",
+          "phrase": "green washing",
+          "kind": "language",
+          "explanation": "「グリーンウォッシュ」。実態を伴わずに環境配慮をアピールする見せかけの取り組み。"
+        }
+      ],
+      "sourceCues": [
+        {
+          "index": 174,
+          "start": 1378.0,
+          "end": 1380.0,
+          "text": "Banks should pluck"
+        },
+        {
+          "index": 175,
+          "start": 1380.0,
+          "end": 1390.0,
+          "text": "the money tree but in conjunction with investment Banks green investment Banks I would prefer them to be public because private investment Banks don't really"
+        },
+        {
+          "index": 176,
+          "start": 1390.0,
+          "end": 1400.0,
+          "text": "exist that actually invest in things that Humanity needs and pay we have cop 28 now it this is a major cop out and you can see that"
+        },
+        {
+          "index": 177,
+          "start": 1400.0,
+          "end": 1408.0,
+          "text": "no one is seriously thinking about where the money is going to come from uh we have fiscally stressed governments the all the it's."
+        },
+        {
+          "index": 178,
+          "start": 1408.0,
+          "end": 1410.0,
+          "text": "green washing but",
+          "to": 13
+        }
+      ]
+    },
+    {
+      "id": "ch6-line-6",
+      "time": "00:23:28",
+      "speaker": {
+        "name": "Yanis Varoufakis",
+        "className": "speaker-varoufakis"
+      },
+      "english": "But if we had that, okay, that's one thing I would like to see. The second thing I would like to see is a serious digital tax, um, a, a, a cloud tax. I would put it very simply. Uh there's no way of taxing Amazon properly whatever the OECD has done. Uh, is simply not bothering Jeff basos at all. He continues to pay, pay exactly zero because he's got the best accountants in the world. And he can always buy and sell IP licenses for whatever amount of money is necessary to report zero profits in Ireland. Um, this is why we need to impose serious cloud taxes and make sure that that money is what replenishes aggregate demand in our countries. So these are just a couple of ideas of how to maintain aggregate demand. Divert it into investment into the things society needs especially in view of the climate catastrophe that we're facing. Okay and at the same time have interest rates going up in order to slowly deflate the asset bubbles that create where that quantity easing created in conjunction with the pandemic.",
+      "japanese": "それが第一の提案です。第二に、実効性のあるデジタル課税、いわばクラウド課税が必要です。簡単に言えば、OECDが何をしても、Amazonに十分課税できていません。ジェフ・ベゾスには世界有数の会計士がついているので、まったく困っていないのです。税をゼロのままにしておけますし、アイルランドで利益をゼロと報告するのに必要な額で、知的財産のライセンスを売買することもできます。だからこそ、実効性のあるクラウド課税を導入し、その税収で各国の総需要を補う必要があります。総需要を維持し、特に私たちが直面している気候危機に照らして、社会に必要なものへの投資に振り向ける。そのための提案です。同時に金利を上げ、パンデミックと重なった量的緩和が生んだ資産バブルを、ゆっくりとしぼませていきます。",
+      "annotations": [],
+      "sourceCues": [
+        {
+          "index": 178,
+          "start": 1408.0,
+          "end": 1410.0,
+          "text": "green washing but",
+          "from": 13
+        },
+        {
+          "index": 179,
+          "start": 1410.0,
+          "end": 1420.0,
+          "text": "if we had that okay that's one thing I would like to see the second thing I would like to see is a serious digital tax um a a a cloud tax I would put it very"
+        },
+        {
+          "index": 180,
+          "start": 1420.0,
+          "end": 1430.0,
+          "text": "simply uh there's no way of taxing Amazon properly whatever the oecd has done uh is simply not"
+        },
+        {
+          "index": 181,
+          "start": 1430.0,
+          "end": 1438.0,
+          "text": "bothering Jeff basos at all he continues to pay pay exactly zero because he's got the best accountants in the world and."
+        },
+        {
+          "index": 182,
+          "start": 1438.0,
+          "end": 1440.0,
+          "text": "he can always buy and sell IP"
+        },
+        {
+          "index": 183,
+          "start": 1440.0,
+          "end": 1450.0,
+          "text": "licenses for whatever amount of money is necessary to report zero profits in Ireland um this is why we need to impose serious cloud taxes"
+        },
+        {
+          "index": 184,
+          "start": 1450.0,
+          "end": 1460.0,
+          "text": "and make sure that that money is what replenishes aggregate demand in our countries so these are just a couple of ideas of how to maintain aggregate"
+        },
+        {
+          "index": 185,
+          "start": 1460.0,
+          "end": 1468.0,
+          "text": "demand divert it into investment into the things Society needs especially in view of the climate catastrophe that we're facing."
+        },
+        {
+          "index": 186,
+          "start": 1468.0,
+          "end": 1470.0,
+          "text": "okay and at the same"
+        },
+        {
+          "index": 187,
+          "start": 1470.0,
+          "end": 1480.0,
+          "text": "time have interest rates going up in order to slowly deflate the asset bubbles that create where that quantity easing created in conjunction"
+        },
+        {
+          "index": 188,
+          "start": 1480.0,
+          "end": 1490.36,
+          "text": "with the pandemic thank you y for joining us thank you to the audience thank you",
+          "to": 17
+        }
+      ]
+    },
+    {
+      "id": "ch6-line-10",
+      "time": "00:24:40",
+      "speaker": {
+        "name": "Eshe Nelson",
+        "className": "speaker-host"
+      },
+      "english": "Thank you y for joining us, thank you to the audience.",
+      "japanese": "ヤニス、ご出演ありがとうございました。ご覧くださった皆さんにも感謝します。",
+      "annotations": [],
+      "sourceCues": [
+        {
+          "index": 188,
+          "start": 1480.0,
+          "end": 1490.36,
+          "text": "with the pandemic thank you y for joining us thank you to the audience thank you",
+          "from": 17,
+          "to": 70
+        }
+      ]
+    },
+    {
+      "id": "ch6-line-11",
+      "time": "00:24:40",
+      "speaker": {
+        "name": "Yanis Varoufakis",
+        "className": "speaker-varoufakis"
+      },
+      "english": "Thank you.",
+      "japanese": "ありがとうございました。",
+      "annotations": [],
+      "sourceCues": [
+        {
+          "index": 188,
+          "start": 1480.0,
+          "end": 1490.36,
+          "text": "with the pandemic thank you y for joining us thank you to the audience thank you",
+          "from": 70
+        }
+      ]
+    }
+  ]
+}

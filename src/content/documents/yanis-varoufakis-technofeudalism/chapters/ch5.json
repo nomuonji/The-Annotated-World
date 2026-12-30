@@ -1,0 +1,395 @@
+{
+  "id": "ch5",
+  "title": "5. Central Banks' Role",
+  "timeRange": "00:13:20 - 00:18:50",
+  "summary": "低金利環境とビッグテック台頭の因果関係について、ネルソンが匿名の中央銀行家の反論（無形資本・低限界費用・人口動態が先）を紹介する。バルファキスは「陰謀や意図的な支援ではない」と前置きしたうえで、議会が動かず中央銀行が「唯一のプレイヤー」として債務買い入れしかできなかった結果、流動性が株式とクラウド資本へ流れ込み「破滅のループ（Doom Loop）」が生まれたと反論する。",
+  "genres": [
+    "society",
+    "technology"
+  ],
+  "topics": [
+    {
+      "id": "central-banks",
+      "name": "中央銀行と金融政策"
+    },
+    {
+      "id": "technofeudalism",
+      "name": "テクノ封建制"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch5-line-4",
+      "time": "00:13:20",
+      "speaker": {
+        "name": "Eshe Nelson",
+        "className": "speaker-host"
+      },
+      "english": "I, I do find this, uh, link between the low interest rate environment that we were in up until about a year ago, um, to the rise of these companies to be very very interesting. And it reminded me of um what was just like a flood of money quite recently towards these 10-minute grocery apps. I don't know if you saw. There was just as as recently as last summer you know this idea that actually there is a lot of money in system. And where is it actually going if we're all if many people are experiencing some form of austerity? And so I asked, you know, a few bankers as I want to do what they thought of of this link. Um, and, and some, you know, some said actually they felt like there was more uh it was more of a a coincidental link between the rise of these tech companies and low interest rates. But one one did say something that I just wanted to read you um a little bit from. So, one, one of the central bankers I spoke to said.",
+      "japanese": "つい一年前まで続いていた低金利の環境と、こうした企業の台頭との関係は、とても興味深いと思います。最近、10分で食品を届けるアプリに資金が殺到したことを思い出しました。昨夏にも、これほど多くのお金があるのに、緊縮を経験している人が大勢いる中で、いったいどこへ向かうのかという話がありました。そこで何人かの中央銀行家に、この関係をどう考えるか尋ねました。テック企業の台頭と低金利は、むしろ偶然に重なったのではないか、という人もいました。ただ、一人の方の話を少し読みたいと思います。私が話を聞いた中央銀行家の一人は、こう言っていました。低金利がテック企業の台頭を招いたとまでは言えない、という見方です。",
+      "annotations": [],
+      "sourceCues": [
+        {
+          "index": 97,
+          "start": 800.0,
+          "end": 809.0,
+          "text": "well this is not a very good development um so let's abandon machinery and let's let's go back to Hammers and sickles no I I do find.",
+          "from": 120
+        },
+        {
+          "index": 98,
+          "start": 809.0,
+          "end": 810.0,
+          "text": "this uh link"
+        },
+        {
+          "index": 99,
+          "start": 810.0,
+          "end": 820.0,
+          "text": "between the low interest rate environment that we were in up until about a year ago um to the rise of these companies to be very very interesting and it reminded me of um"
+        },
+        {
+          "index": 100,
+          "start": 820.0,
+          "end": 830.0,
+          "text": "what was just like a flood of money quite recently towards these 10-minute grocery apps I don't know if you saw there was just as as recently as last summer you know this idea that actually there is"
+        },
+        {
+          "index": 101,
+          "start": 830.0,
+          "end": 839.0,
+          "text": "a lot of money in system and where is it actually going if we're all if many people are experiencing some form of austerity and so I asked you know a few."
+        },
+        {
+          "index": 102,
+          "start": 839.0,
+          "end": 840.0,
+          "text": "Bankers as I want to"
+        },
+        {
+          "index": 103,
+          "start": 840.0,
+          "end": 850.0,
+          "text": "do what they thought of of this link um and and some you know some said actually they felt like there was more uh it was more of a a coincidental"
+        },
+        {
+          "index": 104,
+          "start": 850.0,
+          "end": 860.0,
+          "text": "link between the rise of these tech companies and low interest rates but one one did say something that I just wanted to read you um a little bit from so one one of the central Bankers I spoke to said"
+        }
+      ]
+    },
+    {
+      "id": "ch5-line-1",
+      "time": "00:14:20",
+      "speaker": {
+        "name": "Eshe Nelson",
+        "className": "speaker-host"
+      },
+      "english": "“I do think there's an interesting point about technology having involved towards intangible capital becoming more important in such a way as to create low marginal cost technologies that have created a winner takes it all environment like never before, a rise in market power and a rise in the concentration of wealth that's possibly led to lower productivity growth too, but feels that low interest rates are more likely a result of this low productivity growth as well as demographics rather than the cause of it.” And I want to ask you how much you prescribe um you know central bank policy as as some of the cause some of the causes of these conditions, as, um, versus politics and and regulation of these companies?",
+      "japanese": "技術が無形資本を重視する方向へ進み、限界費用の低い技術が重要になったことには、興味深い点があると思います。そうした技術は、かつてないほど勝者総取りの環境を生みました。市場支配力が強まり、富の集中も進んでいます。それが生産性の伸びを鈍らせた可能性もあります。ただ、低金利はその原因というより、生産性の伸びの低迷や人口動態の結果である可能性が高い、という見方でした。そこで伺います。こうした状況の原因を、中央銀行の政策と、政治や企業規制に、それぞれどの程度求めますか。",
+      "annotations": [
+        {
+          "id": "ch5-line-1-note-1",
+          "phrase": "marginal cost",
+          "kind": "language",
+          "explanation": "「限界費用」。生産量を1単位増やすときに追加でかかる費用。デジタル製品はこれが限りなくゼロに近い。"
+        }
+      ],
+      "sourceCues": [
+        {
+          "index": 105,
+          "start": 860.0,
+          "end": 869.0,
+          "text": "I do think there's an interesting point about technology having involved towards intangible Capital becoming more important in such a way as to create low marginal cost."
+        },
+        {
+          "index": 106,
+          "start": 869.0,
+          "end": 870.0,
+          "text": "technologies that"
+        },
+        {
+          "index": 107,
+          "start": 870.0,
+          "end": 880.0,
+          "text": "have created a Winner Takes It All environment like never before a rise in Market power and a rise in the concentration of wealth that's possibly led to lower productivity growth too"
+        },
+        {
+          "index": 108,
+          "start": 880.0,
+          "end": 890.0,
+          "text": "but feels that low interest rates are more likely a result of this low productivity growth as well as demographics rather than the cause of it and I want to ask you how much you"
+        },
+        {
+          "index": 109,
+          "start": 890.0,
+          "end": 899.0,
+          "text": "prescribe um you know Central Bank policy as as some of the cause some of the causes of these conditions."
+        },
+        {
+          "index": 110,
+          "start": 899.0,
+          "end": 900.0,
+          "text": "as um versus"
+        },
+        {
+          "index": 111,
+          "start": 900.0,
+          "end": 910.0,
+          "text": "politics and and regulation of these companies but that's a great question look um I'm not hypothesizing",
+          "to": 46
+        }
+      ]
+    },
+    {
+      "id": "ch5-line-2",
+      "time": "00:15:00",
+      "speaker": {
+        "name": "Yanis Varoufakis",
+        "className": "speaker-varoufakis"
+      },
+      "english": "But that's a great question. Look um I'm not hypothesizing. I'm not proposing that central banks were willfully boosting big tech capital for goodness sake. No what happened was in 2008 2009 central banks panicked. They were in a state of absolute panic. And because governments treasuries um were effectively hamstrung. Central bankers had the unenviable task of being the only game in town. So they started printing like mad and given their charters, they couldn't give it to good causes. They couldn't give it to people to actually invest directly. I mean, this, which, this was the failure of our parliaments our parliament should have legis ated. So for instance as to create you know a public investment bank in Britain whose bonds then the Bank of England could buy to channel the central bank money printed money directly into green investments. But parliament didn't do that. So the Bank of England could do only thing the only thing that they could do given their charter and given the law, which is to simply buy whatever debt they could they could get their hands on. And effectively that transferred huge quantities of of money to the financiers. Who then had a very big problem: who was going to take the money from off their hands? Uh they they were not going to give it to the little people because they were little people were being squeezed by austerity. So the bankers who had already lost a lot of money in 2008. As if they were going to give it to little people who would default on them. So they gave it to the big companies. The big companies would not invest because the little people not buy. So they what what they did was they went back to the stock exchange and they bought shares. And you had you know the the everything rally for years for years.",
+      "japanese": "よい質問です。中央銀行が意図的にビッグテックの資本を増やそうとした、という仮説を立てているのではありません。2008年から2009年に何が起きたかといえば、中央銀行は大いに慌てていました。政府の財務当局は事実上身動きが取れず、中央銀行家が、対応できる唯一の存在という不本意な役回りを引き受けたのです。そこで大量のお金を供給し始めました。しかし、規約のために、望ましい事業に直接投資する人々へ資金を渡すことはできませんでした。議会が法整備をしなかったことが問題です。たとえば英国に公的な投資銀行を設け、イングランド銀行がその債券を買えば、中央銀行が供給する資金を緑の投資へ直接流せたでしょう。しかし議会はそうしませんでした。イングランド銀行が法律と規約のもとでできたのは、手に入る債務を買うことでした。結果として、巨額の資金が金融業者に渡りました。今度は、そのお金を誰が引き取るのかが問題です。緊縮で生活を圧迫されている一般の人々には渡せません。2008年に大きな損失を出した銀行が、返済できなくなるかもしれない人々に、また貸すでしょうか。そこで大企業に渡しました。けれども、一般の人々が買えないので、大企業は投資しません。代わりに株式市場へ戻って株を買いました。こうして、あらゆる資産が値上がりする状態が何年も続いたのです。",
+      "annotations": [
+        {
+          "id": "ch5-line-2-note-1",
+          "phrase": "only game in town",
+          "kind": "language",
+          "explanation": "「唯一の選択肢、頼れる唯一のプレイヤー」。他が機能停止しているためそこしか手段がない状態。"
+        },
+        {
+          "id": "ch5-line-2-note-2",
+          "phrase": "hamstrung",
+          "kind": "language",
+          "explanation": "「身動きが取れない、無力化された」。政治的・制度的制約で行動できない様子。"
+        }
+      ],
+      "sourceCues": [
+        {
+          "index": 111,
+          "start": 900.0,
+          "end": 910.0,
+          "text": "politics and and regulation of these companies but that's a great question look um I'm not hypothesizing",
+          "from": 46
+        },
+        {
+          "index": 112,
+          "start": 910.0,
+          "end": 920.0,
+          "text": "I'm not proposing That central banks were willfully boosting big Tech capital for goodness sake no what happened was in 2008"
+        },
+        {
+          "index": 113,
+          "start": 920.0,
+          "end": 929.0,
+          "text": "2009 central banks panicked they were in a state of absolute panic."
+        },
+        {
+          "index": 114,
+          "start": 929.0,
+          "end": 930.0,
+          "text": "and"
+        },
+        {
+          "index": 115,
+          "start": 930.0,
+          "end": 940.0,
+          "text": "because governments treasuries um were effectively hamstrung Central Bankers had the unenviable"
+        },
+        {
+          "index": 116,
+          "start": 940.0,
+          "end": 950.0,
+          "text": "task of being the only game in town so they started printing like mad and given their Charters they couldn't give it to good causes"
+        },
+        {
+          "index": 117,
+          "start": 950.0,
+          "end": 959.0,
+          "text": "they couldn't give it to people to actually invest directly I mean this which this was the failure of our parliaments our Parliament should have legis."
+        },
+        {
+          "index": 118,
+          "start": 959.0,
+          "end": 960.0,
+          "text": "ated so"
+        },
+        {
+          "index": 119,
+          "start": 960.0,
+          "end": 970.0,
+          "text": "for instance as to create you know a public Investment Bank in Britain whose bonds then the bank of England could buy to channel the central"
+        },
+        {
+          "index": 120,
+          "start": 970.0,
+          "end": 980.0,
+          "text": "bank money printed money directly into green Investments but Parliament didn't do that so the bank of England could do only thing the only thing that they could do given their Charter"
+        },
+        {
+          "index": 121,
+          "start": 980.0,
+          "end": 988.0,
+          "text": "and given the law which is to Simply buy whatever debt they could they could get their hands on and effectively that transferred huge quantities of."
+        },
+        {
+          "index": 122,
+          "start": 988.0,
+          "end": 990.0,
+          "text": "of money to the financiers"
+        },
+        {
+          "index": 123,
+          "start": 990.0,
+          "end": 1000.0,
+          "text": "who then had a very big problem who was going to take the money from off their hands uh they they were not going to give it to the little people because they were little people were being squeezed by austerity"
+        },
+        {
+          "index": 124,
+          "start": 1000.0,
+          "end": 1010.0,
+          "text": "so the bankers who had already lost a lot of money in 2008 as if they were going to give it to little people who would default on them so they gave it to the big companies the big companies would not invest because the little"
+        },
+        {
+          "index": 125,
+          "start": 1010.0,
+          "end": 1019.0,
+          "text": "people not buy so they what what they did was they went back to the stock exchange and they bought shares and you had you know the the everything rally for years."
+        },
+        {
+          "index": 126,
+          "start": 1019.0,
+          "end": 1020.0,
+          "text": "for years"
+        }
+      ]
+    },
+    {
+      "id": "ch5-line-3",
+      "time": "00:17:00",
+      "speaker": {
+        "name": "Yanis Varoufakis",
+        "className": "speaker-varoufakis"
+      },
+      "english": "And the, the low interest rates were not the result of policy. They were the result of this in congruity: huge liquidity. What's liquidity? It's the supply of money. And very low investment, which is the demand for money. So when supply constantly exceeds demand the price of this thing keeps falling. What is the price of this thing? It's the interest rate. So you know they were completely totally at a loss to do anything else, the central bankers. So I'm not again I'm not moralizing. I'm saying that they did whatever whatever they could given the constraints that they had to function in. It was at that time that sciously h nobody had planned it. There was no design here, no conspiracy whatsoever. The only people who actually took the money, invested in real capital in actual capital were big tech. And they created cloud capital. And okay so that's step number one, right? Once that happened after 2017 20 8 that is where the feedback lo starts. Because the huge quanti the huge uh power market power of these companies the fact that it wasn't even market power it was the capacity to replace markets. As I say you know when I say that when you enter Amazon.com, you exit markets. The immense power to extract rents from the economy then made the bankers the central bankers job even harder. And that creates that loop that feedback negative feedback effect, the doom loop. Which I think is what your central banker friend or acquaintance has been saying in slightly more central banking language. Which central bankers are known for. Their which I try to avoid. You know yes I can speak it but I don't like it.",
+      "japanese": "低金利は政策の結果というより、この不均衡の結果でした。流動性とは何でしょうか。お金の供給です。一方、投資は低迷し、お金への需要が乏しかった。供給が需要を上回り続ければ、その価格は下がります。お金の価格とは何か。金利です。中央銀行家には、ほかにどうすればよいか分からなかったのです。ここでも道徳的な非難をするつもりはありません。彼らは制度上の制約の中で、できることをしたのです。誰かが計画したわけでも、陰謀があったわけでもありません。実際に資金を現実の資本に投じたのはビッグテックで、彼らはクラウド資本を築きました。これが第一段階です。2017年から2018年ごろ、それが起きると、フィードバックの循環が始まりました。企業の力は単なる市場支配力を超え、市場を置き換える力になったのです。Amazonに入ると市場から出る、というのはその意味です。経済からレントを取り出す力が、中央銀行家の仕事をさらに難しくしました。こうして負の循環、私のいう「破滅のループ」が生まれます。先ほどの中央銀行家の方も、もう少し中央銀行らしい言葉で同じことを言っていたのでしょう。私はその言葉遣いをなるべく避けたいのです。話すことはできますが、好きではありません。",
+      "annotations": [
+        {
+          "id": "ch5-line-3-note-1",
+          "phrase": "Doom Loop",
+          "kind": "context",
+          "explanation": "「破滅のループ（負の連鎖）」。金融・マクロ経済で危機や歪みが互いに増幅し合って抜け出せなくなる構造。"
+        }
+      ],
+      "sourceCues": [
+        {
+          "index": 127,
+          "start": 1020.0,
+          "end": 1030.0,
+          "text": "and the the low interest rates were not the result of policy they were the result of this in congruity huge liquidity what's liquidity it's the supply of money"
+        },
+        {
+          "index": 128,
+          "start": 1030.0,
+          "end": 1040.0,
+          "text": "and very low investment which is the demand for money so when Supply constantly exceeds demand the price of this thing keeps falling what is"
+        },
+        {
+          "index": 129,
+          "start": 1040.0,
+          "end": 1048.0,
+          "text": "the price of this thing it's the interest rate so you know they were completely totally at a loss to do anything else the central Bankers so I'm not again I'm not moralizing I'm saying."
+        },
+        {
+          "index": 130,
+          "start": 1048.0,
+          "end": 1050.0,
+          "text": "that they did"
+        },
+        {
+          "index": 131,
+          "start": 1050.0,
+          "end": 1060.0,
+          "text": "whatever whatever they could given the constraints that they had to function in it was at that time that sciously H nobody had planned"
+        },
+        {
+          "index": 132,
+          "start": 1060.0,
+          "end": 1070.0,
+          "text": "it there was no design here no conspiracy whatsoever the only people who actually took the money invested in real capital in actual Capital were big Tech and"
+        },
+        {
+          "index": 133,
+          "start": 1070.0,
+          "end": 1079.0,
+          "text": "they created Cloud capital and okay so that's step number one right once that happened after 2017 20."
+        },
+        {
+          "index": 134,
+          "start": 1079.0,
+          "end": 1080.0,
+          "text": "8"
+        },
+        {
+          "index": 135,
+          "start": 1080.0,
+          "end": 1090.0,
+          "text": "that is where the feedback Lo starts because the huge quanti the huge uh Power Market power of these companies the fact that it"
+        },
+        {
+          "index": 136,
+          "start": 1090.0,
+          "end": 1100.0,
+          "text": "wasn't even Market power it was the capacity to replace markets as I say you know when I say that when you enter amazon.com you exit markets the immense power to extract"
+        },
+        {
+          "index": 137,
+          "start": 1100.0,
+          "end": 1108.0,
+          "text": "rents from the economy then made the bankers the central Bankers job even harder and that creates that Loop."
+        },
+        {
+          "index": 138,
+          "start": 1108.0,
+          "end": 1110.0,
+          "text": "that feedback negative"
+        },
+        {
+          "index": 139,
+          "start": 1110.0,
+          "end": 1120.0,
+          "text": "feedback effect the Doom Loop which I think is what your central Banker friend or acquaintance has been saying in slightly more Central Banking language"
+        },
+        {
+          "index": 140,
+          "start": 1120.0,
+          "end": 1130.0,
+          "text": "which Central Bankers are known for their which I try to avoid you know yes I can speak it but I don't like it as we all right to not get too caught up in Central Bank speech",
+          "to": 110
+        }
+      ]
+    },
+    {
+      "id": "ch5-line-5",
+      "time": "00:18:40",
+      "speaker": {
+        "name": "Eshe Nelson",
+        "className": "speaker-host"
+      },
+      "english": "As we, all right, to not get too caught up in central bank speech.",
+      "japanese": "では、中央銀行の専門用語に深入りしすぎないようにしましょう。",
+      "annotations": [],
+      "sourceCues": [
+        {
+          "index": 140,
+          "start": 1120.0,
+          "end": 1130.0,
+          "text": "which Central Bankers are known for their which I try to avoid you know yes I can speak it but I don't like it as we all right to not get too caught up in Central Bank speech",
+          "from": 110
+        }
+      ]
+    }
+  ]
+}
