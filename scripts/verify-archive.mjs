@@ -75,8 +75,10 @@ for(const {id,document,chapters,bodyHtml} of sources){
  }else{
   const cues=chapters.flatMap(ch=>ch.utterances.flatMap(u=>u.sourceCues));
   assert.equal(cues.length,document.youtubeCapture.sourceCueCount,'Full transcript source cue count differs');
-  assert.equal(cues.length,1533,'Žižek 95-minute lesson must include all 1533 cues');
-  assert.deepEqual(cues.map(cue=>cue.index),Array.from({length:1533},(_,i)=>i),'NO OMISSION: each caption exactly once');
+  if(id==='slavoj-zizek-how-to-become-free'){
+   assert.equal(cues.length,1533,'Žižek 95-minute lesson must include all 1533 cues');
+  }
+  assert.deepEqual(cues.map(cue=>cue.index),Array.from({length:document.youtubeCapture.sourceCueCount},(_,i)=>i),'NO OMISSION: each caption exactly once');
   assert.equal(page('.utterance').length,expected.length,'Every translated passage must be present in the reader');
   assert.equal(page('.ja').length,expected.length,'No Japanese translation may be omitted');
  }
