@@ -1,0 +1,285 @@
+{
+  "id": "ch3",
+  "title": "3. Repetition, Planned Chaos, and the Lie in the Guise of Truth",
+  "timeRange": "00:24:20 - 00:36:20",
+  "summary": "トランプ暗殺未遂の写真よりもバイデン就任式のバーニー・サンダースの手袋姿の方が象徴的だったと述べたうえで、ジジェクはヘーゲルの「反復による必然化（カエサル、ナポレオン）」を引き、トランプをリベラル民主主義の危機が生んだ症候として捉える。さらに「計画されたカオス」としての関税政策やミレイ政権に言及し、ラカンの「言表の主体／言表行為の主体」および病的な嫉妬の例を用いて、「個々の事実は正しくても全体の嘘に奉仕しうる」構造を解き明かす。",
+  "genres": [
+    "philosophy",
+    "society"
+  ],
+  "topics": [
+    {
+      "id": "psychoanalysis",
+      "name": "精神分析（フロイト・ラカン）"
+    },
+    {
+      "id": "trumpism",
+      "name": "トランプ主義・ポピュリズム"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "ch3-line-1",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:24:20",
+      "english": "If you ask me, \"Do you think Trump was saved by God in the assassination attempt?\" No, but there was one good thing about it. I was afraid that you know that famous image—Trump raising his fist, American flag, \"Fight, fight!\"—I was afraid that this means the game is over. But it wasn't really. I think Democrats were making a mistake, but what really gave me some small hope is that—I don't think I'm wrong, I was recently in the United States, I told my friend—Trump hoped that this will become the big image, you know, that's him. No, it didn't. The big image is still the correct one for me: the image, you remember Biden's inauguration, who stole the show? Bernie Sanders sitting there alone with his gloves on and so on. And it's incredible how this became iconic, because this means even when people were not aware, him sitting there alone meant: \"We somehow feel that this spectacle of Biden's inauguration is a fake.\"",
+      "japanese": "もし私に「暗殺未遂でトランプは神に救われたと思いますか？」と尋ねるなら、いいえ、ただ一つ良かった点があります。あの有名な画像——星条旗を背に拳を突き上げて「ファイト、ファイト！」と叫ぶトランプ——を見たとき、これで勝負はついたのではないかと恐れました。でも実際にはそうならなかった。民主党はミスを犯していたと思いますが、私に小さな希望を与えてくれたのは——最近アメリカに行って友人にも話しましたが、間違っていないと思うのですが——トランプがあの写真こそ自分を象徴する「決定的な一枚」になることを期待していたのに、そうならなかったことです。私にとって今なお決定的な一枚は正しい方の写真、つまりバイデンの就任式で話題をさらったあの写真です。手袋をはめてぽつんと座っているバーニー・サンダース。これが象徴になったのは信じられないことです。なぜなら、人々が意識していなかったとしても、彼が一人そこに座る姿は「私たちはバイデン就任式というこの光景が偽物だとどこかで感じている」ということを意味していたからです。",
+      "sourceCues": [
+        { "index": 145 },
+        { "index": 146 },
+        { "index": 147 },
+        { "index": 148 },
+        { "index": 149 },
+        { "index": 150 },
+        { "index": 151 }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "ch3-line-2",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:25:30",
+      "english": "A fake in what sense? Permit me to even mention Hegel now. Hegel has a wonderful theory that <strong class=\"key\">something becomes a necessity only through repetition</strong>. First you think it's a contingency. Hegel gives two examples: Julius Caesar, where those Senate members, Brutus and so on, who slaughtered him thought, \"Oh, Caesar is just a deviation, let's return to the old republic.\" No! It's a wonderful example of dialectical process embodied: what did Augustus do with him? \"Caesar\" was no longer a personal name, but became a title. This means there was a necessity. The other example of Hegel is the obvious one: Napoleon. When Napoleon lost the first time, he thought, \"Oh, I made some tactical mistakes, something may be wrong.\" He had to lose two times.",
+      "japanese": "どういう意味で偽物なのか？ ここでヘーゲルに言及させてください。ヘーゲルには、あるものは反復を通じてのみ必然になるという素晴らしい理論があります。最初は偶然だと思うのです。ヘーゲルは2つの例を挙げます。ユリウス・カエサルです。彼を殺害したブルータスら元老院議員たちは「ああ、カエサルは単なる逸脱だ、古い共和政に戻ろう」と思いました。違います！ これは弁証法的過程が具現化された素晴らしい例です。アウグストゥスは彼をどう扱ったか？ 「カエサル」はもはや個人名ではなく、称号（皇帝）になりました。これはそこに必然性があったことを意味します。ヘーゲルのもう一つの例は明らかなもの、ナポレオンです。最初に敗れたとき、彼は「ああ、戦術的ミスをした、何かがまずかったのだ」と思いました。彼は2度負けなければならなかったのです。",
+      "sourceCues": [
+        { "index": 152 },
+        { "index": 153 },
+        { "index": 154 },
+        { "index": 155 },
+        { "index": 156 },
+        { "index": 157 },
+        { "index": 158 },
+        { "index": 159 }
+      ],
+      "annotations": [
+        {
+          "id": "ch3-line-2-note-1",
+          "phrase": "something becomes a necessity only through repetition",
+          "kind": "context",
+          "explanation": "ヘーゲル『歴史哲学』における有名な議論。1度目は偶然に見えた歴史的出来事が、反復されることで構造的必然性であることが明らかになる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-3",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:26:30",
+      "english": "And it was the same with Democrats when Trump won the first time. I remember they thought—it was a guy whom I otherwise appreciated in Europe, Joschka Fischer, the Green minister of foreign affairs 10–15 years ago—he said, \"This is an abnormality; it is as if Trump fell from the moon.\" No! Trump—we should always remember this—Trump with all his horrors is a symptom, an effect of the failure of this mainstream liberal-democratic welfare state. Here I'm a pessimist: the time of that is over. And I think that the mistake of the Democrats was that till the end they treated Trump as just an abomination, an aberration.",
+      "japanese": "トランプが最初に勝ったときの民主党も同じでした。覚えていますか、他の点では評価しているヨーロッパの人物、10〜15年前の緑の党の外相ヨシュカ・フィッシャーが「これは異常事態だ、まるでトランプが月から落ちてきたかのようだ」と言ったのです。違います！ 常に覚えておくべきですが、トランプはそのあらゆる恐ろしさを含めて、主流派のリベラル民主主義的福祉国家の失敗が生んだ症候であり結果なのです。ここで私は悲観主義者です。その時代は終わりました。そして民主党の過ちは、最後までトランプを単なる忌まわしい異物、逸脱（アベレーション）として扱ったことだと思います。",
+      "sourceCues": [
+        { "index": 160 },
+        { "index": 161 },
+        { "index": 162 },
+        { "index": 163 },
+        { "index": 164 },
+        { "index": 165 }
+      ],
+      "annotations": [
+        {
+          "id": "ch3-line-3-note-1",
+          "phrase": "aberration",
+          "kind": "language",
+          "explanation": "「逸脱、常軌を逸したもの、例外的な異常」。abomination（忌まわしいもの）と並べて一時的な異常視を批判している。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-4",
+      "speaker": {
+        "name": "Flo Read",
+        "className": "speaker-host"
+      },
+      "time": "00:27:20",
+      "english": "Yes, yeah—but there was also, I think maybe like you say about the comedy, that there was a sense that he could be joked out of seriousness in the minds of the American people, or in some way.",
+      "japanese": "ええ、それに加えて——先ほどコメディについておっしゃったように——ジョークで笑い飛ばせばアメリカ国民の意識の中で彼の深刻さを消せるのではないか、という感覚もあったように思います。",
+      "sourceCues": [
+        { "index": 166 },
+        { "index": 167 }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "ch3-line-5",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:27:30",
+      "english": "That was a mega mistake, which is why I am allergic to this \"how easy it is to…\" Our only hope is something different. Now I will be really evil: Trump keeps calling Biden \"Sleepy Joe\" and making all the time these aggressive remarks about Biden. Sorry, but did you notice—I don't listen to him a lot, and I noticed lately—he's slowly moving in the direction of Sleepy Joe: not so funny, getting lost. I think he was much more funny, even I'm not afraid to say, 8 years ago—all the jokes that he made against that feminist-a-little-bit Democrat Elizabeth Warren, \"Pocahontas,\" and all that stuff, there was some minimal spirit in that. Now it's just vulgarity, he gets lost.",
+      "japanese": "それは巨大な過ちでした。だからこそ私は「いかに簡単に……」という態度にアレルギーがあるのです。私たちの唯一の希望は別のものです。ここで本当に意地悪なことを言いますが、トランプはバイデンを「スリーピー・ジョー」と呼び続け、いつも攻撃的な発言をしていますよね。すみませんが気づきましたか？ 私は彼の発言をそれほど聞きませんが、最近気づいたのは、彼自身がゆっくりとスリーピー・ジョーの方向へ進んでいるということです。あまり面白くなく、話が迷子になっている。8年前の方がずっと面白かったと思いますよ——あえて言いますが、少しフェミニスト寄りの民主党員エリザベス・ウォーレンに対して「ポカホンタス」などと浴びせたジョークには、まだ最低限のウィット（精神）がありました。今ではただの下品さで、道に迷っているだけです。",
+      "sourceCues": [
+        { "index": 168 },
+        { "index": 169 },
+        { "index": 170 },
+        { "index": 171 },
+        { "index": 172 },
+        { "index": 173 }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "ch3-line-6",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:28:20",
+      "english": "But nonetheless—and again Varoufakis convinced me of this—don't underestimate how he acts now. Many leftists think, \"Oh, it's chaotic,\" and so on. No, Varoufakis convinced me that in all this chaos of tariffs and so on—did you notice that even some island in the Antarctic where there are only penguins is now tariffed, but not Russia, as you said?—well, that's another story. What I wanted to say is that this effect of chaos is obviously well planned. This is standard Trump strategy: announce with big pomp something that triggers chaos, and then you use chaos to negotiate and realign.",
+      "japanese": "にもかかわらず——そしてここでもバルファキスに納得させられたのですが——彼が今どう行動しているかを過小評価してはいけません。多くの左派は「ああ、めちゃくちゃで混乱している」と思っています。違います。バルファキスが私を納得させたように、この関税の混乱すべての中に——南極圏のペンギンしかいない島にまで関税がかかっているのにロシアにはかかっていないことにお気づきですか？ それはまた別の話ですが——私が言いたいのは、この混乱の効果は明らかに綿密に計画されているということです。これがトランプの標準戦略です。大げさな演出で何かを発表して混乱を引き起こし、その混乱を利用して交渉し、再編するのです。",
+      "sourceCues": [
+        { "index": 174 },
+        { "index": 175 },
+        { "index": 176 },
+        { "index": 177 },
+        { "index": 178 },
+        { "index": 179 }
+      ],
+      "annotations": [
+        {
+          "id": "ch3-line-6-note-1",
+          "phrase": "realign",
+          "kind": "language",
+          "explanation": "「再調整する、再編する、力関係や枠組みを組み替える」。外交・国際政治・経済交渉で頻出する語。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-7",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:29:20",
+      "english": "And I've heard—I have my own private KGB or whatever you call it, I know people who know people who know people who know the White House—and there are even rumors that reached me, quite serious, that when we say, \"Oh my God, but this may trigger massive protests,\" well, what if Trump wants this? Because he already said then he will be able to cancel elections, use the National Guard, and so on. Don't underestimate him. Don't think he is just doing some crazy things and in a year or two everything will collapse. What if it will not collapse? The first bad news I heard for you here is that the proto-Trump, Milei in Argentina: I know all my Argentinian friends were telling me, \"He is a clown, it will be over.\" No—the economy is picking up a little bit now, and his popularity is now even a little bit higher than at the moment when he was elected. So again, don't underestimate the true force of attraction of Trump.",
+      "japanese": "そして聞いた話なのですが——私には自分専用のKGBというか、ホワイトハウスを知る人の知る人の知る人、みたいなつてがありまして——かなり真剣な噂が私のもとにも届いています。私たちが「大変だ、こんなことをすれば大規模な抗議デモが起きるぞ」と言うとき、もしトランプがそれを望んでいるのだとしたらどうでしょう？ そうなれば選挙を中止し、州兵を動員できるなどと彼はすでに言っているからです。彼を過小評価しないでください。ただ狂ったことをやっていて1、2年で全部崩壊するなどと思わないでください。もし崩壊しなかったら？ まず悪いニュースをお伝えすると、アルゼンチンのトランプの原型とも言えるミレイです。アルゼンチンの友人たちはみんな「あいつは道化師だ、すぐ終わる」と言っていました。違います。今や経済は少しずつ持ち直し、彼の支持率は当選時よりもわずかに高いくらいです。繰り返しますが、トランプの真の求心力を過小評価しないでください。",
+      "sourceCues": [
+        { "index": 180 },
+        { "index": 181 },
+        { "index": 182 },
+        { "index": 183 },
+        { "index": 184 },
+        { "index": 185 },
+        { "index": 186 },
+        { "index": 187 }
+      ],
+      "annotations": [
+        {
+          "id": "ch3-line-7-note-1",
+          "phrase": "Milei",
+          "kind": "context",
+          "explanation": "ハビエル・ミレイ。2023年12月に就任したアルゼンチンのリバタリアン大統領。急進的な緊縮財政・規制緩和を進め、トランプやマスクとも親密。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-8",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:30:40",
+      "english": "He learned how to use lies themselves as an instrument to assert yourself as authentic. You know, I often use this example from Lacan of the gap—and I think you cannot understand today's populist politics without this—the gap between (sorry for complex terms) what Lacan calls the <strong class=\"key\">subject of the enunciated</strong>, which simply means the content, what you are saying, and the <strong class=\"key\">subject of the enunciation</strong>, which means, let's cut the crap, the subjective position implied by what you are saying. For example, if we are dealing with the liar's paradox analyzed by Russell and others: if I say \"Everything I'm saying is a lie,\" it's self-contradictory, because then is this a lie? If this is a lie, then everything is not a lie. But Lacan's proposal is that there can be a truth in this—it's not necessarily a contradiction if you apply this distinction. For example, if you are in a real life crisis, desperate, and suddenly realize \"I was bullshitting, losing time,\" if you say in such a desperate state, \"All my life, everything I did was fake, a lie,\" it's not contradictory; it simply can be an authentic expression of your despair.",
+      "japanese": "彼は嘘そのものを、自分が本物であると主張するための道具として使う方法を学びました。私はよく、今日のポピュリスト政治を理解するには不可欠なラカンの「ギャップ」の例を使います——難しい言葉ですみませんが——ラカンが「言表されたものの主体（subject of the enunciated）」（要するに言っている内容）と、「言表行為の主体（subject of the enunciation）」（端的に言えば、その発言が暗黙のうちに示している主観的立場）と呼ぶものの間のギャップです。たとえばラッセルらが分析した「嘘つきのパラドックス」を扱いましょう。「私が言っていることはすべて嘘だ」と言うと自己矛盾になります。ではこの文も嘘なのか？ もし嘘なら、すべてが嘘ではないことになるからです。しかしラカンの提案は、この区別を当てはめれば必ずしも矛盾ではなく、その中に真実がありうるというものです。たとえば人生の本当の危機に陥って絶望し、ふと「俺はこれまでデタラメばかり言って時間を無駄にしていた」と悟ったとします。そんな絶望的な状態で「私の人生でやってきたことはすべて偽物、嘘だった」と言うとき、それは矛盾ではなく、あなたの絶望の真正な表現でありうるのです。",
+      "sourceCues": [
+        { "index": 188 },
+        { "index": 189 },
+        { "index": 190 },
+        { "index": 191 },
+        { "index": 192 },
+        { "index": 193 },
+        { "index": 194 },
+        { "index": 195 },
+        { "index": 196 },
+        { "index": 197 }
+      ],
+      "annotations": [
+        {
+          "id": "ch3-line-8-note-1",
+          "phrase": "subject of the enunciated",
+          "kind": "context",
+          "explanation": "ラカン精神分析（言語学者バンヴェニスト由来）の概念。発話の内容（言表）の中にある「私」。"
+        },
+        {
+          "id": "ch3-line-8-note-2",
+          "phrase": "subject of the enunciation",
+          "kind": "context",
+          "explanation": "発話を行う行為そのものから浮かび上がる主体の位置・姿勢。内容と行為のズレがイデオロギー分析の鍵となる。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-9",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:32:10",
+      "english": "But the other way around also functions here, which is that you can <strong class=\"key\">lie in the guise of truth</strong>. Both the Left and the Right like to do this: everything you say is true as a particular statement, but it's presented in such a way that it serves the general lie. So I think it's not as simple as some critics of that lady who worked for Trump who used the expression \"alternative facts\"—of course the way she meant it was stupid, not true—but there are alternative facts, not in the sense \"the Holocaust happened or maybe it didn't, it's all a discursive construct.\" I'm not saying this. I'm just saying that reality is a big chaos, and when you pick something up as your line, it's always biased. And here I remain a traditional Marxist: if you want to arrive at the truth, it's not neutrality where you are simply above; there is a certain position of the victim and so on, which is a biased position.",
+      "japanese": "しかし逆の方向もここでは機能します。つまり「真実を装って嘘をつく」ことができるのです。左派も右派も好んでこれをやります。あなたが言っている個々の文はすべて事実として正しいのに、それが全体としての嘘に奉仕するように提示されるのです。だから、トランプの下で働いていたあの女性が「オルタナティブ・ファクト（代替事実）」という表現を使ったときの批判者たちが言うほど単純ではないと思います——もちろん彼女の意味した使い方は馬鹿げていて誤りですが——しかし、別の意味で代替事実は存在します。「ホロコーストは起きたのか起きなかったのか、すべては言説上の構成物だ」という意味ではありません。そんなことは言っていません。私が言っているのは、現実は大きなカオスであり、そこから何かを自分の主張として選び取る以上、それは常にバイアスがかかっているということです。ここで私は伝統的なマルクス主義者であり続けます。真実に到達したいのなら、それは上から見下ろす単なる中立性ではありません。被害者の立場など、バイアスのかかった特定の立場が存在するのです。",
+      "sourceCues": [
+        { "index": 198 },
+        { "index": 199 },
+        { "index": 200 },
+        { "index": 201 },
+        { "index": 202 },
+        { "index": 203 },
+        { "index": 204 },
+        { "index": 205 }
+      ],
+      "annotations": [
+        {
+          "id": "ch3-line-9-note-1",
+          "phrase": "lie in the guise of truth",
+          "kind": "language",
+          "explanation": "in the guise of ... は「〜を装って、〜の姿を取って」という頻出の書き言葉・評論表現。"
+        }
+      ]
+    },
+    {
+      "id": "ch3-line-10",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:33:30",
+      "english": "My eternal example—maybe some of you know it—let me imagine that I (and I will be a good guy here for an exception) am in 1936 or '37 Germany, before Kristallnacht and the war, and I debate with a hardline Nazi the role of the Jews. And I can imagine a Nazi providing a consistent story—I checked with my Jewish friends, it's all true: 60, 70% of lawyers in Berlin and around were Jewish, a large majority of art critics were Jewish, a majority of bankers were Jewish. That's my point—I wonder if it'll be too much for you—when you criticize the Nazis, it's not enough to accept the debate at the level of facts, because the result then will always be somewhere in between: \"Okay, the Nazi will say, maybe not as bad as I thought, but nonetheless they are doing many things…\" No! The true question is another one. It is: why does a Nazi subject need the figure of a Jew to maintain his identity? Because if you take the Jew away, then the whole Nazi edifice collapses.",
+      "japanese": "私のいつもの例ですが——ご存じの方もいるでしょう——例外的に私を善人として、1936年か37年、水晶の夜や戦争の前のドイツにいると想像してみてください。そこで強硬なナチスとユダヤ人の役割について議論するとします。ナチスが一貫した物語を語るのは想像に難くありません——ユダヤ人の友人に確認しましたが、どれも事実なのです——ベルリン周辺の弁護士の6、7割がユダヤ人で、美術評論家の大多数がユダヤ人で、銀行家の多数がユダヤ人だった、と。ここが私の要点ですが——少し刺激が強すぎるかもしれませんが——ナチスを批判する際、事実のレベルだけで議論を受け入れるのでは不十分なのです。なぜなら、その場合の結果は常にその中間あたりに落ち着くからです。「なるほど、ナチスはこう言うでしょう、思ったほど悪くはないかもしれないが、それでも彼らは多くのことをしている……」と。違います！ 本当の問いは別のものです。すなわち、「なぜナチスの主体は、自らのアイデンティティを維持するためにユダヤ人という像を必要とするのか？」です。ユダヤ人を取り除けば、ナチスの壮大な建物全体が崩れ去ってしまうからです。",
+      "sourceCues": [
+        { "index": 206 },
+        { "index": 207 },
+        { "index": 208 },
+        { "index": 209 },
+        { "index": 210 },
+        { "index": 211 }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "ch3-line-11",
+      "speaker": {
+        "name": "Slavoj Žižek",
+        "className": "speaker-zizek"
+      },
+      "time": "00:35:00",
+      "english": "The standard explanation is that the Nazi problem is how to return to a non-antagonistic society: their vision is a kind of corporate feudal capitalism—capitalist dynamic, but within a harmonious state. So to explain why there are antagonisms, you need a figure like a Jew, in their view, who introduces dissent from outside. So they structurally need the Jew. Again, the true question is: why are they so fixated, why do they need a Jew to assert their own political identity? That's where my idea came to me, in a wonderful passage from Lacan, when he says: let's say a husband is pathologically jealous, claiming and suspecting that his wife is cheating. Lacan says something wonderful: he says even if all his suspicions are true, his jealousy is still pathological. Because it's not driven by the fact of whether the wife is sleeping with other men or not; the point is why does he need jealousy to sustain his subjectivity? He would have collapsed without it. I speak too much, go on.",
+      "japanese": "標準的な説明によれば、ナチスの問題は「いかにして敵対関係のない社会に戻るか」です。彼らのビジョンは一種のコーポレート的・封建的資本主義、つまり調和ある国家の内部における資本主義的ダイナミズムでした。だからこそ、なぜ敵対関係があるのかを説明するために、外部から不和を持ち込むユダヤ人のような像が必要だったのです。つまり彼らは構造的にユダヤ人を必要としていた。繰り返しになりますが、本当の問いは「なぜ彼らはそこまで固執するのか、なぜ自分たちの政治的アイデンティティを主張するためにユダヤ人を必要とするのか？」です。そこで思い出したのがラカンの素晴らしい一節です。ある夫が病的に嫉妬深く、妻が浮気していると疑い主張しているとします。ラカンは素晴らしいことを言います。たとえ彼の疑いがすべて事実であっても、彼の嫉妬はやはり病的なのだ、と。なぜならそれは妻が他の男と寝ているかどうかという事実によって動かされているのではなく、「なぜ彼は自分の主体性を維持するために嫉妬を必要とするのか」が問題だからです。嫉妬がなければ、彼は崩壊していたでしょう。話しすぎました、どうぞ続けてください。",
+      "sourceCues": [
+        { "index": 212 },
+        { "index": 213 },
+        { "index": 214 },
+        { "index": 215 },
+        { "index": 216 }
+      ],
+      "annotations": []
+    }
+  ]
+}
