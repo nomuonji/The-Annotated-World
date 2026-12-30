@@ -16,6 +16,7 @@ jobs:
           node-version: '22'
       - run: npm install --no-audit --no-fund
       - run: node --test scripts/verify-youtube-caption-capture.test.mjs
+      - run: npm run prose:test
       - run: npm run content:check
       - name: Test independent book collation
         if: ${{ hashFiles('scripts/audit-gatsby-source.test.mjs') != '' }}

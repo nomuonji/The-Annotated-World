@@ -10,6 +10,8 @@
     "verify:archive": "node scripts/verify-archive.mjs",
     "verify:reader": "node scripts/verify-reader.mjs",
     "content:inspect": "node scripts/content-inspect.mjs",
+    "prose:check": "node scripts/check-prose-boundaries.mjs",
+    "prose:test": "node --test scripts/check-prose-boundaries.test.mjs",
     "content:check": "node scripts/content-inspect.mjs --check && npm run verify:books && node --test scripts/verify-book-quality.test.mjs && npm run verify:book-quality:strict",
     "short:init": "node scripts/annotated-short.mjs init",
     "short:check": "node scripts/annotated-short.mjs validate",
