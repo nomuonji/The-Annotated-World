@@ -18,6 +18,9 @@
 
 ## Editorial contract — structured content
 
+- **字幕・原文の整形では、文の途中で段落・発話・章を切らない。** 字幕キューの時刻や文字数を段落境界に流用せず、文末と論旨、実際の話者交代を基準に前後を通読する。句読点・大文字小文字・日本語の語順を自然に整え、英日が同じ範囲を伝えるようにする。実際の言いさしや音声・字幕の不確かな箇所は捏造補完しない。字幕全文・時刻・固定ID・注釈の対応は維持する。書籍は原典の段落構成を尊重する。
+- 新規・改稿した資料は章をまたぐ前後も読み、`npm run prose:check -- <slug> --strict` の指摘を確認してから提出する。検査は句読点などの候補抽出であり、意味・話者・対訳の通読を省略しない。
+
 - **唯一の公開コンテンツ正本**: `src/content/documents/<slug>/document.json` と `src/content/documents/<slug>/chapters/<chapter-id>.json`。原稿のHTMLファイルや古い `.meta.json`・`.annotations.json` を追加しない。JSON内に編集ステータス（draft/review/published/retired）は作らない。新規資料は [記事テンプレート](docs/templates/document.json)・[章テンプレート](docs/templates/chapter.json) に従う。
 - `document.json` は記事タイトル・紹介・出典・確認根拠・メタデータ・`chapterOrder` を、章JSONは見出し・範囲・テーマ・発話を所有する。発話ごとの固定 `id`、話者、時刻、英文、日本語訳、個別の注釈レコードは独立した項目にする。既存の公開slugとアンカーを変更しない。**途中に発話を追加しても既存発話を採番し直さない。**
 - `src/lib/document-source.mjs` がコンテンツの読み込みと安全なHTML生成、`src/content.config.ts` がAstroコレクションへの接続を担当。語彙・概念、テーマ・人物ページ、一覧、`/catalog.json` はデータから派生する。表示コードに記事本文を直接書かない。機械生成ページや `/catalog.json` を手で編集しない。

@@ -3,6 +3,7 @@ import {join} from 'node:path';
 import {createHash} from 'node:crypto';
 import {verifyBookGuide} from './book-guide.mjs';
 import {load} from 'cheerio';
+import {cueText,sourceCueCoverageError} from './source-cue-ranges.mjs';
 
 export const CONTENT_DIR=join(process.cwd(),'src/content/documents');
 const slug=/^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -157,7 +158,7 @@ function verifyChapter(id,chapter,seen,full=false,isBook=false,summaryOnly=false
   if(full){
    if(!Array.isArray(u.sourceCues)||!u.sourceCues.length)fail(u.id,'full transcript passage must retain its original cues');
    if(u.sourceCues.some(c=>!Number.isSafeInteger(c.index)||c.index<0||!text(c.text)||!Number.isFinite(c.start)||!Number.isFinite(c.end)||c.end<=c.start))fail(u.id,'malformed source cue');
-   const original=load('<p>'+u.sourceCues.map(c=>c.text).join(' ')+'</p>')('p').text().replace(/\s+/g,' ').trim();
+   const original=load('<p>'+u.sourceCues.map(cueText).join(' ')+'</p>')('p').text().replace(/\s+/g,' ').trim();
    const displayed=u.english.replace(/\s+/g,' ').trim();
    const lex=s=>(s.toLocaleLowerCase().replace(/[’‘]/g,"'").match(/[a-z0-9]+/g)||[]).join(' ');
    if(lex(original)!==lex(displayed))fail(u.id,'NO OMISSION: source words were removed, added or reordered by punctuation editing');
@@ -229,8 +230,8 @@ export async function loadStructuredDocuments(){
   if(document.provenance.coverage==='full'&&document.format!=='洋書'){
    const cues=chapters.flatMap(c=>c.utterances.flatMap(u=>u.sourceCues));
    const expected=document.youtubeCapture?.sourceCueCount;
-   if(cues.length!==expected||cues.some((cue,i)=>cue.index!==i))
-    fail(id,'NO OMISSION: every source cue 0..'+(expected-1)+' must appear exactly once and in order');
+   const coverageError=sourceCueCoverageError(cues,expected);
+   if(coverageError)fail(id,'NO OMISSION: '+coverageError);
    if(cues[0].start>10||(id==='slavoj-zizek-how-to-become-free'&&cues.at(-1).end<5710))
     fail(id,'NO OMISSION: full candidate start/end time coverage incomplete');
   }
@@ -239,3 +240,4 @@ export async function loadStructuredDocuments(){
   return {id,document,chapters:readingChapters,bodyHtml};
  }));
 }
+

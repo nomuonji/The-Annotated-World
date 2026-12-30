@@ -1,7 +1,7 @@
 {
   "title": "Yanis Varoufakis: Technofeudalism and the End of Capitalism",
   "heroMeta": "The Institute of Art and Ideas (IAI) / Eshe Nelson × Yanis Varoufakis / 24m50s",
-  "description": "元ギリシャ財務大臣ヤニス・バルファキスが、ニューヨーク・タイムズ記者エシェ・ネルソンのインタビューに応じ、2008年以降の量的緩和と緊縮財政がいかにビッグテックの「クラウド資本」と「クラウド・レント」を生み、資本主義を「テクノ封建制」へ変質させたのかを論じる対談（全6章・省略なし対訳）。",
+  "description": "元ギリシャ財務大臣ヤニス・バルファキスが、ニューヨーク・タイムズ記者エシェ・ネルソンのインタビューに応じ、2008年以降の量的緩和と緊縮財政がいかにビッグテックの「クラウド資本」と「クラウド・レント」を生み、資本主義を「テクノ封建制」へ変質させたのかを論じる対談（全6章・自動字幕に基づく対訳）。字幕の固有名詞や数値、話者の区切りには未確認の箇所があります。",
   "facts": [
     {
       "label": "話者",
@@ -19,7 +19,7 @@
   ],
   "toc": {
     "title": "チャプター目次",
-    "description": "全6章・189字幕キュー（省略なし）。"
+    "description": "全6章・自動字幕189キュー。英文は句読点と段落を整理し、元の字幕を保持しています。"
   },
   "sources": {
     "title": "出典・資料",
@@ -73,7 +73,7 @@
     "transcript": "unverified",
     "translation": "unverified",
     "rights": "unverified",
-    "basis": "YouTube英語自動字幕（189キュー）を全編そのまま収録し、省略なしで日本語対訳を付与。人名・固有名詞の誤認識や権利関係は未検証。",
+    "basis": "既存のYouTube英語自動字幕候補189キューを保持し、句読点と段落を整理。話者の区切りは字幕の文脈から推定。字幕原本・音声・権利は未照合。字幕172と173の重複、および固有名詞や数値に要確認箇所がある。",
     "sourceUrl": "https://www.youtube.com/watch?v=X3FdIyNMaFY"
   },
   "youtubeCapture": {

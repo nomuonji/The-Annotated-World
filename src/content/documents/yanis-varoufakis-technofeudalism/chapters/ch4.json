@@ -1,7 +1,7 @@
 {
   "id": "ch4",
   "title": "4. Addicting Devices",
-  "timeRange": "00:10:40 - 00:13:29",
+  "timeRange": "00:10:30 - 00:13:29",
   "summary": "「私たちは本当にデバイスに依存させられているのか」という問いに対し、バルファキスはSpotifyなどを楽しむ自分自身を例に「ユーザーを責めない」としつつ、問題は技術そのものではなく少数者による独占と依存を最大化するアルゴリズム設計にあると指摘する。スマホを捨てる個人的な脱出やラッダイト的な技術否定は解決策にならないと論じる。",
   "genres": [
     "technology",
@@ -20,14 +20,29 @@
   "utterances": [
     {
       "id": "ch4-line-1",
+      "time": "00:10:30",
       "speaker": {
         "name": "Eshe Nelson",
         "className": "speaker-host"
       },
-      "time": "00:10:40",
-      "english": "to absolutely come back to this point about the impact it has on today's current inflation crisis but one other just kind of big broader question is does does this system only work if we are somewhat beholden to kind of these devices and it's Alexa Siri and these companies I mean we we tend to use them for what feels like quite. trivial things these days you describe them as us training them and they train us but it's when you look at what people ask these things it's like what is the weather what's the like you know recipe for this thing what's the sports score in what in what ways do you feel like we are or aren't actually beholden to these you know these devices these companies the ability to actually",
-      "japanese": "ええ、現在のインフレ危機への影響については、ぜひ後ほど戻って伺いたいと思います。ただその前に、もう一つ大きな・広い質問をさせてください。このシステムは、私たちがこれらのデバイス——つまりAlexaやSiri、そしてこうした企業——にある程度依存し、縛られている場合にのみ機能するのでしょうか？ 私たちは普段、天気はどうだとか、この料理のレシピは何だとか、スポーツのスコアはどうなったとか、かなり些細なことのように感じる用途で使っています。あなたが「私たちが彼らを訓練し、彼らが私たちを訓練する」と描写されているように、実際にはどの程度、私たちはこれらのデバイスや企業から抜け出せなくなっているのでしょうか——もし私たちが離れることを選んだとしても？ それはご著書にある「新しい農奴制」という考えと関わっているのですか？",
+      "english": "Yeah, let me, I want to absolutely come back to this point about the impact it has on today's current inflation crisis. But one other just kind of big broader question is, does, does this system only work if we are somewhat beholden to kind of these devices and it's Alexa siri and these companies? I mean we we tend to use them for what feels like quite trivial things these days. You describe them as us training them and they train us. But it's when you look at what people ask these things it's like what is the weather, what's the, like, you know, recipe for this thing, what's the sports score. In what, in what ways do you feel like we are or aren't actually beholden to these, you know, these devices these companies the ability to actually move away from them should we should we choose? Is it that because you have this kind of idea of a new surom in your book?",
+      "japanese": "現在のインフレ危機への影響には、ぜひ後で戻りたいと思います。その前に、もう少し広い質問です。このシステムは、私たちがAlexaやSiriといった機器や、それを提供する企業にある程度縛られている場合にだけ成り立つのでしょうか。普段は天気や料理のレシピ、スポーツの得点を尋ねるなど、一見ささいなことに使っています。私たちが機器を訓練し、機器が私たちを訓練する、とおっしゃいました。実際には、私たちはこうした機器や企業にどの程度依存しているのでしょう。離れたいと思えば、本当に離れられるのでしょうか。著書の「新しい農奴制」という考えと関係があるのでしょうか。",
+      "annotations": [
+        {
+          "id": "ch4-line-1-note-1",
+          "phrase": "new surom",
+          "kind": "context",
+          "explanation": "自動字幕の不明瞭な表記です。文脈上は new serfdom（新しい農奴制）の可能性があります。"
+        }
+      ],
       "sourceCues": [
+        {
+          "index": 76,
+          "start": 630.0,
+          "end": 640.0,
+          "text": "on durables so the whole system becomes much more prone to crisis and that is something that your neighbor should care about yeah let me I want",
+          "from": 124
+        },
         {
           "index": 77,
           "start": 640.0,
@@ -57,25 +72,46 @@
           "start": 670.0,
           "end": 680.0,
           "text": "score in what in what ways do you feel like we are or aren't actually beholden to these you know these devices these companies the ability to actually"
+        },
+        {
+          "index": 82,
+          "start": 680.0,
+          "end": 690.0,
+          "text": "move away from them should we should we choose is it that because you have this kind of idea of a new surom in your book look is I'm not.",
+          "to": 120
         }
-      ],
-      "annotations": []
+      ]
     },
     {
       "id": "ch4-line-2",
+      "time": "00:11:20",
       "speaker": {
         "name": "Yanis Varoufakis",
         "className": "speaker-varoufakis"
       },
-      "time": "00:11:20",
-      "english": "move away from them should we should we choose is it that because you have this kind of idea of a new surom in your book look is I'm not. prone to again as I said moralizing I don't like to tell people oh you know you naughty boy or girl you know you should not be addicted to the machine I'm addicted to the machine these machines are extremely useful um I find them you know in my research in my studying in my enjoyment of Life listening to music you know Spotify is a great source of joy for me you know I suddenly I I can I can listen to any song that I remember from my childhood and suddenly I can. I can listen to it I'm never going to turn against the users of these apps and these platforms uh but I need to focus on the fact that these algorithms which could be perfectly useful and perfectly benign because they are owned by very very few people whose job is to maximize Cloud rent extraction these algorithms are WR. in order to be addictive and to be addictive in a way which is quite pernicious for the psyche of our people and especially younger people so I don't blame people for using them I I'm not a lite I do not believe even though I shouldn't say that because Lites were very misunderstood and they were quite wonderful activists in their time and they they've been given a very bad press but you know what I mean I'm not anti- technology I'm not saying that we should go back to the cave there's no doubt that if you want to escape. feudalism you know you get rid of your smartphone you get an old Nokia uh you use uh cash all the time uh you never go online but that is not the solution it is like saying if imagine if this was the 1770s when Adam Smith was writing his Stone about The Wealth of Nations and the transition of feudalism to capitalism imagine if we were saying okay well this is not a very good development um so let's abandon machinery and let's let's go back to Hammers and sickles no I I do find.",
-      "japanese": "繰り返しになりますが、私は説教をする傾向にはありません。「ああ、お行儀の悪い子だね、機械に依存してはいけないよ」などと言いたくないのです。私自身が機械に依存しています。これらの機械は極めて便利です。研究でも、勉強でも、人生の楽しみでも、音楽を聴くことでも役立ちます。たとえばSpotifyは私にとって大きな喜びの源です。子どもの頃に覚えていたどんな曲でも、突然すぐに聴くことができるのですから。ですから私は、これらのアプリやプラットフォームの利用者に敵対するつもりは一切ありません。しかし私が焦点を当てなければならないのは、本来は完全に有用で無害であり得るこれらのアルゴリズムが、クラウド・レントの抽出を最大化する任務を負ったごく少数の人々によって所有されているために、依存症を引き起こすように——しかも私たちの人々、とりわけ若い人々の精神にとってかなり有害な形で——書かれているという事実です。だからといって、それを使う人々を責めているわけではありません。私は技術否定派（ラッダイト）ではありません。もっともラッダイトたちは非常に誤解されていて、当時はとても素晴らしい活動家であり、ひどい悪評を立てられてきたので、そう呼ぶべきではないかもしれませんが、言いたいことはお分かりでしょう。私は反テクノロジーではないし、洞窟へ戻れと言っているわけでもありません。もちろん封建制から逃れたいなら、スマホを捨てて古いNokiaを手に入れ、常に現金を使い、決してオンラインに行かなければよいでしょう。しかしそれは解決策ではありません。1770年代、アダム・スミスが『国富論』で封建制から資本主義への移行について書いていた時代に、「これはあまり良い発展ではないから機械を捨てて鎌と槌に戻ろう」と言うようなものなのです。",
+      "english": "Look is I'm not prone to again as I said moralizing. I don't like to tell people, oh, you know, you naughty boy or girl, you know you should not be addicted to the machine. I'm addicted to the machine. These machines are extremely useful. Um, I find them, you know, in my research, in my studying, in my enjoyment of life, listening to music. You know, Spotify is a great source of joy for me. You know I, suddenly, I, I can, I can listen to any song that I remember from my childhood and suddenly I can I can listen to it. I'm never going to turn against the users of these apps and these platforms. Uh but I need to focus on the fact that these algorithms which could be perfectly useful and perfectly benign, because they are owned by very very few people whose job is to maximize cloud rent extraction, these algorithms are wr in order to be addictive, and to be addictive in a way which is quite pernicious for the psyche of our people and especially younger people. So I don't blame people for using them. I I'm not a lite, I do not believe. Even though I shouldn't say that because lites were very misunderstood and they were quite wonderful activists in their time. And they, they've been given a very bad press.",
+      "japanese": "先ほども言ったように、説教はしたくありません。「悪い子だね、機械に依存してはいけないよ」と人に言うのは好きではないのです。私自身、機械に依存していますから。こうした機器は、研究にも勉強にも、音楽を聴いて人生を楽しむためにも、とても役立ちます。Spotifyは私にとって大きな喜びです。子どものころに覚えた曲をふと思い出したら、すぐに聴けるのですから。こうしたアプリやプラットフォームの利用者を責めるつもりはありません。注目したいのは、本来なら有用で無害にもなり得るアルゴリズムが、ごく少数の人々に所有されていることです。その人々はクラウド・レントを最大化しようとし、アルゴリズムは依存を招くように書かれています。特に若い人々の心を傷つけかねない形で、依存を深めるのです。だから利用者を責めません。私はラッダイトではありません。もっとも、そう言うのもためらわれます。ラッダイトは当時、ひどく誤解されたすばらしい活動家たちで、悪い評判を立てられてきたのですから。",
+      "annotations": [
+        {
+          "id": "ch4-line-2-note-1",
+          "phrase": "pernicious",
+          "kind": "language",
+          "explanation": "「有害な、蝕むような」。気づきにくい形でじわじわ悪影響を与えるニュアンス。"
+        },
+        {
+          "id": "ch4-line-2-note-2",
+          "phrase": "bad press",
+          "kind": "language",
+          "explanation": "「悪評、ネガティブな評判」。given a very bad press で「ひどく悪く言われてきた」。"
+        }
+      ],
       "sourceCues": [
         {
           "index": 82,
           "start": 680.0,
           "end": 690.0,
-          "text": "move away from them should we should we choose is it that because you have this kind of idea of a new surom in your book look is I'm not."
+          "text": "move away from them should we should we choose is it that because you have this kind of idea of a new surom in your book look is I'm not.",
+          "from": 120
         },
         {
           "index": 83,
@@ -141,7 +177,28 @@
           "index": 93,
           "start": 770.0,
           "end": 779.0,
-          "text": "in their time and they they've been given a very bad press but you know what I mean I'm not anti- technology I'm not saying that we should go back to the cave there's no doubt that if you want to escape."
+          "text": "in their time and they they've been given a very bad press but you know what I mean I'm not anti- technology I'm not saying that we should go back to the cave there's no doubt that if you want to escape.",
+          "to": 58
+        }
+      ]
+    },
+    {
+      "id": "ch4-line-3",
+      "time": "00:12:50",
+      "speaker": {
+        "name": "Yanis Varoufakis",
+        "className": "speaker-varoufakis"
+      },
+      "english": "But you know what I mean, I'm not anti- technology. I'm not saying that we should go back to the cave. There's no doubt that if you want to escape feudalism you know you get rid of your smartphone, you get an old Nokia, uh, you use, uh, cash all the time, uh, you never go online. But that is not the solution. It is like saying, if, imagine if this was the 1770s when Adam Smith was writing his stone about The Wealth of Nations and the transition of feudalism to capitalism. Imagine if we were saying, okay, well this is not a very good development. Um so let's abandon machinery and let's let's go back to hammers and sickles. No.",
+      "japanese": "言いたいことはお分かりでしょう。私は技術に反対しているわけでも、洞窟に戻ろうと言っているわけでもありません。テクノ封建制から逃れるために、スマートフォンを捨て、古いNokiaを使い、いつも現金で払い、オンラインに一切出ないという手はあります。しかし、それは解決策ではありません。たとえば1770年代、アダム・スミスが『国富論』を書き、封建制から資本主義への移行が起きていたころに、「これはあまりよい変化ではない。機械を捨てて鎌と槌に戻ろう」と言うようなものです。いや、それは違います。",
+      "annotations": [],
+      "sourceCues": [
+        {
+          "index": 93,
+          "start": 770.0,
+          "end": 779.0,
+          "text": "in their time and they they've been given a very bad press but you know what I mean I'm not anti- technology I'm not saying that we should go back to the cave there's no doubt that if you want to escape.",
+          "from": 58
         },
         {
           "index": 94,
@@ -165,21 +222,8 @@
           "index": 97,
           "start": 800.0,
           "end": 809.0,
-          "text": "well this is not a very good development um so let's abandon machinery and let's let's go back to Hammers and sickles no I I do find."
-        }
-      ],
-      "annotations": [
-        {
-          "id": "ch4-line-2-note-1",
-          "phrase": "pernicious",
-          "kind": "language",
-          "explanation": "「有害な、蝕むような」。気づきにくい形でじわじわ悪影響を与えるニュアンス。"
-        },
-        {
-          "id": "ch4-line-2-note-2",
-          "phrase": "bad press",
-          "kind": "language",
-          "explanation": "「悪評、ネガティブな評判」。given a very bad press で「ひどく悪く言われてきた」。"
+          "text": "well this is not a very good development um so let's abandon machinery and let's let's go back to Hammers and sickles no I I do find.",
+          "to": 120
         }
       ]
     }
