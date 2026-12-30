@@ -31,13 +31,13 @@
       {
         "before": "元動画：",
         "url": "https://www.youtube.com/watch?v=1CS7EoRMhfs",
-        "linkText": "Slavoj Žižek: Trump is a liberal fetish — UnHerd (YouTube)",
+        "label": "Slavoj Žižek: Trump is a liberal fetish — UnHerd (YouTube)",
         "after": "（2025年4月9日公開）"
       },
       {
         "before": "公式サイト：",
         "url": "https://unherd.com/watch-listen/trump-is-a-liberal-fetish/",
-        "linkText": "UnHerd — Trump is a liberal fetish",
+        "label": "UnHerd — Trump is a liberal fetish",
         "after": "（番組公式ページ）"
       }
     ]
