@@ -109,11 +109,22 @@ try{
  assert.ok(mapBounds.every(b=>b.w>=44&&b.h>=44),'Atlas targets too small');
  for(let i=0;i<mapBounds.length;i++)for(let j=i+1;j<mapBounds.length;j++){const a=mapBounds[i],b=mapBounds[j];assert.ok(a.x+a.w<=b.x+1||b.x+b.w<=a.x+1||a.y+a.h<=b.y+1||b.y+b.h<=a.y+1,'Atlas links overlap');}
 
- const homeVideos=p.locator('#video-shelf .document-entry .source-thumbnail');
- assert.equal(await homeVideos.count(),2,'Home should use original video thumbnails for both current videos');
+ const catalogResponse=await p.request.get(base+'/catalog.json');
+ assert.ok(catalogResponse.ok(),'Catalog must be available for the home video shelf audit');
+ const videoDocs=(await catalogResponse.json()).documents.filter(d=>d.videoId).slice(0,13);
+ assert.ok(videoDocs.length>0,'Home video shelf must have source videos');
+ const homeCards=p.locator('#video-shelf .document-entry');
+ const homeVideos=homeCards.locator('.source-thumbnail');
+ assert.equal(await homeCards.count(),videoDocs.length,'Home video shelf must list the current videos');
+ assert.equal(await homeVideos.count(),videoDocs.length,'Every home video must use its source thumbnail');
  assert.equal(await p.locator('#video-shelf .aw-cover-illustration').count(),0,'Home video shelf must not replace source thumbnails with edition art');
- const ratio=await homeVideos.first().evaluate(el=>{const b=el.closest('.document-cover').getBoundingClientRect();return b.width/b.height;});
- assert.ok(Math.abs(ratio-16/9)<.03,'Home source thumbnail must be landscape');
+ for(const [i,doc] of videoDocs.entries()){
+  const card=homeCards.nth(i),thumbnail=card.locator('.source-thumbnail');
+  assert.equal(await card.locator('h3 a').getAttribute('href'),doc.url,'Home video order must match the catalog');
+  assert.equal(await thumbnail.getAttribute('src'),'https://i.ytimg.com/vi/'+doc.videoId+'/hqdefault.jpg','Home thumbnail must match its source video');
+  const ratio=await thumbnail.evaluate(el=>{const b=el.closest('.document-cover').getBoundingClientRect();return b.width/b.height;});
+  assert.ok(Math.abs(ratio-16/9)<.03,'Home source thumbnail must be landscape');
+ }
  assert.ok(await p.locator('#video-shelf').evaluate(el=>Boolean(el.compareDocumentPosition(document.querySelector('#archive-index'))&Node.DOCUMENT_POSITION_FOLLOWING)),'Videos should precede the exploration scene');
  await p.goto(base+'/library/');assert.equal(await p.locator('.aw-cover-illustration').count(),2,'Library keeps both original edition covers');
  await p.goto(base+'/workspace/');
